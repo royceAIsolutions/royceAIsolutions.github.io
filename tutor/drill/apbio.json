@@ -1,666 +1,666 @@
 {
  "id": "apbio",
  "title": "AP Biology — Chapter 13 (meiosis and heredity)",
- "generated": "2026-12-03",
+ "generated": "2026-12-07",
  "source": "Carter's Ch 13 guide: her slide deck slides 1-51, his spoken priority list, plus the Mendel/Hardy-Weinberg half of the Fri 11/13 quiz. Refresh this file when the unit changes.",
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Nondisjunction stage from drug data",
-   "stem": "Meiocytes are treated with two drugs, and 100 resulting sperm are scored for chromosome number. Untreated: 100 have 23 chromosomes. Drug X: 50 have 22 and 50 have 24. Drug Y: 25 have 22, 50 have 23, and 25 have 24. Which conclusion is best supported?",
-   "correct": "Drug X causes meiosis I nondisjunction, while Drug Y causes meiosis II nondisjunction.",
+   "unit": "Meiotic checkpoints",
+   "stem": "A drug lets primary oocytes pass the spindle assembly checkpoint even when kinetochores are not attached to both poles. Compared with untreated oocytes, what is the most likely effect on the eggs produced?",
+   "correct": "Aneuploid eggs increase because chromosomes can separate before bipolar attachment.",
    "distractors": [
-    "Both drugs cause nondisjunction in meiosis I.",
-    "Drug X causes meiosis II nondisjunction, while Drug Y causes meiosis I nondisjunction.",
-    "Neither drug changes chromosome segregation; the abnormal counts are sampling error."
+    "Polyploid eggs increase because DNA replication repeats without division.",
+    "Recombination increases because homologs remain paired longer.",
+    "Egg chromosome number stays 23 because meiosis II corrects attachment errors."
    ],
-   "why": "Meiosis I failure gives only 22- and 24-chromosome products, while meiosis II failure also leaves half the products with 23 chromosomes; the table matches X to meiosis I and Y to meiosis II.",
+   "why": "The checkpoint delays anaphase until every kinetochore is attached; bypassing it allows nondisjunction. The idea that meiosis II repairs missing attachments is a common misconception.",
    "n": 1,
    "options": [
-    "Drug X causes meiosis I nondisjunction, while Drug Y causes meiosis II nondisjunction.",
-    "Both drugs cause nondisjunction in meiosis I.",
-    "Drug X causes meiosis II nondisjunction, while Drug Y causes meiosis I nondisjunction.",
-    "Neither drug changes chromosome segregation; the abnormal counts are sampling error."
+    "Aneuploid eggs increase because chromosomes can separate before bipolar attachment.",
+    "Egg chromosome number stays 23 because meiosis II corrects attachment errors.",
+    "Recombination increases because homologs remain paired longer.",
+    "Polyploid eggs increase because DNA replication repeats without division."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Centromere markers and nondisjunction",
-   "stem": "A table classifies 100 sperm that each carry two copies of chromosome 21. In 60 sperm, the two copies have different centromere markers; in 40, the two copies have identical centromere markers. Which conclusion is best supported?",
-   "correct": "About 60 percent arose from meiosis I nondisjunction and 40 percent from meiosis II nondisjunction.",
+   "unit": "Nondisjunction stage",
+   "stem": "A drug is applied to primary oocytes. After meiosis, the first polar body has no chromosome 21, the second polar body has two chromosome 21 chromatids, and the egg has two. Which division failed to segregate chromosome 21?",
+   "correct": "Meiosis I, because both chromosome 21 homologs entered the secondary oocyte.",
    "distractors": [
-    "All 100 arose from meiosis I nondisjunction because two copies are present.",
-    "All 100 arose from meiosis II nondisjunction because sister chromatids can fail to separate.",
-    "The centromere markers cannot distinguish meiosis I from meiosis II nondisjunction."
+    "Meiosis II, because sister chromatids of chromosome 21 failed to separate.",
+    "Mitosis, because the first polar body did not divide.",
+    "Crossing over, because chromosome 21 homologs exchanged segments."
    ],
-   "why": "Different centromere markers mean both homologs were inherited, which occurs when homologs fail to separate in meiosis I; identical markers indicate sister chromatids failed to separate in meiosis II.",
+   "why": "A first polar body with zero chromosome 21 means both homologs went to the secondary oocyte at meiosis I; normal meiosis II then placed one chromatid from each homolog into the egg and second polar body.",
    "n": 2,
    "options": [
-    "All 100 arose from meiosis I nondisjunction because two copies are present.",
-    "About 60 percent arose from meiosis I nondisjunction and 40 percent from meiosis II nondisjunction.",
-    "The centromere markers cannot distinguish meiosis I from meiosis II nondisjunction.",
-    "All 100 arose from meiosis II nondisjunction because sister chromatids can fail to separate."
+    "Mitosis, because the first polar body did not divide.",
+    "Meiosis I, because both chromosome 21 homologs entered the secondary oocyte.",
+    "Crossing over, because chromosome 21 homologs exchanged segments.",
+    "Meiosis II, because sister chromatids of chromosome 21 failed to separate."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Reciprocal zygotes from nondisjunction",
-   "stem": "A table lists chromosome 21 copy number in four zygotes: 1, 2, 2, and 3. Which pair of zygotes could be produced when the two reciprocal gametes from a single meiosis I nondisjunction of chromosome 21 are each fertilized by a normal sperm?",
-   "correct": "The zygote with one copy and the zygote with three copies.",
+   "unit": "Linkage mapping",
+   "stem": "In a testcross of a heterozygote, 1,000 offspring are scored: 410 AB, 390 ab, 105 Ab, and 95 aB. What is the best estimate of the map distance between the A and B loci?",
+   "correct": "20 map units",
    "distractors": [
-    "The two zygotes with two copies.",
-    "The zygote with two copies and the zygote with three copies.",
-    "The zygote with one copy and a zygote with two copies."
+    "10 map units",
+    "40 map units",
+    "80 map units"
    ],
-   "why": "Meiosis I nondisjunction yields one gamete with two chromosome 21 copies and one with zero; normal sperm adds one copy, giving zygotes with three and one copies.",
+   "why": "Recombinants are 105 + 95 = 200 of 1,000, or 20%; recombination frequency equals map distance. Using only one recombinant class or the parental classes gives the wrong estimate.",
    "n": 3,
    "options": [
-    "The zygote with one copy and a zygote with two copies.",
-    "The two zygotes with two copies.",
-    "The zygote with one copy and the zygote with three copies.",
-    "The zygote with two copies and the zygote with three copies."
+    "80 map units",
+    "40 map units",
+    "20 map units",
+    "10 map units"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Limits of sperm copy-number data",
-   "stem": "A table summarizes chromosome 21 copy number in 1,000 sperm from one man: 990 have one copy, 5 have two copies, and 5 have zero copies. Which conclusion is best supported?",
-   "correct": "Nondisjunction occurred in some meioses, but the data do not show whether it occurred in meiosis I or meiosis II.",
+   "unit": "Inversion heterozygote",
+   "stem": "A maize plant is heterozygous for a paracentric inversion. During prophase I, a crossover occurs inside the inversion loop between nonsister chromatids. Which outcome best explains the reduced fertility of this plant?",
+   "correct": "Acentric and dicentric chromatids form, then break or are lost in gametes.",
    "distractors": [
-    "All nondisjunction occurred in meiosis I because two-copy and zero-copy sperm are equally frequent.",
-    "All nondisjunction occurred in meiosis II because normal sperm are still the majority.",
-    "No nondisjunction occurred because most sperm have the normal one copy."
+    "Reciprocal translocations form, then produce unbalanced gametes.",
+    "The inversion moves the centromere, so every gamete has two centromeres.",
+    "Synapsis fails completely, so homologs segregate randomly."
    ],
-   "why": "Both meiosis I and meiosis II nondisjunction can produce two-copy and zero-copy sperm, so copy number alone does not identify the division; equal abnormal counts do not resolve it.",
+   "why": "A crossover within a paracentric inversion loop creates one acentric and one dicentric chromatid, which are unstable and lead to inviable gametes. The other options confuse inversion with translocation or synapsis failure.",
    "n": 4,
    "options": [
-    "No nondisjunction occurred because most sperm have the normal one copy.",
-    "All nondisjunction occurred in meiosis II because normal sperm are still the majority.",
-    "All nondisjunction occurred in meiosis I because two-copy and zero-copy sperm are equally frequent.",
-    "Nondisjunction occurred in some meioses, but the data do not show whether it occurred in meiosis I or meiosis II."
+    "The inversion moves the centromere, so every gamete has two centromeres.",
+    "Synapsis fails completely, so homologs segregate randomly.",
+    "Reciprocal translocations form, then produce unbalanced gametes.",
+    "Acentric and dicentric chromatids form, then break or are lost in gametes."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Chiasmata and segregation",
-   "stem": "A table relates chiasmata per bivalent to normal chromosome segregation in 100 meiocytes: 0 chiasmata, 60% normal; 1 chiasma, 90% normal; 2 chiasmata, 99% normal. Which conclusion is best supported?",
-   "correct": "Chiasmata help hold homologs together so they segregate correctly in meiosis I.",
+   "unit": "Translocation segregation",
+   "stem": "A man has a balanced reciprocal translocation between chromosomes 4 and 20 and a normal phenotype. Which gamete from adjacent segregation is most likely to cause an unbalanced, affected child?",
+   "correct": "One with a normal chromosome 4 and a derivative chromosome 20.",
    "distractors": [
-    "Chiasmata increase the mutation rate, causing more aneuploid gametes.",
-    "Chiasmata are required for DNA replication before meiosis.",
-    "Chiasmata cause sister chromatids to separate in meiosis I."
+    "One with a normal chromosome 4 and a normal chromosome 20.",
+    "One with both derivative chromosomes and no normal chromosome 4 or 20.",
+    "One with two normal chromosome 4s and no chromosome 20."
    ],
-   "why": "More chiasmata correlate with more normal segregation; chiasmata physically connect homologs until anaphase I, and too few allow missegregation.",
+   "why": "Adjacent segregation sends one normal and one derivative chromosome to the same pole, creating duplication/deletion. Normal-plus-normal and derivative-plus-derivative gametes are balanced, which is the common misconception.",
    "n": 5,
    "options": [
-    "Chiasmata help hold homologs together so they segregate correctly in meiosis I.",
-    "Chiasmata cause sister chromatids to separate in meiosis I.",
-    "Chiasmata are required for DNA replication before meiosis.",
-    "Chiasmata increase the mutation rate, causing more aneuploid gametes."
+    "One with a normal chromosome 4 and a derivative chromosome 20.",
+    "One with a normal chromosome 4 and a normal chromosome 20.",
+    "One with two normal chromosome 4s and no chromosome 20.",
+    "One with both derivative chromosomes and no normal chromosome 4 or 20."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Maternal age and aneuploidy",
-   "stem": "A table shows aneuploidy in human eggs by maternal age: age 20, 1%; age 30, 2%; age 40, 10%; age 45, 20%. Which conclusion is best supported?",
-   "correct": "Aneuploidy risk rises with maternal age, consistent with errors in meiosis I after prolonged prophase I arrest.",
+   "unit": "X-linked inheritance",
+   "stem": "A woman whose father has hemophilia A is pregnant with a son. Her partner has normal clotting and no family history. What is the probability that the son will have hemophilia A?",
+   "correct": "50 percent, because the woman is an obligate carrier.",
    "distractors": [
-    "Aneuploidy risk rises because sperm nondisjunction becomes more frequent with age.",
-    "Aneuploidy is caused by meiosis II errors exclusively in older women.",
-    "Maternal age does not affect chromosome segregation; the differences are random."
+    "0 percent, because the father has normal clotting.",
+    "25 percent, because both parents must contribute an allele.",
+    "100 percent, because all sons of a carrier are affected."
    ],
-   "why": "Human primary oocytes remain arrested in prophase I for years, so cohesion and homolog connections deteriorate; the age trend supports increased meiosis I nondisjunction.",
+   "why": "Her father's X-linked recessive allele means she inherited one hemophilia allele; each son has a 1/2 chance of inheriting it. The 100% and 0% options mistake carrier status for certain transmission.",
    "n": 6,
    "options": [
-    "Aneuploidy is caused by meiosis II errors exclusively in older women.",
-    "Aneuploidy risk rises with maternal age, consistent with errors in meiosis I after prolonged prophase I arrest.",
-    "Maternal age does not affect chromosome segregation; the differences are random.",
-    "Aneuploidy risk rises because sperm nondisjunction becomes more frequent with age."
+    "25 percent, because both parents must contribute an allele.",
+    "50 percent, because the woman is an obligate carrier.",
+    "0 percent, because the father has normal clotting.",
+    "100 percent, because all sons of a carrier are affected."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Polar body counts and meiosis II",
-   "stem": "After fertilization, an ovum has 24 chromosomes and its second polar body has 22; the first polar body has 23. Which conclusion is best supported?",
-   "correct": "Nondisjunction occurred during meiosis II in the secondary oocyte.",
+   "unit": "Epistasis",
+   "stem": "In Labrador retrievers, BbEe x BbEe produces 9 black : 3 chocolate : 4 yellow. The E locus controls whether pigment is deposited in fur. Which statement best explains this ratio?",
+   "correct": "The E locus is epistatic to B, so ee masks both black and chocolate.",
    "distractors": [
-    "Nondisjunction occurred during meiosis I in the primary oocyte.",
-    "Nondisjunction occurred during fertilization because the ovum has 24 chromosomes.",
-    "Meiosis was normal because the first polar body has 23 chromosomes."
+    "The B locus is epistatic to E, so bb masks both yellow and black.",
+    "The two loci are linked, so recombination produces the 9:3:4 ratio.",
+    "The E locus shows incomplete dominance, producing a blended coat color."
    ],
-   "why": "A normal first polar body indicates meiosis I was normal; an unequal ovum and second polar body show sister chromatids failed to separate in meiosis II.",
+   "why": "A 9:3:4 ratio is recessive epistasis: ee prevents pigment deposition, so B-ee and bbee both appear yellow. Calling B epistatic reverses the relationship.",
    "n": 7,
    "options": [
-    "Nondisjunction occurred during fertilization because the ovum has 24 chromosomes.",
-    "Nondisjunction occurred during meiosis I in the primary oocyte.",
-    "Nondisjunction occurred during meiosis II in the secondary oocyte.",
-    "Meiosis was normal because the first polar body has 23 chromosomes."
+    "The two loci are linked, so recombination produces the 9:3:4 ratio.",
+    "The B locus is epistatic to E, so bb masks both yellow and black.",
+    "The E locus is epistatic to B, so ee masks both black and chocolate.",
+    "The E locus shows incomplete dominance, producing a blended coat color."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Sex chromosome nondisjunction",
-   "stem": "A table lists four human zygote karyotypes: 45,X; 47,XXY; 47,XXX; 46,XY. Which zygote can result from an egg fertilized by a sperm that failed to separate X and Y in meiosis I?",
-   "correct": "47,XXY",
+   "unit": "ABO inheritance",
+   "stem": "A woman with blood type AB and a man with type O have a child whose blood type is O. Which conclusion about this family is best supported?",
+   "correct": "The child cannot be their biological offspring because an AB parent cannot donate an O allele.",
    "distractors": [
-    "45,X",
-    "47,XXX",
-    "46,XY"
+    "The child is possible if the AB parent is heterozygous for the O allele.",
+    "The child is possible if the type O parent is heterozygous for the B allele.",
+    "The child is possible because ABO alleles show codominance in all crosses."
    ],
-   "why": "A sperm carrying both X and Y fertilizing a normal X egg gives XXY; the other karyotypes require different nondisjunction events or normal segregation.",
+   "why": "Type AB is IAIB and type O is ii, so no O allele is available from the AB parent; a type O child would require an i from each parent. The distractors confuse ABO codominance with simple dominance.",
    "n": 8,
    "options": [
-    "46,XY",
-    "45,X",
-    "47,XXX",
-    "47,XXY"
+    "The child is possible because ABO alleles show codominance in all crosses.",
+    "The child is possible if the type O parent is heterozygous for the B allele.",
+    "The child is possible if the AB parent is heterozygous for the O allele.",
+    "The child cannot be their biological offspring because an AB parent cannot donate an O allele."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Single-meiosis nondisjunction pattern",
-   "stem": "Four sperm from one primary spermatocyte have chromosome counts 23, 23, 24, and 22. Which conclusion is best supported?",
-   "correct": "Nondisjunction of one chromosome occurred in meiosis II.",
+   "unit": "Mitochondrial inheritance",
+   "stem": "A woman carries a heteroplasmic mitochondrial mutation. Her son and daughter are healthy, but the daughter has a child with a mild mitochondrial disorder. Which explanation is most consistent?",
+   "correct": "Mitochondrial alleles are inherited maternally, and heteroplasmy can shift between generations.",
    "distractors": [
-    "Nondisjunction of one chromosome occurred in meiosis I.",
-    "Meiosis was normal because two sperm have 23 chromosomes.",
-    "Nondisjunction occurred during mitosis before meiosis."
+    "The mutation is X-linked recessive, so only the daughter's sons are affected.",
+    "The mutation is imprinted, so it appears only after one generation.",
+    "The mutation is autosomal dominant with incomplete penetrance."
    ],
-   "why": "Meiosis I nondisjunction would give two 24-chromosome and two 22-chromosome sperm; two normal 23-chromosome sperm plus one 24 and one 22 is the meiosis II pattern.",
+   "why": "Mitochondrial DNA passes through the mother's egg, and random partitioning of mutant and normal mitochondria can change the mutant load in her child. X-linked and imprinted explanations do not fit maternal transmission.",
    "n": 9,
    "options": [
-    "Nondisjunction of one chromosome occurred in meiosis II.",
-    "Nondisjunction occurred during mitosis before meiosis.",
-    "Nondisjunction of one chromosome occurred in meiosis I.",
-    "Meiosis was normal because two sperm have 23 chromosomes."
+    "Mitochondrial alleles are inherited maternally, and heteroplasmy can shift between generations.",
+    "The mutation is autosomal dominant with incomplete penetrance.",
+    "The mutation is imprinted, so it appears only after one generation.",
+    "The mutation is X-linked recessive, so only the daughter's sons are affected."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Nondisjunction and sex chromosome assortment",
-   "stem": "In a primary spermatocyte, chromosome 21 undergoes meiosis I nondisjunction while the sex chromosomes segregate normally. Which set of four sperm is possible?",
-   "correct": "Two sperm with two chromosome 21 copies and a Y, plus two sperm with zero chromosome 21 copies and an X.",
+   "unit": "Chi-square test",
+   "stem": "A dihybrid cross gives 315:108:101:32. A chi-square test against 9:3:3:1 gives 0.47; the critical value at 3 df is 7.82. Which conclusion is best supported?",
+   "correct": "The data do not differ significantly from 9:3:3:1, supporting independent assortment.",
    "distractors": [
-    "One sperm with two copies and X, one with two copies and Y, one with zero copies and X, and one with zero copies and Y.",
-    "Two sperm with two chromosome 21 copies and an X, plus two sperm with zero copies and an X.",
-    "All four sperm have one chromosome 21 copy, with two carrying X and two carrying Y."
+    "The data differ significantly from 9:3:3:1, proving the genes are linked.",
+    "The data fit a 1:1:1:1 ratio, proving the genes are unlinked.",
+    "The chi-square value proves the genes are on different chromosomes."
    ],
-   "why": "After meiosis I nondisjunction of chromosome 21, the secondary spermatocyte with both homologs also carries either X or Y; its two meiosis II products share that sex chromosome and both carry two chromosome 21 copies, while the other secondary's products share the other sex chromosome and carry none.",
+   "why": "Because 0.47 is below the critical value, fail to reject the 9:3:3:1 expectation; a chi-square test cannot prove chromosomal location. Treating a low value as proof or comparing to 1:1:1:1 misuses the test.",
    "n": 10,
    "options": [
-    "One sperm with two copies and X, one with two copies and Y, one with zero copies and X, and one with zero copies and Y.",
-    "Two sperm with two chromosome 21 copies and a Y, plus two sperm with zero chromosome 21 copies and an X.",
-    "All four sperm have one chromosome 21 copy, with two carrying X and two carrying Y.",
-    "Two sperm with two chromosome 21 copies and an X, plus two sperm with zero copies and an X."
+    "The data differ significantly from 9:3:3:1, proving the genes are linked.",
+    "The data do not differ significantly from 9:3:3:1, supporting independent assortment.",
+    "The chi-square value proves the genes are on different chromosomes.",
+    "The data fit a 1:1:1:1 ratio, proving the genes are unlinked."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Zygote and second polar body after meiosis I nondisjunction",
-   "stem": "A primary oocyte undergoes meiosis I nondisjunction of chromosome 21. The secondary oocyte is fertilized by a normal sperm, and meiosis II is normal. What chromosome 21 copy numbers are in the zygote and the second polar body?",
-   "correct": "Three copies in the zygote and two copies in the second polar body.",
+   "unit": "Pedigree analysis",
+   "stem": "A rare trait appears in every generation. An affected father has unaffected sons and affected daughters; an affected mother has affected sons and daughters. Which inheritance pattern is most likely?",
+   "correct": "X-linked dominant",
    "distractors": [
-    "Three copies in the zygote and one copy in the second polar body.",
-    "Two copies in the zygote and two copies in the second polar body.",
-    "One copy in the zygote and zero copies in the second polar body."
+    "X-linked recessive",
+    "Autosomal recessive",
+    "Mitochondrial"
    ],
-   "why": "Meiosis I nondisjunction gives the secondary oocyte both chromosome 21 homologs, each with two sister chromatids; normal meiosis II leaves two copies in both the ovum and second polar body, and the sperm adds one copy to the zygote.",
+   "why": "An affected father transmitting the trait to all daughters but no sons is the signature of X-linked dominant inheritance. X-linked recessive would not affect all daughters of an affected father, and mitochondrial traits pass through mothers.",
    "n": 11,
    "options": [
-    "One copy in the zygote and zero copies in the second polar body.",
-    "Two copies in the zygote and two copies in the second polar body.",
-    "Three copies in the zygote and two copies in the second polar body.",
-    "Three copies in the zygote and one copy in the second polar body."
+    "Mitochondrial",
+    "Autosomal recessive",
+    "X-linked dominant",
+    "X-linked recessive"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "MI nondisjunction – alleles",
-   "stem": "A primary spermatocyte is heterozygous at a locus on chromosome 4, with alleles T and t on the two homologs. At anaphase I, both chromosome 4 homologs move to the same secondary spermatocyte. After meiosis II completes normally, what alleles will each of the two sperm from that secondary spermatocyte carry?",
-   "correct": "One T and one t, because each sperm receives one chromatid from each homolog.",
+   "unit": "Meiosis I cohesion",
+   "stem": "A drug is added to meiocytes before anaphase I. It blocks the enzyme that cleaves cohesin along chromosome arms but does not affect centromeric cohesin. Which meiotic event is most directly prevented?",
+   "correct": "Separation of homologous chromosomes at anaphase I",
    "distractors": [
-    "Two T alleles only, because sister chromatids separate in meiosis II.",
-    "Two t alleles only, because homologous chromosomes separate in meiosis II.",
-    "Either T or t, but not both, because the two homologs separate at fertilization."
+    "Separation of sister chromatids at anaphase II",
+    "Formation of the synaptonemal complex during prophase I",
+    "Exchange of segments between nonsister chromatids"
    ],
-   "why": "Meiosis I nondisjunction places both homologs, T and t, in the same secondary spermatocyte; meiosis II separates sister chromatids, so each sperm gets one chromatid of each homolog. The wrong options assume meiosis II separates homologs or that nondisjunction duplicates one allele.",
+   "why": "Arm cohesin holds homologs together until anaphase I; centromeric cohesin is protected until anaphase II. The wrong options confuse arm cohesion with sister-chromatid separation or synapsis.",
    "n": 12,
    "options": [
-    "Two T alleles only, because sister chromatids separate in meiosis II.",
-    "Two t alleles only, because homologous chromosomes separate in meiosis II.",
-    "Either T or t, but not both, because the two homologs separate at fertilization.",
-    "One T and one t, because each sperm receives one chromatid from each homolog."
+    "Separation of sister chromatids at anaphase II",
+    "Formation of the synaptonemal complex during prophase I",
+    "Exchange of segments between nonsister chromatids",
+    "Separation of homologous chromosomes at anaphase I"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "MI nondisjunction – polar body",
-   "stem": "In a primary oocyte, meiosis I nondisjunction of chromosome 18 sends both chromosome 18 homologs into the first polar body. The secondary oocyte completes meiosis II normally. How many copies of chromosome 18 does the resulting ovum carry?",
-   "correct": "Zero copies, because the secondary oocyte received no chromosome 18 at meiosis I.",
+   "unit": "Nondisjunction stage",
+   "stem": "A human sperm is found to carry two X chromosomes and no Y chromosome. Assuming the father's meiosis was otherwise normal, which error most directly explains this sperm?",
+   "correct": "Meiosis II nondisjunction in a secondary spermatocyte carrying X",
    "distractors": [
-    "One copy, because meiosis II restores one chromatid to the ovum.",
-    "Two copies, because both homologs were retained in the oocyte lineage.",
-    "Three copies, because the first polar body contributes an extra copy at fertilization."
+    "Meiosis I nondisjunction of the X and Y chromosomes",
+    "Meiosis I nondisjunction of an autosome pair",
+    "Mitotic nondisjunction in a spermatogonium before meiosis"
    ],
-   "why": "If both chromosome 18 homologs go to the first polar body, the secondary oocyte has none, and normal meiosis II cannot create a chromosome 18 in the ovum. The wrong options assume meiosis II corrects the missing chromosome or confuse polar body fate with ovum content.",
+   "why": "Normal meiosis I separates X from Y, so a sperm with two X chromosomes must get both X sister chromatids from a failure at meiosis II. The X-Y option confuses homologous separation with sister-chromatid separation.",
    "n": 13,
    "options": [
-    "Zero copies, because the secondary oocyte received no chromosome 18 at meiosis I.",
-    "Two copies, because both homologs were retained in the oocyte lineage.",
-    "One copy, because meiosis II restores one chromatid to the ovum.",
-    "Three copies, because the first polar body contributes an extra copy at fertilization."
+    "Meiosis II nondisjunction in a secondary spermatocyte carrying X",
+    "Meiosis I nondisjunction of an autosome pair",
+    "Meiosis I nondisjunction of the X and Y chromosomes",
+    "Mitotic nondisjunction in a spermatogonium before meiosis"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Metaphase I attachment",
-   "stem": "During metaphase I in a primary spermatocyte, both homologs of one chromosome pair attach to spindle fibers from the same pole instead of opposite poles. If the cell completes meiosis with no other errors, what is the most likely outcome for that chromosome pair?",
-   "correct": "Both homologs go to the same daughter cell, so two sperm have an extra copy and two have none.",
+   "unit": "X inactivation",
+   "stem": "A woman heterozygous for an X-linked enzyme deficiency has patches of skin with normal enzyme activity and patches with none. Which explanation best fits these patches?",
+   "correct": "One X chromosome is randomly inactivated in each skin cell, producing mosaicism",
    "distractors": [
-    "Both homologs separate at anaphase I as usual, so all four sperm have one copy.",
-    "Sister chromatids of that pair separate at anaphase I, so all four sperm have two copies.",
-    "The pair is excluded from the spindle, so all four sperm lack that chromosome."
+    "Both X chromosomes are expressed in every skin cell, but one allele mutates",
+    "The paternal X is always inactivated, so all skin cells should be identical",
+    "The enzyme gene is imprinted and expressed only from the maternal X"
    ],
-   "why": "Same-pole attachment prevents the homologs from segregating to opposite poles, causing meiosis I nondisjunction and reciprocal extra/missing sperm. The wrong options mistake meiosis I for sister-chromatid separation or assume attachment errors have no segregation effect.",
+   "why": "X inactivation is random early in development, so different skin clones express different alleles. The always-paternal option is a common misconception that inactivation is parent-specific.",
    "n": 14,
    "options": [
-    "The pair is excluded from the spindle, so all four sperm lack that chromosome.",
-    "Both homologs go to the same daughter cell, so two sperm have an extra copy and two have none.",
-    "Sister chromatids of that pair separate at anaphase I, so all four sperm have two copies.",
-    "Both homologs separate at anaphase I as usual, so all four sperm have one copy."
+    "The enzyme gene is imprinted and expressed only from the maternal X",
+    "One X chromosome is randomly inactivated in each skin cell, producing mosaicism",
+    "Both X chromosomes are expressed in every skin cell, but one allele mutates",
+    "The paternal X is always inactivated, so all skin cells should be identical"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Spindle assembly checkpoint",
-   "stem": "A primary oocyte at metaphase I has one bivalent whose kinetochores are not under tension because the spindle fibers are attached unevenly. The cell has a normal spindle assembly checkpoint. What is the most likely immediate result?",
-   "correct": "Anaphase I is delayed until the bivalent's attachments are corrected.",
+   "unit": "Pedigree probability",
+   "stem": "Two unaffected parents have one child with cystic fibrosis, an autosomal recessive disorder. Their next child is unaffected. What is the probability that this unaffected child is a carrier?",
+   "correct": "2/3",
    "distractors": [
-    "The cell proceeds directly to meiosis II without separating homologs.",
-    "Crossing over reverses in that bivalent to restore tension.",
-    "The bivalent is replicated again before anaphase I begins."
+    "1/2",
+    "1/4",
+    "3/4"
    ],
-   "why": "The spindle assembly checkpoint detects improper attachment or lack of tension and delays anaphase I, reducing nondisjunction risk. The wrong options treat the checkpoint as a trigger for division, recombination, or another round of replication.",
+   "why": "Both parents must be carriers; unaffected offspring can be AA or Aa, and Aa makes up 2 of those 3 equally likely genotypes. Choosing 1/2 ignores that the child is known to be unaffected.",
    "n": 15,
    "options": [
-    "The bivalent is replicated again before anaphase I begins.",
-    "Crossing over reverses in that bivalent to restore tension.",
-    "Anaphase I is delayed until the bivalent's attachments are corrected.",
-    "The cell proceeds directly to meiosis II without separating homologs."
+    "1/4",
+    "1/2",
+    "2/3",
+    "3/4"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Aneuploidy origin",
-   "stem": "A karyotype of a zygote shows 45 chromosomes. There is one chromosome 21, and DNA markers show it came from the father. Assuming the mother's chromosome 21 count in the egg was abnormal, which conclusion is best supported?",
-   "correct": "The egg lacked chromosome 21, so the zygote is monosomic for chromosome 21.",
+   "unit": "Epistasis",
+   "stem": "In a plant, a dihybrid cross between two heterozygous parents produces 9 colored : 7 white offspring. Which model best explains this ratio?",
+   "correct": "Both genes need at least one dominant allele for color; missing either gives white",
    "distractors": [
-    "The sperm lacked chromosome 21, so the zygote is monosomic for chromosome 21.",
-    "The egg carried two chromosome 21 copies, so the zygote is trisomic.",
-    "The zygote is haploid for chromosome 21 because only one parent contributed it."
+    "Either gene with a dominant allele is enough for color; both recessive gives white",
+    "One dominant allele at the first gene masks the second gene completely",
+    "The two genes are linked, so only parental gametes produce color"
    ],
-   "why": "The zygote's only chromosome 21 is paternal, so the maternal gamete contributed none; one copy of a chromosome is monosomy. The wrong options reverse the missing gamete or confuse one chromosome copy with haploidy or trisomy.",
+   "why": "A 9:7 ratio means the 9 offspring with both dominant alleles are colored and the other 7 lack one required gene product. The either-gene option describes 15:1, not 9:7.",
    "n": 16,
    "options": [
-    "The zygote is haploid for chromosome 21 because only one parent contributed it.",
-    "The sperm lacked chromosome 21, so the zygote is monosomic for chromosome 21.",
-    "The egg carried two chromosome 21 copies, so the zygote is trisomic.",
-    "The egg lacked chromosome 21, so the zygote is monosomic for chromosome 21."
+    "Either gene with a dominant allele is enough for color; both recessive gives white",
+    "The two genes are linked, so only parental gametes produce color",
+    "One dominant allele at the first gene masks the second gene completely",
+    "Both genes need at least one dominant allele for color; missing either gives white"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "MI nondisjunction – gamete output",
-   "stem": "A man and a woman each have one meiosis in which chromosome 21 undergoes meiosis I nondisjunction, with both homologs going to one secondary cell. Which comparison of the resulting gametes is correct?",
-   "correct": "The man produces two sperm with two chromosome 21 copies and two with none; the woman produces one ovum with either two copies or none.",
+   "unit": "Translocation segregation",
+   "stem": "A phenotypically normal parent has 45 chromosomes because chromosomes 14 and 21 are fused into one Robertsonian chromosome. Which gamete from this parent can produce a zygote with Down syndrome?",
+   "correct": "A gamete carrying the fused 14/21 chromosome plus a normal chromosome 21",
    "distractors": [
-    "The man produces four sperm with one extra copy; the woman produces four ova with one extra copy.",
-    "The man produces two sperm with one extra copy and two normal; the woman produces one ovum with one extra copy.",
-    "The man produces one sperm with two copies and three normal; the woman produces one ovum with two copies."
+    "A gamete carrying the fused 14/21 chromosome but no normal chromosome 21",
+    "A gamete carrying a normal chromosome 14 and a normal chromosome 21",
+    "A gamete carrying two normal chromosome 21s and no chromosome 14"
    ],
-   "why": "Spermatogenesis yields four gametes, so meiosis I nondisjunction gives two extra and two missing sperm, while oogenesis yields only one ovum, which receives either the extra or the missing set. The wrong options assume all meiotic products become gametes in females or that nondisjunction produces only extra gametes.",
+   "why": "The other parent supplies a normal chromosome 21, so the zygote has three copies of chromosome 21 when the gamete contributes the fused chromosome plus a normal 21. The fused-only gamete gives two copies, not three.",
    "n": 17,
    "options": [
-    "The man produces two sperm with two chromosome 21 copies and two with none; the woman produces one ovum with either two copies or none.",
-    "The man produces one sperm with two copies and three normal; the woman produces one ovum with two copies.",
-    "The man produces two sperm with one extra copy and two normal; the woman produces one ovum with one extra copy.",
-    "The man produces four sperm with one extra copy; the woman produces four ova with one extra copy."
+    "A gamete carrying the fused 14/21 chromosome plus a normal chromosome 21",
+    "A gamete carrying a normal chromosome 14 and a normal chromosome 21",
+    "A gamete carrying two normal chromosome 21s and no chromosome 14",
+    "A gamete carrying the fused 14/21 chromosome but no normal chromosome 21"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Chromosome number terms",
-   "stem": "A zygote has 69 chromosomes, with three copies of every chromosome. A normal sperm contributed 23 chromosomes. Which term best describes the zygote?",
-   "correct": "Triploid, because it has three complete chromosome sets.",
+   "unit": "G protein signaling",
+   "stem": "A cell is exposed to a drug that prevents GTP hydrolysis by an activated G protein, but does not block receptor binding. What is the most likely immediate effect on the signaling pathway?",
+   "correct": "The G protein stays active and the downstream response is prolonged",
    "distractors": [
-    "Trisomic, because every chromosome type is present in three copies.",
-    "Haploid, because the sperm contributed one chromosome set.",
-    "Monosomic, because one parent contributed twice as many chromosomes as the other."
+    "The receptor can no longer bind the signaling molecule",
+    "The G protein cannot exchange GDP for GTP",
+    "Adenylyl cyclase is permanently inhibited instead of activated"
    ],
-   "why": "A zygote with three full sets of chromosomes is triploid (3n); trisomy means one particular chromosome has three copies, not every chromosome. The wrong options confuse an extra set with a single extra chromosome or with a missing chromosome.",
+   "why": "GTP hydrolysis is the off switch for a G protein, so blocking it keeps the pathway active. The GDP/GTP option confuses activation with termination.",
    "n": 18,
    "options": [
-    "Trisomic, because every chromosome type is present in three copies.",
-    "Triploid, because it has three complete chromosome sets.",
-    "Haploid, because the sperm contributed one chromosome set.",
-    "Monosomic, because one parent contributed twice as many chromosomes as the other."
+    "The receptor can no longer bind the signaling molecule",
+    "The G protein stays active and the downstream response is prolonged",
+    "The G protein cannot exchange GDP for GTP",
+    "Adenylyl cyclase is permanently inhibited instead of activated"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X–Y pairing",
-   "stem": "In human meiosis I, the X and Y chromosomes normally pair along a small homologous region before separating. A drug prevents this pairing in a primary spermatocyte. What is the most likely direct consequence?",
-   "correct": "X and Y may fail to segregate to opposite poles, producing sperm with both or neither sex chromosome.",
+   "unit": "Membrane transport",
+   "stem": "Ouabain inhibits the Na+/K+ ATPase on the basolateral membrane of intestinal cells. Which immediate effect is most likely on Na+-coupled glucose uptake across the apical membrane?",
+   "correct": "The Na+ gradient across the apical membrane weakens, reducing glucose uptake",
    "distractors": [
-    "Autosomal homologs will fail to form tetrads, producing sperm missing autosomes.",
-    "Sister chromatids of the X and Y will separate during meiosis I instead of meiosis II.",
-    "All four sperm will carry an X chromosome because pairing is required for X retention."
+    "The Na+ gradient strengthens, increasing glucose uptake",
+    "Glucose uptake is unaffected because it uses ATP directly",
+    "K+ flows through the glucose transporter and drives uptake"
    ],
-   "why": "X–Y pairing helps hold the sex chromosomes for proper meiosis I segregation; without it, X and Y can nondisjoin and yield sperm with both or neither sex chromosome. The wrong options incorrectly extend the drug's effect to autosomes or assume pairing controls sister-chromatid separation.",
+   "why": "Na+/K+ ATPase maintains the low intracellular Na+ that powers Na+ cotransport of glucose. The ATP-direct option confuses secondary active transport with primary active transport.",
    "n": 19,
    "options": [
-    "Autosomal homologs will fail to form tetrads, producing sperm missing autosomes.",
-    "All four sperm will carry an X chromosome because pairing is required for X retention.",
-    "X and Y may fail to segregate to opposite poles, producing sperm with both or neither sex chromosome.",
-    "Sister chromatids of the X and Y will separate during meiosis I instead of meiosis II."
+    "The Na+ gradient strengthens, increasing glucose uptake",
+    "K+ flows through the glucose transporter and drives uptake",
+    "The Na+ gradient across the apical membrane weakens, reducing glucose uptake",
+    "Glucose uptake is unaffected because it uses ATP directly"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "MI nondisjunction – chromatid count",
-   "stem": "A primary spermatocyte undergoes meiosis I nondisjunction of chromosome 21, so one secondary spermatocyte receives both chromosome 21 homologs. Immediately after meiosis I, that secondary spermatocyte has how many chromosomes and chromatids in total?",
-   "correct": "24 chromosomes and 48 chromatids.",
+   "unit": "Hardy-Weinberg",
+   "stem": "A population is at Hardy-Weinberg equilibrium. A recessive disorder affects 1 in 10,000 individuals. What is the expected frequency of carriers in this population?",
+   "correct": "About 2 in 100",
    "distractors": [
-    "22 chromosomes and 44 chromatids.",
-    "23 chromosomes and 46 chromatids.",
-    "24 chromosomes and 24 chromatids."
+    "About 1 in 100",
+    "About 1 in 10,000",
+    "About 99 in 100"
    ],
-   "why": "A normal secondary spermatocyte has 23 duplicated chromosomes; receiving both chromosome 21 homologs makes 24 chromosomes, each with two chromatids, for 48 chromatids. The wrong options ignore the extra homolog or forget that meiosis I chromosomes are still duplicated.",
+   "why": "q = 0.01, p = 0.99, so 2pq is about 0.02. The 1 in 100 option mistakes carrier frequency for q rather than 2pq.",
    "n": 20,
    "options": [
-    "23 chromosomes and 46 chromatids.",
-    "24 chromosomes and 24 chromatids.",
-    "22 chromosomes and 44 chromatids.",
-    "24 chromosomes and 48 chromatids."
+    "About 1 in 100",
+    "About 1 in 10,000",
+    "About 99 in 100",
+    "About 2 in 100"
    ],
    "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Immune memory",
+   "stem": "After a first exposure to an antigen, antibody levels rise slowly. After a second exposure to the same antigen, antibody levels rise faster and reach a higher peak. Which explanation best fits this pattern?",
+   "correct": "Memory B cells from the first exposure rapidly differentiate into antibody-secreting cells",
+   "distractors": [
+    "Innate immune cells recognize the antigen more quickly on second exposure",
+    "The second exposure contains more antigen, so more antibodies are made",
+    "Plasma cells from the first exposure survive longer than memory cells"
+   ],
+   "why": "Adaptive immunity keeps memory B cells that respond quickly to the same antigen. The innate option confuses nonspecific defenses with specific immune memory.",
+   "n": 21,
+   "options": [
+    "Memory B cells from the first exposure rapidly differentiate into antibody-secreting cells",
+    "The second exposure contains more antigen, so more antibodies are made",
+    "Plasma cells from the first exposure survive longer than memory cells",
+    "Innate immune cells recognize the antigen more quickly on second exposure"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Gene regulation",
+   "stem": "A mutation deletes an enhancer sequence that normally binds liver-specific transcription factors for a metabolic gene. Which effect is most likely in liver cells?",
+   "correct": "Transcription of the gene decreases because transcription factors cannot bind",
+   "distractors": [
+    "The protein product misfolds because its amino acid sequence changes",
+    "The mRNA is made but cannot be translated into protein",
+    "DNA replication at the gene's locus is blocked"
+   ],
+   "why": "Enhancers are DNA regulatory sequences that increase transcription when bound by transcription factors. The misfolding option confuses a regulatory mutation with a coding mutation.",
+   "n": 22,
+   "options": [
+    "DNA replication at the gene's locus is blocked",
+    "Transcription of the gene decreases because transcription factors cannot bind",
+    "The mRNA is made but cannot be translated into protein",
+    "The protein product misfolds because its amino acid sequence changes"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Meiosis I nondisjunction",
+   "stem": "In a treated culture, 20% of 25 primary spermatocytes undergo meiosis I nondisjunction of chromosome 7. All other primary spermatocytes are normal. How many of the 100 resulting sperm carry two copies of chromosome 7?",
+   "correct": "10 sperm",
+   "distractors": [
+    "20 sperm",
+    "5 sperm",
+    "40 sperm"
+   ],
+   "why": "Five affected meiocytes each yield two sperm with two copies of chromosome 7, so 5 × 2 = 10. The wrong option 20 assumes all four products of an affected meiocyte are abnormal.",
+   "n": 23,
+   "options": [
+    "20 sperm",
+    "40 sperm",
+    "10 sperm",
+    "5 sperm"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Meiosis II nondisjunction",
+   "stem": "In 10 primary oocytes treated with a drug, meiosis II nondisjunction of chromosome 21 occurs in the secondary oocyte of 4 oocytes. Each oocyte completes meiosis and produces one egg and two polar bodies. How many of the 30 resulting cells have an abnormal chromosome 21 copy number?",
+   "correct": "8 cells",
+   "distractors": [
+    "4 cells",
+    "12 cells",
+    "16 cells"
+   ],
+   "why": "Each affected meiosis II produces one egg with two copies and one second polar body with zero copies, while the first polar body remains normal, giving 2 abnormal cells per affected oocyte. The wrong option 4 counts only the eggs.",
+   "n": 24,
+   "options": [
+    "16 cells",
+    "4 cells",
+    "12 cells",
+    "8 cells"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Nondisjunction stage from drug data",
+   "stem": "Primary spermatocytes are treated with either Drug P or Drug Q, and the two secondary spermatocytes from each meiosis are counted. Drug P: half of the pairs contain one cell with 24 chromosomes and one with 22; the rest are 23 and 23. Drug Q: all pairs are 23 and 23, but 20% of the later sperm have 24 chromosomes. Which drug disrupted meiosis I?",
+   "correct": "Drug P",
+   "distractors": [
+    "Drug Q",
+    "Both drugs equally",
+    "Neither drug"
+   ],
+   "why": "Drug P produces secondary spermatocytes with 24 and 22 chromosomes, showing homologs failed to separate in meiosis I. Drug Q leaves secondary spermatocytes normal but produces aneuploid sperm later, the signature of meiosis II nondisjunction.",
+   "n": 25,
+   "options": [
+    "Drug P",
+    "Both drugs equally",
+    "Drug Q",
+    "Neither drug"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Nondisjunction probability",
+   "stem": "A drug causes meiosis I nondisjunction of chromosome 21 in 10% of primary oocytes. Both possible orientations occur equally, and every egg is fertilized by a normal sperm. What percentage of zygotes is monosomic for chromosome 21?",
+   "correct": "5%",
+   "distractors": [
+    "10%",
+    "0%",
+    "20%"
+   ],
+   "why": "Half of affected oocytes send both chromosome 21 homologs to the polar body, producing eggs with zero copies; 0.5 × 10% = 5%. The wrong option 10% assumes all nondisjunction produces trisomy.",
+   "n": 26,
+   "options": [
+    "10%",
+    "5%",
+    "20%",
+    "0%"
+   ],
+   "answer": "B"
   },
   {
    "course": "AP Biology",
    "unit": "Independent assortment",
-   "stem": "In a human primary spermatocyte, chromosome 1 homologs differ in parental origin, and the sex chromosomes are X and Y. Ignoring crossing over, what fraction of sperm will carry the Y chromosome and the maternal chromosome 1?",
-   "correct": "One-fourth, because the sex chromosomes and chromosome 1 pair assort independently.",
+   "stem": "An individual is heterozygous for four unlinked genes: AaBbCcDd. What fraction of its gametes carries the recessive allele for all four genes?",
+   "correct": "1/16",
    "distractors": [
-    "One-half, because Y always segregates with the maternal chromosome 1.",
-    "One-eighth, because there are three chromosome pairs segregating independently.",
-    "Three-fourths, because most sperm receive at least one maternal chromosome."
-   ],
-   "why": "The probability of Y is 1/2 and the probability of maternal chromosome 1 is 1/2; independent assortment makes the combined probability 1/4. The wrong options assume sex chromosomes assort with a particular autosome or add rather than multiply probabilities.",
-   "n": 21,
-   "options": [
-    "One-fourth, because the sex chromosomes and chromosome 1 pair assort independently.",
-    "Three-fourths, because most sperm receive at least one maternal chromosome.",
-    "One-eighth, because there are three chromosome pairs segregating independently.",
-    "One-half, because Y always segregates with the maternal chromosome 1."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction",
-   "stem": "A primary spermatocyte from an animal with 2n = 6 undergoes meiosis. One chromosome pair undergoes nondisjunction in meiosis I, while all other pairs segregate normally; meiosis II and cytokinesis are normal. What chromosome numbers are found among the four sperm?",
-   "correct": "Two of the sperm carry 4 chromosomes, and the other two carry 2 chromosomes.",
-   "distractors": [
-    "All four sperm carry 3 chromosomes, because meiosis II restores the normal haploid number.",
-    "One sperm carries 4 chromosomes, one carries 2, and the other two carry 3 chromosomes.",
-    "All four sperm carry 4 chromosomes, because both homologs enter the same secondary spermatocyte."
-   ],
-   "why": "In meiosis I nondisjunction, both homologs of one pair go to one secondary spermatocyte (4 chromosomes) and neither to the other (2). Meiosis II only separates sister chromatids, so each secondary yields two sperm with the same count; the common one-abnormal-gamete model is wrong.",
-   "n": 22,
-   "options": [
-    "All four sperm carry 3 chromosomes, because meiosis II restores the normal haploid number.",
-    "Two of the sperm carry 4 chromosomes, and the other two carry 2 chromosomes.",
-    "All four sperm carry 4 chromosomes, because both homologs enter the same secondary spermatocyte.",
-    "One sperm carries 4 chromosomes, one carries 2, and the other two carry 3 chromosomes."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — gamete number",
-   "stem": "A primary spermatocyte and a primary oocyte each undergo meiosis I nondisjunction of exactly one chromosome pair. Assuming meiosis II and polar-body divisions are normal, how many abnormal gametes does each event produce?",
-   "correct": "Four abnormal sperm from the spermatocyte and one abnormal egg from the oocyte",
-   "distractors": [
-    "Two abnormal sperm from the spermatocyte and one abnormal egg from the oocyte",
-    "Two abnormal sperm from the spermatocyte and two abnormal eggs from the oocyte",
-    "Four abnormal sperm from the spermatocyte and four abnormal eggs from the oocyte"
-   ],
-   "why": "All four sperm are aneuploid because both secondary spermatocytes receive abnormal chromosome complements; in the oocyte only one of the four meiotic products becomes the egg. The two-sperm distractor counts only the disomic secondary cell and wrongly treats the null products as normal.",
-   "n": 23,
-   "options": [
-    "Two abnormal sperm from the spermatocyte and two abnormal eggs from the oocyte",
-    "Two abnormal sperm from the spermatocyte and one abnormal egg from the oocyte",
-    "Four abnormal sperm from the spermatocyte and one abnormal egg from the oocyte",
-    "Four abnormal sperm from the spermatocyte and four abnormal eggs from the oocyte"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — oocyte orientation",
-   "stem": "In a primary oocyte, one chromosome pair undergoes meiosis I nondisjunction. If the two possible orientations of that bivalent occur with equal frequency, what is the probability that the resulting egg carries an extra copy of that chromosome?",
-   "correct": "1/2",
-   "distractors": [
-    "1",
+    "1/8",
     "1/4",
-    "0"
+    "1/32"
    ],
-   "why": "Nondisjunction can send both homologs to the secondary oocyte, making the egg disomic, or to the first polar body, making the egg null. The probability of 1 ignores that orientation can place both homologs in the polar body instead.",
-   "n": 24,
-   "options": [
-    "1",
-    "0",
-    "1/4",
-    "1/2"
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — mosaicism",
-   "stem": "A boy's karyotype from cheek cells and from blood cells both show 47,XXY. Which conclusion about the origin of the extra sex chromosome is best supported?",
-   "correct": "Nondisjunction occurred in a parental meiosis before fertilization.",
-   "distractors": [
-    "Nondisjunction occurred in a mitosis after fertilization, producing mosaicism.",
-    "Crossing over during prophase I created an extra sex chromosome.",
-    "Independent assortment during meiosis II produced an extra whole set of chromosomes."
-   ],
-   "why": "Finding the same aneuploid karyotype in different tissues indicates the error was present in the zygote, so it arose in meiosis. Mitotic nondisjunction after fertilization would usually produce a mosaic with some normal cells.",
-   "n": 25,
-   "options": [
-    "Nondisjunction occurred in a parental meiosis before fertilization.",
-    "Crossing over during prophase I created an extra sex chromosome.",
-    "Independent assortment during meiosis II produced an extra whole set of chromosomes.",
-    "Nondisjunction occurred in a mitosis after fertilization, producing mosaicism."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — gene dosage",
-   "stem": "A sperm is produced after meiosis I nondisjunction of chromosome 21 and normal meiosis II. The sperm carries two chromosome 21 homologs. How many copies of a typical chromosome 21 gene does this sperm contain?",
-   "correct": "Two copies, one on each chromosome 21 homolog",
-   "distractors": [
-    "Four copies, one on each sister chromatid",
-    "One copy, because meiosis halves the chromosome number",
-    "No copies, because the sperm is haploid"
-   ],
-   "why": "Each of the two homologs contributes one DNA molecule to the sperm after meiosis II separates sister chromatids, so the gene is present twice. The four-copy distractor mistakes duplicated chromatids for separate chromosomes.",
-   "n": 26,
-   "options": [
-    "No copies, because the sperm is haploid",
-    "Two copies, one on each chromosome 21 homolog",
-    "One copy, because meiosis halves the chromosome number",
-    "Four copies, one on each sister chromatid"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — secondary oocyte count",
-   "stem": "A human primary oocyte (2n = 46) undergoes meiosis I nondisjunction of one chromosome pair, and both homologs of that pair go to the secondary oocyte. Immediately after meiosis I, how many chromosomes does the secondary oocyte contain?",
-   "correct": "24",
-   "distractors": [
-    "23",
-    "25",
-    "46"
-   ],
-   "why": "The secondary oocyte normally has 23 chromosomes; receiving both homologs of one pair adds one chromosome, giving 24. The 25 distractor incorrectly counts each duplicated homolog as two separate chromosomes.",
+   "why": "Each locus independently contributes its recessive allele with probability 1/2, so (1/2)^4 = 1/16. The wrong option 1/8 often comes from treating only three loci as independent.",
    "n": 27,
    "options": [
-    "46",
-    "23",
-    "24",
-    "25"
+    "1/8",
+    "1/32",
+    "1/16",
+    "1/4"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — polar body content",
-   "stem": "A human primary oocyte undergoes meiosis I nondisjunction of chromosome 21, and both chromosome 21 homologs enter the secondary oocyte. What is the chromosome 21 copy number in the first polar body?",
-   "correct": "Zero",
+   "unit": "Chi-square analysis",
+   "stem": "A cross expected to give a 3:1 dominant-to-recessive ratio produces 120 dominant and 80 recessive offspring (200 total). What is the chi-square value against the 3:1 expectation?",
+   "correct": "24",
    "distractors": [
-    "One",
-    "Two",
-    "Three"
+    "6",
+    "18",
+    "30"
    ],
-   "why": "If both homologs go to the secondary oocyte, the first polar body receives neither chromosome 21. The one-copy distractor assumes normal segregation, while the two-copy distractor assumes the polar body also received both homologs.",
+   "why": "Expected numbers are 150 and 50; χ² = (120−150)²/150 + (80−50)²/50 = 6 + 18 = 24. The wrong option 6 omits the second term of the calculation.",
    "n": 28,
    "options": [
-    "Two",
-    "One",
-    "Three",
-    "Zero"
+    "30",
+    "18",
+    "6",
+    "24"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — sex chromosomes",
-   "stem": "In a primary spermatocyte, the X and Y chromosomes fail to separate during meiosis I and both go to the same secondary spermatocyte. If meiosis II is normal, what sex chromosome contents do the four sperm have?",
-   "correct": "Two sperm with X and Y, and two sperm with no sex chromosome",
+   "unit": "Pedigree probability",
+   "stem": "Two parents are carriers of an autosomal recessive allele. They plan to have three children. What is the probability that all three children are unaffected?",
+   "correct": "27/64",
    "distractors": [
-    "Two sperm with X and two sperm with Y",
-    "Four sperm each with X and Y",
-    "Two sperm with X and Y, one with X, and one with Y"
+    "1/64",
+    "9/64",
+    "3/4"
    ],
-   "why": "Meiosis I nondisjunction puts both sex chromosomes into one secondary spermatocyte, whose two daughters each get X and Y; the other secondary spermatocyte, lacking a sex chromosome, produces two sperm with none. The X/Y-only distractor describes normal meiosis I segregation.",
+   "why": "Each child is unaffected with probability 3/4, and independent events multiply: (3/4)^3 = 27/64. The wrong option 3/4 gives the probability for only one child.",
    "n": 29,
    "options": [
-    "Two sperm with X and Y, and two sperm with no sex chromosome",
-    "Two sperm with X and Y, one with X, and one with Y",
-    "Four sperm each with X and Y",
-    "Two sperm with X and two sperm with Y"
+    "27/64",
+    "9/64",
+    "1/64",
+    "3/4"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — interpreting sperm count",
-   "stem": "A human sperm is found to contain 24 chromosomes. Which conclusion about the meiotic error that produced it is best supported?",
-   "correct": "Nondisjunction occurred, but chromosome count alone cannot distinguish meiosis I from meiosis II.",
+   "unit": "Hardy-Weinberg equilibrium",
+   "stem": "In a population at Hardy-Weinberg equilibrium, 1 in 2,500 individuals has an autosomal recessive disorder. What is the frequency of the recessive allele?",
+   "correct": "0.02",
    "distractors": [
-    "Nondisjunction must have occurred in meiosis I because the sperm has an extra chromosome.",
-    "Nondisjunction must have occurred in meiosis II because sister chromatids failed to separate.",
-    "No nondisjunction occurred because 24 is the diploid number in humans."
+    "0.0004",
+    "0.04",
+    "0.98"
    ],
-   "why": "A 24-chromosome sperm is aneuploid, but both meiosis I nondisjunction (extra homolog) and meiosis II nondisjunction (extra sister chromatid) can yield n + 1 gametes. Centromere or allele markers are needed to tell them apart.",
+   "why": "For a recessive disorder, q² = 1/2,500, so q = 1/50 = 0.02. The wrong option 0.0004 uses q² directly instead of taking the square root.",
    "n": 30,
    "options": [
-    "No nondisjunction occurred because 24 is the diploid number in humans.",
-    "Nondisjunction occurred, but chromosome count alone cannot distinguish meiosis I from meiosis II.",
-    "Nondisjunction must have occurred in meiosis I because the sperm has an extra chromosome.",
-    "Nondisjunction must have occurred in meiosis II because sister chromatids failed to separate."
+    "0.0004",
+    "0.02",
+    "0.98",
+    "0.04"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — polar body divisions",
-   "stem": "A primary oocyte undergoes meiosis I nondisjunction of chromosome 21, sending both homologs to the secondary oocyte. The first polar body does not divide, but the secondary oocyte completes meiosis II normally. How many of the three cells produced carry an extra copy of chromosome 21?",
-   "correct": "Two",
+   "unit": "Linked and unlinked genes",
+   "stem": "A plant is heterozygous at three loci: AaBbCc. Genes A and B are 20 cM apart on one chromosome, with A and B in coupling (AB/ab); gene C is on a different chromosome. What fraction of gametes is ABC?",
+   "correct": "20%",
    "distractors": [
-    "One",
-    "Three",
-    "Zero"
+    "10%",
+    "25%",
+    "40%"
    ],
-   "why": "The secondary oocyte gives rise to the ovum and second polar body, and both receive one chromatid from each of the two chromosome 21 homologs, so both carry an extra copy; the first polar body has none. The one-cell distractor forgets that the second polar body also receives the disomic set.",
+   "why": "The AB parental gamete frequency is (1 − 0.20)/2 = 0.40, and the C allele is present in half of gametes, so 0.40 × 0.5 = 0.20. The wrong option 40% forgets to include the unlinked C locus.",
    "n": 31,
    "options": [
-    "Zero",
-    "Three",
-    "Two",
-    "One"
+    "25%",
+    "40%",
+    "20%",
+    "10%"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction — first polar body products",
-   "stem": "A primary oocyte undergoes meiosis I nondisjunction of chromosome 21, and both homologs enter the first polar body. The first polar body then divides normally. After meiosis II, how many of the four meiotic products (egg plus three polar bodies) contain chromosome 21?",
-   "correct": "Two products, each with two copies",
+   "unit": "Cohesin and aneuploidy data",
+   "stem": "In mice, oocyte aneuploidy is 5% in young mice and 30% in old mice. A drug that stabilizes cohesin reduces old-mouse aneuploidy to 12% but does not change young-mouse aneuploidy. Which conclusion is best supported?",
+   "correct": "Age-related aneuploidy is partly caused by loss of cohesin.",
    "distractors": [
-    "Two products, each with one copy",
-    "Four products, each with one copy",
-    "No products, because the egg lacks chromosome 21"
+    "Stabilizing cohesin causes nondisjunction in old oocytes.",
+    "Maternal age has no effect on nondisjunction.",
+    "The drug affects only young oocytes."
    ],
-   "why": "Both homologs went to the first polar body, so its two daughters each receive one chromatid from each homolog and carry two copies; the secondary oocyte produces an egg and second polar body with zero copies. The one-copy distractor ignores that sister chromatids from both homologs are present.",
+   "why": "The drug selectively lowers aneuploidy in old oocytes, so cohesin deterioration with age contributes to nondisjunction. The wrong options confuse a rescue effect with a cause or ignore the age effect.",
    "n": 32,
    "options": [
-    "Two products, each with one copy",
-    "No products, because the egg lacks chromosome 21",
-    "Four products, each with one copy",
-    "Two products, each with two copies"
+    "Maternal age has no effect on nondisjunction.",
+    "Stabilizing cohesin causes nondisjunction in old oocytes.",
+    "The drug affects only young oocytes.",
+    "Age-related aneuploidy is partly caused by loss of cohesin."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction",
-   "stem": "A primary spermatocyte undergoes meiosis I nondisjunction of chromosome 21, sending both homologs to one secondary spermatocyte. In that secondary spermatocyte, sister chromatids of one chromosome 21 homolog fail to separate in meiosis II; all else is normal. What chromosome 21 copy numbers are found in the four sperm?",
-   "correct": "3, 1, 0, 0",
+   "unit": "Cytokinesis failure in meiosis",
+   "stem": "A primary spermatocyte with 2n = 12 is treated with a drug that blocks cytokinesis after meiosis I but allows the meiosis I nuclear division to finish. Immediately after meiosis I, how many nuclei are present, and how many chromosomes does each nucleus contain?",
+   "correct": "Two nuclei, each with 6 chromosomes",
    "distractors": [
-    "2, 2, 0, 0",
-    "2, 1, 1, 0",
-    "4, 0, 0, 0"
+    "One nucleus with 12 chromosomes",
+    "Two nuclei, each with 12 chromosomes",
+    "Four nuclei, each with 6 chromosomes"
    ],
-   "why": "After meiosis I the affected secondary cell has two duplicated chromosome 21 homologs. If one homolog's sisters fail to separate in meiosis II, one sperm gets three chromatids and the other gets one; the unaffected secondary yields two sperm with zero. The 2,2,0,0 choice wrongly assumes meiosis II is normal.",
+   "why": "Meiosis I separates homologs, halving the chromosome number to 6 per nucleus, but cytokinesis failure leaves both daughter nuclei in one cell. The wrong option with 12 chromosomes forgets the reductional division.",
    "n": 33,
    "options": [
-    "3, 1, 0, 0",
-    "2, 2, 0, 0",
-    "2, 1, 1, 0",
-    "4, 0, 0, 0"
+    "Two nuclei, each with 6 chromosomes",
+    "Four nuclei, each with 6 chromosomes",
+    "One nucleus with 12 chromosomes",
+    "Two nuclei, each with 12 chromosomes"
    ],
    "answer": "A"
   }
@@ -669,672 +669,6 @@
   "AP Biology"
  ],
  "sets": [
-  {
-   "set": 3,
-   "generated": "2026-11-12",
-   "questions": [
-    {
-     "course": "AP Biology",
-     "unit": "Meiotic nondisjunction",
-     "stem": "A human egg contains two copies of chromosome 1. One copy has a centromere variant inherited from the woman's father, and the other has the variant inherited from her mother. In which division did nondisjunction most likely occur?",
-     "correct": "Meiosis I, because homologous centromeres failed to separate.",
-     "distractors": [
-      "Meiosis II, because sister centromeres failed to separate.",
-      "Mitosis in the oogonium, because homologs failed to separate.",
-      "Fertilization, because two sperm centromeres entered the egg."
-     ],
-     "why": "Two different homolog centromeres in one egg mean the homologous pair cosegregated at meiosis I; a meiosis II error would duplicate one sister centromere, not combine both homologs. The meiosis II distractor assumes any extra chromosome comes from sister chromatids.",
-     "n": 1,
-     "options": [
-      "Meiosis I, because homologous centromeres failed to separate.",
-      "Fertilization, because two sperm centromeres entered the egg.",
-      "Meiosis II, because sister centromeres failed to separate.",
-      "Mitosis in the oogonium, because homologs failed to separate."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Crossing over",
-     "stem": "Genes A and B are on the same chromosome. In 30% of meioses, exactly one crossover occurs between A and B; no double crossovers occur. What percentage of all gametes produced is recombinant for A and B?",
-     "correct": "15%",
-     "distractors": [
-      "30%",
-      "50%",
-      "7.5%"
-     ],
-     "why": "Each crossover between nonsister chromatids makes two recombinant and two parental chromatids, so 30% of meioses yields 0.30 × 50% = 15% recombinant gametes. Choosing 30% confuses crossover frequency with recombinant gamete frequency.",
-     "n": 2,
-     "options": [
-      "30%",
-      "15%",
-      "7.5%",
-      "50%"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Independent assortment",
-     "stem": "An organism is heterozygous for three genes on different chromosome pairs: AaBbCc. How many genetically distinct gamete genotypes can it produce through independent assortment?",
-     "correct": "8",
-     "distractors": [
-      "3",
-      "6",
-      "9"
-     ],
-     "why": "Each of the three heterozygous pairs can contribute either allele independently, giving 2 × 2 × 2 = 8 gamete genotypes. Choosing 3 counts genes rather than allele combinations.",
-     "n": 3,
-     "options": [
-      "3",
-      "9",
-      "8",
-      "6"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis I",
-     "stem": "A plant cell with 2n = 18 is at metaphase I of meiosis. How many chromatids are present in the entire cell?",
-     "correct": "36",
-     "distractors": [
-      "18",
-      "9",
-      "72"
-     ],
-     "why": "After S phase, each of the 18 chromosomes has two sister chromatids, so the cell contains 36 chromatids at metaphase I. Choosing 18 counts chromosomes and ignores replication.",
-     "n": 4,
-     "options": [
-      "9",
-      "72",
-      "18",
-      "36"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis ploidy",
-     "stem": "Four gametes produced by normal meiosis from one meiocyte each contain 12 chromosomes. What was the diploid chromosome number of the meiocyte?",
-     "correct": "24",
-     "distractors": [
-      "12",
-      "6",
-      "48"
-     ],
-     "why": "Normal meiosis halves the chromosome number, so gametes with 12 chromosomes come from a diploid meiocyte with 24. Choosing 12 mistakes the haploid number for the diploid number.",
-     "n": 5,
-     "options": [
-      "24",
-      "6",
-      "48",
-      "12"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Polyploid meiosis",
-     "stem": "A tetraploid plant has 4n = 28. Assuming meiosis produces gametes with half the somatic chromosome number, how many chromosomes are in each gamete?",
-     "correct": "14",
-     "distractors": [
-      "7",
-      "28",
-      "56"
-     ],
-     "why": "Half of 28 is 14, so each gamete receives 14 chromosomes. Choosing 7 incorrectly halves the number twice by treating the plant as diploid.",
-     "n": 6,
-     "options": [
-      "7",
-      "14",
-      "28",
-      "56"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Oogenesis",
-     "stem": "In a human ovary, 12 secondary oocytes are each fertilized and complete meiosis II normally. How many functional ova and second polar bodies are produced?",
-     "correct": "12 ova and 12 second polar bodies",
-     "distractors": [
-      "12 ova and 24 second polar bodies",
-      "24 ova and 12 second polar bodies",
-      "6 ova and 6 second polar bodies"
-     ],
-     "why": "Each secondary oocyte divides once at meiosis II, yielding one ovum and one second polar body. The 24-polar-body distractor incorrectly counts the first polar body division as a second polar body from each oocyte.",
-     "n": 7,
-     "options": [
-      "24 ova and 12 second polar bodies",
-      "6 ova and 6 second polar bodies",
-      "12 ova and 12 second polar bodies",
-      "12 ova and 24 second polar bodies"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Life cycle",
-     "stem": "In a moss, a haploid gametophyte has 10 chromosomes. After fertilization, the sporophyte undergoes meiosis to produce spores. How many chromosomes does each spore carry?",
-     "correct": "10",
-     "distractors": [
-      "20",
-      "5",
-      "40"
-     ],
-     "why": "The sporophyte is diploid with 20 chromosomes, and meiosis halves that to 10 in each spore. Choosing 20 stops before meiosis and gives the sporophyte number.",
-     "n": 8,
-     "options": [
-      "40",
-      "5",
-      "20",
-      "10"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Chiasma function",
-     "stem": "A cell with 2n = 6 completes prophase I, but one bivalent forms no chiasma between its homologs. What is the most likely consequence for that homolog pair during meiosis?",
-     "correct": "The homologs may fail to separate correctly at anaphase I.",
-     "distractors": [
-      "Sister chromatids will separate at anaphase I instead of anaphase II.",
-      "The homolog pair will replicate again before meiosis II.",
-      "Both homologs will be packaged into the same gamete every time."
-     ],
-     "why": "Chiasmata help hold homologs together and orient them for segregation; without a chiasma, that pair is prone to nondisjunction at meiosis I. The sister-chromatid distractor confuses meiotic anaphase I with anaphase II.",
-     "n": 9,
-     "options": [
-      "The homologs may fail to separate correctly at anaphase I.",
-      "Sister chromatids will separate at anaphase I instead of anaphase II.",
-      "Both homologs will be packaged into the same gamete every time.",
-      "The homolog pair will replicate again before meiosis II."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Karyotype",
-     "stem": "A technician arranges a normal male's 46 chromosomes by size and centromere position. After separating out the sex chromosomes, how many autosomes remain, and how many homologous pairs of autosomes are there?",
-     "correct": "44 autosomes in 22 pairs",
-     "distractors": [
-      "44 autosomes in 23 pairs",
-      "46 autosomes in 23 pairs",
-      "22 autosomes in 22 pairs"
-     ],
-     "why": "A normal male has 44 autosomes plus X and Y; the 44 autosomes form 22 homologous pairs. The 23-pair distractor includes the sex chromosome pair among autosomes.",
-     "n": 10,
-     "options": [
-      "44 autosomes in 23 pairs",
-      "44 autosomes in 22 pairs",
-      "22 autosomes in 22 pairs",
-      "46 autosomes in 23 pairs"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Crossing over and meiosis I segregation",
-     "stem": "In a meiocyte, one crossover occurs between two nonsister chromatids within a single tetrad, and the centromeres are not exchanged. The cell then completes meiosis I. What does each of the two daughter cells contain with respect to that crossover?",
-     "correct": "One recombinant chromatid, because the two exchanged chromatids are attached to centromeres of different homologs, which separate in anaphase I.",
-     "distractors": [
-      "Two recombinant chromatids, because sister chromatids remain together and move to the same pole during meiosis I.",
-      "No recombinant chromatids, because crossovers are not resolved until the sister chromatids separate in anaphase II.",
-      "One recombinant chromatid in only one daughter cell, because both exchanged chromatids are pulled to the same pole at anaphase I."
-     ],
-     "why": "The two exchanged chromatids are nonsister chromatids on different homologs, so homolog separation in anaphase I places one recombinant chromatid in each daughter cell. The distractors exploit the misconception that sister chromatids stay together and therefore must cosegregate.",
-     "n": 11,
-     "options": [
-      "Two recombinant chromatids, because sister chromatids remain together and move to the same pole during meiosis I.",
-      "No recombinant chromatids, because crossovers are not resolved until the sister chromatids separate in anaphase II.",
-      "One recombinant chromatid, because the two exchanged chromatids are attached to centromeres of different homologs, which separate in anaphase I.",
-      "One recombinant chromatid in only one daughter cell, because both exchanged chromatids are pulled to the same pole at anaphase I."
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis timing",
-     "stem": "In a sample of 200 lily meiocytes, 90 are in prophase I, 30 in metaphase I, 10 in anaphase I, and 70 in telophase II. Which conclusion about the meiotic divisions is best supported?",
-     "correct": "Prophase I occupies more of the meiotic time than any other stage listed.",
-     "distractors": [
-      "Anaphase I lasts longer than prophase I in these cells.",
-      "Telophase II occurs before metaphase I in the meiotic sequence.",
-      "The cells complete meiosis in the order prophase I, telophase II, metaphase I, anaphase I."
-     ],
-     "why": "The stage with the most cells is the longest, since random sampling catches more cells there; anaphase I is the least frequent, not the longest.",
-     "n": 12,
-     "options": [
-      "Anaphase I lasts longer than prophase I in these cells.",
-      "The cells complete meiosis in the order prophase I, telophase II, metaphase I, anaphase I.",
-      "Telophase II occurs before metaphase I in the meiotic sequence.",
-      "Prophase I occupies more of the meiotic time than any other stage listed."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "DNA content in meiosis",
-     "stem": "A table shows relative DNA per cell in human spermatogenesis: spermatogonium 2.0, primary spermatocyte 4.0, secondary spermatocyte 2.0, spermatid 1.0. Which conclusion is best supported?",
-     "correct": "DNA is replicated before meiosis I, and each meiotic division halves the DNA per cell.",
-     "distractors": [
-      "DNA is replicated between meiosis I and meiosis II, producing the secondary spermatocyte value.",
-      "The secondary spermatocyte has twice the DNA of a spermatogonium.",
-      "The spermatid is diploid because its DNA content is 1.0."
-     ],
-     "why": "The rise from 2.0 to 4.0 happens before meiosis I, and the drops to 2.0 then 1.0 show the two divisions halving DNA; replication between divisions is the common error.",
-     "n": 13,
-     "options": [
-      "DNA is replicated before meiosis I, and each meiotic division halves the DNA per cell.",
-      "The spermatid is diploid because its DNA content is 1.0.",
-      "DNA is replicated between meiosis I and meiosis II, producing the secondary spermatocyte value.",
-      "The secondary spermatocyte has twice the DNA of a spermatogonium."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Crossing over in Sordaria",
-     "stem": "In Sordaria, asci with spores in a 4:4 pattern are parental, while 2:2:2:2 and 2:4:2 patterns are recombinant. A sample of 100 asci contains 60 parental and 40 recombinant asci. Which conclusion is best supported?",
-     "correct": "Crossing over between the gene and the centromere occurred in some meioses.",
-     "distractors": [
-      "No crossing over occurred because most asci are parental.",
-      "Independent assortment alone produced the 4:4 asci.",
-      "Every spore in the recombinant asci carries a new mutation."
-     ],
-     "why": "Recombinant spore patterns arise when a crossover occurs between the gene and the centromere; a parental majority does not mean crossing over was absent.",
-     "n": 14,
-     "options": [
-      "No crossing over occurred because most asci are parental.",
-      "Crossing over between the gene and the centromere occurred in some meioses.",
-      "Independent assortment alone produced the 4:4 asci.",
-      "Every spore in the recombinant asci carries a new mutation."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Gene mapping",
-     "stem": "In a mapping cross, recombination frequencies are A-B 10%, B-C 15%, and A-C 5%. Which gene order is most consistent with these data?",
-     "correct": "B-A-C",
-     "distractors": [
-      "A-B-C",
-      "A-C-B",
-      "C-B-A"
-     ],
-     "why": "The largest recombination frequency is between B and C, and it roughly equals A-B plus A-C, so A lies between B and C.",
-     "n": 15,
-     "options": [
-      "A-B-C",
-      "C-B-A",
-      "B-A-C",
-      "A-C-B"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis II",
-     "stem": "A cell with 2n = 8 is observed at four times. At time 1 it has 8 chromosomes and 16 chromatids; time 2, 4 chromosomes and 8 chromatids; time 3, 8 chromosomes and 8 chromatids; time 4, 4 chromosomes and 4 chromatids. Which time corresponds to anaphase II?",
-     "correct": "Time 3",
-     "distractors": [
-      "Time 1",
-      "Time 2",
-      "Time 4"
-     ],
-     "why": "At anaphase II sister chromatids have separated, giving 8 single-chromatid chromosomes and 8 chromatids; time 2 is metaphase II and time 4 is a gamete.",
-     "n": 16,
-     "options": [
-      "Time 2",
-      "Time 4",
-      "Time 1",
-      "Time 3"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Reductional division",
-     "stem": "A meiocyte with 2n = 12 is followed through meiosis. Before meiosis I it has 12 chromosomes; each daughter after meiosis I has 6; each gamete after meiosis II has 6. Which conclusion is best supported?",
-     "correct": "Meiosis I is the reductional division because it halves chromosome number, while meiosis II separates sister chromatids.",
-     "distractors": [
-      "Meiosis II is reductional because it produces four cells.",
-      "Chromosome number is halved only at fertilization.",
-      "DNA replication between the divisions explains the drop from 12 to 6."
-     ],
-     "why": "The chromosome count falls from 12 to 6 at meiosis I, so that division is reductional; meiosis II keeps the number at 6 while separating sister chromatids.",
-     "n": 17,
-     "options": [
-      "Meiosis I is the reductional division because it halves chromosome number, while meiosis II separates sister chromatids.",
-      "Chromosome number is halved only at fertilization.",
-      "Meiosis II is reductional because it produces four cells.",
-      "DNA replication between the divisions explains the drop from 12 to 6."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Chiasma frequency",
-     "stem": "A researcher counts chiasmata in 100 tetrads: 50 tetrads have no chiasma, 40 have one, and 10 have two. Which conclusion about crossing over is best supported?",
-     "correct": "Crossing over occurred in half of the tetrads examined.",
-     "distractors": [
-      "Crossing over occurred in every tetrad examined.",
-      "Chiasmata are unrelated to crossing over in meiosis.",
-      "The data show independent assortment of two genes."
-     ],
-     "why": "A chiasma marks a crossover; 50 of 100 tetrads had at least one chiasma, so crossing over occurred in 50% of tetrads, not all of them.",
-     "n": 18,
-     "options": [
-      "Crossing over occurred in every tetrad examined.",
-      "Crossing over occurred in half of the tetrads examined.",
-      "Chiasmata are unrelated to crossing over in meiosis.",
-      "The data show independent assortment of two genes."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Sex chromosomes",
-     "stem": "In a grasshopper species, female somatic cells have 24 chromosomes and male somatic cells have 23. Which conclusion about sex chromosomes is best supported?",
-     "correct": "Females have two X chromosomes, while males have one X and no Y.",
-     "distractors": [
-      "Males have two different sex chromosomes, X and Y.",
-      "Females are haploid for the sex chromosome.",
-      "The male's 23 chromosomes include two Y chromosomes."
-     ],
-     "why": "The one-chromosome difference fits an XO system: females XX with 24 and males XO with 23; the XY distractor is the familiar human pattern wrongly applied.",
-     "n": 19,
-     "options": [
-      "Males have two different sex chromosomes, X and Y.",
-      "Females are haploid for the sex chromosome.",
-      "Females have two X chromosomes, while males have one X and no Y.",
-      "The male's 23 chromosomes include two Y chromosomes."
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Linkage",
-     "stem": "A dihybrid AaBb is testcrossed. The offspring are 42 AaBb, 8 Aabb, 7 aaBb, and 43 aabb. Which conclusion is best supported?",
-     "correct": "The two genes are linked, and crossing over produced the less frequent classes.",
-     "distractors": [
-      "The genes assort independently because all four classes appear.",
-      "The genes are on separate chromosomes and show a 9:3:3:1 ratio.",
-      "No crossing over occurred because parental classes are most common."
-     ],
-     "why": "The two large parental classes greatly outnumber the rare recombinant classes, the signature of linkage with crossing over; independent assortment would give four roughly equal classes.",
-     "n": 20,
-     "options": [
-      "The genes are on separate chromosomes and show a 9:3:3:1 ratio.",
-      "No crossing over occurred because parental classes are most common.",
-      "The genes assort independently because all four classes appear.",
-      "The two genes are linked, and crossing over produced the less frequent classes."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Karyotype abnormalities",
-     "stem": "A karyotype shows 46 chromosomes. One chromosome 9 has a segment flipped end-to-end relative to its homolog, but the total chromosome number is normal. Which conclusion is best supported?",
-     "correct": "A structural rearrangement is present on one chromosome 9, but the cell is not aneuploid.",
-     "distractors": [
-      "The person has an extra copy of chromosome 9.",
-      "The person is missing one chromosome 9.",
-      "The karyotype shows a normal chromosome 9 pair with no abnormality."
-     ],
-     "why": "A flipped segment is an inversion, a structural change; the normal count of 46 means it is not aneuploidy.",
-     "n": 21,
-     "options": [
-      "A structural rearrangement is present on one chromosome 9, but the cell is not aneuploid.",
-      "The karyotype shows a normal chromosome 9 pair with no abnormality.",
-      "The person has an extra copy of chromosome 9.",
-      "The person is missing one chromosome 9."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Plant life cycle",
-     "stem": "A fern has a sporophyte with 60 chromosomes. A table lists a spore with 30, a gametophyte with 30, a gamete with 30, and a zygote with 60. Which conclusion is best supported?",
-     "correct": "The gametophyte and gametes are haploid, while the sporophyte and zygote are diploid.",
-     "distractors": [
-      "The gametophyte is diploid because it has 30 chromosomes.",
-      "The spore is diploid because it will grow into the sporophyte.",
-      "Fertilization halves the chromosome number from 60 to 30."
-     ],
-     "why": "Spores and gametophytes have half the sporophyte number, so they are haploid; fertilization restores the diploid 60 in the zygote.",
-     "n": 22,
-     "options": [
-      "Fertilization halves the chromosome number from 60 to 30.",
-      "The gametophyte and gametes are haploid, while the sporophyte and zygote are diploid.",
-      "The spore is diploid because it will grow into the sporophyte.",
-      "The gametophyte is diploid because it has 30 chromosomes."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Spermatogenesis sequence",
-     "stem": "In a cultured human testis tissue, a drug blocks separation of homologous chromosomes at anaphase I but does not affect DNA replication or synapsis. Which cell type accumulates, and why?",
-     "correct": "Primary spermatocytes, because they cannot complete meiosis I",
-     "distractors": [
-      "Secondary spermatocytes, because they cannot complete meiosis II",
-      "Spermatids, because they cannot undergo spermiogenesis",
-      "Spermatogonia, because they cannot finish mitosis"
-     ],
-     "why": "The block prevents completion of meiosis I, so cells before that division pile up; students often assume later stages accumulate when an earlier step is blocked.",
-     "n": 23,
-     "options": [
-      "Spermatids, because they cannot undergo spermiogenesis",
-      "Spermatogonia, because they cannot finish mitosis",
-      "Primary spermatocytes, because they cannot complete meiosis I",
-      "Secondary spermatocytes, because they cannot complete meiosis II"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Linked genes",
-     "stem": "A meiocyte has genotype Ab/aB, with both genes on the same chromosome and no crossing over. Which gametes will this cell produce, and why?",
-     "correct": "Ab and aB only, because alleles on the same homolog stay together",
-     "distractors": [
-      "AB and ab only, because the dominant alleles are paired",
-      "All four types equally, because homologous chromosomes assort independently",
-      "Aa and Bb, because homologs separate in meiosis I"
-     ],
-     "why": "Without crossing over, linked alleles on the same homolog co-segregate; the misconception is that alleles shuffle freely even when genes are on one chromosome.",
-     "n": 24,
-     "options": [
-      "Aa and Bb, because homologs separate in meiosis I",
-      "AB and ab only, because the dominant alleles are paired",
-      "All four types equally, because homologous chromosomes assort independently",
-      "Ab and aB only, because alleles on the same homolog stay together"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Crossing over frequency",
-     "stem": "Two genes are on the same chromosome but so far apart that multiple crossovers occur between them in most meioses. Why does their recombination frequency approach 50 percent rather than 100 percent?",
-     "correct": "Even-number crossovers restore parental combinations, so the recombinant frequency levels off at about 50 percent",
-     "distractors": [
-      "Crossing over occurs only between sister chromatids, which are identical",
-      "Independent assortment separates the two genes before crossing over can occur",
-      "Only one chromatid of the four ever participates in crossing over"
-     ],
-     "why": "More distance allows more crossovers, but multiple crossovers include restoring events; the misconception is that greater distance always pushes recombination to 100 percent.",
-     "n": 25,
-     "options": [
-      "Even-number crossovers restore parental combinations, so the recombinant frequency levels off at about 50 percent",
-      "Independent assortment separates the two genes before crossing over can occur",
-      "Only one chromatid of the four ever participates in crossing over",
-      "Crossing over occurs only between sister chromatids, which are identical"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Karyotype rearrangement",
-     "stem": "A karyotype shows 46 chromosomes, but a segment of chromosome 8 has moved to chromosome 14 and a segment of 14 has moved to 8; no chromosome material is visibly missing. Which conclusion is best supported?",
-     "correct": "A reciprocal translocation is present; the person may be phenotypically normal but can produce unbalanced gametes",
-     "distractors": [
-      "The person is aneuploid because the chromosome number is still 46",
-      "Nondisjunction in meiosis II produced this karyotype",
-      "Crossing over during meiosis I caused this karyotype"
-     ],
-     "why": "A balanced translocation keeps the chromosome count at 46 but rearranges segments; the misconception is that any visible rearrangement must be aneuploidy.",
-     "n": 26,
-     "options": [
-      "The person is aneuploid because the chromosome number is still 46",
-      "A reciprocal translocation is present; the person may be phenotypically normal but can produce unbalanced gametes",
-      "Nondisjunction in meiosis II produced this karyotype",
-      "Crossing over during meiosis I caused this karyotype"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Synapsis",
-     "stem": "A drug is added to meiocytes before prophase I that prevents the synaptonemal complex from forming. Which immediate effect is most likely?",
-     "correct": "Homologs fail to pair properly, reducing crossing over and increasing the chance of missegregation",
-     "distractors": [
-      "Sister chromatids separate before meiosis I, making the cells haploid",
-      "DNA replication is skipped, so chromosomes enter meiosis with one chromatid",
-      "The spindle fails to form, so chromosomes cannot align at metaphase"
-     ],
-     "why": "Synapsis aligns homologs for crossing over and helps hold them together; the misconception is that synapsis is optional and does not affect segregation.",
-     "n": 27,
-     "options": [
-      "The spindle fails to form, so chromosomes cannot align at metaphase",
-      "DNA replication is skipped, so chromosomes enter meiosis with one chromatid",
-      "Homologs fail to pair properly, reducing crossing over and increasing the chance of missegregation",
-      "Sister chromatids separate before meiosis I, making the cells haploid"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis I reduction",
-     "stem": "At ovulation, a human secondary oocyte has 23 chromosomes, but each chromosome still consists of two sister chromatids. Which statement explains why the chromosome number is already haploid while chromatids remain doubled?",
-     "correct": "Meiosis I separated homologous chromosomes, but sister chromatids did not separate until meiosis II",
-     "distractors": [
-      "Meiosis I separated sister chromatids, but homologous chromosomes remained together",
-      "DNA replication occurred again after meiosis I, doubling the chromatids",
-      "Fertilization restored the chromatid number without changing chromosome number"
-     ],
-     "why": "Reductional division halves the centromere number by separating homologs, not sister chromatids; the misconception confuses chromosome number with DNA amount.",
-     "n": 28,
-     "options": [
-      "Fertilization restored the chromatid number without changing chromosome number",
-      "Meiosis I separated sister chromatids, but homologous chromosomes remained together",
-      "DNA replication occurred again after meiosis I, doubling the chromatids",
-      "Meiosis I separated homologous chromosomes, but sister chromatids did not separate until meiosis II"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Crossover and allele ratio",
-     "stem": "A primary spermatocyte is heterozygous Aa. A single crossover occurs between the A locus and the centromere in the tetrad. What proportion of the four sperm will carry the A allele?",
-     "correct": "One-half, because the crossover exchanges segments but does not change the 1:1 ratio of A to a alleles",
-     "distractors": [
-      "All four, because the crossover duplicates the A-bearing segment",
-      "One-quarter, because only one chromatid retains the A allele",
-      "Three-quarters, because crossing over creates two A chromatids and one a chromatid"
-     ],
-     "why": "Crossing over recombines flanking markers but each gamete still receives one chromatid, so two of four carry A; the misconception is that crossover changes allele ratios.",
-     "n": 29,
-     "options": [
-      "One-half, because the crossover exchanges segments but does not change the 1:1 ratio of A to a alleles",
-      "One-quarter, because only one chromatid retains the A allele",
-      "All four, because the crossover duplicates the A-bearing segment",
-      "Three-quarters, because crossing over creates two A chromatids and one a chromatid"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Oogenesis timing",
-     "stem": "A human primary oocyte has been arrested in prophase I for years. What happens directly at ovulation to allow it to reach the stage at which it can be fertilized?",
-     "correct": "It completes meiosis I and becomes a secondary oocyte arrested at metaphase II",
-     "distractors": [
-      "It completes meiosis II and becomes a mature ovum before fertilization",
-      "It undergoes mitosis to produce many haploid oogonia",
-      "It fuses with a polar body to restore diploidy before meiosis II"
-     ],
-     "why": "The primary oocyte finishes meiosis I around ovulation and pauses at metaphase II; the misconception is that both meiotic divisions finish before fertilization.",
-     "n": 30,
-     "options": [
-      "It completes meiosis II and becomes a mature ovum before fertilization",
-      "It completes meiosis I and becomes a secondary oocyte arrested at metaphase II",
-      "It fuses with a polar body to restore diploidy before meiosis II",
-      "It undergoes mitosis to produce many haploid oogonia"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Fertilization trigger",
-     "stem": "A human secondary oocyte is released and not fertilized. What happens to its chromosomes, and why?",
-     "correct": "It remains arrested at metaphase II and eventually degenerates, because fertilization normally triggers completion of meiosis II",
-     "distractors": [
-      "It completes meiosis II spontaneously and releases a second polar body, because the spindle can act without a sperm",
-      "It undergoes mitosis to produce a haploid embryo, because it already has one chromosome set",
-      "It returns to prophase I and waits for the next hormonal cycle"
-     ],
-     "why": "Sperm entry normally triggers the secondary oocyte to finish meiosis II; the misconception is that meiosis II completes on its own before fertilization.",
-     "n": 31,
-     "options": [
-      "It completes meiosis II spontaneously and releases a second polar body, because the spindle can act without a sperm",
-      "It undergoes mitosis to produce a haploid embryo, because it already has one chromosome set",
-      "It remains arrested at metaphase II and eventually degenerates, because fertilization normally triggers completion of meiosis II",
-      "It returns to prophase I and waits for the next hormonal cycle"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Sister-chromatid crossover",
-     "stem": "In a tetrad, a crossover accidentally occurs between two sister chromatids rather than between nonsister chromatids. What effect will this have on genetic variation among the resulting gametes?",
-     "correct": "Little or none, because sister chromatids carry identical alleles at the loci involved",
-     "distractors": [
-      "It will produce four recombinant gametes, just like a nonsister crossover",
-      "It will cause nondisjunction because sister chromatids can no longer separate",
-      "It will double the chromosome number by exchanging centromeres"
-     ],
-     "why": "Sister chromatids are identical copies, so exchanging segments between them does not create new allele combinations; the misconception is that any crossover creates variation.",
-     "n": 32,
-     "options": [
-      "It will cause nondisjunction because sister chromatids can no longer separate",
-      "It will double the chromosome number by exchanging centromeres",
-      "It will produce four recombinant gametes, just like a nonsister crossover",
-      "Little or none, because sister chromatids carry identical alleles at the loci involved"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Independent assortment",
-     "stem": "A primary spermatocyte with 2n = 6 has all three maternal homologs oriented toward the same pole at metaphase I. If crossing over is ignored, how many of the four resulting sperm contain no maternal autosomes?",
-     "correct": "Two, because the paternal homologs all go to the opposite pole and then produce two sperm",
-     "distractors": [
-      "Zero, because each sperm receives a mixture of maternal and paternal chromosomes",
-      "One, because independent assortment randomizes each homolog separately",
-      "Four, because sister chromatids separate in meiosis II"
-     ],
-     "why": "Orientation at metaphase I sends whole homolog sets to opposite poles, and meiosis II duplicates that outcome; the misconception is that homologs mix within a single division.",
-     "n": 33,
-     "options": [
-      "Two, because the paternal homologs all go to the opposite pole and then produce two sperm",
-      "Four, because sister chromatids separate in meiosis II",
-      "One, because independent assortment randomizes each homolog separately",
-      "Zero, because each sperm receives a mixture of maternal and paternal chromosomes"
-     ],
-     "answer": "A"
-    }
-   ]
-  },
   {
    "set": 4,
    "generated": "2026-11-12",
@@ -3328,6 +2662,672 @@
       "2, 2, 0, 0",
       "2, 1, 1, 0",
       "4, 0, 0, 0"
+     ],
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "set": 7,
+   "generated": "2026-12-07",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Meiotic checkpoints",
+     "stem": "A drug lets primary oocytes pass the spindle assembly checkpoint even when kinetochores are not attached to both poles. Compared with untreated oocytes, what is the most likely effect on the eggs produced?",
+     "correct": "Aneuploid eggs increase because chromosomes can separate before bipolar attachment.",
+     "distractors": [
+      "Polyploid eggs increase because DNA replication repeats without division.",
+      "Recombination increases because homologs remain paired longer.",
+      "Egg chromosome number stays 23 because meiosis II corrects attachment errors."
+     ],
+     "why": "The checkpoint delays anaphase until every kinetochore is attached; bypassing it allows nondisjunction. The idea that meiosis II repairs missing attachments is a common misconception.",
+     "n": 1,
+     "options": [
+      "Aneuploid eggs increase because chromosomes can separate before bipolar attachment.",
+      "Egg chromosome number stays 23 because meiosis II corrects attachment errors.",
+      "Recombination increases because homologs remain paired longer.",
+      "Polyploid eggs increase because DNA replication repeats without division."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Nondisjunction stage",
+     "stem": "A drug is applied to primary oocytes. After meiosis, the first polar body has no chromosome 21, the second polar body has two chromosome 21 chromatids, and the egg has two. Which division failed to segregate chromosome 21?",
+     "correct": "Meiosis I, because both chromosome 21 homologs entered the secondary oocyte.",
+     "distractors": [
+      "Meiosis II, because sister chromatids of chromosome 21 failed to separate.",
+      "Mitosis, because the first polar body did not divide.",
+      "Crossing over, because chromosome 21 homologs exchanged segments."
+     ],
+     "why": "A first polar body with zero chromosome 21 means both homologs went to the secondary oocyte at meiosis I; normal meiosis II then placed one chromatid from each homolog into the egg and second polar body.",
+     "n": 2,
+     "options": [
+      "Mitosis, because the first polar body did not divide.",
+      "Meiosis I, because both chromosome 21 homologs entered the secondary oocyte.",
+      "Crossing over, because chromosome 21 homologs exchanged segments.",
+      "Meiosis II, because sister chromatids of chromosome 21 failed to separate."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linkage mapping",
+     "stem": "In a testcross of a heterozygote, 1,000 offspring are scored: 410 AB, 390 ab, 105 Ab, and 95 aB. What is the best estimate of the map distance between the A and B loci?",
+     "correct": "20 map units",
+     "distractors": [
+      "10 map units",
+      "40 map units",
+      "80 map units"
+     ],
+     "why": "Recombinants are 105 + 95 = 200 of 1,000, or 20%; recombination frequency equals map distance. Using only one recombinant class or the parental classes gives the wrong estimate.",
+     "n": 3,
+     "options": [
+      "80 map units",
+      "40 map units",
+      "20 map units",
+      "10 map units"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Inversion heterozygote",
+     "stem": "A maize plant is heterozygous for a paracentric inversion. During prophase I, a crossover occurs inside the inversion loop between nonsister chromatids. Which outcome best explains the reduced fertility of this plant?",
+     "correct": "Acentric and dicentric chromatids form, then break or are lost in gametes.",
+     "distractors": [
+      "Reciprocal translocations form, then produce unbalanced gametes.",
+      "The inversion moves the centromere, so every gamete has two centromeres.",
+      "Synapsis fails completely, so homologs segregate randomly."
+     ],
+     "why": "A crossover within a paracentric inversion loop creates one acentric and one dicentric chromatid, which are unstable and lead to inviable gametes. The other options confuse inversion with translocation or synapsis failure.",
+     "n": 4,
+     "options": [
+      "The inversion moves the centromere, so every gamete has two centromeres.",
+      "Synapsis fails completely, so homologs segregate randomly.",
+      "Reciprocal translocations form, then produce unbalanced gametes.",
+      "Acentric and dicentric chromatids form, then break or are lost in gametes."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Translocation segregation",
+     "stem": "A man has a balanced reciprocal translocation between chromosomes 4 and 20 and a normal phenotype. Which gamete from adjacent segregation is most likely to cause an unbalanced, affected child?",
+     "correct": "One with a normal chromosome 4 and a derivative chromosome 20.",
+     "distractors": [
+      "One with a normal chromosome 4 and a normal chromosome 20.",
+      "One with both derivative chromosomes and no normal chromosome 4 or 20.",
+      "One with two normal chromosome 4s and no chromosome 20."
+     ],
+     "why": "Adjacent segregation sends one normal and one derivative chromosome to the same pole, creating duplication/deletion. Normal-plus-normal and derivative-plus-derivative gametes are balanced, which is the common misconception.",
+     "n": 5,
+     "options": [
+      "One with a normal chromosome 4 and a derivative chromosome 20.",
+      "One with a normal chromosome 4 and a normal chromosome 20.",
+      "One with two normal chromosome 4s and no chromosome 20.",
+      "One with both derivative chromosomes and no normal chromosome 4 or 20."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked inheritance",
+     "stem": "A woman whose father has hemophilia A is pregnant with a son. Her partner has normal clotting and no family history. What is the probability that the son will have hemophilia A?",
+     "correct": "50 percent, because the woman is an obligate carrier.",
+     "distractors": [
+      "0 percent, because the father has normal clotting.",
+      "25 percent, because both parents must contribute an allele.",
+      "100 percent, because all sons of a carrier are affected."
+     ],
+     "why": "Her father's X-linked recessive allele means she inherited one hemophilia allele; each son has a 1/2 chance of inheriting it. The 100% and 0% options mistake carrier status for certain transmission.",
+     "n": 6,
+     "options": [
+      "25 percent, because both parents must contribute an allele.",
+      "50 percent, because the woman is an obligate carrier.",
+      "0 percent, because the father has normal clotting.",
+      "100 percent, because all sons of a carrier are affected."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Epistasis",
+     "stem": "In Labrador retrievers, BbEe x BbEe produces 9 black : 3 chocolate : 4 yellow. The E locus controls whether pigment is deposited in fur. Which statement best explains this ratio?",
+     "correct": "The E locus is epistatic to B, so ee masks both black and chocolate.",
+     "distractors": [
+      "The B locus is epistatic to E, so bb masks both yellow and black.",
+      "The two loci are linked, so recombination produces the 9:3:4 ratio.",
+      "The E locus shows incomplete dominance, producing a blended coat color."
+     ],
+     "why": "A 9:3:4 ratio is recessive epistasis: ee prevents pigment deposition, so B-ee and bbee both appear yellow. Calling B epistatic reverses the relationship.",
+     "n": 7,
+     "options": [
+      "The two loci are linked, so recombination produces the 9:3:4 ratio.",
+      "The B locus is epistatic to E, so bb masks both yellow and black.",
+      "The E locus is epistatic to B, so ee masks both black and chocolate.",
+      "The E locus shows incomplete dominance, producing a blended coat color."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ABO inheritance",
+     "stem": "A woman with blood type AB and a man with type O have a child whose blood type is O. Which conclusion about this family is best supported?",
+     "correct": "The child cannot be their biological offspring because an AB parent cannot donate an O allele.",
+     "distractors": [
+      "The child is possible if the AB parent is heterozygous for the O allele.",
+      "The child is possible if the type O parent is heterozygous for the B allele.",
+      "The child is possible because ABO alleles show codominance in all crosses."
+     ],
+     "why": "Type AB is IAIB and type O is ii, so no O allele is available from the AB parent; a type O child would require an i from each parent. The distractors confuse ABO codominance with simple dominance.",
+     "n": 8,
+     "options": [
+      "The child is possible because ABO alleles show codominance in all crosses.",
+      "The child is possible if the type O parent is heterozygous for the B allele.",
+      "The child is possible if the AB parent is heterozygous for the O allele.",
+      "The child cannot be their biological offspring because an AB parent cannot donate an O allele."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Mitochondrial inheritance",
+     "stem": "A woman carries a heteroplasmic mitochondrial mutation. Her son and daughter are healthy, but the daughter has a child with a mild mitochondrial disorder. Which explanation is most consistent?",
+     "correct": "Mitochondrial alleles are inherited maternally, and heteroplasmy can shift between generations.",
+     "distractors": [
+      "The mutation is X-linked recessive, so only the daughter's sons are affected.",
+      "The mutation is imprinted, so it appears only after one generation.",
+      "The mutation is autosomal dominant with incomplete penetrance."
+     ],
+     "why": "Mitochondrial DNA passes through the mother's egg, and random partitioning of mutant and normal mitochondria can change the mutant load in her child. X-linked and imprinted explanations do not fit maternal transmission.",
+     "n": 9,
+     "options": [
+      "Mitochondrial alleles are inherited maternally, and heteroplasmy can shift between generations.",
+      "The mutation is autosomal dominant with incomplete penetrance.",
+      "The mutation is imprinted, so it appears only after one generation.",
+      "The mutation is X-linked recessive, so only the daughter's sons are affected."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chi-square test",
+     "stem": "A dihybrid cross gives 315:108:101:32. A chi-square test against 9:3:3:1 gives 0.47; the critical value at 3 df is 7.82. Which conclusion is best supported?",
+     "correct": "The data do not differ significantly from 9:3:3:1, supporting independent assortment.",
+     "distractors": [
+      "The data differ significantly from 9:3:3:1, proving the genes are linked.",
+      "The data fit a 1:1:1:1 ratio, proving the genes are unlinked.",
+      "The chi-square value proves the genes are on different chromosomes."
+     ],
+     "why": "Because 0.47 is below the critical value, fail to reject the 9:3:3:1 expectation; a chi-square test cannot prove chromosomal location. Treating a low value as proof or comparing to 1:1:1:1 misuses the test.",
+     "n": 10,
+     "options": [
+      "The data differ significantly from 9:3:3:1, proving the genes are linked.",
+      "The data do not differ significantly from 9:3:3:1, supporting independent assortment.",
+      "The chi-square value proves the genes are on different chromosomes.",
+      "The data fit a 1:1:1:1 ratio, proving the genes are unlinked."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree analysis",
+     "stem": "A rare trait appears in every generation. An affected father has unaffected sons and affected daughters; an affected mother has affected sons and daughters. Which inheritance pattern is most likely?",
+     "correct": "X-linked dominant",
+     "distractors": [
+      "X-linked recessive",
+      "Autosomal recessive",
+      "Mitochondrial"
+     ],
+     "why": "An affected father transmitting the trait to all daughters but no sons is the signature of X-linked dominant inheritance. X-linked recessive would not affect all daughters of an affected father, and mitochondrial traits pass through mothers.",
+     "n": 11,
+     "options": [
+      "Mitochondrial",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis I cohesion",
+     "stem": "A drug is added to meiocytes before anaphase I. It blocks the enzyme that cleaves cohesin along chromosome arms but does not affect centromeric cohesin. Which meiotic event is most directly prevented?",
+     "correct": "Separation of homologous chromosomes at anaphase I",
+     "distractors": [
+      "Separation of sister chromatids at anaphase II",
+      "Formation of the synaptonemal complex during prophase I",
+      "Exchange of segments between nonsister chromatids"
+     ],
+     "why": "Arm cohesin holds homologs together until anaphase I; centromeric cohesin is protected until anaphase II. The wrong options confuse arm cohesion with sister-chromatid separation or synapsis.",
+     "n": 12,
+     "options": [
+      "Separation of sister chromatids at anaphase II",
+      "Formation of the synaptonemal complex during prophase I",
+      "Exchange of segments between nonsister chromatids",
+      "Separation of homologous chromosomes at anaphase I"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Nondisjunction stage",
+     "stem": "A human sperm is found to carry two X chromosomes and no Y chromosome. Assuming the father's meiosis was otherwise normal, which error most directly explains this sperm?",
+     "correct": "Meiosis II nondisjunction in a secondary spermatocyte carrying X",
+     "distractors": [
+      "Meiosis I nondisjunction of the X and Y chromosomes",
+      "Meiosis I nondisjunction of an autosome pair",
+      "Mitotic nondisjunction in a spermatogonium before meiosis"
+     ],
+     "why": "Normal meiosis I separates X from Y, so a sperm with two X chromosomes must get both X sister chromatids from a failure at meiosis II. The X-Y option confuses homologous separation with sister-chromatid separation.",
+     "n": 13,
+     "options": [
+      "Meiosis II nondisjunction in a secondary spermatocyte carrying X",
+      "Meiosis I nondisjunction of an autosome pair",
+      "Meiosis I nondisjunction of the X and Y chromosomes",
+      "Mitotic nondisjunction in a spermatogonium before meiosis"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X inactivation",
+     "stem": "A woman heterozygous for an X-linked enzyme deficiency has patches of skin with normal enzyme activity and patches with none. Which explanation best fits these patches?",
+     "correct": "One X chromosome is randomly inactivated in each skin cell, producing mosaicism",
+     "distractors": [
+      "Both X chromosomes are expressed in every skin cell, but one allele mutates",
+      "The paternal X is always inactivated, so all skin cells should be identical",
+      "The enzyme gene is imprinted and expressed only from the maternal X"
+     ],
+     "why": "X inactivation is random early in development, so different skin clones express different alleles. The always-paternal option is a common misconception that inactivation is parent-specific.",
+     "n": 14,
+     "options": [
+      "The enzyme gene is imprinted and expressed only from the maternal X",
+      "One X chromosome is randomly inactivated in each skin cell, producing mosaicism",
+      "Both X chromosomes are expressed in every skin cell, but one allele mutates",
+      "The paternal X is always inactivated, so all skin cells should be identical"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree probability",
+     "stem": "Two unaffected parents have one child with cystic fibrosis, an autosomal recessive disorder. Their next child is unaffected. What is the probability that this unaffected child is a carrier?",
+     "correct": "2/3",
+     "distractors": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "why": "Both parents must be carriers; unaffected offspring can be AA or Aa, and Aa makes up 2 of those 3 equally likely genotypes. Choosing 1/2 ignores that the child is known to be unaffected.",
+     "n": 15,
+     "options": [
+      "1/4",
+      "1/2",
+      "2/3",
+      "3/4"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Epistasis",
+     "stem": "In a plant, a dihybrid cross between two heterozygous parents produces 9 colored : 7 white offspring. Which model best explains this ratio?",
+     "correct": "Both genes need at least one dominant allele for color; missing either gives white",
+     "distractors": [
+      "Either gene with a dominant allele is enough for color; both recessive gives white",
+      "One dominant allele at the first gene masks the second gene completely",
+      "The two genes are linked, so only parental gametes produce color"
+     ],
+     "why": "A 9:7 ratio means the 9 offspring with both dominant alleles are colored and the other 7 lack one required gene product. The either-gene option describes 15:1, not 9:7.",
+     "n": 16,
+     "options": [
+      "Either gene with a dominant allele is enough for color; both recessive gives white",
+      "The two genes are linked, so only parental gametes produce color",
+      "One dominant allele at the first gene masks the second gene completely",
+      "Both genes need at least one dominant allele for color; missing either gives white"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Translocation segregation",
+     "stem": "A phenotypically normal parent has 45 chromosomes because chromosomes 14 and 21 are fused into one Robertsonian chromosome. Which gamete from this parent can produce a zygote with Down syndrome?",
+     "correct": "A gamete carrying the fused 14/21 chromosome plus a normal chromosome 21",
+     "distractors": [
+      "A gamete carrying the fused 14/21 chromosome but no normal chromosome 21",
+      "A gamete carrying a normal chromosome 14 and a normal chromosome 21",
+      "A gamete carrying two normal chromosome 21s and no chromosome 14"
+     ],
+     "why": "The other parent supplies a normal chromosome 21, so the zygote has three copies of chromosome 21 when the gamete contributes the fused chromosome plus a normal 21. The fused-only gamete gives two copies, not three.",
+     "n": 17,
+     "options": [
+      "A gamete carrying the fused 14/21 chromosome plus a normal chromosome 21",
+      "A gamete carrying a normal chromosome 14 and a normal chromosome 21",
+      "A gamete carrying two normal chromosome 21s and no chromosome 14",
+      "A gamete carrying the fused 14/21 chromosome but no normal chromosome 21"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "G protein signaling",
+     "stem": "A cell is exposed to a drug that prevents GTP hydrolysis by an activated G protein, but does not block receptor binding. What is the most likely immediate effect on the signaling pathway?",
+     "correct": "The G protein stays active and the downstream response is prolonged",
+     "distractors": [
+      "The receptor can no longer bind the signaling molecule",
+      "The G protein cannot exchange GDP for GTP",
+      "Adenylyl cyclase is permanently inhibited instead of activated"
+     ],
+     "why": "GTP hydrolysis is the off switch for a G protein, so blocking it keeps the pathway active. The GDP/GTP option confuses activation with termination.",
+     "n": 18,
+     "options": [
+      "The receptor can no longer bind the signaling molecule",
+      "The G protein stays active and the downstream response is prolonged",
+      "The G protein cannot exchange GDP for GTP",
+      "Adenylyl cyclase is permanently inhibited instead of activated"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane transport",
+     "stem": "Ouabain inhibits the Na+/K+ ATPase on the basolateral membrane of intestinal cells. Which immediate effect is most likely on Na+-coupled glucose uptake across the apical membrane?",
+     "correct": "The Na+ gradient across the apical membrane weakens, reducing glucose uptake",
+     "distractors": [
+      "The Na+ gradient strengthens, increasing glucose uptake",
+      "Glucose uptake is unaffected because it uses ATP directly",
+      "K+ flows through the glucose transporter and drives uptake"
+     ],
+     "why": "Na+/K+ ATPase maintains the low intracellular Na+ that powers Na+ cotransport of glucose. The ATP-direct option confuses secondary active transport with primary active transport.",
+     "n": 19,
+     "options": [
+      "The Na+ gradient strengthens, increasing glucose uptake",
+      "K+ flows through the glucose transporter and drives uptake",
+      "The Na+ gradient across the apical membrane weakens, reducing glucose uptake",
+      "Glucose uptake is unaffected because it uses ATP directly"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hardy-Weinberg",
+     "stem": "A population is at Hardy-Weinberg equilibrium. A recessive disorder affects 1 in 10,000 individuals. What is the expected frequency of carriers in this population?",
+     "correct": "About 2 in 100",
+     "distractors": [
+      "About 1 in 100",
+      "About 1 in 10,000",
+      "About 99 in 100"
+     ],
+     "why": "q = 0.01, p = 0.99, so 2pq is about 0.02. The 1 in 100 option mistakes carrier frequency for q rather than 2pq.",
+     "n": 20,
+     "options": [
+      "About 1 in 100",
+      "About 1 in 10,000",
+      "About 99 in 100",
+      "About 2 in 100"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Immune memory",
+     "stem": "After a first exposure to an antigen, antibody levels rise slowly. After a second exposure to the same antigen, antibody levels rise faster and reach a higher peak. Which explanation best fits this pattern?",
+     "correct": "Memory B cells from the first exposure rapidly differentiate into antibody-secreting cells",
+     "distractors": [
+      "Innate immune cells recognize the antigen more quickly on second exposure",
+      "The second exposure contains more antigen, so more antibodies are made",
+      "Plasma cells from the first exposure survive longer than memory cells"
+     ],
+     "why": "Adaptive immunity keeps memory B cells that respond quickly to the same antigen. The innate option confuses nonspecific defenses with specific immune memory.",
+     "n": 21,
+     "options": [
+      "Memory B cells from the first exposure rapidly differentiate into antibody-secreting cells",
+      "The second exposure contains more antigen, so more antibodies are made",
+      "Plasma cells from the first exposure survive longer than memory cells",
+      "Innate immune cells recognize the antigen more quickly on second exposure"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gene regulation",
+     "stem": "A mutation deletes an enhancer sequence that normally binds liver-specific transcription factors for a metabolic gene. Which effect is most likely in liver cells?",
+     "correct": "Transcription of the gene decreases because transcription factors cannot bind",
+     "distractors": [
+      "The protein product misfolds because its amino acid sequence changes",
+      "The mRNA is made but cannot be translated into protein",
+      "DNA replication at the gene's locus is blocked"
+     ],
+     "why": "Enhancers are DNA regulatory sequences that increase transcription when bound by transcription factors. The misfolding option confuses a regulatory mutation with a coding mutation.",
+     "n": 22,
+     "options": [
+      "DNA replication at the gene's locus is blocked",
+      "Transcription of the gene decreases because transcription factors cannot bind",
+      "The mRNA is made but cannot be translated into protein",
+      "The protein product misfolds because its amino acid sequence changes"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis I nondisjunction",
+     "stem": "In a treated culture, 20% of 25 primary spermatocytes undergo meiosis I nondisjunction of chromosome 7. All other primary spermatocytes are normal. How many of the 100 resulting sperm carry two copies of chromosome 7?",
+     "correct": "10 sperm",
+     "distractors": [
+      "20 sperm",
+      "5 sperm",
+      "40 sperm"
+     ],
+     "why": "Five affected meiocytes each yield two sperm with two copies of chromosome 7, so 5 × 2 = 10. The wrong option 20 assumes all four products of an affected meiocyte are abnormal.",
+     "n": 23,
+     "options": [
+      "20 sperm",
+      "40 sperm",
+      "10 sperm",
+      "5 sperm"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis II nondisjunction",
+     "stem": "In 10 primary oocytes treated with a drug, meiosis II nondisjunction of chromosome 21 occurs in the secondary oocyte of 4 oocytes. Each oocyte completes meiosis and produces one egg and two polar bodies. How many of the 30 resulting cells have an abnormal chromosome 21 copy number?",
+     "correct": "8 cells",
+     "distractors": [
+      "4 cells",
+      "12 cells",
+      "16 cells"
+     ],
+     "why": "Each affected meiosis II produces one egg with two copies and one second polar body with zero copies, while the first polar body remains normal, giving 2 abnormal cells per affected oocyte. The wrong option 4 counts only the eggs.",
+     "n": 24,
+     "options": [
+      "16 cells",
+      "4 cells",
+      "12 cells",
+      "8 cells"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Nondisjunction stage from drug data",
+     "stem": "Primary spermatocytes are treated with either Drug P or Drug Q, and the two secondary spermatocytes from each meiosis are counted. Drug P: half of the pairs contain one cell with 24 chromosomes and one with 22; the rest are 23 and 23. Drug Q: all pairs are 23 and 23, but 20% of the later sperm have 24 chromosomes. Which drug disrupted meiosis I?",
+     "correct": "Drug P",
+     "distractors": [
+      "Drug Q",
+      "Both drugs equally",
+      "Neither drug"
+     ],
+     "why": "Drug P produces secondary spermatocytes with 24 and 22 chromosomes, showing homologs failed to separate in meiosis I. Drug Q leaves secondary spermatocytes normal but produces aneuploid sperm later, the signature of meiosis II nondisjunction.",
+     "n": 25,
+     "options": [
+      "Drug P",
+      "Both drugs equally",
+      "Drug Q",
+      "Neither drug"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Nondisjunction probability",
+     "stem": "A drug causes meiosis I nondisjunction of chromosome 21 in 10% of primary oocytes. Both possible orientations occur equally, and every egg is fertilized by a normal sperm. What percentage of zygotes is monosomic for chromosome 21?",
+     "correct": "5%",
+     "distractors": [
+      "10%",
+      "0%",
+      "20%"
+     ],
+     "why": "Half of affected oocytes send both chromosome 21 homologs to the polar body, producing eggs with zero copies; 0.5 × 10% = 5%. The wrong option 10% assumes all nondisjunction produces trisomy.",
+     "n": 26,
+     "options": [
+      "10%",
+      "5%",
+      "20%",
+      "0%"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Independent assortment",
+     "stem": "An individual is heterozygous for four unlinked genes: AaBbCcDd. What fraction of its gametes carries the recessive allele for all four genes?",
+     "correct": "1/16",
+     "distractors": [
+      "1/8",
+      "1/4",
+      "1/32"
+     ],
+     "why": "Each locus independently contributes its recessive allele with probability 1/2, so (1/2)^4 = 1/16. The wrong option 1/8 often comes from treating only three loci as independent.",
+     "n": 27,
+     "options": [
+      "1/8",
+      "1/32",
+      "1/16",
+      "1/4"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chi-square analysis",
+     "stem": "A cross expected to give a 3:1 dominant-to-recessive ratio produces 120 dominant and 80 recessive offspring (200 total). What is the chi-square value against the 3:1 expectation?",
+     "correct": "24",
+     "distractors": [
+      "6",
+      "18",
+      "30"
+     ],
+     "why": "Expected numbers are 150 and 50; χ² = (120−150)²/150 + (80−50)²/50 = 6 + 18 = 24. The wrong option 6 omits the second term of the calculation.",
+     "n": 28,
+     "options": [
+      "30",
+      "18",
+      "6",
+      "24"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree probability",
+     "stem": "Two parents are carriers of an autosomal recessive allele. They plan to have three children. What is the probability that all three children are unaffected?",
+     "correct": "27/64",
+     "distractors": [
+      "1/64",
+      "9/64",
+      "3/4"
+     ],
+     "why": "Each child is unaffected with probability 3/4, and independent events multiply: (3/4)^3 = 27/64. The wrong option 3/4 gives the probability for only one child.",
+     "n": 29,
+     "options": [
+      "27/64",
+      "9/64",
+      "1/64",
+      "3/4"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hardy-Weinberg equilibrium",
+     "stem": "In a population at Hardy-Weinberg equilibrium, 1 in 2,500 individuals has an autosomal recessive disorder. What is the frequency of the recessive allele?",
+     "correct": "0.02",
+     "distractors": [
+      "0.0004",
+      "0.04",
+      "0.98"
+     ],
+     "why": "For a recessive disorder, q² = 1/2,500, so q = 1/50 = 0.02. The wrong option 0.0004 uses q² directly instead of taking the square root.",
+     "n": 30,
+     "options": [
+      "0.0004",
+      "0.02",
+      "0.98",
+      "0.04"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linked and unlinked genes",
+     "stem": "A plant is heterozygous at three loci: AaBbCc. Genes A and B are 20 cM apart on one chromosome, with A and B in coupling (AB/ab); gene C is on a different chromosome. What fraction of gametes is ABC?",
+     "correct": "20%",
+     "distractors": [
+      "10%",
+      "25%",
+      "40%"
+     ],
+     "why": "The AB parental gamete frequency is (1 − 0.20)/2 = 0.40, and the C allele is present in half of gametes, so 0.40 × 0.5 = 0.20. The wrong option 40% forgets to include the unlinked C locus.",
+     "n": 31,
+     "options": [
+      "25%",
+      "40%",
+      "20%",
+      "10%"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cohesin and aneuploidy data",
+     "stem": "In mice, oocyte aneuploidy is 5% in young mice and 30% in old mice. A drug that stabilizes cohesin reduces old-mouse aneuploidy to 12% but does not change young-mouse aneuploidy. Which conclusion is best supported?",
+     "correct": "Age-related aneuploidy is partly caused by loss of cohesin.",
+     "distractors": [
+      "Stabilizing cohesin causes nondisjunction in old oocytes.",
+      "Maternal age has no effect on nondisjunction.",
+      "The drug affects only young oocytes."
+     ],
+     "why": "The drug selectively lowers aneuploidy in old oocytes, so cohesin deterioration with age contributes to nondisjunction. The wrong options confuse a rescue effect with a cause or ignore the age effect.",
+     "n": 32,
+     "options": [
+      "Maternal age has no effect on nondisjunction.",
+      "Stabilizing cohesin causes nondisjunction in old oocytes.",
+      "The drug affects only young oocytes.",
+      "Age-related aneuploidy is partly caused by loss of cohesin."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cytokinesis failure in meiosis",
+     "stem": "A primary spermatocyte with 2n = 12 is treated with a drug that blocks cytokinesis after meiosis I but allows the meiosis I nuclear division to finish. Immediately after meiosis I, how many nuclei are present, and how many chromosomes does each nucleus contain?",
+     "correct": "Two nuclei, each with 6 chromosomes",
+     "distractors": [
+      "One nucleus with 12 chromosomes",
+      "Two nuclei, each with 12 chromosomes",
+      "Four nuclei, each with 6 chromosomes"
+     ],
+     "why": "Meiosis I separates homologs, halving the chromosome number to 6 per nucleus, but cytokinesis failure leaves both daughter nuclei in one cell. The wrong option with 12 chromosomes forgets the reductional division.",
+     "n": 33,
+     "options": [
+      "Two nuclei, each with 6 chromosomes",
+      "Four nuclei, each with 6 chromosomes",
+      "One nucleus with 12 chromosomes",
+      "Two nuclei, each with 12 chromosomes"
      ],
      "answer": "A"
     }
