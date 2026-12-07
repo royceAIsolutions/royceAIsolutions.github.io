@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What CarGurus is actually hiring for — and how I'd contribute — RoyceAI</title>
+<meta name="description" content="A reading of CarGurus requisition 8378774: the three problems the Senior Dealer Performance Partner role exists to solve, how dealer software adoption fails, and a 90-day plan to fix it.">
+<link rel="canonical" href="https://royceai.com/blog/cargurus-dealer-performance-2026-12-04.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta property="og:title" content="What CarGurus is actually hiring for — and how I'd contribute">
+<meta property="og:description" content="The CarGurus Senior Dealer Performance Partner requisition, read closely: the adoption problem, the field-to-product gap, and a 90-day plan.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://royceai.com/assets/logo/brand/png/royceai-og-1200x630.png?v=6">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=6" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+<style>
+:root{--bg:#07070a;--bg-card:#0e0e12;--bg-elevated:#15151b;--text:#eeeef0;--text-secondary:#88889a;--text-muted:#5c5c6e;--border:rgba(255,255,255,0.06);--accent:#7c5cfc;--accent-light:#a78bfa;--accent-bg:rgba(124,92,252,0.08);--green:#34d399;--red:#ef4444;--nav-h:64px;--max-w:1200px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;overflow-x:hidden;background-image:radial-gradient(ellipse 80% 50% at 50% -20%,rgba(124,92,252,0.05) 0%,transparent 70%)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:0 32px;height:var(--nav-h);max-width:var(--max-w);margin:0 auto;border-bottom:1px solid var(--border);background:rgba(7,7,10,.8);backdrop-filter:blur(20px);position:sticky;top:0;z-index:100}
+.nav-logo{font-weight:700;font-size:1.1rem;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:10px}
+.nav-logo span{color:var(--accent-light)}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:.875rem;font-weight:500;padding:8px 16px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{color:var(--text);background:var(--accent-bg)}
+.nav-links .nav-cta{background:var(--accent);color:#fff!important;font-weight:600;padding:8px 22px}
+.post-wrap{max-width:760px;margin:0 auto;padding:3rem 1.5rem 5rem}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent-light);text-decoration:none;font-size:.9rem;font-weight:500;margin-bottom:2rem}
+.back-link:hover{color:#fff}
+.kicker{color:var(--accent-light);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.75rem}
+.post-wrap h1{font-size:2.15rem;font-weight:800;line-height:1.25;letter-spacing:-.03em;margin-bottom:.9rem}
+.post-wrap .deck{color:#c9c9d1;font-size:1.12rem;line-height:1.7;margin-bottom:1.5rem}
+.post-wrap .meta{color:var(--text-muted);font-size:.82rem;display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:2.25rem;padding-bottom:1.35rem;border-bottom:1px solid var(--border)}
+.post-wrap .meta .tag{background:var(--accent-bg);color:var(--accent-light);padding:3px 10px;border-radius:6px;font-weight:600;font-size:.72rem}
+.post-wrap h2{font-size:1.45rem;font-weight:700;margin:2.6rem 0 .9rem;letter-spacing:-.02em;color:#fff}
+.post-wrap h3{font-size:1.08rem;font-weight:650;color:var(--accent-light);margin:1.6rem 0 .5rem}
+.post-wrap p{color:#d4d4d8;margin:.9rem 0;font-size:1.02rem}
+.post-wrap ul,.post-wrap ol{padding-left:1.35rem;margin:.9rem 0;color:#d4d4d8}
+.post-wrap li{margin:.45rem 0}
+.post-wrap strong{color:#fff;font-weight:650}
+.post-wrap a{color:var(--accent-light)}
+.highlight{background:var(--accent-bg);border-left:3px solid var(--accent);padding:.95rem 1.2rem;border-radius:0 10px 10px 0;margin:1.4rem 0;color:#d4d4d8;font-size:.95rem}
+.verdict{border-left-color:var(--green);background:rgba(52,211,153,.07)}
+.warn{border-left-color:#f59e0b;background:rgba(245,158,11,.07)}
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.9rem}
+caption{caption-side:top;text-align:left;color:var(--text-muted);font-size:.78rem;padding-bottom:.5rem}
+th,td{padding:.55rem .6rem;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;color:#c9c9d1;white-space:normal}
+thead th{color:var(--text-muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;border-bottom:1px solid rgba(255,255,255,.12)}
+tbody tr:hover{background:rgba(255,255,255,.02)}
+td.pos{color:var(--green)}td.neg{color:var(--red)}
+.tbl-wrap{overflow-x:auto}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:1.4rem 0}
+.stat-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:1rem}
+.stat-card .num{font-size:1.45rem;font-weight:800;color:var(--accent-light);line-height:1.2}
+.stat-card .desc{color:var(--text-secondary);font-size:.78rem;margin-top:.3rem}
+.src{color:var(--text-muted);font-size:.78rem;margin-top:.4rem}
+.post-wrap .src a{color:#8f7bd8}
+.cta-box{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;margin:3rem 0 1rem}
+.cta-box h3{color:#fff;margin-bottom:.6rem}
+.cta-box p{color:var(--text-secondary);font-size:.9rem;margin-bottom:1.1rem}
+.cta-btn{display:inline-flex;gap:8px;background:var(--accent);color:#fff!important;text-decoration:none;padding:12px 26px;border-radius:10px;font-weight:600;font-size:.95rem}
+.cta-btn:hover{background:var(--accent-light)}
+footer{border-top:1px solid var(--border);padding:44px 24px;max-width:var(--max-w);margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer .links{display:flex;gap:20px;flex-wrap:wrap}
+footer .links a{color:var(--text-secondary);text-decoration:none;font-size:.875rem}
+footer .links a:hover{color:var(--accent-light)}
+footer .copy{color:var(--text-muted);font-size:.8rem;width:100%;text-align:center}
+@media(max-width:640px){.post-wrap{padding:1.5rem 1rem 3rem}.post-wrap h1{font-size:1.6rem}.post-wrap h2{font-size:1.22rem}.post-wrap p,.post-wrap li{font-size:.95rem}nav{padding:0 16px}.nav-links a:not(.nav-cta){display:none}}
+</style>
+<style>.nav-links>a:not(.nav-cta){display:none!important}</style>
+<style>.nav-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;background:#15151b;border:1px solid rgba(255,255,255,.10);border-radius:10px;cursor:pointer;margin-left:8px;padding:0;position:relative;z-index:1002}.nav-burger span{display:block;width:18px;height:2px;background:#f5f5f8;border-radius:2px;transition:transform .25s,opacity .25s}.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-burger.open span:nth-child(2){opacity:0}.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:#0e0e12;border-left:1px solid rgba(255,255,255,.08);padding:80px 16px 30px;display:flex;flex-direction:column;gap:2px;transform:translateX(105%);transition:transform .3s;z-index:1000;overflow-y:auto}.mobile-menu.open{transform:translateX(0)}.mobile-menu a{color:#c9c9e0;text-decoration:none;font-size:1rem;padding:12px 14px;border-radius:10px}.mobile-menu a:hover,.mobile-menu a.active{color:#fff;background:rgba(124,92,252,.12)}.mobile-menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999}.mobile-menu-backdrop.open{opacity:1;pointer-events:auto}</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo"><img src="/assets/logo/brand/royceai-mark-nav.svg?v=6" alt="RoyceAI" width="30" height="30" style="width:30px;height:30px;display:inline-block;vertical-align:middle;margin-right:6px"> Royce<span>AI</span></a>
+  <div class="nav-links">
+    <a href="/ai-receptionist" class="nav-drawer-only">☎️ AI Receptionist</a>
+    <a href="/live-poker" class="nav-drawer-only">♠️ Live Poker</a>
+    <a href="/land-rover" class="nav-drawer-only">🚙 Land Rover</a>
+    <a href="/pinball" class="nav-drawer-only">🕹️ Pinball</a>
+    
+    <a href="/tutor" class="nav-drawer-only">✨ Tutor</a>
+    <a href="https://www.youtube.com/@royceaimusic" class="nav-drawer-only" target="_blank" rel="noopener">🎵 RoyceAI Music</a>
+  </div>
+  <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="post-wrap">
+  <a class="back-link" href="/blog">← All analysis</a>
+  <div class="kicker">Opportunity brief · Automotive retail</div>
+  <h1>What CarGurus is actually hiring for</h1>
+  <p class="deck">Requisition <strong>8378774</strong> asks for a Senior Dealer Performance
+  Partner: a dealer-operations expert who can train a market, build the programs, and feed what
+  dealers actually say back into the product. Here is what that job is really solving, the three
+  failure modes it exists to prevent, and the 90-day plan I would bring to it.</p>
+  <div class="meta">
+    <span class="tag">Opportunity brief</span>
+    <span>December 4, 2026</span>
+    <span>8 min read</span>
+    <span>Role: CarGurus · Los Angeles · $111K–$139K</span>
+  </div>
+
+  <h2>1. The requisition, read carefully</h2>
+  <p>Four lines in the posting carry the whole job:</p>
+  <ul>
+    <li><em>“Lead in-market events, dealer conferences, and workshops… connecting with our
+    customers at their level.”</em></li>
+    <li><em>“Deliver internal and external training and programs on dealership operations,
+    strategy, and CarGurus product and software implementation.”</em></li>
+    <li><em>“Drive measurable results in dealer adoption, ROI, and account growth through a
+    consultative and strategic approach.”</em></li>
+    <li><em>“Gather and synthesize dealer feedback, market insights, and adoption trends,
+    presenting findings to CarGurus leadership to inform product roadmap”</em> — plus
+    <em>“ability to travel nationwide… up to 75% of the time.”</em></li>
+  </ul>
+  <p>Read together, they describe a role that is not sales and not support. It is the bridge
+  between a product organisation and a dealer body that has to be taught, persuaded, and then
+  listened to. The company is buying <strong>adoption</strong>, and the delivery mechanism is a
+  person in a room full of dealers.</p>
+
+  <h2>2. The three problems behind the posting</h2>
+
+  <h3>Adoption dies at the GM's desk, not at the login screen</h3>
+  <p>Every vendor to this industry sells software and then discovers the hard part: the store's
+  team keeps working the way it always has. A marketplace listing, a pricing tool, a lead-response
+  product — all of them live or die on whether the desk manager changes the morning routine. That
+  is why the requisition asks for dealership operations experience rather than software
+  experience, and why it puts <em>training</em> and <em>implementation</em> in the same sentence as
+  product knowledge.</p>
+
+  <h3>Field knowledge does not travel back to the roadmap on its own</h3>
+  <p>Dealers tell the person in front of them what is wrong with the product — usually within the
+  first ten minutes and usually phrased as a complaint about a report, a billing line, or a lead
+  that arrived twice. In most organisations that insight dies in a call recap. The requisition
+  makes <em>synthesising</em> that feedback and presenting it to leadership an explicit duty,
+  which means the hire is measured on whether product actually hears the field.</p>
+
+  <h3>One person, many dealers, three weeks a month on the road</h3>
+  <p>Seventy-five percent travel is not a lifestyle detail, it is a design constraint: there is no
+  time to prepare bespoke materials for every store, so the job only works if the deliverables are
+  <em>reusable</em> — playbooks, workshop formats, a training curriculum that a GM can run without
+  the author in the room. That is what “develop net-new expert-level resources, playbooks, and
+  materials” is asking for.</p>
+
+  <h2>3. How I'd contribute</h2>
+
+  <h3>Play one: an adoption playbook that starts at the GM's desk, not the dashboard</h3>
+  <p>Every dealer engagement opens the same way — a 45-minute working session with the GM and desk
+  managers that answers one question: <em>what changes in your Monday morning because of this
+  product?</em> The output is a one-page operating change: who does what, at which hour, measured
+  by which number. It is the artefact the store can actually run, and it doubles as the field
+  team's onboarding document.</p>
+
+  <h3>Play two: a 30-day dealer onboarding sequence that removes the author</h3>
+  <p>Week one, install and configure with the desk. Week two, train the team on the three
+  behaviours that move the metric. Week three, review the numbers with the GM and correct what
+  did not take. Week four, hand over a recorded walkthrough and a runbook so the store is
+  self-sufficient. Built once, run by account teams across a market — that is how a single hire
+  covers a territory at 75% travel.</p>
+
+  <h3>Play three: a field-to-product loop with a fixed cadence</h3>
+  <p>Every dealer conversation gets logged the same day into three buckets: product defect,
+  training gap, or expectation gap. Once a month that becomes a two-page read for product and
+  leadership — the ten complaints that recur, the revenue at risk behind them, and the one change
+  that would remove the most of them. Dealers stop repeating themselves, and the roadmap gets a
+  field-sourced priority list instead of an opinion.</p>
+
+  <div class="stat-row">
+    <div class="stat-card"><div class="num">15</div><div class="desc">retail locations built for VinFast's California launch — up to 100 salespeople, Orange County to the Bay Area</div></div>
+    <div class="stat-card"><div class="num">10×</div><div class="desc">regional sales increase in the first 100 days of that launch</div></div>
+    <div class="stat-card"><div class="num">200%</div><div class="desc">growth in vehicle acquisitions as Acquisition Director at AutoNation Toyota Irvine</div></div>
+    <div class="stat-card"><div class="num">4,000+</div><div class="desc">monthly leads managed at an 8–9% close rate as Internet Director</div></div>
+  </div>
+
+  <h2>4. Why my record maps to this req</h2>
+  <div class="tbl-wrap">
+  <table>
+    <caption>Requirement → evidence (from my own operating history, not from a résumé summary)</caption>
+    <thead><tr><th>What the requisition asks</th><th>Where I have done it</th></tr></thead>
+    <tbody>
+      <tr><td>7+ years in dealership operations, sales, F&amp;I, BDC/internet</td><td>Fifteen years: AutoNation Toyota Irvine (Sales Manager → Internet Director → Acquisition Director), General Sales Manager at Maserati Seattle, VinFast Regional Sales Director</td></tr>
+      <tr><td>Multi-site rollout and training</td><td>VinFast: built the California retail footprint — up to 15 locations and up to 100 salespeople — including hiring and training the teams that opened them</td></tr>
+      <tr><td>Measurable dealer outcomes</td><td>200% acquisition growth · 50% inventory improvement · 4,000+ monthly leads at 8–9% close · 10× regional sales in 100 days</td></tr>
+      <tr><td>Materials, playbooks, programs</td><td>Built and documented the automation layer inside a Jaguar Land Rover store — 100+ scheduled automations, 20+ integrations, runbooks for every one</td></tr>
+      <tr><td>Executive-level engagement</td><td>Dealer principals and GMs daily; regional leadership at VinFast; consignment relationships with ultra-high-net-worth clients at Ferrari Newport Beach</td></tr>
+      <tr><td>Data-driven program measurement</td><td>Internet/BDC metric ownership: lead volume, close rate, inventory turn, acquisition cost</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>5. First 90 days, if I were in the seat</h2>
+  <ul>
+    <li><strong>Days 1–30 — listen and map.</strong> Ride with the account team on every visit in the
+    territory, and build the dealer map: who adopts, who stalls, who is at risk of churn, and what
+    each of them says is broken.</li>
+    <li><strong>Days 31–60 — ship the reusable core.</strong> One workshop format, one onboarding
+    sequence, one field-to-product report. Run the first two sessions and measure attendance-to-
+    adoption, not attendance.</li>
+    <li><strong>Days 61–90 — prove it on a number.</strong> Pick the metric the business already
+    tracks — adoption depth, account growth, retention — and show movement in the dealers who went
+    through the program against those who did not.</li>
+  </ul>
+
+  <div class="highlight warn">
+    <strong>What I can't know from outside.</strong> The posting does not say where the territory
+    begins and ends, whether Orange County sits inside the LA market, or what the travel cadence
+    looks like month to month. It also doesn't say how the role is measured against the account
+    team. Those are the first four questions I'd ask, because they decide whether the job is
+    building a market or servicing one.
+  </div>
+
+  <h2>6. The honest version</h2>
+  <p>The role asks for a dealer operator who can stand in front of a room and teach, and who can
+  write the playbook afterwards. That is the job I have been doing in one form or another for
+  fifteen years — most recently as the person who builds the systems a store runs on, and before
+  that as the manager who had to make a team use them. The gap I would be closing is the vendor
+  side: learning CarGurus' product surface deeply enough to be the person dealers call when they
+  don't believe the number on the screen.</p>
+
+  <h2>Sources</h2>
+  <ul class="src" style="list-style:none;padding-left:0">
+    <li>CarGurus, <em>Senior Dealer Performance Partner</em>, requisition 8378774, Los Angeles, CA —
+    <a href="https://careers.cargurus.com/us/en/job/8378774/Senior-Dealer-Performance-Partner">careers.cargurus.com</a>
+    (duties, requirements, travel expectation and the $111,000–$139,000 base range; posting updated December 1, 2026).</li>
+    <li>Quotations in section 1 are verbatim from that requisition.</li>
+    <li>Operating figures in sections 3–4 are from my own record: VinFast US California launch (2023–2024), AutoNation Toyota Irvine (2020–2023), Maserati Seattle (2016–2020), Jaguar Land Rover Newport Beach and RoyceAI Solutions (2025–2026).</li>
+    <li>Section 2 is an argument about how dealer software adoption fails, drawn from operating inside franchised dealerships; it makes no claim about CarGurus' internal metrics, which are not public in a form I can verify here.</li>
+  </ul>
+  <p class="src">Written December 4, 2026, ahead of a scheduled call with CarGurus recruiting.
+  Pay band as published on the requisition; nothing here is investment advice or a claim about
+  CarGurus' financial performance.</p>
+
+  <div class="cta-box">
+    <h3>Want this kind of read on a role or a business?</h3>
+    <p>RoyceAI builds operating analysis like this — the requisition read, the failure modes, and
+    the plan — for any company, market or store you name.</p>
+    <a href="/chat" class="cta-btn">💬 Chat with RoyceAI</a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="links"><a href="/">Home</a><a href="/blog">Blog</a><a href="/products">Products</a><a href="/tutor">Tutor</a><a href="/chat">Chat</a></div>
+  <div class="copy">RoyceAI Solutions · Irvine, CA</div>
+</footer>
+<div class="mobile-menu" id="mobileMenu"></div><div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+<script src="/assets/menu.js" defer></script>
+</body>
+</html>
