@@ -1,7 +1,7 @@
 {
  "id": "math",
  "title": "Math II (Algebra 2)",
- "generated": "2026-11-12",
+ "generated": "2026-12-08",
  "source": "generated",
  "courses": [
   "Math II (Algebra 2)"
@@ -10,464 +10,1402 @@
   {
    "n": 1,
    "course": "Math II (Algebra 2)",
-   "unit": "Vertex form",
-   "stem": "The function f(x) = 2x² − 12x + 23 is rewritten in vertex form. Which expression is equivalent?",
+   "unit": "Discriminant analysis",
+   "stem": "What does the discriminant of 2x² − 6x + 5 = 0 reveal about the equation's solutions?",
    "options": [
-    "2(x − 3)² + 5",
-    "2(x − 3)² + 23",
-    "2(x − 6)² − 13",
-    "2(x + 3)² + 5"
+    "Two non-real complex conjugate solutions",
+    "Two distinct real rational solutions",
+    "Exactly one real repeated solution",
+    "Two distinct real irrational solutions"
    ],
    "answer": "A",
-   "why": "Complete the square: 2(x² − 6x) + 23 = 2(x − 3)² − 18 + 23, so the vertex form is 2(x − 3)² + 5 with vertex (3, 5)."
+   "why": "b² − 4ac = 36 − 40 = −4, which is negative, so the quadratic has a conjugate pair of non-real complex roots."
   },
   {
    "n": 2,
    "course": "Math II (Algebra 2)",
-   "unit": "Complex roots",
-   "stem": "Which values solve x² + 6x + 13 = 0 over the complex numbers?",
+   "unit": "Sum and product of roots",
+   "stem": "The roots of x² − 7x + 12 = 0 are r and s. What is the value of r² + s²?",
    "options": [
-    "x = −3 ± i√13",
-    "x = −3 ± 2i",
-    "x = 3 ± 2i",
-    "x = −6 ± 2i"
+    "37",
+    "25",
+    "49",
+    "73"
    ],
    "answer": "B",
-   "why": "The discriminant is 36 − 52 = −16, so x = (−6 ± 4i)/2 = −3 ± 2i."
+   "why": "Vieta gives r + s = 7 and rs = 12, so r² + s² = (r + s)² − 2rs = 49 − 24 = 25."
   },
   {
    "n": 3,
    "course": "Math II (Algebra 2)",
-   "unit": "Polynomial multiplicity",
-   "stem": "For f(x) = (x − 2)³(x + 1)², what happens at each x-intercept of the graph?",
+   "unit": "Synthetic division",
+   "stem": "When 2x³ − 3x² + 4x − 5 is divided by x − 2, synthetic division gives which quotient?",
    "options": [
-    "The graph touches at x = 2 and crosses at x = −1.",
-    "The graph touches the axis at both intercepts.",
-    "The graph crosses the axis at x = 2 and touches it without crossing at x = −1.",
-    "The graph crosses the axis at both intercepts."
+    "2x² − 7x + 18",
+    "2x² + x − 2",
+    "2x² + x + 6",
+    "2x² − 5x + 14"
    ],
    "answer": "C",
-   "why": "An odd multiplicity makes the graph cross at x = 2, while an even multiplicity makes it touch and turn at x = −1."
+   "why": "Synthetic division by 2 on coefficients 2, −3, 4, −5 yields 2, 1, 6 and remainder 7, so the quotient is 2x² + x + 6."
   },
   {
    "n": 4,
    "course": "Math II (Algebra 2)",
-   "unit": "Remainder theorem",
-   "stem": "What is the remainder when p(x) = 2x³ − 5x² + 4x − 7 is divided by x − 2?",
+   "unit": "Sum and difference of cubes",
+   "stem": "Which expression is the complete factorization of 8x³ − 27 over the integers?",
    "options": [
-    "13",
-    "−11",
-    "−5",
-    "−3"
+    "(2x + 3)(4x² − 6x + 9)",
+    "(2x − 3)(4x² − 6x + 9)",
+    "(2x − 3)(4x² + 12x + 9)",
+    "(2x − 3)(4x² + 6x + 9)"
    ],
    "answer": "D",
-   "why": "By the Remainder Theorem the remainder is p(2) = 16 − 20 + 8 − 7 = −3."
+   "why": "8x³ − 27 = (2x)³ − 3³, and a³ − b³ = (a − b)(a² + ab + b²), so the factors are (2x − 3)(4x² + 6x + 9)."
   },
   {
    "n": 5,
    "course": "Math II (Algebra 2)",
-   "unit": "Rational root theorem",
-   "stem": "According to the Rational Root Theorem, which list gives all possible rational roots of 3x³ − 4x² + 5x − 6 = 0?",
+   "unit": "Absolute value inequalities",
+   "stem": "What is the solution set of |2x − 5| ≥ 9?",
    "options": [
-    "±1, ±2, ±3, ±6, ±1/3, ±2/3",
-    "±1, ±2, ±3, ±6",
-    "±1, ±2, ±3, ±6, ±1/3, ±2/3, ±1/2",
-    "±1, ±2, ±3, ±1/3"
+    "(−∞, −2] ∪ [7, ∞)",
+    "(−∞, −7] ∪ [2, ∞)",
+    "[−2, 7]",
+    "(−2, 7)"
    ],
    "answer": "A",
-   "why": "Possible roots are factors of the constant 6 over factors of the leading coefficient 3: ±1, ±2, ±3, ±6, ±1/3, ±2/3."
+   "why": "Split into 2x − 5 ≥ 9 giving x ≥ 7 and 2x − 5 ≤ −9 giving x ≤ −2; both endpoints are included because the inequality is non-strict."
   },
   {
    "n": 6,
    "course": "Math II (Algebra 2)",
-   "unit": "Complex arithmetic",
-   "stem": "Which expression is equal to (3 − 2i)(4 + 5i)?",
+   "unit": "Piecewise functions",
+   "stem": "For f(x) = 2x + 1 when x < 1 and f(x) = x² − 3 when x ≥ 1, what is f(4) − f(−1)?",
    "options": [
-    "22 − 7i",
-    "22 + 7i",
-    "12 − 10i",
-    "2 + 23i"
+    "12",
+    "14",
+    "10",
+    "16"
    ],
    "answer": "B",
-   "why": "Expand: 12 + 15i − 8i − 10i² = 12 + 7i + 10 = 22 + 7i, since i² = −1."
+   "why": "f(4) uses the second rule: 16 − 3 = 13. f(−1) uses the first rule: −2 + 1 = −1. The difference is 13 − (−1) = 14."
   },
   {
    "n": 7,
    "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Solve x² − 4x − 1 = 0 by completing the square. Which values of x are correct?",
+   "unit": "Systems of three equations",
+   "stem": "What is the solution of the system x + y + z = 6, 2x − y + 2z = 6, and x + 2y − z = 2?",
    "options": [
-    "x = −2 ± √5",
-    "x = 2 ± √3",
-    "x = 2 ± √5",
-    "x = 4 ± √5"
+    "(2, 1, 3)",
+    "(1, 3, 2)",
+    "(1, 2, 3)",
+    "(3, 2, 1)"
    ],
    "answer": "C",
-   "why": "Add 1 to both sides and complete the square: (x − 2)² = 5, so x = 2 ± √5."
+   "why": "(1, 2, 3) satisfies all three: 6 = 6, 2 − 2 + 6 = 6, and 1 + 4 − 3 = 2. Each other triple fails at least one equation."
   },
   {
    "n": 8,
    "course": "Math II (Algebra 2)",
-   "unit": "Quadratic systems",
-   "stem": "The line y = 2x + 3 intersects the parabola y = x² − 2x + 3. What are the intersection points?",
+   "unit": "Circle-line systems",
+   "stem": "The line y = x + 2 meets the circle x² + y² = 10 at which pair of points?",
    "options": [
-    "(0, 3) and (−4, −5)",
-    "(2, 7) and (4, 11)",
-    "(0, 3) only",
-    "(0, 3) and (4, 11)"
+    "(−3, 1) and (1, −3)",
+    "(3, 1) and (−1, −3)",
+    "(1, 3) and (3, 5)",
+    "(−3, −1) and (1, 3)"
    ],
    "answer": "D",
-   "why": "Set x² − 2x + 3 = 2x + 3, giving x² − 4x = 0, so x = 0 or x = 4 and the points are (0, 3) and (4, 11)."
+   "why": "Substituting gives x² + (x + 2)² = 10, so 2x² + 4x − 6 = 0 and x = 1 or x = −3, with y = 3 and y = −1."
   },
   {
    "n": 9,
    "course": "Math II (Algebra 2)",
-   "unit": "Rational exponents",
-   "stem": "Which expression is equivalent to (8x⁶)^(2/3) for x > 0?",
+   "unit": "Linear programming",
+   "stem": "A feasible region has vertices (0, 0), (5, 0), (4, 3), and (0, 4). What is the maximum value of P = 2x + 5y on the region?",
    "options": [
-    "4x⁴",
-    "4x⁹",
-    "16x⁴",
-    "4x²"
+    "23",
+    "20",
+    "25",
+    "10"
    ],
    "answer": "A",
-   "why": "Raise each factor to 2/3: 8^(2/3) = 4 and (x⁶)^(2/3) = x⁴, so the result is 4x⁴."
+   "why": "Evaluate P at each vertex: 0, 10, 8 + 15 = 23, and 20. The maximum is 23 at (4, 3)."
   },
   {
    "n": 10,
    "course": "Math II (Algebra 2)",
-   "unit": "Radical equations",
-   "stem": "What is the solution set of √(2x + 7) = x + 2?",
+   "unit": "Matrix inverses",
+   "stem": "For the matrix A = [[4, 7], [2, 6]], which matrix is A⁻¹?",
    "options": [
-    "x = 1 and x = −3",
-    "x = 1 only",
-    "x = −3 only",
-    "no real solution"
+    "[[0.6, 0.7], [0.2, 0.4]]",
+    "[[0.6, −0.7], [−0.2, 0.4]]",
+    "[[−0.6, 0.7], [0.2, −0.4]]",
+    "[[0.4, −0.7], [−0.2, 0.6]]"
    ],
    "answer": "B",
-   "why": "Squaring gives x² + 2x − 3 = 0, so x = 1 or x = −3; the second makes the right side negative, so only x = 1 works."
+   "why": "det A = 24 − 14 = 10, so A⁻¹ = (1/10)[[6, −7], [−2, 4]], which is [[0.6, −0.7], [−0.2, 0.4]]."
   },
   {
    "n": 11,
    "course": "Math II (Algebra 2)",
-   "unit": "Inverse functions",
-   "stem": "If f(x) = (x − 3)/5, which function is f⁻¹(x)?",
+   "unit": "Matrix invertibility",
+   "stem": "For a 2×2 matrix A with det(A) = 0, what does the equation AX = B tell you about X?",
    "options": [
-    "5x − 3",
-    "(x + 3)/5",
-    "5x + 3",
-    "5(x − 3)"
+    "X = A⁻¹B always exists.",
+    "The system always has infinitely many solutions.",
+    "There is no unique solution for X.",
+    "B must equal the zero vector."
    ],
    "answer": "C",
-   "why": "Swap x and y and solve: x = (y − 3)/5 gives y = 5x + 3."
+   "why": "A singular matrix has no inverse, so AX = B cannot be written as X = A⁻¹B; it may have no solution or infinitely many, never exactly one."
   },
   {
    "n": 12,
    "course": "Math II (Algebra 2)",
-   "unit": "Function composition",
-   "stem": "For f(x) = x² + 1 and g(x) = 2x − 3, which expression equals (f ∘ g)(x)?",
+   "unit": "Adding rational expressions",
+   "stem": "Simplify 3/(x − 2) + 2/(x + 3), where x ≠ 2 and x ≠ −3.",
    "options": [
-    "4x² − 12x + 8",
-    "2x² − 1",
-    "4x² + 10",
-    "4x² − 12x + 10"
+    "(5x + 13)/((x − 2)(x + 3))",
+    "(5x − 5)/((x − 2)(x + 3))",
+    "(5x)/((x − 2)(x + 3))",
+    "(5x + 5)/((x − 2)(x + 3))"
    ],
    "answer": "D",
-   "why": "(f ∘ g)(x) = (2x − 3)² + 1 = 4x² − 12x + 9 + 1 = 4x² − 12x + 10."
+   "why": "Over the common denominator (x − 2)(x + 3), the numerator is 3(x + 3) + 2(x − 2) = 3x + 9 + 2x − 4 = 5x + 5."
   },
   {
    "n": 13,
    "course": "Math II (Algebra 2)",
-   "unit": "Logarithm properties",
-   "stem": "Which value equals ln(e⁷) + ln(e³)?",
+   "unit": "Complex fractions",
+   "stem": "For x ≠ 0, y ≠ 0, and x ≠ y, simplify (1/x + 1/y) ÷ (1/x − 1/y).",
    "options": [
-    "10",
-    "21",
-    "e²¹",
-    "e⁴"
+    "(x + y)/(y − x)",
+    "−(x + y)/(y − x)",
+    "(x − y)/(x + y)",
+    "(y − x)/(x + y)"
    ],
    "answer": "A",
-   "why": "Adding logs multiplies the arguments: ln(e⁷ · e³) = ln(e¹⁰) = 10."
+   "why": "Multiplying numerator and denominator by xy turns the expression into (y + x)/(y − x), which is (x + y)/(y − x)."
   },
   {
    "n": 14,
    "course": "Math II (Algebra 2)",
-   "unit": "Exponential equations",
-   "stem": "Solve 3^(2x − 1) = 27^(x − 2) for x.",
+   "unit": "Rational equations",
+   "stem": "What is the solution set of x/(x − 3) = 3/(x − 3) + 2?",
    "options": [
-    "x = −5",
-    "x = 5",
-    "x = 1",
-    "x = 7/3"
+    "x = 3",
+    "No real solution",
+    "x = 0",
+    "x = −3"
    ],
    "answer": "B",
-   "why": "Since 27 = 3³, the exponents are equal: 2x − 1 = 3x − 6, so x = 5."
+   "why": "Multiplying by x − 3 gives x = 3 + 2x − 6, so x = 3, which makes every denominator zero. The equation has no solution."
   },
   {
    "n": 15,
    "course": "Math II (Algebra 2)",
-   "unit": "Compound interest",
-   "stem": "Which expression gives the value of $4,000 invested for 6 years at 5% annual interest compounded quarterly?",
+   "unit": "Inverse variation",
+   "stem": "The variable y varies inversely as the square of x. If y = 3 when x = 4, what is y when x = 2?",
    "options": [
-    "4000(1 + 0.05)⁶",
-    "4000(1 + 0.05/12)⁷²",
-    "4000(1 + 0.05/4)²⁴",
-    "4000(1 + 0.05/4)⁶"
+    "18",
+    "24",
+    "12",
+    "48"
    ],
    "answer": "C",
-   "why": "Quarterly compounding uses rate 0.05/4 per period and 4 · 6 = 24 periods, giving 4000(1 + 0.0125)²⁴."
+   "why": "y = k/x² with 3 = k/16 gives k = 48, so at x = 2 the value is y = 48/4 = 12."
   },
   {
    "n": 16,
    "course": "Math II (Algebra 2)",
-   "unit": "Half-life models",
-   "stem": "An 80 mg sample of a substance has a half-life of 12 years. About how much remains after 30 years?",
+   "unit": "Continuous exponential growth",
+   "stem": "A population is modeled by P(t) = 250e^(0.08t), with t in years. By what factor does the population grow over 5 years?",
    "options": [
-    "about 20 mg",
-    "about 10 mg",
-    "about 40 mg",
-    "about 14 mg"
+    "About 1.40",
+    "About 2.72",
+    "About 1.08",
+    "About 1.49"
    ],
    "answer": "D",
-   "why": "Use 80(1/2)^(30/12) = 80(1/2)^2.5 ≈ 14.1 mg, since 30 years is 2.5 half-lives."
+   "why": "The growth factor over 5 years is e^(0.08 · 5) = e^0.4 ≈ 1.492, so the population is about 1.49 times as large."
   },
   {
    "n": 17,
    "course": "Math II (Algebra 2)",
-   "unit": "Logarithmic equations",
-   "stem": "Solve log₃(x − 2) + log₃(x + 4) = 3.",
+   "unit": "Change of base",
+   "stem": "Using the change-of-base formula, what is log₅ 40 rounded to three decimal places?",
    "options": [
-    "x = 5",
-    "x = 5 or x = −7",
-    "x = 7",
-    "x = 2"
+    "2.292",
+    "1.602",
+    "3.689",
+    "0.436"
    ],
    "answer": "A",
-   "why": "Combining logs gives (x − 2)(x + 4) = 27, so x² + 2x − 35 = 0 and x = 5 or x = −7; x = −7 is rejected because it makes both arguments negative."
+   "why": "log₅ 40 = ln 40 / ln 5 ≈ 3.6889 / 1.6094 ≈ 2.292."
   },
   {
    "n": 18,
    "course": "Math II (Algebra 2)",
-   "unit": "Rational function graphs",
-   "stem": "For f(x) = (2x² − 8)/(x² − 3x + 2), which statement describes its asymptotes and holes?",
+   "unit": "Exponential equations with logarithms",
+   "stem": "Which expression gives the exact solution of 5^(x + 1) = 12?",
    "options": [
-    "Vertical asymptotes x = 1 and x = 2, horizontal asymptote y = 2",
-    "Vertical asymptote x = 1, hole at x = 2, horizontal asymptote y = 2",
-    "Vertical asymptote x = 2, hole at x = 1, horizontal asymptote y = 0",
-    "Hole at x = 1, vertical asymptote x = 2, no horizontal asymptote"
+    "(ln 12 / ln 5) + 1",
+    "(ln 12 / ln 5) − 1",
+    "ln 12 / (ln 5 − 1)",
+    "(ln 12 − 1) / ln 5"
    ],
    "answer": "B",
-   "why": "Factoring gives 2(x − 2)(x + 2)/((x − 1)(x − 2)); the shared factor x − 2 is a hole, x = 1 stays a vertical asymptote, and equal degrees give y = 2."
+   "why": "Taking the natural log of both sides gives x + 1 = ln 12 / ln 5, so x = ln 12 / ln 5 − 1."
   },
   {
    "n": 19,
    "course": "Math II (Algebra 2)",
-   "unit": "Arithmetic sequences",
-   "stem": "In an arithmetic sequence, a₃ = 11 and a₉ = 35. What is a₂₀?",
+   "unit": "Arithmetic series",
+   "stem": "What is the sum of the first 20 terms of the arithmetic sequence 7, 11, 15, …?",
    "options": [
-    "75",
-    "83",
-    "79",
-    "71"
+    "880",
+    "860",
+    "900",
+    "940"
    ],
    "answer": "C",
-   "why": "The common difference is (35 − 11)/6 = 4, so a₁ = 3 and a₂₀ = 3 + 19(4) = 79."
+   "why": "The common difference is 4, so a₂₀ = 7 + 19(4) = 83 and S₂₀ = 20(7 + 83)/2 = 900."
   },
   {
    "n": 20,
    "course": "Math II (Algebra 2)",
-   "unit": "Infinite geometric series",
-   "stem": "What is the sum of the infinite geometric series 6 + 4 + 8/3 + 16/9 + ⋯?",
+   "unit": "Recursive sequences",
+   "stem": "A sequence is defined by a₁ = 3 and aₙ = 3aₙ₋₁ − 4 for n ≥ 2. What is a₄?",
    "options": [
-    "12",
-    "24",
-    "The series diverges.",
-    "18"
+    "23",
+    "26",
+    "32",
+    "29"
    ],
    "answer": "D",
-   "why": "The ratio is 2/3, so the sum is a/(1 − r) = 6/(1/3) = 18."
+   "why": "a₂ = 3(3) − 4 = 5, a₃ = 3(5) − 4 = 11, and a₄ = 3(11) − 4 = 29."
   },
   {
    "n": 21,
    "course": "Math II (Algebra 2)",
-   "unit": "Geometric sequences",
-   "stem": "A geometric sequence has a₂ = 6 and a₅ = 48. What is a₈?",
+   "unit": "Sigma notation",
+   "stem": "What is the value of Σ (from k = 1 to 5) of (2k² − 3)?",
    "options": [
-    "384",
-    "192",
-    "768",
-    "96"
+    "95",
+    "100",
+    "110",
+    "85"
    ],
    "answer": "A",
-   "why": "The ratio satisfies r³ = 48/6 = 8, so r = 2; then a₈ = a₅ · r³ = 48 · 8 = 384."
+   "why": "The first five squares sum to 55, so the total is 2(55) − 5(3) = 110 − 15 = 95."
   },
   {
    "n": 22,
    "course": "Math II (Algebra 2)",
-   "unit": "Binomial theorem",
-   "stem": "What is the coefficient of x³ in the expansion of (2x − 3)⁵?",
+   "unit": "Geometric means",
+   "stem": "The numbers 5, x, and 45 form a geometric sequence with x > 0. What is x?",
    "options": [
-    "−720",
-    "720",
-    "1080",
-    "270"
+    "25",
+    "15",
+    "20",
+    "45"
    ],
    "answer": "B",
-   "why": "The x³ term is C(5,3)(2x)³(−3)² = 10 · 8x³ · 9 = 720x³."
+   "why": "Consecutive terms share a ratio, so x² = 5 · 45 = 225 and x = 15 because x is positive."
   },
   {
    "n": 23,
    "course": "Math II (Algebra 2)",
-   "unit": "Unit circle",
-   "stem": "If θ = 5π/6, what is tan θ?",
+   "unit": "Parabola focus and directrix",
+   "stem": "A parabola has focus (2, 5) and directrix y = 1. Which equation describes the parabola?",
    "options": [
-    "√3/3",
-    "−√3",
-    "−√3/3",
-    "−1/2"
+    "y = (x − 2)²/4 + 3",
+    "y = (x − 2)²/8 + 5",
+    "y = (x − 2)²/8 + 3",
+    "y = (x − 2)²/2 + 1"
    ],
    "answer": "C",
-   "why": "At 5π/6, sin θ = 1/2 and cos θ = −√3/2, so tan θ = (1/2)/(−√3/2) = −1/√3 = −√3/3."
+   "why": "The vertex sits halfway between focus and directrix at (2, 3) with p = 2, so (x − 2)² = 4p(y − 3) = 8(y − 3)."
   },
   {
    "n": 24,
    "course": "Math II (Algebra 2)",
-   "unit": "Trigonometric graphs",
-   "stem": "What are the amplitude and period of y = 3 sin(2x − π/2)?",
+   "unit": "Circle equations",
+   "stem": "What are the center and radius of the circle x² + y² − 6x + 8y − 11 = 0?",
    "options": [
-    "Amplitude 3, period 2π",
-    "Amplitude 2, period π",
-    "Amplitude 3, period π/2",
-    "Amplitude 3, period π"
+    "Center (−3, 4), radius 6",
+    "Center (3, −4), radius 36",
+    "Center (6, −8), radius 6",
+    "Center (3, −4), radius 6"
    ],
    "answer": "D",
-   "why": "The amplitude is |3| = 3 and the period is 2π/2 = π; the −π/2 inside shifts the graph but changes neither."
+   "why": "Completing the square gives (x − 3)² + (y + 4)² = 11 + 9 + 16 = 36, so the center is (3, −4) and the radius is 6."
   },
   {
    "n": 25,
    "course": "Math II (Algebra 2)",
-   "unit": "Law of Cosines",
-   "stem": "A triangle has sides of length 7 and 10 with an included angle of 60°. What is the length of the third side?",
+   "unit": "Hyperbola asymptotes",
+   "stem": "The hyperbola x²/9 − y²/16 = 1 has asymptotes with which equations?",
    "options": [
-    "√79",
-    "√149",
-    "√219",
-    "13"
+    "y = ±(4/3)x",
+    "y = ±(3/4)x",
+    "y = ±(16/9)x",
+    "y = ±(9/16)x"
    ],
    "answer": "A",
-   "why": "By the Law of Cosines, c² = 49 + 100 − 2(7)(10)cos 60° = 149 − 70 = 79, so c = √79."
+   "why": "For x²/a² − y²/b² = 1 the asymptotes are y = ±(b/a)x, and here a = 3 and b = 4, giving y = ±(4/3)x."
   },
   {
    "n": 26,
    "course": "Math II (Algebra 2)",
-   "unit": "Trigonometric identities",
-   "stem": "Which expression is equivalent to (1 − cos²θ)/(sin θ cos θ) for values where it is defined?",
+   "unit": "End behavior",
+   "stem": "For p(x) = −2x⁵ + 4x³ − x + 7, which statement describes the end behavior?",
    "options": [
-    "cot θ",
-    "tan θ",
-    "sin θ",
-    "sec θ"
+    "As x → ∞, p(x) → ∞; as x → −∞, p(x) → −∞",
+    "As x → ∞, p(x) → −∞; as x → −∞, p(x) → ∞",
+    "As x → ∞, p(x) → −∞; as x → −∞, p(x) → −∞",
+    "As x → ∞, p(x) → ∞; as x → −∞, p(x) → ∞"
    ],
    "answer": "B",
-   "why": "Since 1 − cos²θ = sin²θ, the expression becomes sin²θ/(sin θ cos θ) = sin θ/cos θ = tan θ."
+   "why": "The leading term −2x⁵ has odd degree and a negative coefficient, so the graph falls to the right and rises to the left."
   },
   {
    "n": 27,
    "course": "Math II (Algebra 2)",
-   "unit": "Normal distribution",
-   "stem": "Scores on a test are normally distributed with mean 70 and standard deviation 8. Approximately what percent of scores are above 86?",
+   "unit": "Even and odd functions",
+   "stem": "Which statement correctly classifies f(x) = x³ − 4x?",
    "options": [
-    "about 5%",
-    "about 16%",
-    "about 2.5%",
-    "about 32%"
+    "f is even because f(−x) = f(x)",
+    "f is neither even nor odd",
+    "f is odd because f(−x) = −f(x)",
+    "f is both even and odd"
    ],
    "answer": "C",
-   "why": "A score of 86 is z = (86 − 70)/8 = 2; about 95% lie within two standard deviations, leaving about 2.5% in the upper tail."
+   "why": "f(−x) = −x³ + 4x = −(x³ − 4x) = −f(x), so the function is odd and its graph has 180° rotational symmetry."
   },
   {
    "n": 28,
    "course": "Math II (Algebra 2)",
-   "unit": "Permutations with repetition",
-   "stem": "How many distinct arrangements can be made from all the letters of the word BANANA?",
+   "unit": "Polynomial inequalities",
+   "stem": "What is the solution set of (x − 1)(x + 2)(x − 4) > 0?",
    "options": [
-    "720",
-    "120",
-    "20",
-    "60"
+    "(−∞, −2) ∪ (1, 4)",
+    "(−2, 1) ∪ (1, 4)",
+    "(−∞, −2) ∪ (4, ∞)",
+    "(−2, 1) ∪ (4, ∞)"
    ],
    "answer": "D",
-   "why": "There are 6!/(3!·2!) = 720/12 = 60 arrangements because A repeats three times and N twice."
+   "why": "The roots −2, 1, and 4 split the line; a sign chart with positive leading coefficient gives a positive product on (−2, 1) and (4, ∞)."
   },
   {
    "n": 29,
    "course": "Math II (Algebra 2)",
-   "unit": "Conditional probability",
-   "stem": "For events A and B, P(A) = 0.5, P(B) = 0.4, and P(A ∩ B) = 0.2. What is P(A | B)?",
+   "unit": "Rational inequalities",
+   "stem": "For which values of x is the quotient (x + 3)/(x − 2) less than or equal to zero?",
    "options": [
-    "0.5",
-    "0.4",
-    "0.2",
-    "0.8"
+    "[−3, 2)",
+    "(−3, 2)",
+    "[−3, 2]",
+    "(−3, 2]"
    ],
    "answer": "A",
-   "why": "P(A | B) = P(A ∩ B)/P(B) = 0.2/0.4 = 0.5, which also matches P(A), so the events are independent."
+   "why": "The quotient is zero at x = −3, undefined at x = 2, and negative between them, so the solution is [−3, 2)."
   },
   {
    "n": 30,
    "course": "Math II (Algebra 2)",
-   "unit": "Domain of radical-rational functions",
-   "stem": "What is the domain of f(x) = √(x − 3)/(x − 5)?",
+   "unit": "Law of Sines",
+   "stem": "In triangle ABC, angle A = 40°, angle B = 75°, and side a = 10. What is side b to the nearest tenth?",
    "options": [
-    "(3, ∞)",
-    "[3, 5) ∪ (5, ∞)",
-    "[3, ∞)",
-    "[3, 5)"
+    "13.4",
+    "15.0",
+    "16.2",
+    "9.8"
    ],
    "answer": "B",
-   "why": "The radicand requires x ≥ 3 and the denominator excludes x = 5, so the domain is [3, 5) ∪ (5, ∞)."
+   "why": "By the Law of Sines, b = a·sin B / sin A = 10(0.9659)/0.6428 ≈ 15.0."
   },
   {
    "n": 31,
    "course": "Math II (Algebra 2)",
-   "unit": "Function transformations",
-   "stem": "How is the graph of g(x) = −f(x + 2) − 1 obtained from the graph of f?",
+   "unit": "Arc length",
+   "stem": "A circle has radius 9 cm. What is the length of the arc intercepted by a central angle of 2π/3 radians?",
    "options": [
-    "Reflect across the y-axis, shift 2 right, then shift 1 down",
-    "Reflect across the x-axis, shift 2 right, then shift 1 up",
-    "Reflect across the x-axis, shift 2 left, then shift 1 down",
-    "Reflect across the x-axis, shift 2 left, then shift 1 up"
+    "3π cm",
+    "9π cm",
+    "6π cm",
+    "18π cm"
    ],
    "answer": "C",
-   "why": "The negative sign reflects over the x-axis, x + 2 shifts left 2, and −1 outside shifts the graph down 1."
+   "why": "Arc length is s = rθ = 9(2π/3) = 6π cm, about 18.8 cm."
   },
   {
    "n": 32,
    "course": "Math II (Algebra 2)",
-   "unit": "Quadratic applications",
-   "stem": "The height in feet of a ball is h(t) = −16t² + 64t + 5, where t is time in seconds. What is the ball's maximum height?",
+   "unit": "Reference angles",
+   "stem": "What is the exact value of cos(5π/4)?",
    "options": [
-    "64 ft",
-    "5 ft",
-    "133 ft",
-    "69 ft"
+    "√2/2",
+    "−1/2",
+    "−√3/2",
+    "−√2/2"
    ],
    "answer": "D",
-   "why": "The vertex occurs at t = −64/(2·−16) = 2, and h(2) = −64 + 128 + 5 = 69 feet."
+   "why": "5π/4 lies in quadrant III where cosine is negative, and its reference angle is π/4, so cos(5π/4) = −√2/2."
   },
   {
    "n": 33,
    "course": "Math II (Algebra 2)",
-   "unit": "Quadratic inequalities",
-   "stem": "What is the solution set of x² − x − 6 ≤ 0?",
+   "unit": "Combinations",
+   "stem": "A committee of 3 students is chosen from a group of 9. How many different committees are possible?",
    "options": [
-    "−2 ≤ x ≤ 3",
-    "x ≤ −2 or x ≥ 3",
-    "−3 ≤ x ≤ 2",
-    "x ≤ 3"
+    "84",
+    "504",
+    "27",
+    "729"
    ],
    "answer": "A",
-   "why": "The parabola opens upward with zeros at x = −2 and x = 3, so it is at or below zero between them: −2 ≤ x ≤ 3."
+   "why": "Order does not matter, so the count is 9C3 = (9 · 8 · 7)/(3 · 2 · 1) = 84."
+  }
+ ],
+ "sets": [
+  {
+   "set": 1,
+   "generated": "2026-11-12",
+   "questions": [
+    {
+     "n": 1,
+     "course": "Math II (Algebra 2)",
+     "unit": "Vertex form",
+     "stem": "The function f(x) = 2x² − 12x + 23 is rewritten in vertex form. Which expression is equivalent?",
+     "options": [
+      "2(x − 3)² + 5",
+      "2(x − 3)² + 23",
+      "2(x − 6)² − 13",
+      "2(x + 3)² + 5"
+     ],
+     "answer": "A",
+     "why": "Complete the square: 2(x² − 6x) + 23 = 2(x − 3)² − 18 + 23, so the vertex form is 2(x − 3)² + 5 with vertex (3, 5)."
+    },
+    {
+     "n": 2,
+     "course": "Math II (Algebra 2)",
+     "unit": "Complex roots",
+     "stem": "Which values solve x² + 6x + 13 = 0 over the complex numbers?",
+     "options": [
+      "x = −3 ± i√13",
+      "x = −3 ± 2i",
+      "x = 3 ± 2i",
+      "x = −6 ± 2i"
+     ],
+     "answer": "B",
+     "why": "The discriminant is 36 − 52 = −16, so x = (−6 ± 4i)/2 = −3 ± 2i."
+    },
+    {
+     "n": 3,
+     "course": "Math II (Algebra 2)",
+     "unit": "Polynomial multiplicity",
+     "stem": "For f(x) = (x − 2)³(x + 1)², what happens at each x-intercept of the graph?",
+     "options": [
+      "The graph touches at x = 2 and crosses at x = −1.",
+      "The graph touches the axis at both intercepts.",
+      "The graph crosses the axis at x = 2 and touches it without crossing at x = −1.",
+      "The graph crosses the axis at both intercepts."
+     ],
+     "answer": "C",
+     "why": "An odd multiplicity makes the graph cross at x = 2, while an even multiplicity makes it touch and turn at x = −1."
+    },
+    {
+     "n": 4,
+     "course": "Math II (Algebra 2)",
+     "unit": "Remainder theorem",
+     "stem": "What is the remainder when p(x) = 2x³ − 5x² + 4x − 7 is divided by x − 2?",
+     "options": [
+      "13",
+      "−11",
+      "−5",
+      "−3"
+     ],
+     "answer": "D",
+     "why": "By the Remainder Theorem the remainder is p(2) = 16 − 20 + 8 − 7 = −3."
+    },
+    {
+     "n": 5,
+     "course": "Math II (Algebra 2)",
+     "unit": "Rational root theorem",
+     "stem": "According to the Rational Root Theorem, which list gives all possible rational roots of 3x³ − 4x² + 5x − 6 = 0?",
+     "options": [
+      "±1, ±2, ±3, ±6, ±1/3, ±2/3",
+      "±1, ±2, ±3, ±6",
+      "±1, ±2, ±3, ±6, ±1/3, ±2/3, ±1/2",
+      "±1, ±2, ±3, ±1/3"
+     ],
+     "answer": "A",
+     "why": "Possible roots are factors of the constant 6 over factors of the leading coefficient 3: ±1, ±2, ±3, ±6, ±1/3, ±2/3."
+    },
+    {
+     "n": 6,
+     "course": "Math II (Algebra 2)",
+     "unit": "Complex arithmetic",
+     "stem": "Which expression is equal to (3 − 2i)(4 + 5i)?",
+     "options": [
+      "22 − 7i",
+      "22 + 7i",
+      "12 − 10i",
+      "2 + 23i"
+     ],
+     "answer": "B",
+     "why": "Expand: 12 + 15i − 8i − 10i² = 12 + 7i + 10 = 22 + 7i, since i² = −1."
+    },
+    {
+     "n": 7,
+     "course": "Math II (Algebra 2)",
+     "unit": "Completing the square",
+     "stem": "Solve x² − 4x − 1 = 0 by completing the square. Which values of x are correct?",
+     "options": [
+      "x = −2 ± √5",
+      "x = 2 ± √3",
+      "x = 2 ± √5",
+      "x = 4 ± √5"
+     ],
+     "answer": "C",
+     "why": "Add 1 to both sides and complete the square: (x − 2)² = 5, so x = 2 ± √5."
+    },
+    {
+     "n": 8,
+     "course": "Math II (Algebra 2)",
+     "unit": "Quadratic systems",
+     "stem": "The line y = 2x + 3 intersects the parabola y = x² − 2x + 3. What are the intersection points?",
+     "options": [
+      "(0, 3) and (−4, −5)",
+      "(2, 7) and (4, 11)",
+      "(0, 3) only",
+      "(0, 3) and (4, 11)"
+     ],
+     "answer": "D",
+     "why": "Set x² − 2x + 3 = 2x + 3, giving x² − 4x = 0, so x = 0 or x = 4 and the points are (0, 3) and (4, 11)."
+    },
+    {
+     "n": 9,
+     "course": "Math II (Algebra 2)",
+     "unit": "Rational exponents",
+     "stem": "Which expression is equivalent to (8x⁶)^(2/3) for x > 0?",
+     "options": [
+      "4x⁴",
+      "4x⁹",
+      "16x⁴",
+      "4x²"
+     ],
+     "answer": "A",
+     "why": "Raise each factor to 2/3: 8^(2/3) = 4 and (x⁶)^(2/3) = x⁴, so the result is 4x⁴."
+    },
+    {
+     "n": 10,
+     "course": "Math II (Algebra 2)",
+     "unit": "Radical equations",
+     "stem": "What is the solution set of √(2x + 7) = x + 2?",
+     "options": [
+      "x = 1 and x = −3",
+      "x = 1 only",
+      "x = −3 only",
+      "no real solution"
+     ],
+     "answer": "B",
+     "why": "Squaring gives x² + 2x − 3 = 0, so x = 1 or x = −3; the second makes the right side negative, so only x = 1 works."
+    },
+    {
+     "n": 11,
+     "course": "Math II (Algebra 2)",
+     "unit": "Inverse functions",
+     "stem": "If f(x) = (x − 3)/5, which function is f⁻¹(x)?",
+     "options": [
+      "5x − 3",
+      "(x + 3)/5",
+      "5x + 3",
+      "5(x − 3)"
+     ],
+     "answer": "C",
+     "why": "Swap x and y and solve: x = (y − 3)/5 gives y = 5x + 3."
+    },
+    {
+     "n": 12,
+     "course": "Math II (Algebra 2)",
+     "unit": "Function composition",
+     "stem": "For f(x) = x² + 1 and g(x) = 2x − 3, which expression equals (f ∘ g)(x)?",
+     "options": [
+      "4x² − 12x + 8",
+      "2x² − 1",
+      "4x² + 10",
+      "4x² − 12x + 10"
+     ],
+     "answer": "D",
+     "why": "(f ∘ g)(x) = (2x − 3)² + 1 = 4x² − 12x + 9 + 1 = 4x² − 12x + 10."
+    },
+    {
+     "n": 13,
+     "course": "Math II (Algebra 2)",
+     "unit": "Logarithm properties",
+     "stem": "Which value equals ln(e⁷) + ln(e³)?",
+     "options": [
+      "10",
+      "21",
+      "e²¹",
+      "e⁴"
+     ],
+     "answer": "A",
+     "why": "Adding logs multiplies the arguments: ln(e⁷ · e³) = ln(e¹⁰) = 10."
+    },
+    {
+     "n": 14,
+     "course": "Math II (Algebra 2)",
+     "unit": "Exponential equations",
+     "stem": "Solve 3^(2x − 1) = 27^(x − 2) for x.",
+     "options": [
+      "x = −5",
+      "x = 5",
+      "x = 1",
+      "x = 7/3"
+     ],
+     "answer": "B",
+     "why": "Since 27 = 3³, the exponents are equal: 2x − 1 = 3x − 6, so x = 5."
+    },
+    {
+     "n": 15,
+     "course": "Math II (Algebra 2)",
+     "unit": "Compound interest",
+     "stem": "Which expression gives the value of $4,000 invested for 6 years at 5% annual interest compounded quarterly?",
+     "options": [
+      "4000(1 + 0.05)⁶",
+      "4000(1 + 0.05/12)⁷²",
+      "4000(1 + 0.05/4)²⁴",
+      "4000(1 + 0.05/4)⁶"
+     ],
+     "answer": "C",
+     "why": "Quarterly compounding uses rate 0.05/4 per period and 4 · 6 = 24 periods, giving 4000(1 + 0.0125)²⁴."
+    },
+    {
+     "n": 16,
+     "course": "Math II (Algebra 2)",
+     "unit": "Half-life models",
+     "stem": "An 80 mg sample of a substance has a half-life of 12 years. About how much remains after 30 years?",
+     "options": [
+      "about 20 mg",
+      "about 10 mg",
+      "about 40 mg",
+      "about 14 mg"
+     ],
+     "answer": "D",
+     "why": "Use 80(1/2)^(30/12) = 80(1/2)^2.5 ≈ 14.1 mg, since 30 years is 2.5 half-lives."
+    },
+    {
+     "n": 17,
+     "course": "Math II (Algebra 2)",
+     "unit": "Logarithmic equations",
+     "stem": "Solve log₃(x − 2) + log₃(x + 4) = 3.",
+     "options": [
+      "x = 5",
+      "x = 5 or x = −7",
+      "x = 7",
+      "x = 2"
+     ],
+     "answer": "A",
+     "why": "Combining logs gives (x − 2)(x + 4) = 27, so x² + 2x − 35 = 0 and x = 5 or x = −7; x = −7 is rejected because it makes both arguments negative."
+    },
+    {
+     "n": 18,
+     "course": "Math II (Algebra 2)",
+     "unit": "Rational function graphs",
+     "stem": "For f(x) = (2x² − 8)/(x² − 3x + 2), which statement describes its asymptotes and holes?",
+     "options": [
+      "Vertical asymptotes x = 1 and x = 2, horizontal asymptote y = 2",
+      "Vertical asymptote x = 1, hole at x = 2, horizontal asymptote y = 2",
+      "Vertical asymptote x = 2, hole at x = 1, horizontal asymptote y = 0",
+      "Hole at x = 1, vertical asymptote x = 2, no horizontal asymptote"
+     ],
+     "answer": "B",
+     "why": "Factoring gives 2(x − 2)(x + 2)/((x − 1)(x − 2)); the shared factor x − 2 is a hole, x = 1 stays a vertical asymptote, and equal degrees give y = 2."
+    },
+    {
+     "n": 19,
+     "course": "Math II (Algebra 2)",
+     "unit": "Arithmetic sequences",
+     "stem": "In an arithmetic sequence, a₃ = 11 and a₉ = 35. What is a₂₀?",
+     "options": [
+      "75",
+      "83",
+      "79",
+      "71"
+     ],
+     "answer": "C",
+     "why": "The common difference is (35 − 11)/6 = 4, so a₁ = 3 and a₂₀ = 3 + 19(4) = 79."
+    },
+    {
+     "n": 20,
+     "course": "Math II (Algebra 2)",
+     "unit": "Infinite geometric series",
+     "stem": "What is the sum of the infinite geometric series 6 + 4 + 8/3 + 16/9 + ⋯?",
+     "options": [
+      "12",
+      "24",
+      "The series diverges.",
+      "18"
+     ],
+     "answer": "D",
+     "why": "The ratio is 2/3, so the sum is a/(1 − r) = 6/(1/3) = 18."
+    },
+    {
+     "n": 21,
+     "course": "Math II (Algebra 2)",
+     "unit": "Geometric sequences",
+     "stem": "A geometric sequence has a₂ = 6 and a₅ = 48. What is a₈?",
+     "options": [
+      "384",
+      "192",
+      "768",
+      "96"
+     ],
+     "answer": "A",
+     "why": "The ratio satisfies r³ = 48/6 = 8, so r = 2; then a₈ = a₅ · r³ = 48 · 8 = 384."
+    },
+    {
+     "n": 22,
+     "course": "Math II (Algebra 2)",
+     "unit": "Binomial theorem",
+     "stem": "What is the coefficient of x³ in the expansion of (2x − 3)⁵?",
+     "options": [
+      "−720",
+      "720",
+      "1080",
+      "270"
+     ],
+     "answer": "B",
+     "why": "The x³ term is C(5,3)(2x)³(−3)² = 10 · 8x³ · 9 = 720x³."
+    },
+    {
+     "n": 23,
+     "course": "Math II (Algebra 2)",
+     "unit": "Unit circle",
+     "stem": "If θ = 5π/6, what is tan θ?",
+     "options": [
+      "√3/3",
+      "−√3",
+      "−√3/3",
+      "−1/2"
+     ],
+     "answer": "C",
+     "why": "At 5π/6, sin θ = 1/2 and cos θ = −√3/2, so tan θ = (1/2)/(−√3/2) = −1/√3 = −√3/3."
+    },
+    {
+     "n": 24,
+     "course": "Math II (Algebra 2)",
+     "unit": "Trigonometric graphs",
+     "stem": "What are the amplitude and period of y = 3 sin(2x − π/2)?",
+     "options": [
+      "Amplitude 3, period 2π",
+      "Amplitude 2, period π",
+      "Amplitude 3, period π/2",
+      "Amplitude 3, period π"
+     ],
+     "answer": "D",
+     "why": "The amplitude is |3| = 3 and the period is 2π/2 = π; the −π/2 inside shifts the graph but changes neither."
+    },
+    {
+     "n": 25,
+     "course": "Math II (Algebra 2)",
+     "unit": "Law of Cosines",
+     "stem": "A triangle has sides of length 7 and 10 with an included angle of 60°. What is the length of the third side?",
+     "options": [
+      "√79",
+      "√149",
+      "√219",
+      "13"
+     ],
+     "answer": "A",
+     "why": "By the Law of Cosines, c² = 49 + 100 − 2(7)(10)cos 60° = 149 − 70 = 79, so c = √79."
+    },
+    {
+     "n": 26,
+     "course": "Math II (Algebra 2)",
+     "unit": "Trigonometric identities",
+     "stem": "Which expression is equivalent to (1 − cos²θ)/(sin θ cos θ) for values where it is defined?",
+     "options": [
+      "cot θ",
+      "tan θ",
+      "sin θ",
+      "sec θ"
+     ],
+     "answer": "B",
+     "why": "Since 1 − cos²θ = sin²θ, the expression becomes sin²θ/(sin θ cos θ) = sin θ/cos θ = tan θ."
+    },
+    {
+     "n": 27,
+     "course": "Math II (Algebra 2)",
+     "unit": "Normal distribution",
+     "stem": "Scores on a test are normally distributed with mean 70 and standard deviation 8. Approximately what percent of scores are above 86?",
+     "options": [
+      "about 5%",
+      "about 16%",
+      "about 2.5%",
+      "about 32%"
+     ],
+     "answer": "C",
+     "why": "A score of 86 is z = (86 − 70)/8 = 2; about 95% lie within two standard deviations, leaving about 2.5% in the upper tail."
+    },
+    {
+     "n": 28,
+     "course": "Math II (Algebra 2)",
+     "unit": "Permutations with repetition",
+     "stem": "How many distinct arrangements can be made from all the letters of the word BANANA?",
+     "options": [
+      "720",
+      "120",
+      "20",
+      "60"
+     ],
+     "answer": "D",
+     "why": "There are 6!/(3!·2!) = 720/12 = 60 arrangements because A repeats three times and N twice."
+    },
+    {
+     "n": 29,
+     "course": "Math II (Algebra 2)",
+     "unit": "Conditional probability",
+     "stem": "For events A and B, P(A) = 0.5, P(B) = 0.4, and P(A ∩ B) = 0.2. What is P(A | B)?",
+     "options": [
+      "0.5",
+      "0.4",
+      "0.2",
+      "0.8"
+     ],
+     "answer": "A",
+     "why": "P(A | B) = P(A ∩ B)/P(B) = 0.2/0.4 = 0.5, which also matches P(A), so the events are independent."
+    },
+    {
+     "n": 30,
+     "course": "Math II (Algebra 2)",
+     "unit": "Domain of radical-rational functions",
+     "stem": "What is the domain of f(x) = √(x − 3)/(x − 5)?",
+     "options": [
+      "(3, ∞)",
+      "[3, 5) ∪ (5, ∞)",
+      "[3, ∞)",
+      "[3, 5)"
+     ],
+     "answer": "B",
+     "why": "The radicand requires x ≥ 3 and the denominator excludes x = 5, so the domain is [3, 5) ∪ (5, ∞)."
+    },
+    {
+     "n": 31,
+     "course": "Math II (Algebra 2)",
+     "unit": "Function transformations",
+     "stem": "How is the graph of g(x) = −f(x + 2) − 1 obtained from the graph of f?",
+     "options": [
+      "Reflect across the y-axis, shift 2 right, then shift 1 down",
+      "Reflect across the x-axis, shift 2 right, then shift 1 up",
+      "Reflect across the x-axis, shift 2 left, then shift 1 down",
+      "Reflect across the x-axis, shift 2 left, then shift 1 up"
+     ],
+     "answer": "C",
+     "why": "The negative sign reflects over the x-axis, x + 2 shifts left 2, and −1 outside shifts the graph down 1."
+    },
+    {
+     "n": 32,
+     "course": "Math II (Algebra 2)",
+     "unit": "Quadratic applications",
+     "stem": "The height in feet of a ball is h(t) = −16t² + 64t + 5, where t is time in seconds. What is the ball's maximum height?",
+     "options": [
+      "64 ft",
+      "5 ft",
+      "133 ft",
+      "69 ft"
+     ],
+     "answer": "D",
+     "why": "The vertex occurs at t = −64/(2·−16) = 2, and h(2) = −64 + 128 + 5 = 69 feet."
+    },
+    {
+     "n": 33,
+     "course": "Math II (Algebra 2)",
+     "unit": "Quadratic inequalities",
+     "stem": "What is the solution set of x² − x − 6 ≤ 0?",
+     "options": [
+      "−2 ≤ x ≤ 3",
+      "x ≤ −2 or x ≥ 3",
+      "−3 ≤ x ≤ 2",
+      "x ≤ 3"
+     ],
+     "answer": "A",
+     "why": "The parabola opens upward with zeros at x = −2 and x = 3, so it is at or below zero between them: −2 ≤ x ≤ 3."
+    }
+   ]
+  },
+  {
+   "set": 2,
+   "generated": "2026-12-08",
+   "questions": [
+    {
+     "n": 1,
+     "course": "Math II (Algebra 2)",
+     "unit": "Discriminant analysis",
+     "stem": "What does the discriminant of 2x² − 6x + 5 = 0 reveal about the equation's solutions?",
+     "options": [
+      "Two non-real complex conjugate solutions",
+      "Two distinct real rational solutions",
+      "Exactly one real repeated solution",
+      "Two distinct real irrational solutions"
+     ],
+     "answer": "A",
+     "why": "b² − 4ac = 36 − 40 = −4, which is negative, so the quadratic has a conjugate pair of non-real complex roots."
+    },
+    {
+     "n": 2,
+     "course": "Math II (Algebra 2)",
+     "unit": "Sum and product of roots",
+     "stem": "The roots of x² − 7x + 12 = 0 are r and s. What is the value of r² + s²?",
+     "options": [
+      "37",
+      "25",
+      "49",
+      "73"
+     ],
+     "answer": "B",
+     "why": "Vieta gives r + s = 7 and rs = 12, so r² + s² = (r + s)² − 2rs = 49 − 24 = 25."
+    },
+    {
+     "n": 3,
+     "course": "Math II (Algebra 2)",
+     "unit": "Synthetic division",
+     "stem": "When 2x³ − 3x² + 4x − 5 is divided by x − 2, synthetic division gives which quotient?",
+     "options": [
+      "2x² − 7x + 18",
+      "2x² + x − 2",
+      "2x² + x + 6",
+      "2x² − 5x + 14"
+     ],
+     "answer": "C",
+     "why": "Synthetic division by 2 on coefficients 2, −3, 4, −5 yields 2, 1, 6 and remainder 7, so the quotient is 2x² + x + 6."
+    },
+    {
+     "n": 4,
+     "course": "Math II (Algebra 2)",
+     "unit": "Sum and difference of cubes",
+     "stem": "Which expression is the complete factorization of 8x³ − 27 over the integers?",
+     "options": [
+      "(2x + 3)(4x² − 6x + 9)",
+      "(2x − 3)(4x² − 6x + 9)",
+      "(2x − 3)(4x² + 12x + 9)",
+      "(2x − 3)(4x² + 6x + 9)"
+     ],
+     "answer": "D",
+     "why": "8x³ − 27 = (2x)³ − 3³, and a³ − b³ = (a − b)(a² + ab + b²), so the factors are (2x − 3)(4x² + 6x + 9)."
+    },
+    {
+     "n": 5,
+     "course": "Math II (Algebra 2)",
+     "unit": "Absolute value inequalities",
+     "stem": "What is the solution set of |2x − 5| ≥ 9?",
+     "options": [
+      "(−∞, −2] ∪ [7, ∞)",
+      "(−∞, −7] ∪ [2, ∞)",
+      "[−2, 7]",
+      "(−2, 7)"
+     ],
+     "answer": "A",
+     "why": "Split into 2x − 5 ≥ 9 giving x ≥ 7 and 2x − 5 ≤ −9 giving x ≤ −2; both endpoints are included because the inequality is non-strict."
+    },
+    {
+     "n": 6,
+     "course": "Math II (Algebra 2)",
+     "unit": "Piecewise functions",
+     "stem": "For f(x) = 2x + 1 when x < 1 and f(x) = x² − 3 when x ≥ 1, what is f(4) − f(−1)?",
+     "options": [
+      "12",
+      "14",
+      "10",
+      "16"
+     ],
+     "answer": "B",
+     "why": "f(4) uses the second rule: 16 − 3 = 13. f(−1) uses the first rule: −2 + 1 = −1. The difference is 13 − (−1) = 14."
+    },
+    {
+     "n": 7,
+     "course": "Math II (Algebra 2)",
+     "unit": "Systems of three equations",
+     "stem": "What is the solution of the system x + y + z = 6, 2x − y + 2z = 6, and x + 2y − z = 2?",
+     "options": [
+      "(2, 1, 3)",
+      "(1, 3, 2)",
+      "(1, 2, 3)",
+      "(3, 2, 1)"
+     ],
+     "answer": "C",
+     "why": "(1, 2, 3) satisfies all three: 6 = 6, 2 − 2 + 6 = 6, and 1 + 4 − 3 = 2. Each other triple fails at least one equation."
+    },
+    {
+     "n": 8,
+     "course": "Math II (Algebra 2)",
+     "unit": "Circle-line systems",
+     "stem": "The line y = x + 2 meets the circle x² + y² = 10 at which pair of points?",
+     "options": [
+      "(−3, 1) and (1, −3)",
+      "(3, 1) and (−1, −3)",
+      "(1, 3) and (3, 5)",
+      "(−3, −1) and (1, 3)"
+     ],
+     "answer": "D",
+     "why": "Substituting gives x² + (x + 2)² = 10, so 2x² + 4x − 6 = 0 and x = 1 or x = −3, with y = 3 and y = −1."
+    },
+    {
+     "n": 9,
+     "course": "Math II (Algebra 2)",
+     "unit": "Linear programming",
+     "stem": "A feasible region has vertices (0, 0), (5, 0), (4, 3), and (0, 4). What is the maximum value of P = 2x + 5y on the region?",
+     "options": [
+      "23",
+      "20",
+      "25",
+      "10"
+     ],
+     "answer": "A",
+     "why": "Evaluate P at each vertex: 0, 10, 8 + 15 = 23, and 20. The maximum is 23 at (4, 3)."
+    },
+    {
+     "n": 10,
+     "course": "Math II (Algebra 2)",
+     "unit": "Matrix inverses",
+     "stem": "For the matrix A = [[4, 7], [2, 6]], which matrix is A⁻¹?",
+     "options": [
+      "[[0.6, 0.7], [0.2, 0.4]]",
+      "[[0.6, −0.7], [−0.2, 0.4]]",
+      "[[−0.6, 0.7], [0.2, −0.4]]",
+      "[[0.4, −0.7], [−0.2, 0.6]]"
+     ],
+     "answer": "B",
+     "why": "det A = 24 − 14 = 10, so A⁻¹ = (1/10)[[6, −7], [−2, 4]], which is [[0.6, −0.7], [−0.2, 0.4]]."
+    },
+    {
+     "n": 11,
+     "course": "Math II (Algebra 2)",
+     "unit": "Matrix invertibility",
+     "stem": "For a 2×2 matrix A with det(A) = 0, what does the equation AX = B tell you about X?",
+     "options": [
+      "X = A⁻¹B always exists.",
+      "The system always has infinitely many solutions.",
+      "There is no unique solution for X.",
+      "B must equal the zero vector."
+     ],
+     "answer": "C",
+     "why": "A singular matrix has no inverse, so AX = B cannot be written as X = A⁻¹B; it may have no solution or infinitely many, never exactly one."
+    },
+    {
+     "n": 12,
+     "course": "Math II (Algebra 2)",
+     "unit": "Adding rational expressions",
+     "stem": "Simplify 3/(x − 2) + 2/(x + 3), where x ≠ 2 and x ≠ −3.",
+     "options": [
+      "(5x + 13)/((x − 2)(x + 3))",
+      "(5x − 5)/((x − 2)(x + 3))",
+      "(5x)/((x − 2)(x + 3))",
+      "(5x + 5)/((x − 2)(x + 3))"
+     ],
+     "answer": "D",
+     "why": "Over the common denominator (x − 2)(x + 3), the numerator is 3(x + 3) + 2(x − 2) = 3x + 9 + 2x − 4 = 5x + 5."
+    },
+    {
+     "n": 13,
+     "course": "Math II (Algebra 2)",
+     "unit": "Complex fractions",
+     "stem": "For x ≠ 0, y ≠ 0, and x ≠ y, simplify (1/x + 1/y) ÷ (1/x − 1/y).",
+     "options": [
+      "(x + y)/(y − x)",
+      "−(x + y)/(y − x)",
+      "(x − y)/(x + y)",
+      "(y − x)/(x + y)"
+     ],
+     "answer": "A",
+     "why": "Multiplying numerator and denominator by xy turns the expression into (y + x)/(y − x), which is (x + y)/(y − x)."
+    },
+    {
+     "n": 14,
+     "course": "Math II (Algebra 2)",
+     "unit": "Rational equations",
+     "stem": "What is the solution set of x/(x − 3) = 3/(x − 3) + 2?",
+     "options": [
+      "x = 3",
+      "No real solution",
+      "x = 0",
+      "x = −3"
+     ],
+     "answer": "B",
+     "why": "Multiplying by x − 3 gives x = 3 + 2x − 6, so x = 3, which makes every denominator zero. The equation has no solution."
+    },
+    {
+     "n": 15,
+     "course": "Math II (Algebra 2)",
+     "unit": "Inverse variation",
+     "stem": "The variable y varies inversely as the square of x. If y = 3 when x = 4, what is y when x = 2?",
+     "options": [
+      "18",
+      "24",
+      "12",
+      "48"
+     ],
+     "answer": "C",
+     "why": "y = k/x² with 3 = k/16 gives k = 48, so at x = 2 the value is y = 48/4 = 12."
+    },
+    {
+     "n": 16,
+     "course": "Math II (Algebra 2)",
+     "unit": "Continuous exponential growth",
+     "stem": "A population is modeled by P(t) = 250e^(0.08t), with t in years. By what factor does the population grow over 5 years?",
+     "options": [
+      "About 1.40",
+      "About 2.72",
+      "About 1.08",
+      "About 1.49"
+     ],
+     "answer": "D",
+     "why": "The growth factor over 5 years is e^(0.08 · 5) = e^0.4 ≈ 1.492, so the population is about 1.49 times as large."
+    },
+    {
+     "n": 17,
+     "course": "Math II (Algebra 2)",
+     "unit": "Change of base",
+     "stem": "Using the change-of-base formula, what is log₅ 40 rounded to three decimal places?",
+     "options": [
+      "2.292",
+      "1.602",
+      "3.689",
+      "0.436"
+     ],
+     "answer": "A",
+     "why": "log₅ 40 = ln 40 / ln 5 ≈ 3.6889 / 1.6094 ≈ 2.292."
+    },
+    {
+     "n": 18,
+     "course": "Math II (Algebra 2)",
+     "unit": "Exponential equations with logarithms",
+     "stem": "Which expression gives the exact solution of 5^(x + 1) = 12?",
+     "options": [
+      "(ln 12 / ln 5) + 1",
+      "(ln 12 / ln 5) − 1",
+      "ln 12 / (ln 5 − 1)",
+      "(ln 12 − 1) / ln 5"
+     ],
+     "answer": "B",
+     "why": "Taking the natural log of both sides gives x + 1 = ln 12 / ln 5, so x = ln 12 / ln 5 − 1."
+    },
+    {
+     "n": 19,
+     "course": "Math II (Algebra 2)",
+     "unit": "Arithmetic series",
+     "stem": "What is the sum of the first 20 terms of the arithmetic sequence 7, 11, 15, …?",
+     "options": [
+      "880",
+      "860",
+      "900",
+      "940"
+     ],
+     "answer": "C",
+     "why": "The common difference is 4, so a₂₀ = 7 + 19(4) = 83 and S₂₀ = 20(7 + 83)/2 = 900."
+    },
+    {
+     "n": 20,
+     "course": "Math II (Algebra 2)",
+     "unit": "Recursive sequences",
+     "stem": "A sequence is defined by a₁ = 3 and aₙ = 3aₙ₋₁ − 4 for n ≥ 2. What is a₄?",
+     "options": [
+      "23",
+      "26",
+      "32",
+      "29"
+     ],
+     "answer": "D",
+     "why": "a₂ = 3(3) − 4 = 5, a₃ = 3(5) − 4 = 11, and a₄ = 3(11) − 4 = 29."
+    },
+    {
+     "n": 21,
+     "course": "Math II (Algebra 2)",
+     "unit": "Sigma notation",
+     "stem": "What is the value of Σ (from k = 1 to 5) of (2k² − 3)?",
+     "options": [
+      "95",
+      "100",
+      "110",
+      "85"
+     ],
+     "answer": "A",
+     "why": "The first five squares sum to 55, so the total is 2(55) − 5(3) = 110 − 15 = 95."
+    },
+    {
+     "n": 22,
+     "course": "Math II (Algebra 2)",
+     "unit": "Geometric means",
+     "stem": "The numbers 5, x, and 45 form a geometric sequence with x > 0. What is x?",
+     "options": [
+      "25",
+      "15",
+      "20",
+      "45"
+     ],
+     "answer": "B",
+     "why": "Consecutive terms share a ratio, so x² = 5 · 45 = 225 and x = 15 because x is positive."
+    },
+    {
+     "n": 23,
+     "course": "Math II (Algebra 2)",
+     "unit": "Parabola focus and directrix",
+     "stem": "A parabola has focus (2, 5) and directrix y = 1. Which equation describes the parabola?",
+     "options": [
+      "y = (x − 2)²/4 + 3",
+      "y = (x − 2)²/8 + 5",
+      "y = (x − 2)²/8 + 3",
+      "y = (x − 2)²/2 + 1"
+     ],
+     "answer": "C",
+     "why": "The vertex sits halfway between focus and directrix at (2, 3) with p = 2, so (x − 2)² = 4p(y − 3) = 8(y − 3)."
+    },
+    {
+     "n": 24,
+     "course": "Math II (Algebra 2)",
+     "unit": "Circle equations",
+     "stem": "What are the center and radius of the circle x² + y² − 6x + 8y − 11 = 0?",
+     "options": [
+      "Center (−3, 4), radius 6",
+      "Center (3, −4), radius 36",
+      "Center (6, −8), radius 6",
+      "Center (3, −4), radius 6"
+     ],
+     "answer": "D",
+     "why": "Completing the square gives (x − 3)² + (y + 4)² = 11 + 9 + 16 = 36, so the center is (3, −4) and the radius is 6."
+    },
+    {
+     "n": 25,
+     "course": "Math II (Algebra 2)",
+     "unit": "Hyperbola asymptotes",
+     "stem": "The hyperbola x²/9 − y²/16 = 1 has asymptotes with which equations?",
+     "options": [
+      "y = ±(4/3)x",
+      "y = ±(3/4)x",
+      "y = ±(16/9)x",
+      "y = ±(9/16)x"
+     ],
+     "answer": "A",
+     "why": "For x²/a² − y²/b² = 1 the asymptotes are y = ±(b/a)x, and here a = 3 and b = 4, giving y = ±(4/3)x."
+    },
+    {
+     "n": 26,
+     "course": "Math II (Algebra 2)",
+     "unit": "End behavior",
+     "stem": "For p(x) = −2x⁵ + 4x³ − x + 7, which statement describes the end behavior?",
+     "options": [
+      "As x → ∞, p(x) → ∞; as x → −∞, p(x) → −∞",
+      "As x → ∞, p(x) → −∞; as x → −∞, p(x) → ∞",
+      "As x → ∞, p(x) → −∞; as x → −∞, p(x) → −∞",
+      "As x → ∞, p(x) → ∞; as x → −∞, p(x) → ∞"
+     ],
+     "answer": "B",
+     "why": "The leading term −2x⁵ has odd degree and a negative coefficient, so the graph falls to the right and rises to the left."
+    },
+    {
+     "n": 27,
+     "course": "Math II (Algebra 2)",
+     "unit": "Even and odd functions",
+     "stem": "Which statement correctly classifies f(x) = x³ − 4x?",
+     "options": [
+      "f is even because f(−x) = f(x)",
+      "f is neither even nor odd",
+      "f is odd because f(−x) = −f(x)",
+      "f is both even and odd"
+     ],
+     "answer": "C",
+     "why": "f(−x) = −x³ + 4x = −(x³ − 4x) = −f(x), so the function is odd and its graph has 180° rotational symmetry."
+    },
+    {
+     "n": 28,
+     "course": "Math II (Algebra 2)",
+     "unit": "Polynomial inequalities",
+     "stem": "What is the solution set of (x − 1)(x + 2)(x − 4) > 0?",
+     "options": [
+      "(−∞, −2) ∪ (1, 4)",
+      "(−2, 1) ∪ (1, 4)",
+      "(−∞, −2) ∪ (4, ∞)",
+      "(−2, 1) ∪ (4, ∞)"
+     ],
+     "answer": "D",
+     "why": "The roots −2, 1, and 4 split the line; a sign chart with positive leading coefficient gives a positive product on (−2, 1) and (4, ∞)."
+    },
+    {
+     "n": 29,
+     "course": "Math II (Algebra 2)",
+     "unit": "Rational inequalities",
+     "stem": "For which values of x is the quotient (x + 3)/(x − 2) less than or equal to zero?",
+     "options": [
+      "[−3, 2)",
+      "(−3, 2)",
+      "[−3, 2]",
+      "(−3, 2]"
+     ],
+     "answer": "A",
+     "why": "The quotient is zero at x = −3, undefined at x = 2, and negative between them, so the solution is [−3, 2)."
+    },
+    {
+     "n": 30,
+     "course": "Math II (Algebra 2)",
+     "unit": "Law of Sines",
+     "stem": "In triangle ABC, angle A = 40°, angle B = 75°, and side a = 10. What is side b to the nearest tenth?",
+     "options": [
+      "13.4",
+      "15.0",
+      "16.2",
+      "9.8"
+     ],
+     "answer": "B",
+     "why": "By the Law of Sines, b = a·sin B / sin A = 10(0.9659)/0.6428 ≈ 15.0."
+    },
+    {
+     "n": 31,
+     "course": "Math II (Algebra 2)",
+     "unit": "Arc length",
+     "stem": "A circle has radius 9 cm. What is the length of the arc intercepted by a central angle of 2π/3 radians?",
+     "options": [
+      "3π cm",
+      "9π cm",
+      "6π cm",
+      "18π cm"
+     ],
+     "answer": "C",
+     "why": "Arc length is s = rθ = 9(2π/3) = 6π cm, about 18.8 cm."
+    },
+    {
+     "n": 32,
+     "course": "Math II (Algebra 2)",
+     "unit": "Reference angles",
+     "stem": "What is the exact value of cos(5π/4)?",
+     "options": [
+      "√2/2",
+      "−1/2",
+      "−√3/2",
+      "−√2/2"
+     ],
+     "answer": "D",
+     "why": "5π/4 lies in quadrant III where cosine is negative, and its reference angle is π/4, so cos(5π/4) = −√2/2."
+    },
+    {
+     "n": 33,
+     "course": "Math II (Algebra 2)",
+     "unit": "Combinations",
+     "stem": "A committee of 3 students is chosen from a group of 9. How many different committees are possible?",
+     "options": [
+      "84",
+      "504",
+      "27",
+      "729"
+     ],
+     "answer": "A",
+     "why": "Order does not matter, so the count is 9C3 = (9 · 8 · 7)/(3 · 2 · 1) = 84."
+    }
+   ]
   }
  ]
 }
