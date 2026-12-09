@@ -8,7 +8,6 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>RoyceAI Tutor - Your AI Learning Dashboard</title>
-<meta name="description" content="Log in to the RoyceAI Tutor dashboard to track lessons, quiz scores, and progress across every student in one clean, AI-powered learning hub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>:root{--bg:#07070a;--bg-card:#0e0e12;--bg-elevated:#15151b;--text:#eeeef0;--text-secondary:#88889a;--text-muted:#5c5c6e;--border:rgba(255,255,255,0.06);--accent:#7c5cfc;--accent-light:#a78bfa;--accent-glow:rgba(124,92,252,0.2);--accent-bg:rgba(124,92,252,0.08);--accent-gradient:linear-gradient(135deg,#7c5cfc 0%,#a78bfa 50%,#7c5cfc 100%);--radius:16px;--radius-sm:10px;--max-w:960px;--nav-h:64px;--font:Inter,system-ui,-apple-system,sans-serif;--shadow-card:0 2px 20px rgba(0,0,0,0.3),0 0 0 1px rgba(255,255,255,0.03);--space-xs:4px;--space-sm:8px;--space-md:16px;--space-lg:24px;--space-xl:32px;--space-2xl:48px}
@@ -95,37 +94,29 @@ body.tutor-page .login-screen{padding:80px 24px;min-height:100vh;min-height:100d
 .mobile-menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999}
 .mobile-menu-backdrop.open{opacity:1;pointer-events:auto}
 
-/* burger+lang cluster pinned right (overrides space-between spread) */
-nav{justify-content:flex-start!important}
-nav > .nav-links{margin-left:auto!important}
-nav > .royceai-lang{margin-left:8px!important;order:0}
-nav > .nav-burger{margin-left:8px!important;margin-right:0!important;flex:none;order:0}
-nav > .royceai-lang{order:1}
-nav > .nav-burger{order:2}
-nav > .nav-logo{margin-right:0!important;order:-1}
-
-.nav-links a.nav-drawer-only{display:none!important}
 </style>
-<meta property="og:image" content="https://royceai.com/assets/logo/brand/png/royceai-og-1200x630.png?v=6">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://royceai.com/assets/logo/brand/png/royceai-og-1200x630.png?v=6">
-<link rel="icon" href="/favicon.ico?v=6" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/assets/logo/brand/royceai-mark-nav.svg?v=6">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
-<style>/* wordmark: keep RoyceAI joined (flex gap split the text node) */.nav-logo{gap:0}.nav-logo>img,.nav-logo>.logo-icon{margin-right:10px}.nav-logo>span+span{margin-left:0}</style>
 </head><body class="tutor-page">
 <nav>
 <a href="/" class="nav-logo"><span class="logo-icon">R</span> Royce<span>AI</span></a>
 <div class="nav-links">
-    <a href="/ai-receptionist" class="nav-drawer-only">☎️ AI Receptionist</a>
-    <a href="/live-poker" class="nav-drawer-only">♠️ Live Poker</a>
-    <a href="/land-rover" class="nav-drawer-only">🚙 Land Rover</a>
-    <a href="/pinball" class="nav-drawer-only">🕹️ Pinball</a>
+<a href="/products">Products</a><a href="/subscribe">Subscribe</a><button class="logout-btn nav-logout-btn" id="navLogoutBtn" onclick="logout()" style="display:none">🔓 Logout</button><a href="/tutor" id="navTutorLink" style="background:linear-gradient(135deg,rgba(102,126,234,0.15),rgba(118,75,162,0.15));border:1px solid rgba(102,126,234,0.3);padding:6px 16px;font-weight:700">✨ Tutor</a><a href="/blog">Blog</a>
+<a href="/land-rover" class="nav-drawer-only">🚙 Land Rover</a>
+    <a href="/mustangs" class="nav-drawer-only">🐎 Mustangs</a>
+    <a href="/exotics" class="nav-drawer-only">🏎️ Exotics</a>
     
+    <a href="/restaurants" class="nav-drawer-only">🍽️ Restaurants</a>
+    <a href="/businesses" class="nav-drawer-only">💼 SBA Deals</a>
+    <a href="/livaway" class="nav-drawer-only">🏨 LivAway</a>
+    <a href="/dealerships" class="nav-drawer-only">🚗 Dealerships</a>
+    <a href="/different" class="nav-drawer-only">⚡ Why We're Different</a>
+    <a href="/federal" class="nav-drawer-only">🛰️ Federal</a>
+    <a href="/bellevue" class="nav-drawer-only">🏙️ Bellevue Condos</a>
+    <a href="/empower" class="nav-drawer-only">📸 Empower</a>
+    <a href="/wetrustrealty" class="nav-drawer-only">🏢 WeTrust Realty</a>
+    <a href="/sunny-hills" class="nav-drawer-only">🏥 Sunny Hills</a>
     <a href="/tutor" class="nav-drawer-only">✨ Tutor</a>
-    <a href="https://www.youtube.com/@royceaimusic" class="nav-drawer-only" target="_blank" rel="noopener">🎵 RoyceAI Music</a>
-    <a href="/blog/cargurus-dealer-performance-2026-12-04.html" class="nav-drawer-only">🚗 CarGurus Brief</a>
-  </div>
+    <a href="/tutor-colorado" class="nav-drawer-only">🎓 Tutor Colorado</a>
+    <a href="/about" class="nav-drawer-only">👤 About Royce</a><a href="/playlist" class="nav-drawer-only">🎵 Playlist</a><a href="/royceai-business" class="nav-drawer-only">🏢 RoyceAI Business</a></div>
 <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
@@ -134,9 +125,9 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <div class="login-box">
 <div class="nav-logo" style="margin:0 auto 16px;justify-content:center"><span class="logo-icon">R</span></div>
 <h2>Log in to study</h2>
-<p class="sub">Enter your full name exactly as registered. Access is verified against your enrollment record.</p>
-<div class="input-group"><label for="studentFirstName">First Name</label><input type="text" id="studentFirstName" placeholder="First name" autocomplete="off" autocapitalize="words"></div>
-<div class="input-group"><label for="studentLastName">Last Name</label><input type="text" id="studentLastName" placeholder="Last name" autocomplete="off" autocapitalize="words"></div>
+<p class="sub">Enter your first and last name exactly as registered.</p>
+<div class="input-group"><label for="studentFirstName">First Name</label><input type="text" id="studentFirstName" placeholder="Enter your first name" autocomplete="off"></div>
+<div class="input-group"><label for="studentLastName">Last Name</label><input type="text" id="studentLastName" placeholder="Enter your last name" autocomplete="off"></div>
 <button onclick="login()">Log in &rarr;</button>
 <div class="error" id="loginError"></div>
 </div>
@@ -147,7 +138,6 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <div id="greetingRow">&#x2600;&#xfe0f; Good Morning</div>
 <h1><span id="studentName">Student</span></h1>
 <p id="studentInfo">Your personalized learning dashboard</p>
-<button id="navLogoutBtn" class="logout-btn" style="display:none;margin-top:14px" onclick="logout()">Log out</button>
 </div>
 <div class="scoreboard hidden">
 <div class="scoreboard-title">&#x1f3ae; Scoreboard</div>
@@ -163,86 +153,20 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <span id="difficultyBadge" style="display:none"></span>
 <span>&#x1f3af; Topics:</span><span id="topicsList">&mdash;</span>
 </div>
-<style>
-#gradeCard{margin-top:24px;padding:20px 20px 18px;border:1px solid var(--border);border-radius:14px;background:rgba(255,255,255,.02)}
-#gradeCard .gc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-#gradeCard .gc-title{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary);font-weight:700}
-#gradeCard .gc-date{font-size:.7rem;color:var(--text-muted);font-variant-numeric:tabular-nums;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:999px;padding:3px 10px;white-space:nowrap}
-.el-banner{display:none;align-items:flex-start;gap:12px;padding:14px 16px;border-radius:12px;margin-bottom:18px;border:1px solid;border-left-width:4px}
-.el-banner.show{display:flex}
-.el-banner.bad{background:rgba(248,113,113,.08);border-color:rgba(248,113,113,.45);border-left-color:#f87171;color:#fecaca}
-.el-banner.wait{background:rgba(251,191,36,.07);border-color:rgba(251,191,36,.40);border-left-color:#fbbf24;color:#fde68a}
-.el-banner.ok{background:rgba(74,222,128,.07);border-color:rgba(74,222,128,.40);border-left-color:#4ade80;color:#bbf7d0}
-.el-banner .vb-icon{font-size:1.25rem;line-height:1.2;flex:0 0 auto}
-.el-banner .vb-body{min-width:0}
-.el-banner .vb-state{display:block;font-size:1.06rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;line-height:1.25}
-.el-banner .vb-why{display:block;font-size:.78rem;font-weight:400;opacity:.92;margin-top:5px;line-height:1.45}
-.gc-row{display:grid;grid-template-columns:1fr 52px 78px;gap:14px;align-items:center;padding:11px 0 11px 12px;border-bottom:1px solid rgba(255,255,255,.05);border-left:3px solid transparent}
-.gc-row:last-of-type{border-bottom:0}
-.gc-row.below{border-left-color:#f87171}
-.gc-row.ok{border-left-color:rgba(74,222,128,.45)}
-.gc-row.unknown{border-left-color:rgba(255,255,255,.12)}
-.gc-course{font-weight:600;color:var(--text);line-height:1.3;min-width:0}
-.gc-teacher{color:var(--text-muted);font-weight:400;font-size:.75rem;margin-left:8px;white-space:nowrap}
-.gc-lever{color:var(--text-secondary);font-size:.75rem;font-weight:400;margin-top:4px;line-height:1.4}
-.gc-lever b{color:#fecaca;font-weight:600}
-.gc-mark{font-weight:800;font-size:.86rem;text-align:center;line-height:1;padding:5px 0;border-radius:6px;background:rgba(255,255,255,.05)}
-.gc-row.below .gc-mark{color:#fecaca;background:rgba(248,113,113,.16)}
-.gc-row.ok .gc-mark{color:#bbf7d0;background:rgba(74,222,128,.13)}
-.gc-row.unknown .gc-mark{color:var(--text-secondary);background:rgba(255,255,255,.04)}
-.gc-pct{text-align:right;color:var(--text-secondary);font-variant-numeric:tabular-nums;font-size:.82rem;line-height:1.2}
-.el-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}
-.el-head .gc-title{display:block}
-.el-head .el-tag{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:2px 9px;white-space:nowrap}
-.el-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.el-item{background:rgba(255,255,255,.03);border:1px solid var(--border);border-left:3px solid rgba(255,255,255,.12);border-radius:9px;padding:11px 13px}
-.el-item.ok{border-left-color:#4ade80}
-.el-item.wait{border-left-color:#fbbf24}
-.el-item.bad{border-left-color:#f87171}
-.el-k{display:block;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:5px}
-.el-v{font-size:.95rem;font-weight:700;line-height:1.25}
-.el-ok{color:#4ade80}.el-wait{color:#fbbf24}.el-bad{color:#f87171}
-.el-note{margin:14px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.05);list-style:none}
-.el-note li{position:relative;font-size:.76rem;line-height:1.5;color:var(--text-secondary);padding-left:14px;margin-bottom:6px}
-.el-note li:before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.22)}
-.el-note li:last-child{margin-bottom:0}
-.el-note li.warn:before{background:#f87171}
-@media(max-width:560px){#gradeCard{padding:15px 14px 14px}.gc-row{grid-template-columns:1fr 44px 64px;gap:9px;padding-left:9px}.el-grid{grid-template-columns:1fr}.el-banner .vb-state{font-size:.98rem}}
-#quizFb.iq-fb{font-size:.82rem;line-height:1.45;padding:8px 12px;border-radius:8px;margin-bottom:8px;background:rgba(255,255,255,.035);border:1px solid var(--border)}
-#quizFb.ok{color:#4ade80;border-color:rgba(74,222,128,.25)}
-#quizFb.bad{color:#f87171;border-color:rgba(248,113,113,.25)}
-@media(max-width:520px){
-  #quizPanel{padding:0 14px!important}
-  #quizQ{padding:16px!important;font-size:.92rem!important;min-height:0!important;line-height:1.55!important;margin-bottom:10px!important}
-  #quizFb.iq-fb{font-size:.78rem;padding:6px 10px}
-  .iq-btn{padding:11px 14px!important}
-}
-</style>
-<div id="gradeCard" style="display:none">
-<div class="gc-head"><span class="gc-title">Grades</span><span class="gc-date" id="gradesAsOf">&mdash;</span></div>
-<div id="gradeRows"></div>
 </div>
 </div>
 <div class="dash-grid" id="dashGrid">
-<div class="dash-card" data-subject="math"><span class="icon">&#x1f4d0;</span><h3>Math</h3><p>Course-level math, calibrated to the student.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('math');return false">&#x26a1; Start Quiz</a></div>
+<div class="dash-card" data-subject="math"><span class="icon">&#x1f4d0;</span><h3>Math</h3><p>Algebra, Geometry, Precalculus.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('math');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="sat"><span class="icon">&#x1f3af;</span><h3>SAT Prep</h3><p>Math, Reading, Writing.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('sat');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="series66"><span class="icon">&#x1f4cb;</span><h3>Series 66</h3><p>Uniform Combined State Law.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('series66');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="series7"><span class="icon">&#x1f4cb;</span><h3>Series 7</h3><p>General Securities Exam.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('series7');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="realestate"><span class="icon">&#x1f3e2;</span><h3>WA Real Estate</h3><p>Washington State Exam, RCW/WAC, Contracts.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('realestate');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="rn"><span class="icon">&#x1fa9a;</span><h3>RN Training</h3><p>NCLEX-RN, Pharmacology, Anatomy.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('rn');return false">&#x26a1; Start Quiz</a></div>
-<div class="dash-card" data-subject="teas"><span class="icon">&#x1f9ea;</span><h3>TEAS Nursing Entrance</h3><p>Reading, Math, Science, English &mdash; the RN program's entrance exam.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('TEAS Nursing Entrance');return false">&#x26a1; Prep</a></div>
-<div class="dash-card" data-subject="ivcprep"><span class="icon">&#x1f393;</span><h3>IVC College Readiness</h3><p>Math and English placement &mdash; what IVC tests before you can register.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('IVC College Readiness');return false">&#x26a1; Prep</a></div>
 <div class="dash-card" data-subject="reading"><span class="icon">&#x1f4da;</span><h3>Reading Games</h3><p>Letter Recognition, Phonics, Sight Words.</p><a href="/tutor/game/" class="btn-dynamic btn-primary">&#x1f3ae; Play Games</a></div>
 <div class="dash-card" data-subject="preschool"><span class="icon">&#x1f476;</span><h3>Preschool Play</h3><p>ABCs, Colors, Numbers, Shapes.</p><a href="/tutor/game/" class="btn-dynamic btn-primary">&#x1f3ae; Play Games</a></div>
 <div class="dash-card" data-subject="baby"><span class="icon">&#x1f476;</span><h3>Baby Play</h3><p>Sensory, Colors, Sounds.</p><a href="/tutor/game/baby/" class="btn-dynamic btn-primary">&#x1f3ae; Play Game</a></div>
 <div class="dash-card" data-subject="grade9"><span class="icon">&#x1f4da;</span><h3>9th Grade Prep</h3><p>Math 1, Biology, English 9.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('grade9');return false">&#x26a1; Start Quiz</a></div>
 <div class="dash-card" data-subject="grade4"><span class="icon">&#x1f4da;</span><h3>4th Grade Prep</h3><p>Math, Reading, Science, Social Studies.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('grade4');return false">&#x26a1; Start Quiz</a></div>
-<div class="dash-card" data-subject="apbio"><span class="icon">&#x1f9ec;</span><h3>AP Biology</h3><p>Tests 50% of the grade &mdash; cell, genetics, evolution.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('AP Biology');return false">&#x26a1; Prep</a></div>
-<div class="dash-card" data-subject="apeng"><span class="icon">&#x1f4dd;</span><h3>AP English Lang</h3><p>Passage MC &mdash; combine sentences, thesis, transitions, add/delete.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('AP English Language');return false">&#x26a1; Prep</a></div>
-<div class="dash-card" data-subject="nbpd"><span class="icon">&#x1f693;</span><h3>Police Exam (NBPD)</h3><p>Written exam practice &mdash; reading, math, logic, judgment.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('nbpd');return false">&#x26a1; Drill</a></div>
-<div class="dash-card" data-subject="physics"><span class="icon">&#x1f9ee;</span><h3>Physics</h3><p>Motion, forces, energy, momentum.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('Physics');return false">&#x26a1; Prep</a></div>
-<div class="dash-card" data-subject="ushist"><span class="icon">&#x1f5fd;</span><h3>US History</h3><p>Assessment 75% &mdash; periods, documents, causation.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('US History');return false">&#x26a1; Prep</a></div>
-<div class="dash-card" data-subject="rescue"><span class="icon">&#x1f6a8;</span><h3>Grade Rescue</h3><p>AP Bio tests + AP Eng quizzes &mdash; the two levers holding the GPA down.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('Grade Rescue');return false">&#x26a1; Drill</a></div>
 <div class="dash-card" data-subject="grade11"><span class="icon">&#x1f4d6;</span><h3>11th Grade Prep</h3><p>Precalculus, Chemistry, English 11.</p><a href="javascript:void(0)" class="btn-dynamic btn-primary" onclick="startInlineQuiz('grade11');return false">&#x26a1; Start Quiz</a></div>
 </div>
 <div class="quiz-history" id="quizHistory" style="display:none">
@@ -250,7 +174,7 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <table class="quiz-table"><thead><tr><th>Date</th><th>Mode</th><th>Score</th><th>Result</th></tr></thead><tbody id="quizHistoryBody"></tbody></table>
 </div>
 </div>
-<div id="quizPanel" style="display:none;max-width:var(--max-w);margin:0 auto;padding:0 32px;scroll-margin-top:84px">
+<div id="quizPanel" style="display:none;max-width:var(--max-w);margin:0 auto;padding:0 32px">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding:12px 0;border-bottom:1px solid var(--border)">
 <span style="display:flex;align-items:center;gap:8px"><button id="quizBackBtn" onclick="closeIQ()" style="background:none;border:1px solid var(--border);color:var(--text-secondary);padding:6px 14px;border-radius:8px;font-size:.8rem;cursor:pointer;font-family:var(--font)">&larr; Back</button><span id="quizSubj" style="color:var(--accent-light);font-weight:600">Quiz</span><span style="color:var(--text-secondary);font-size:.75rem">80% to pass</span></span>
 <span style="display:flex;align-items:center;gap:16px">
@@ -258,7 +182,6 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <span id="quizScr" style="color:var(--accent-light);font-size:.85rem;font-weight:600">0/0</span>
 </span>
 </div>
-<div id="quizFb" class="iq-fb" style="display:none"></div>
 <div id="quizQ" style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;padding:28px;margin-bottom:16px;font-size:.95rem;line-height:1.7;color:var(--text);min-height:100px">Starting quiz...</div>
 <div id="quizA" style="display:flex;flex-direction:column;gap:8px"></div>
 </div>
@@ -266,7 +189,7 @@ nav > .nav-logo{margin-right:0!important;order:-1}
 <footer>RoyceAI Solutions. Irvine, CA</footer>
 <script>
 // Cache-buster: if version doesn't match, force reload
-var PAGE_VER='v33-dec07-2026';
+var PAGE_VER='v7-jul22-2026';
 try{
   var cv=localStorage.getItem('tutor_page_ver');
   if(cv&&cv!==PAGE_VER){localStorage.clear();location.href='https://royceai.com/tutor/dashboard/?v='+PAGE_VER}
@@ -277,46 +200,39 @@ try{
 // ─── Config ─────────────────────────────────────────────────────
 var API='https://chat-api-tawny-zeta.vercel.app/api';
 var HIST=API+'/quiz-history';
-// SECURITY (Nov 1 2026): the roster used to be embedded here — every student's name, subjects,
-// KPIs and YTD in the page source, readable by anyone. It is gone. The page knows no students:
-// login asks the API and the API decides.
-var UDATA=[];
+var UDATA=[{"first": "Jiho", "last": "Pak", "subjects": "Math, 9th Grade Prep, Bible Study", "today": "—", "mtd": "—", "ytd": "1100/1236 (89%)", "plan": "free_trial", "cards": "math,grade9", "kpis": [{"label": "Math", "val": "96/100"}, {"label": "Streak", "val": "7 days"}, {"label": "Focus Time", "val": "45 min/day"}]},{"first": "Carter", "last": "Koh", "subjects": "UCI Prep, AP Biology, 11th Grade", "today": "—", "mtd": "—", "ytd": "1212/1640 (74%)", "plan": "free_trial", "cards": "rescue,apeng,apbio,physics,math", "kpis": [{"label": "A-G GPA", "val": "In repair"}, {"label": "AP Bio", "val": "Junior"}, {"label": "Streak", "val": "5 days"}]},{"first": "Angel", "last": "Koh", "subjects": "RN Training, NCLEX, Health", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "ivcprep,teas,rn", "kpis": [{"label": "NCLEX", "val": "72%"}, {"label": "Modules", "val": "8/12"}, {"label": "Study Time", "val": "30 min/day"}]},{"first": "Paxton", "last": "Koh", "subjects": "Reading Games, ABCs, Colors", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "reading", "kpis": []},{"first": "Josh", "last": "Lucero", "subjects": "Series 66, Series 7, Finance", "today": "—", "mtd": "—", "ytd": "99/110 (90%)", "plan": "free_trial", "cards": "series66,series7", "kpis": [{"label": "Series 66", "val": "74%"}, {"label": "Progress", "val": "60%"}, {"label": "Study Time", "val": "25 min/day"}]},{"first": "Mason", "last": "Min", "subjects": "Baby Play, ABCs, Colors", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "baby", "kpis": [{"label": "Age", "val": "Toddler"}, {"label": "Learning", "val": "ABCs"}, {"label": "Milestones", "val": "On track"}]},{"first": "Pearl", "last": "Johnson", "subjects": "Preschool Play, Letters, Numbers", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "baby,preschool", "kpis": [{"label": "Colors", "val": "6/6"}, {"label": "Games", "val": "3 played"}, {"label": "Stars", "val": "15"}]},{"first": "Ruby", "last": "Johnson", "subjects": "Reading, Math, Grade 2", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "reading,math", "kpis": [{"label": "Math", "val": "4/5"}, {"label": "Games", "val": "2 played"}, {"label": "Stars", "val": "8"}]},{"first": "Chase", "last": "Touch", "subjects": "Grade 7, Nelson MS, Pre-Algebra", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "math,reading", "kpis": [{"label": "Pre-Alg", "val": "B+"}, {"label": "Nelson MS", "val": "7th Grade"}, {"label": "Sessions", "val": "0"}]},{"first": "Tommy", "last": "Touch", "subjects": "Therapy Bot, Social Skills, Emotional Growth", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "math", "kpis": [{"label": "Therapy", "val": "Active"}, {"label": "Sessions", "val": "0"}, {"label": "Streak", "val": "New"}]},{"first": "MacKenzie", "last": "Koh", "subjects": "Math, Reading, Science", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "grade4,math", "kpis": []},{"first": "Charles", "last": "Koh", "subjects": "WA Real Estate, RCW/WAC, Contracts", "today": "—", "mtd": "—", "ytd": "—", "plan": "free_trial", "cards": "realestate", "kpis": [{"label": "Practice", "val": "—"}, {"label": "Pass Rate", "val": "—"}, {"label": "Streak", "val": "0 days"}]},{"first": "Royce", "last": "Koh", "subjects": "Police Officer Written Exam (NBPD), Interview Prep, Physical Agility", "today": "—", "mtd": "—", "ytd": "28/33 (85%)", "plan": "family", "cards": "nbpd", "kpis": [{"label": "Application", "val": "SUBMITTED 11/24/2026", "color": "good"}, {"label": "Polygraph", "val": "~Feb 2027", "color": "warn"}]},{"first": "Test", "last": "User", "subjects": "Math, SAT Prep, Science", "today": "8/10 (80%)", "mtd": "15/20 (75%)", "ytd": "15/20 (75%)", "plan": "free_trial", "cards": "math,sat,grade9", "kpis": [{"label": "Math", "val": "8/10"}, {"label": "SAT", "val": "70/80"}, {"label": "Streak", "val": "1 day"}]},{"first": "Carter", "last": "Touch", "subjects": "Grade 9, Liberty HS, Math", "today": "-", "mtd": "-", "ytd": "-", "plan": "free_trial", "cards": "math", "kpis": [{"label": "GPA", "val": "3.5"}, {"label": "Liberty HS", "val": "Freshman"}, {"label": "Sessions", "val": "0"}]}];
 var CU=null;
 
 function login(){
   var fi=document.getElementById("studentFirstName"),li=document.getElementById("studentLastName"),er=document.getElementById("loginError");
   if(!fi||!li||!er)return;
   var fn=fi.value.trim(),ln=li.value.trim();
-  if(!fn||!ln){er.textContent="Enter your first and last name.";er.style.display="block";return;}
-  er.style.display="none";
-  // SECURITY (Nov 1 2026): no name list, no first-name guessing, no remembered device user.
-  // The only path in is a full name that the API matches against the enrollment record; anything
-  // else is refused, and nothing about the student is written to this device.
-  fetch(API+"/student-stats",{method:"POST",headers:{"Content-Type":"application/json"},
-    body:JSON.stringify({student:fn+" "+ln})})
+  if(!fn||!ln){er.textContent="Enter both first and last name.";er.style.display="block";return;}
+  var u=UDATA.find(function(x){return x.first.toLowerCase()===fn.toLowerCase()&&x.last.toLowerCase()===ln.toLowerCase();});
+  // Fetch live data from Vercel API (hits GitHub API directly — always fresh, no CDN cache)
+  fetch(API+"/student-stats",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({student:fn+" "+ln})})
   .then(function(r){return r.json()})
   .then(function(d){
-    if(!d||!d.found||!d.data){er.textContent="No student matches that name. Check the spelling, or ask your tutor.";er.style.display="block";return;}
-    CU=d.data; showDash(CU);
+    if(d.found&&d.data) u=d.data;
+    if(!u){er.textContent="Name not found: "+fn+" "+ln;er.style.display="block";return;}
+    CU=u;localStorage.setItem("tutor_user",JSON.stringify(u));showDash(u);
   })
-  .catch(function(){er.textContent="Login is unavailable right now. Try again in a moment.";er.style.display="block";});
+  .catch(function(){
+    if(!u){er.textContent="Name not found: "+fn+" "+ln;er.style.display="block";return;}
+    CU=u;localStorage.setItem("tutor_user",JSON.stringify(u));showDash(u);
+  });
 }
-document.addEventListener("DOMContentLoaded",function(){ /* no picker, no auto-login: everyone types their name */ });
 function showDash(u){
   document.getElementById("appContainer").classList.add("show");
   document.getElementById("loginScreen").style.display="none";
   document.querySelector(".scoreboard").classList.remove("hidden");
-  var lb=document.getElementById("navLogoutBtn"); if(lb) lb.style.display="inline-flex";
+  document.getElementById("navLogoutBtn").style.display="inline-flex";
   var h=new Date().getHours();
   document.getElementById("greetingRow").textContent=(h<12?"Good Morning":h<17?"Good Afternoon":"Good Evening")+", "+u.first;
   document.getElementById("studentName").textContent=u.first+" "+u.last;
   document.getElementById("studentInfo").textContent=(u.subjects||"")+" - "+(u.plan||"");
   var k=u.cards?u.cards.split(","):["math"];
   document.querySelectorAll(".dash-card").forEach(function(c){c.style.display=k.indexOf(c.dataset.subject)>=0?"block":"none";});
-  // The roster's `cards` order is the weakness order (below C first, written by the gradecard publisher),
-  // so the grid follows it instead of the markup's fixed order.
-  var grid=document.getElementById("dashGrid");
-  if(grid) k.forEach(function(id){var el=grid.querySelector('[data-subject="'+id+'"]'); if(el) grid.appendChild(el);});
   renderSB(u);loadHist(u.first);
 }
 function renderSB(u){
@@ -328,38 +244,9 @@ function renderSB(u){
   (u.kpis||[]).forEach(function(k,i){
     var j=i+1,lab=document.getElementById("kpi"+j+"Label"),val=document.getElementById("kpi"+j+"Val");
     if(lab)lab.textContent=k.label||"";
-    if(val){val.textContent=k.val||"-"; if(k.color){val.style.color=(k.color==="ok"?"#4ade80":(k.color==="wait"?"#fbbf24":"#f87171"))}}
+    if(val)val.textContent=k.val||"-";
   });
-  // "Topics:" was rendering the SUBJECT line (the same string already shown under the name), so a
-  // student's real topics never appeared anywhere. And difficultyBadge was a dead element: nothing
-  // ever wrote to it. Both fixed here.
-  var tp=document.getElementById("topicsList"); if(tp) tp.textContent=u.topics||u.subjects||"-";
-  try{ renderGradeCard(u); }catch(e){}
-  var db=document.getElementById("difficultyBadge");
-  if(db){ if(u.difficulty&&u.difficulty!=="\u2014"){ db.textContent=u.difficulty; db.style.display="inline-block"; } else { db.style.display="none"; } }
-}
-function renderGradeCard(u){
-  var card=document.getElementById("gradeCard"); if(!card) return;
-  var rows=u.grades||[];
-  if(!rows.length && !el){ card.style.display="none"; return; }
-  card.style.display="block";
-  var ao=document.getElementById("gradesAsOf"); if(ao) ao.textContent="as of "+(u.grades_as_of||"—");
-  var box=document.getElementById("gradeRows");
-  if(box){
-    box.innerHTML="";
-    rows.forEach(function(r){
-      var cls=r.status==="BELOW-C"?"below":(r.status==="UNKNOWN"?"unknown":"");
-      var d=document.createElement("div"); d.className="gc-row "+cls;
-      var markCls=r.status==="BELOW-C"?"below":(r.status==="UNKNOWN"?"unknown":"ok");
-      d.innerHTML='<div class="gc-course">'+r.course+
-        (r.teacher?'<span class="gc-teacher">'+r.teacher+'</span>':'')+
-        '<div class="gc-lever">'+
-        (r.lever?("to reach C: <b>"+r.lever.split(" ")[0]+"</b> "+r.lever.split(" ").slice(1).join(" ")):(r.why?"no percent on this scale":"at or above C"))+
-        '</div></div><div class="gc-mark '+markCls+'">'+r.mark+'</div><div class="gc-pct">'+
-        (r.percent===null||r.percent===undefined?"&mdash;":r.percent.toFixed(2)+"%")+'</div>';
-      box.appendChild(d);
-    });
-  }
+  document.getElementById("topicsList").textContent=u.subjects||"-";
 }
 async function loadHist(n){
   var el=document.getElementById("quizHistory"),tb=document.getElementById("quizHistoryBody");
@@ -386,12 +273,12 @@ function logout(){
   document.getElementById("studentFirstName").value="";
   document.getElementById("studentLastName").value="";
   CU=null;
-  var lbx=document.getElementById("navLogoutBtn"); if(lbx) lbx.style.display="none";
+  document.getElementById("navLogoutBtn").style.display="none";
 }
 
-var iqHist=[],iqSubj="",iqCorr=0,iqTot=0,iqTotal=33,iqBusy=false,iqRetry=0,iqCurQ="",iqCurOpts=[],iqMissed=[];
+var iqHist=[],iqSubj="",iqCorr=0,iqTot=0,iqTotal=33,iqBusy=false,iqRetry=0;
 function startInlineQuiz(s){
-  iqSubj=s;iqCorr=0;iqTot=0;iqHist=[];iqBusy=false;iqRetry=0;iqCurQ="";iqCurOpts=[];iqMissed=[];
+  iqSubj=s;iqCorr=0;iqTot=0;iqHist=[];iqBusy=false;iqRetry=0;
   document.getElementById("dashGrid").style.display="none";
   document.getElementById("quizHistory").style.display="none";
   document.getElementById("quizPanel").style.display="block";
@@ -399,57 +286,16 @@ function startInlineQuiz(s){
   document.getElementById("quizA").innerHTML="";
   document.getElementById("quizProg").textContent="Q0/"+iqTotal;
   document.getElementById("quizScr").textContent="—";
-  setTimeout(focusQuiz,60);
   // Load stored topics from previous sessions to avoid repeats
   var prevKey="tutor_seen_"+s;
   var prevTopics=[];
   try{var stored=localStorage.getItem(prevKey);if(stored)prevTopics=JSON.parse(stored);}catch(e){}
   var seed=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-  // Rotation counter: every new drill asks the API for the next set, so two
-  // sessions in a row can never be served the same 33 questions.
-  var setN=0;
-  try{
-    setN=parseInt(localStorage.getItem("tutor_set_"+s)||"0",10)||0;
-    localStorage.setItem("tutor_set_"+s,String(setN+1));
-  }catch(e){}
-  var contextMsg="Start "+s+" quiz. Set: "+setN+". Seed: "+seed;
+  var contextMsg="Start "+s+" quiz. Seed: "+seed;
   if(prevTopics.length>0){
     contextMsg+=" Already asked: "+prevTopics.slice(-20).join(", ")+". Ask completely different questions.";
   }
   askQ(contextMsg);
-}
-// Bring the question and its answers into view on every new question, so the
-// student never has to scroll to find the options.
-function stickyOffset(){
-  // Measure the real sticky/fixed chrome instead of guessing 84px — on a phone the
-  // brand bar plus nav is taller, and guessing left the question underneath it.
-  var h=0;
-  ["nav","header"].forEach(function(sel){
-    document.querySelectorAll(sel).forEach(function(e){
-      var st=getComputedStyle(e);
-      if(st.position==="fixed"||st.position==="sticky"){
-        var r=e.getBoundingClientRect();
-        if(r.height>0&&r.height<320&&r.bottom>0) h=Math.max(h,r.bottom);
-      }
-    });
-  });
-  return h>0?h+8:84;
-}
-function focusQuiz(){
-  var q=document.getElementById("quizQ"),a=document.getElementById("quizA"),p=document.getElementById("quizPanel");
-  if(!q||!p||p.style.display==="none")return;
-  var vh=window.innerHeight||800,y=window.pageYOffset||0;
-  var navH=stickyOffset();
-  var qTop=q.getBoundingClientRect().top+y;
-  var aBottom=a.getBoundingClientRect().bottom+y;
-  var target=qTop-navH;                              // question under the sticky chrome
-  var overflow=aBottom-(target+vh);                  // answers still below the fold?
-  if(overflow>0){
-    // showing every option matters more than showing the whole question, but never
-    // scroll the question completely away
-    target+=Math.min(overflow,q.getBoundingClientRect().height*0.75);
-  }
-  try{window.scrollTo({top:Math.max(0,target),behavior:"smooth"});}catch(e){window.scrollTo(0,Math.max(0,target));}
 }
 function closeIQ(){
   document.getElementById("quizPanel").style.display="none";
@@ -459,7 +305,7 @@ function closeIQ(){
 function askQ(msg){
   iqBusy=true;
   document.getElementById("quizA").innerHTML="<div style='color:var(--text-muted);padding:20px'>Loading...</div>";
-  fetch(API+"/quiz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:msg,history:iqHist.slice(-30),subject:iqSubj,student:(CU&&CU.name)||"",level:(CU&&CU.difficulty)||""})})
+  fetch(API+"/quiz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:msg,history:iqHist.slice(-30),subject:iqSubj})})
   .then(function(r){return r.json()})
   .then(function(d){
     var reply=d.reply||"No response";
@@ -477,29 +323,10 @@ function askQ(msg){
   });
 }
 function showQ(reply){
-  // The reply carries the previous answer's feedback AND the next question. Keeping the
-  // feedback inside the question box pushed the answers below the fold on a phone, so it
-  // becomes a one-line strip above.
-  var fm=reply.match(/^\s*(?:Correct|Incorrect)[\s\S]*?(?=\s*Q\d+\s*\/\s*\d+\s*:)/);
-  var fb=fm?fm[0].trim():"";
-  var body=fb?reply.slice(fm[0].length):reply;
-  var fbel=document.getElementById("quizFb");
-  if(fbel){
-    fbel.textContent=fb;
-    fbel.className="iq-fb"+(/^Correct/i.test(fb)?" ok":(/^Incorrect/i.test(fb)?" bad":""));
-    fbel.style.display=fb?"block":"none";
-  }
-  var qText=body.replace(/^[A-D][)]\s*[^\n]*\n?/gm,"").trim();
-  // Keep the current stem so a wrong answer can be recorded with its question.
-  var stem=qText.replace(/^\s*(Correct|Incorrect)[^.]*\.\s*/i,"").split("\n")[0].trim();
-  if(stem.length>10) iqCurQ=stem.slice(0,120);
+  var qText=reply.replace(/^[A-D][)]\s*[^\n]*\n?/gm,"").trim();
   document.getElementById("quizQ").innerHTML=qText.replace(/\n/g,"<br>");
-  var opts=body.match(/(?:^|[\n])([A-D][)]\s*[^\n*]+)/g);
+  var opts=reply.match(/(?:^|[\n])([A-D][)]\s*[^\n*]+)/g);
   if(opts)opts=opts.map(function(o){return o.replace(/^[\n]/,"").trim();});
-  // Option texts are kept so a missed item on a generated deck can be re-judged later.
-  // Authored banks (rescue) are already keyed server-side, so skip them to keep the ledger small.
-  iqCurOpts=(opts&&opts.length>=4&&iqSubj!=="rescue")?opts.slice(0,4).map(function(o){return o.replace(/^[A-D][).]\s*/,"").trim().slice(0,60);}):[];
-  setTimeout(focusQuiz,20);
   if(!opts||opts.length<2){
     iqRetry++;
     if(iqRetry<5){
@@ -528,21 +355,17 @@ function ansQ(btn){
   btn.style.borderColor="var(--accent)";btn.style.background="rgba(124,92,252,0.15)";
   document.getElementById("quizA").innerHTML="";
   document.getElementById("quizQ").innerHTML="<div style='color:var(--text-muted);padding:10px'>Checking answer...</div>";
-  fetch(API+"/quiz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:letter,history:iqHist.slice(-30),subject:iqSubj,student:(CU&&CU.name)||"",level:(CU&&CU.difficulty)||""})})
+  fetch(API+"/quiz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:letter,history:iqHist.slice(-30),subject:iqSubj})})
   .then(function(r){return r.json()})
   .then(function(d){
     var reply=d.reply||"No response";
     iqHist.push({role:"user",content:letter},{role:"assistant",content:reply});
     iqBusy=false;
-    if(reply.match(/^Correct/i)){iqCorr++;}
-    else if(/^Incorrect/i.test(reply)&&iqCurQ){var mi={n:iqTot,q:iqCurQ,p:letter};var km=reply.match(/(?:correct\s+)?answer\s+is\s*\(?([A-D])\b/i)||reply.match(/^\s*Incorrect\D{0,24}\(?([A-D])\)?[).:\u2014-]/i)||reply.match(/(?:^|\s)(?:answer|key)\s*[:\-]\s*\(?([A-D])\)?\b/i);if(km)mi.k=km[1].toUpperCase();if(iqCurOpts.length>=4)mi.o=iqCurOpts;if(iqMissed.length<8)iqMissed.push(mi);}
+    if(reply.match(/^Correct/i))iqCorr++;
     // Check 80% mastery: minimum 33 questions, need 80%+ accuracy, max 50
     var pct=Math.round(iqCorr/Math.max(iqTot,1)*100);
     document.getElementById("quizProg").textContent="Q"+iqTot+"/"+iqTotal;
     document.getElementById("quizScr").textContent=pct+"%";
-    // A deck that ends itself (authored banks stop at their last question) must save
-    // regardless of accuracy — otherwise a sub-80% drill is never recorded at all.
-    if(/Quiz complete/i.test(reply)){finishQ(reply);return;}
     if(iqTot>=33&&pct>=80){finishQ(reply);return;}
     if(iqTot>=50){finishQ("Quiz complete — 50 questions max. Score: "+iqCorr+"/"+iqTot);return;}
     showQ(reply);
@@ -580,7 +403,7 @@ function finishQ(reply){
   document.getElementById("quizQ").innerHTML=reply.replace(/\n/g,"<br>");
   document.getElementById("quizA").innerHTML="<div style='color:var(--text-muted);padding:10px'>Saving score...</div>";
   var name=CU?CU.first+" "+CU.last:"Student";
-  fetch(API+"/save-score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({student:name,correct:corr,total:tot,subject:iqSubj,missed:iqMissed.slice(0,40)})})
+  fetch(API+"/save-score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({student:name,correct:corr,total:tot,subject:iqSubj})})
   .then(function(r){return r.json()})
   .then(function(){
     document.getElementById("quizA").innerHTML="<div style='color:var(--text-muted);padding:10px'>Updating stats...</div>";
@@ -608,10 +431,22 @@ var s=document.createElement("style");
 s.textContent=".iq-btn{display:flex;align-items:center;gap:10px;width:100%;padding:14px 18px;border-radius:10px;border:1px solid var(--border);background:var(--bg-card);color:var(--text);font-size:0.9rem;text-align:left;cursor:pointer;font-family:var(--font);transition:all 0.15s}.iq-btn:hover{border-color:var(--accent);background:var(--accent-bg)}.iq-letter{background:var(--accent);color:#fff;width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;flex-shrink:0}";
 document.head.appendChild(s);
 
-// SECURITY (Nov 1 2026): a remembered device user silently logged the next person in as whoever
-// used this browser last, and kept that student's data in localStorage. Every visit now starts at
-// the login card on purpose.
-try{localStorage.removeItem("tutor_user");}catch(e){}
+var saved=localStorage.getItem("tutor_user");
+if(saved){
+  try{
+    var u=JSON.parse(saved),match=UDATA.find(function(x){return x.first===u.first&&x.last===u.last;});
+    if(match){
+      CU=match;
+      // Fetch live data from API (UDATA has stale today: "—")
+      fetch(API+"/student-stats",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({student:match.first+" "+match.last})})
+      .then(function(r){return r.json()})
+      .then(function(d){
+        if(d.found&&d.data){CU=d.data;showDash(CU)}else showDash(match);
+      })
+      .catch(function(){showDash(match);});
+    }else localStorage.removeItem("tutor_user");
+  }catch(e){localStorage.removeItem("tutor_user");}
+}
 </script>
 <!-- Lead Comet Widget -->
 <style>
@@ -632,8 +467,6 @@ try{localStorage.removeItem("tutor_user");}catch(e){}
 .lc-thanks h3{color:#c084fc;margin:0 0 8px}
 .lc-thanks p{color:#a0a0c0;font-size:.85rem;margin:0}
 .lc-error{color:#ef4444;font-size:.8rem;margin-top:4px;display:none}
-/* NAV: top bar = logo + burger only (no tab row) */
-.nav-links>a:not(.nav-cta){display:none!important}
 </style>
 <script>
 // Auto-refresh scoreboard every 30s (silent, no button)
@@ -644,14 +477,43 @@ setInterval(function(){
   .then(function(d){
     if(d.found&&d.data){
       var u=d.data;
-      CU.today=u.today||"-";CU.mtd=u.mtd||"-";CU.ytd=u.ytd||"-";CU.kpis=u.kpis||CU.kpis;CU.grades=u.grades||CU.grades;
+      CU.today=u.today||"-";CU.mtd=u.mtd||"-";CU.ytd=u.ytd||"-";CU.kpis=u.kpis||CU.kpis;
       renderSB(CU);
     }
   }).catch(function(){});
 },30000);
 </script>
 
-<script src="/assets/menu.js" defer></script>
+<script>
+(function(){
+  function initMobileMenu(){
+    var burger=document.getElementById('navBurger');
+    if(!burger||document.getElementById('mobileMenu').dataset.mnInit)return;
+    var menu=document.getElementById('mobileMenu');
+    var backdrop=document.getElementById('mobileMenuBackdrop');
+    var links=document.querySelector('.nav-links');
+    if(menu.children.length===0&&links){
+      links.querySelectorAll('a').forEach(function(a){if(a.closest('#navLoginBtn'))return;if(a.classList.contains('nav-cta'))return;var h=a.getAttribute('href')||'';if(!a.classList.contains('nav-drawer-only')&&h!=='/products'&&h!=='/subscribe')return;menu.appendChild(a.cloneNode(true));});
+    }
+    var p=location.pathname;
+    if(p.length>1&&p.endsWith('/'))p=p.slice(0,-1);
+    menu.querySelectorAll('a').forEach(function(a){
+      var h=a.getAttribute('href')||'';
+      h=h.split('?')[0].split('#')[0];
+      if(h.length>1&&h.endsWith('/'))h=h.slice(0,-1);
+      if(h==='/'?p==='/':p.indexOf(h)===0)a.classList.add('active');
+    });
+    function open(){menu.classList.add('open');backdrop.classList.add('open');burger.classList.add('open');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+    function close(){menu.classList.remove('open');backdrop.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+    burger.addEventListener('click',function(){menu.classList.contains('open')?close():open();});
+    backdrop.addEventListener('click',close);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+    menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+    menu.dataset.mnInit='1';
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initMobileMenu);}else{initMobileMenu();}
+})();
+</script>
 
 </body>
 </html>
