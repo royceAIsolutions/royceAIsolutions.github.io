@@ -1,943 +1,475 @@
 {
  "id": "rescue",
  "title": "Grade Rescue",
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "source": "generated",
  "questions": [
   {
    "n": 1,
    "course": "AP Biology",
-   "unit": "Dihybrid crosses",
-   "stem": "Two pea plants heterozygous for both seed shape (Rr) and seed color (Yy) are crossed, and the genes assort independently. What is the probability that a given offspring is round and yellow and homozygous at both loci?",
+   "unit": "Nondisjunction",
+   "stem": "A sperm delivers two copies of chromosome 21 and the egg delivers one, so the zygote is trisomic. Which meiotic event in the father could produce a sperm carrying two copies of chromosome 21?",
    "options": [
-    "1/16",
-    "1/4",
-    "1/8",
-    "9/16"
+    "Failure of the homologous chromosome 21 pair to separate in meiosis I",
+    "Failure of the egg to complete meiosis II after fertilization",
+    "Crossing over between chromosome 21 and its homolog",
+    "Independent assortment of chromosome 21 and chromosome 22"
    ],
    "answer": "A",
-   "why": "Independent assortment multiplies the single-gene probabilities: 1/4 RR times 1/4 YY equals 1/16 RRYY. The 9/16 figure describes all round-yellow offspring, not the double homozygote."
+   "why": "Nondisjunction in meiosis I sends both homologs of pair 21 into one secondary spermatocyte, so every sperm from that line carries two copies of the chromosome."
   },
   {
    "n": 2,
    "course": "AP English Language",
    "unit": "Sentence combining",
-   "stem": "Passage: The city added a second bus route in March. Ridership on the first route fell by a third that spring. Officials were surprised by the drop. Which revision best combines these sentences without repetition or choppy flow?",
+   "stem": "Passage: The team finished the survey in April. The results sat in a shared folder. Nobody analyzed them until October. Which revision best combines the sentences without repetition or choppy flow?",
    "options": [
-    "The city added a second bus route in March, and ridership on the first route fell by a third that spring, and officials were surprised.",
-    "Ridership on the first route fell by a third that spring after the city added a second route in March, surprising officials.",
-    "The city added a second bus route in March; the first route's ridership fell by a third that spring; officials were surprised by the drop.",
-    "Officials were surprised that ridership fell by a third that spring, and the city had added a second bus route in March."
+    "The team finished the survey in April, and the results sat in a shared folder, and nobody analyzed them until October.",
+    "Although the team finished the survey in April, the results sat unanalyzed in a shared folder until October.",
+    "The team finished the survey in April; the results sat in a shared folder; nobody analyzed them until October.",
+    "The results sat in a shared folder until October, and the team finished the survey in April."
    ],
    "answer": "B",
-   "why": "Subordinating the cause keeps one main clause and shows why ridership fell. The others stack clauses with repeated and, semicolon chains, or bury the main point in a compound ending."
+   "why": "Choice B subordinates the early finish to the delayed analysis and keeps the order of events. The others string clauses together or reverse the sequence."
   },
   {
    "n": 3,
    "course": "AP Biology",
-   "unit": "Epistasis",
-   "stem": "A person carries IA and IB at the ABO locus but is genotyped hh at the H locus and types as blood group O. Which explanation best accounts for that result?",
+   "unit": "Chromosome structure",
+   "stem": "A child's karyotype shows 46 chromosomes, but one chromosome 5 is missing part of its short arm. Which description best fits this finding?",
    "options": [
-    "IA and IB are codominant, so neither sugar can be added to red blood cells.",
-    "IA and IB are both masked by a dominant allele that strips antigens from the cell surface.",
-    "A homozygous recessive hh genotype blocks synthesis of the H antigen, so A and B antigens cannot be built.",
-    "The ABO locus is epistatic to the H locus, so the H antigen is never expressed."
+    "Aneuploidy caused by nondisjunction",
+    "A balanced reciprocal translocation",
+    "A structural deletion on one homolog",
+    "Monosomy of chromosome 5"
    ],
    "answer": "C",
-   "why": "The H antigen is the precursor the ABO enzymes modify; without it an IAIB person cannot display A or B, which is recessive epistasis of H over ABO."
+   "why": "The chromosome count is normal, but a segment is absent from one homolog, which is a deletion. Monosomy and aneuploidy change the count, and a balanced translocation leaves no DNA missing."
   },
   {
    "n": 4,
    "course": "AP English Language",
    "unit": "Thesis and main idea",
-   "stem": "Passage: A later start time would cost the district about $180,000 a year in bus contracts. It would also push every after-school practice 45 minutes later. Neither consolidated routes nor a shorter athletic season offsets those costs. Which sentence states the writer's thesis?",
+   "stem": "Passage: The district budgets $40,000 a year for busing to games. It spends $6,000 on instruments. Coaches' stipends come from a separate athletic fund. Arts parents raise their own money for sheet music. Which sentence states the writer's thesis?",
    "options": [
-    "Bus contracts would cost the district about $180,000 a year.",
-    "After-school practices would begin 45 minutes later than they do now.",
-    "Consolidating routes would save the district money next year.",
-    "Later start times are not worth what they would cost the district."
+    "The district spends $40,000 a year on busing to games.",
+    "Coaches' stipends come from a separate athletic fund.",
+    "Arts parents raise their own money for sheet music.",
+    "Athletic costs are built into the district budget while arts programs depend on private fundraising."
    ],
    "answer": "D",
-   "why": "The thesis is the claim the whole paragraph supports; the dollar figure and the practice time are the evidence behind it, and the savings note is a concession within it."
+   "why": "D generalizes the pattern the details establish: athletics is funded by the district, the arts are not. A, B and C are details that support it."
   },
   {
    "n": 5,
    "course": "AP Biology",
-   "unit": "Pedigree analysis",
-   "stem": "In a pedigree, two unaffected parents have three affected children, two sons and one daughter. No one in either earlier generation shows the trait. Which mode of inheritance best fits, and why?",
+   "unit": "Multiple alleles",
+   "stem": "A mother with blood type A and a father with blood type B have a child with type O. Which pair of parental genotypes accounts for that outcome?",
    "options": [
-    "Autosomal recessive, because unaffected carriers can produce affected children of either sex.",
-    "X-linked dominant, because the trait appears in a single generation.",
-    "Autosomal dominant, because the trait appears in three siblings.",
-    "X-linked recessive, because more sons than daughters are affected."
+    "IAi and IBi",
+    "IAIA and IBIB",
+    "IAi and IBIB",
+    "IAIA and IBi"
    ],
    "answer": "A",
-   "why": "Two unaffected parents producing affected children of both sexes requires each parent to carry a hidden recessive allele; sex linkage cannot explain an affected daughter here."
+   "why": "Type O requires an ii child, so each parent must donate an i allele; only the IAi by IBi cross lets both A and B parents carry the recessive i."
   },
   {
    "n": 6,
    "course": "AP English Language",
    "unit": "Transitions",
-   "stem": "Passage: Nadia recomputes the district's per-pupil spending twice from the state's own filings. She then asks the board to fund a new science lab. Which transition best leads into the second sentence?",
+   "stem": "Passage: The new policy cut tardies by half in the first month. Teachers report that students still arrive without passes. Which transition best opens the second sentence?",
    "options": [
-    "For example,",
-    "From there,",
-    "In contrast,",
-    "Nevertheless,"
+    "Therefore,",
+    "Nevertheless,",
+    "For instance,",
+    "As a result,"
    ],
    "answer": "B",
-   "why": "The request follows from the figures rather than illustrating or contradicting them, so a sequence connector like 'From there' marks the relation; 'for example' would promise an instance."
+   "why": "The second sentence limits the success of the first, so a contrast signal is needed. Therefore and As a result would claim a cause that does not exist."
   },
   {
    "n": 7,
    "course": "AP Biology",
-   "unit": "Linkage and recombination",
-   "stem": "Two genes lie 12 map units apart on the same chromosome. A testcross of an AB/ab individual yields 400 offspring. About how many of those offspring should be recombinant for the two loci?",
+   "unit": "Lethal alleles",
+   "stem": "In mice the yellow allele (AY) is dominant for coat color but lethal when homozygous, so AYAY embryos die. Two yellow mice are crossed. What ratio is expected among the surviving offspring?",
    "options": [
-    "12",
-    "24",
-    "48",
-    "96"
+    "3 yellow : 1 agouti",
+    "1 yellow : 1 agouti",
+    "2 yellow : 1 agouti",
+    "1 yellow : 2 agouti"
    ],
    "answer": "C",
-   "why": "Twelve map units means a 12 percent recombination frequency, so 0.12 times 400 equals 48 recombinant offspring; 24 would count only one of the two recombinant classes."
+   "why": "The cross gives 1 AYAY (dead), 2 AY A (yellow) and 1 AA (agouti), so among survivors the ratio is 2 yellow to 1 agouti."
   },
   {
    "n": 8,
    "course": "AP English Language",
    "unit": "Add/delete information",
-   "stem": "A student's paragraph argues that the district should restore late buses. It includes this sentence: 'The current bus schedule was printed in August.' Which decision about the sentence is best?",
+   "stem": "A paragraph argues that the school should keep its late bus. One sentence reads: 'The late bus costs $46,000 a year, which the transportation office confirmed in a June memo.' Which decision about keeping or deleting the sentence is best?",
    "options": [
-    "Keep it, because it adds a concrete detail about the schedule.",
-    "Keep it, because it shows the schedule is recent and accurate.",
-    "Delete it, because it repeats the paragraph's central claim.",
-    "Delete it, because the printing date does not bear on whether late buses are needed."
+    "Delete it, because cost figures weaken an argument about student safety.",
+    "Delete it, because the paragraph never mentions the transportation office again.",
+    "Keep it, because it restates the paragraph's main claim in different words.",
+    "Keep it, because it supplies a specific cost figure the argument must answer."
    ],
    "answer": "D",
-   "why": "Add-or-delete items ask whether a sentence serves the paragraph's argument; a printing date neither supports nor illustrates the case for late buses."
+   "why": "A concrete figure with a source is evidence the argument has to address, not a repetition. Deleting it would leave the cost objection unexamined."
   },
   {
    "n": 9,
    "course": "AP Biology",
-   "unit": "Sex linkage",
-   "stem": "Hemophilia A is X-linked recessive. A carrier mother and an unaffected father have a daughter. What is the probability that the daughter is a carrier of the hemophilia allele?",
+   "unit": "Epistasis",
+   "stem": "A dihybrid cross produces 12 white : 3 yellow : 1 green offspring. Which gene interaction best explains that ratio?",
    "options": [
-    "1/2",
-    "0/4",
-    "1/4",
-    "3/4"
+    "Dominant epistasis",
+    "Recessive epistasis",
+    "Incomplete dominance",
+    "Codominance"
    ],
    "answer": "A",
-   "why": "Every daughter inherits the father's normal X, so none is affected, but half inherit the mother's mutant X and become carriers; 1/4 and 3/4 describe combined probabilities, not this one child."
+   "why": "A 12:3:1 ratio appears when a dominant allele at one locus masks the second locus, leaving only the double recessive class able to show the third phenotype."
   },
   {
    "n": 10,
    "course": "AP English Language",
    "unit": "Thesis and main idea",
-   "stem": "An essay opens: 'Every spring the district pays for twelve bus trips to away games, two turf repairs, and a new set of uniforms. None of those costs appears in the arts budget.' Which sentence best states the essay's overarching claim?",
+   "stem": "An essay describes a cafeteria composting program that cut food waste by 40 percent, notes the district pays $18,000 a year for hauling, and reports that only two of eight schools have joined. Which sentence best states the essay's thesis?",
    "options": [
-    "The district pays for bus trips, turf repairs, and uniforms each spring.",
-    "Athletics spending is large and hidden from the budget lines the public sees.",
-    "The arts budget does not include athletic costs of any kind.",
-    "Spring is the most expensive season for the district each year."
+    "The composting program cut food waste by 40 percent.",
+    "The district should expand a program that already cuts both waste and hauling costs.",
+    "The district pays $18,000 a year to haul cafeteria waste.",
+    "Only two of the district's eight schools have joined the program."
    ],
    "answer": "B",
-   "why": "The opening lists costs to support a claim about their size and their invisibility; the list itself is evidence, and the arts-budget line is only the frame of that claim."
+   "why": "B converts the evidence into a claim about what the district should do. The others restate the details or the recommendation alone."
   },
   {
    "n": 11,
    "course": "AP Biology",
-   "unit": "Polygenic inheritance",
-   "stem": "Human height is influenced by many genes, each with small effect. Two parents of average height have a son taller than either parent. Which explanation best fits that outcome?",
+   "unit": "Sex linkage",
+   "stem": "A color-blind man and a woman homozygous for normal color vision have children. Which statement about their offspring is correct?",
    "options": [
-    "A single dominant allele for tall stature was inherited from one parent.",
-    "The parents' alleles blended so the child exceeded both parents at once.",
-    "The son inherited an unusually favorable combination of alleles across many loci.",
-    "The son carries a new mutation in one gene with a large effect on height."
+    "All of their sons will be color-blind.",
+    "Half of their sons will be color-blind.",
+    "No son will be color-blind, but every daughter will be a carrier.",
+    "Half of their daughters will be color-blind."
    ],
    "answer": "C",
-   "why": "Continuous traits shaped by many loci put offspring outside the parental range through allele combinations, not through one dominant allele or the blending of parental traits."
+   "why": "Sons get the father's Y, so they inherit the mother's normal X and see normally; daughters get the father's affected X and become carriers."
   },
   {
    "n": 12,
    "course": "AP English Language",
    "unit": "Sentence combining",
-   "stem": "Passage: The library closes at six. Most students finish practice after six. The library now opens at four on weekdays. Which revision best combines the sentences into one clear statement?",
+   "stem": "Passage: The grant funded new microscopes for the biology lab. The lab had requested them for three years. The request had been denied twice. Which revision best combines the sentences into one clear statement?",
    "options": [
-    "The library closes at six, and most students finish practice after six, and it now opens at four on weekdays.",
-    "The library closes at six, so most students finish practice after six, and it now opens at four on weekdays.",
-    "Most students finish practice after six; the library closes at six; it now opens at four on weekdays.",
-    "Because most students finish practice after the library closes at six, it now opens at four on weekdays."
+    "The grant funded new microscopes, and the lab had requested them for three years, and the request had been denied twice.",
+    "The lab had requested new microscopes for three years, and twice denied, and now the grant funded them.",
+    "The grant funded new microscopes for the biology lab, which had requested them, and the requests were denied twice.",
+    "New microscopes, which the biology lab had requested for three years and been denied twice, are now funded by the grant."
    ],
    "answer": "D",
-   "why": "Only the subordinated version shows why the hours changed; the others string independent clauses together with and or semicolons and leave the causal link unstated."
+   "why": "D folds the history of the request into a relative clause and keeps one main clause. The others chain independent clauses or misplace the denial."
   },
   {
    "n": 13,
    "course": "AP Biology",
    "unit": "Testcross",
-   "stem": "A black guinea pig of unknown genotype is crossed with a white guinea pig, and all eight offspring are black. Assuming black is dominant, which conclusion is best supported?",
+   "stem": "A tall pea plant of unknown genotype is crossed with a short plant and produces 42 tall and 39 short offspring. Which conclusion is best supported?",
    "options": [
-    "The black parent is probably homozygous, though a heterozygote could produce this result by chance.",
-    "The black parent must be homozygous, because no white offspring appeared in the litter.",
-    "The white parent secretly carries a black allele that is not expressed.",
-    "The cross cannot say anything about the black parent's genotype."
+    "The tall parent was heterozygous (Tt).",
+    "The tall parent was homozygous dominant (TT).",
+    "Short is dominant to tall in this cross.",
+    "This cross cannot distinguish the parental genotypes."
    ],
    "answer": "A",
-   "why": "Eight all-black offspring from a heterozygote has probability one over 256, which is small but not zero, so homozygosity is likely rather than certain."
+   "why": "Roughly equal numbers of tall and short offspring mean the tall parent passed a recessive allele half the time, which only a heterozygote can do."
   },
   {
    "n": 14,
    "course": "AP English Language",
    "unit": "Transitions",
-   "stem": "Passage: The district's tutoring program raised reading scores by nine points. Enrollment in the program has fallen by half. Which word best fits at the start of the second sentence?",
+   "stem": "Passage: The district's summer reading list has not changed since 2019. Its math curriculum was rewritten twice in the same period. Which transition best opens the second sentence?",
    "options": [
-    "Therefore",
-    "Yet",
-    "Likewise",
-    "For instance"
+    "Similarly,",
+    "In contrast,",
+    "Consequently,",
+    "For example,"
    ],
    "answer": "B",
-   "why": "The two facts pull against each other, since a program that works is losing students; a contrast connector marks that relation, while 'therefore' would claim the drop follows from the gain."
+   "why": "The two facts point in opposite directions, so the second sentence needs a contrast signal. Similarly would falsely claim the two changes match."
   },
   {
    "n": 15,
    "course": "AP Biology",
-   "unit": "X inactivation",
-   "stem": "A female tortoiseshell cat is heterozygous at an X-linked coat-color locus, carrying one black allele and one orange allele. Which explanation best accounts for her patched coat?",
+   "unit": "Linkage mapping",
+   "stem": "In a testcross, 18 percent of the offspring are recombinant for two linked genes. What map distance does that frequency indicate?",
    "options": [
-    "Both alleles are expressed in every cell, producing a blended intermediate color.",
-    "The orange allele is dominant in some tissues and recessive in others.",
-    "Random X inactivation silences one allele per cell, so patches express different colors.",
-    "Somatic mutation inactivates the black allele in patches of skin."
+    "9 map units",
+    "36 map units",
+    "18 map units",
+    "82 map units"
    ],
    "answer": "C",
-   "why": "Lyonization silences one X in each cell early in development, and the patch pattern reflects which allele stayed active in each cell lineage."
+   "why": "Recombination frequency in percent equals map distance in centimorgans, so 18 percent recombinant offspring means 18 map units apart."
   },
   {
    "n": 16,
    "course": "AP English Language",
    "unit": "Add/delete information",
-   "stem": "An argument for later start times cites a study of 30,000 students in four states. A student adds: 'I have personally noticed that I feel tired in first period.' Which advice about that addition is best?",
+   "stem": "A paragraph argues that the school should publish its course syllabi online. One sentence reads: 'Syllabi from the neighboring district are posted on its website.' Which decision about the sentence is best?",
    "options": [
-    "Keep it, because first-person experience strengthens the evidence.",
-    "Keep it, because it makes the large study easier to follow.",
-    "Cut it, because it contradicts the findings of the study.",
-    "Cut it, because one vague impression adds nothing to a large study."
+    "Delete it, because other districts' policies are irrelevant to any argument.",
+    "Delete it, because the sentence mentions a website the paragraph never describes.",
+    "Keep it, because it restates the paragraph's claim about transparency.",
+    "Keep it, because a nearby district's example shows the practice is feasible."
    ],
    "answer": "D",
-   "why": "An added sentence is judged by what it contributes; a personal impression placed after strong evidence is weaker and redundant rather than supportive."
+   "why": "The sentence answers the obvious objection that publishing syllabi cannot be done, so it earns its place as precedent rather than repetition."
   },
   {
    "n": 17,
    "course": "AP Biology",
-   "unit": "Mendelian ratios",
-   "stem": "In a monohybrid cross between two heterozygotes (Aa times Aa), what is the expected ratio of genotypes among the offspring?",
+   "unit": "Pedigree analysis",
+   "stem": "A pedigree shows an affected daughter born to two unaffected parents, and all four of her brothers are unaffected. Which mode of inheritance is most likely?",
    "options": [
-    "1 AA : 2 Aa : 1 aa",
-    "3 AA : 1 aa",
-    "1 AA : 1 Aa : 1 aa",
-    "2 AA : 1 Aa : 1 aa"
+    "Autosomal recessive, because both unaffected parents can be carriers.",
+    "X-linked dominant, because only females are affected.",
+    "Y-linked, because no males are affected.",
+    "Autosomal dominant, because the parents show no trait."
    ],
    "answer": "A",
-   "why": "Each parent passes A or a with equal probability, giving 1/4 AA, 1/2 Aa and 1/4 aa; the familiar 3:1 figure is the phenotype ratio, not the genotype ratio."
+   "why": "Two unaffected parents producing an affected child requires a recessive allele on both sides, and an autosomal locus fits either sex. Dominant inheritance cannot skip the parents."
   },
   {
    "n": 18,
    "course": "AP English Language",
-   "unit": "Sentence combining",
-   "stem": "Passage: The storm knocked out power at three schools. The district canceled classes. The cancellation was announced at 5:40 a.m. Which revision best combines the sentences into one sentence?",
+   "unit": "Thesis and main idea",
+   "stem": "Passage: Teachers report that phones in class cut discussion. The current policy leaves enforcement to each teacher. Three of five schools have no consistent rule. Which sentence best states the thesis of this opening?",
    "options": [
-    "The storm knocked out power at three schools, and the district canceled classes, and the announcement came at 5:40 a.m.",
-    "After the storm knocked out power at three schools, the district canceled classes and announced the decision at 5:40 a.m.",
-    "The storm knocked out power at three schools, the district canceled classes, and then the announcement, which was at 5:40 a.m.",
-    "Classes were canceled by the district, and power was knocked out at three schools by the storm, at 5:40 a.m."
+    "Teachers report that phones cut discussion in class.",
+    "The district needs one enforceable phone policy instead of leaving the decision to individual teachers.",
+    "Three of five schools have no consistent rule about phones.",
+    "Some students use phones for research during class."
    ],
    "answer": "B",
-   "why": "Subordinating the cause keeps one main clause and folds the announcement time into it; the others chain clauses with and, splice commas, or attach the time to the wrong action."
+   "why": "B states the claim the three details build toward. The others are supporting facts or an unrelated concession."
   },
   {
    "n": 19,
    "course": "AP Biology",
-   "unit": "Sex-linked pedigrees",
-   "stem": "A pedigree of an X-linked recessive trait shows an affected father and a carrier mother. Which offspring outcome is possible for this couple?",
+   "unit": "Codominance",
+   "stem": "Two people with blood type AB have a child. What phenotypic ratio is expected among their offspring?",
    "options": [
-    "Only carrier daughters, because fathers pass the allele to daughters alone.",
-    "Only affected sons, because mothers alone transmit X-linked traits.",
-    "An affected daughter, because she can inherit the allele from both parents.",
-    "No affected offspring, because the mother carries a normal allele."
+    "3 type AB : 1 type O",
+    "1 type A : 1 type AB : 1 type B",
+    "1 type A : 2 type AB : 1 type B",
+    "All offspring will be type AB"
    ],
    "answer": "C",
-   "why": "An affected father passes his mutant X to every daughter, and a carrier mother can contribute the same allele, so a daughter can be affected."
+   "why": "Each parent passes IA or IB at random, giving IAIA (A), two IAIB (AB) and IBIB (B) in a 1:2:1 genotypic and phenotypic ratio."
   },
   {
    "n": 20,
    "course": "AP English Language",
-   "unit": "Thesis and main idea",
-   "stem": "An essay about school funding opens with a table of per-pupil spending in five nearby districts, then describes how the state distributes property tax revenue. Which sentence works best as the essay's thesis?",
+   "unit": "Transitions",
+   "stem": "Passage: The committee reviewed the cost estimates twice. It approved the plan without a single revision. Which transition best opens the second sentence?",
    "options": [
-    "Per-pupil spending varies across the five districts in the table.",
-    "Property taxes fund public schools throughout this state.",
-    "The table ranks the five districts from highest spending to lowest.",
-    "The funding gap among these districts follows from how the state allocates property tax revenue."
+    "Therefore,",
+    "Likewise,",
+    "Meanwhile,",
+    "Nevertheless,"
    ],
    "answer": "D",
-   "why": "A thesis makes an arguable claim that explains the evidence; the other choices restate the table or offer background facts that no reader would dispute."
+   "why": "The second sentence reports an outcome that runs against what careful review would predict, so a concession signal is the right relation."
   },
   {
    "n": 21,
    "course": "AP Biology",
-   "unit": "Probability in crosses",
-   "stem": "Two parents are heterozygous for an autosomal recessive disorder. They plan to have three children. What is the probability that all three children are unaffected?",
+   "unit": "Polygenic inheritance",
+   "stem": "Two pairs of genes with additive effects control grain color in a plant. Which observation would show that the trait is polygenic rather than controlled by one gene with two alleles?",
    "options": [
-    "27/64",
-    "1/64",
-    "3/4",
-    "1/4"
+    "Offspring show a continuous range of shades rather than a few distinct classes.",
+    "Offspring fall into exactly two phenotype classes in a 3:1 ratio.",
+    "Affected offspring appear in only one sex.",
+    "Every offspring matches one parent exactly."
    ],
    "answer": "A",
-   "why": "Each child is unaffected with probability 3/4, and independent events multiply, so (3/4) cubed equals 27/64; 3/4 is the chance for a single child."
+   "why": "Additive alleles at several loci produce many intermediate phenotypes, which a single two-allele locus cannot do; two classes or sex-specific patterns point elsewhere."
   },
   {
    "n": 22,
    "course": "AP English Language",
-   "unit": "Add/delete information",
-   "stem": "An essay argues that the district should publish its facilities report. One paragraph ends: 'Until the report is public, no parent can judge whether the repairs are adequate.' Which sentence, added before that one, best supports the paragraph?",
+   "unit": "Thesis and main idea",
+   "stem": "An essay notes that the cafeteria closes at 1:30, that most athletes practice until 5, and that campus has no other food service after lunch. Which sentence best states the essay's thesis?",
    "options": [
-    "The report was completed in October by an outside engineering firm.",
-    "Two of the three buildings cited in the report have had roof leaks since 2022.",
-    "Many districts across the state publish facilities reports online.",
-    "The report runs to more than two hundred pages of tables."
+    "The cafeteria closes at 1:30 each school day.",
+    "The cafeteria's closing time leaves athletes with no meal option and should be extended.",
+    "Campus has no other food service after 1:30.",
+    "Athletes should bring food from home."
    ],
    "answer": "B",
-   "why": "Support for a claim about judging repairs is evidence about the repairs themselves; the firm, the page count and other districts' habits are background."
+   "why": "B states the problem the three facts establish and proposes the response. The others restate details or jump to an unrelated solution."
   },
   {
    "n": 23,
    "course": "AP Biology",
-   "unit": "Incomplete dominance",
-   "stem": "In Andalusian chickens, black (CB) and white (CW) alleles show incomplete dominance, and heterozygotes are blue. A black hen is mated with a blue rooster. Which phenotypes appear among their offspring?",
+   "unit": "Epistasis",
+   "stem": "Two white-flowered plants are crossed and all the offspring are purple. When those offspring self, 9/16 are purple and 7/16 are white. Which interaction explains this result?",
    "options": [
-    "All blue",
-    "Half white and half blue",
-    "Half black and half blue",
-    "All black"
+    "One gene with incomplete dominance",
+    "Recessive epistasis in a 9:3:4 ratio",
+    "Two genes in one pathway, needing a dominant allele at both for color",
+    "Codominance between two alleles at a single locus"
    ],
    "answer": "C",
-   "why": "The hen is CB CB and the rooster is CB CW, so each chick inherits CB from the hen and either CB or CW from him: half black, half blue, and no white."
+   "why": "A 9:7 ratio means color appears only when a dominant allele is present at both loci; the parents were homozygous different whites, and the F1 carried both dominants."
   },
   {
    "n": 24,
    "course": "AP English Language",
-   "unit": "Transitions",
-   "stem": "A paragraph argues that the district's new reading program has not yet shown results. It ends: 'Scores from the first marking period were collected before teachers finished training.' Which transition best opens that final sentence?",
+   "unit": "Sentence combining",
+   "stem": "Passage: The city repaved the road in June. The road had potholes again by September. Residents say the work was rushed. Which revision best combines the sentences into one sentence?",
    "options": [
-    "As a result,",
-    "For instance,",
-    "In contrast,",
-    "In fairness,"
+    "The city repaved the road in June, and it had potholes again by September, and residents say the work was rushed.",
+    "Residents say the work was rushed, and the road was repaved in June, and potholes returned by September.",
+    "The city repaved the road in June; the road had potholes by September; residents say rushed.",
+    "The road, repaved in June, had potholes again by September, which residents blame on rushed work."
    ],
    "answer": "D",
-   "why": "The sentence concedes a limit on the evidence, so a qualification connector fits; 'as a result' would claim the timing caused the scores rather than undercut them."
+   "why": "D keeps the sequence and the causal claim inside one main clause with modifiers. The others stack independent clauses or drop the residents' claim."
   },
   {
    "n": 25,
    "course": "AP Biology",
-   "unit": "Chromosome structure",
-   "stem": "A child has 46 chromosomes but shows features of Down syndrome. Karyotyping shows the long arm of chromosome 21 fused to chromosome 14. Which description best fits this case?",
+   "unit": "Probability in crosses",
+   "stem": "Two parents are both carriers of an autosomal recessive disorder and already have one affected child. What is the probability that their next two children are both unaffected?",
    "options": [
-    "Translocation Down syndrome, carrying 46 chromosomes but three copies of the chromosome 21 critical region.",
-    "Standard trisomy 21 that has lost an unrelated chromosome to keep the count at 46.",
-    "Monosomy 21 masked by a fused chromosome that substitutes for the missing copy.",
-    "A mosaic trisomy in which chromosome 14 carries an extra copy of itself."
+    "9/16",
+    "3/4",
+    "1/16",
+    "3/8"
    ],
    "answer": "A",
-   "why": "The 21 long arm is attached to chromosome 14, so the cell holds 46 centromeres while still carrying three copies of the 21 material that produces the phenotype."
+   "why": "Each child independently has a 3/4 chance of being unaffected, so two in a row is 3/4 times 3/4, or 9/16."
   },
   {
    "n": 26,
    "course": "AP English Language",
-   "unit": "Sentence combining",
-   "stem": "Passage: The committee met for two hours. It reviewed four bids. It did not reach a decision. Which revision best combines the sentences into one sentence?",
+   "unit": "Add/delete information",
+   "stem": "A paragraph argues that the school should run a late bus for athletes. One sentence reads: 'A 2019 survey of 400 parents ranked transportation as the top obstacle to after-school programs.' Which decision about the sentence is best?",
    "options": [
-    "The committee met for two hours and reviewed four bids, and then it did not reach a decision.",
-    "After reviewing four bids over two hours, the committee did not reach a decision.",
-    "Four bids were reviewed by the committee, which met for two hours, not reaching a decision at that meeting.",
-    "The committee, having met for two hours reviewing bids, four in number, reached no decision."
+    "Delete it, because 2019 data is too old to use in an argument.",
+    "Keep it, because the survey supplies direct evidence for the problem the argument addresses.",
+    "Delete it, because the paragraph concerns students rather than parents.",
+    "Keep it, because it repeats the argument's main claim."
    ],
    "answer": "B",
-   "why": "Turning the review into a subordinate phrase folds three facts into one clause and keeps the decision as the main point; the others stack conjunctions or bury the verb."
+   "why": "The survey is evidence of the specific obstacle the proposal targets, so it strengthens the paragraph. It is neither a repetition nor irrelevant to students."
   },
   {
    "n": 27,
    "course": "AP Biology",
-   "unit": "Pedigree analysis",
-   "stem": "A pedigree shows a trait in every generation, affecting about half the children of an affected parent regardless of sex, and never skipping a generation. Which inheritance pattern best fits these observations?",
+   "unit": "X inactivation",
+   "stem": "A woman heterozygous for an X-linked recessive disorder has mild symptoms her homozygous sister does not. Which explanation best fits?",
    "options": [
-    "Autosomal recessive",
-    "X-linked recessive",
-    "Autosomal dominant",
-    "Y-linked"
+    "The mutant allele behaves dominantly in females.",
+    "Her father contributed two X chromosomes.",
+    "Random X inactivation leaves some of her cells expressing the mutant allele.",
+    "The disorder must actually be autosomal dominant."
    ],
    "answer": "C",
-   "why": "Appearance in every generation plus roughly half of an affected parent's children of either sex is the signature of a dominant allele; recessive traits skip generations."
+   "why": "In each cell one X is inactivated at random, so a heterozygote has patches of cells using the mutant allele, which can produce mild symptoms."
   },
   {
    "n": 28,
    "course": "AP English Language",
-   "unit": "Add/delete information",
-   "stem": "A student's essay argues that the district should fund a late bus. One sentence reads: 'According to the transportation office, a late route would cost $46,000 a year.' Which statement about that sentence is best?",
+   "unit": "Transitions",
+   "stem": "Passage: The new lab safety rules took effect in September. Two classrooms still lack eyewash stations. Which transition best opens the second sentence?",
    "options": [
-    "Delete it, because costs fall outside the essay's argument.",
-    "Delete it, because the transportation office is not a neutral source.",
-    "Keep it, because it restates the essay's claim in concrete terms.",
-    "Keep it, because a specific cost lets readers weigh the proposal."
+    "Therefore,",
+    "Likewise,",
+    "Namely,",
+    "Still,"
    ],
    "answer": "D",
-   "why": "The figure is the evidence a funding decision turns on; deleting it would leave readers without the cost they need to judge the proposal."
+   "why": "The second sentence reports a gap that persists despite the rules, which is a contrast relation. Therefore and Namely claim the wrong logical link."
   },
   {
    "n": 29,
    "course": "AP Biology",
-   "unit": "Codominance",
-   "stem": "A person has blood type AB. Which statement about that person's ABO alleles is correct?",
+   "unit": "Chromosome structure",
+   "stem": "A chromosome segment breaks and reattaches in reverse order at the same position, with no DNA lost. Which term applies, and what consequence is most likely?",
    "options": [
-    "Both IA and IB are expressed, so both A and B antigens appear on red blood cells.",
-    "IA is dominant to IB, so only the A antigen appears on red blood cells.",
-    "The two alleles blend, producing an intermediate antigen found on every cell.",
-    "Neither allele is expressed unless a second locus supplies the H antigen."
+    "An inversion; the genes remain but may be disrupted or misregulated.",
+    "A deletion; the genes in that segment are lost.",
+    "A translocation; the segment joins a different chromosome.",
+    "A duplication; the segment now appears twice."
    ],
    "answer": "A",
-   "why": "Type AB shows codominance: each allele produces its own antigen, unlike incomplete dominance, where a single blended trait appears."
+   "why": "Reattaching a segment reversed at the same locus is an inversion. No DNA is lost, but a breakpoint can disrupt a gene or change how it is expressed."
   },
   {
    "n": 30,
    "course": "AP English Language",
    "unit": "Thesis and main idea",
-   "stem": "Read this opening: 'Three of the district's five science labs lack working fume hoods. Two have no eyewash station. The district's safety plan was last updated in 2016.' Which sentence best states the paragraph's point?",
+   "stem": "Passage: The district prints 40,000 pages of worksheets a month. Most teachers post the same materials online. Students say they rarely use the paper copies. Which sentence best states the paragraph's point?",
    "options": [
-    "The district's safety plan was last updated in 2016.",
-    "The district's science facilities fall short of basic safety standards.",
-    "Fume hoods and eyewash stations are expensive to install and repair.",
-    "Five science labs serve the district's secondary students."
+    "The district prints 40,000 pages of worksheets a month.",
+    "The district wastes money on paper materials that are already available online.",
+    "Students say they rarely use the paper copies.",
+    "Teachers should assign less homework."
    ],
    "answer": "B",
-   "why": "The main idea is the claim the details support; the missing hoods, absent eyewash stations and stale plan are evidence for that claim, not the claim itself."
+   "why": "B draws the conclusion the three details support. The other choices restate a single detail or change the subject to homework load."
   },
   {
    "n": 31,
    "course": "AP Biology",
-   "unit": "Linkage mapping",
-   "stem": "Genes A and B recombine in 8 percent of gametes, and genes B and C recombine in 20 percent. Using the pairwise frequencies, which arrangement is best supported?",
+   "unit": "Independent assortment",
+   "stem": "Which observation from a dihybrid cross of two heterozygotes would support independent assortment of the two genes?",
    "options": [
-    "A and C lie 8 map units apart on the same chromosome.",
-    "All three genes assort independently of one another.",
-    "A and B lie 8 map units apart, and C lies about 20 map units from B.",
-    "C lies between A and B, roughly 12 map units from A."
+    "All offspring resemble one of the parents.",
+    "The F2 shows a 3:1 ratio for a single trait.",
+    "The F2 shows four phenotype classes near a 9:3:3:1 ratio.",
+    "Only the parental allele combinations appear in the offspring."
    ],
    "answer": "C",
-   "why": "Map distance is read pairwise from recombination frequency, so A-B is 8 and B-C is 20; the data do not fix the order, so any specific A-C figure is a guess."
+   "why": "Independent assortment predicts the four combined phenotypes in a 9:3:3:1 ratio. Only parental combinations appearing would indicate linkage instead."
   },
   {
    "n": 32,
    "course": "AP English Language",
-   "unit": "Transitions",
-   "stem": "A draft reads: 'The new schedule adds fifteen minutes to each class period. Students now take one fewer elective each year.' Which transition best joins the two sentences?",
+   "unit": "Add/delete information",
+   "stem": "A paragraph argues that the school board should televise its meetings. One sentence reads: 'Minutes from every meeting appear online, but only after the next meeting has already happened.' Which decision about the sentence is best?",
    "options": [
-    "Nevertheless,",
-    "For example,",
-    "In comparison,",
-    "As a result,"
+    "Delete it, because it contradicts the argument for televising meetings.",
+    "Delete it, because minutes and video are the same thing.",
+    "Keep it, because it repeats the paragraph's main claim.",
+    "Keep it, because it concedes that minutes exist but shows they arrive too late to inform the public."
    ],
    "answer": "D",
-   "why": "The lost elective follows from the longer periods, so a consequence connector marks the relation; 'nevertheless' would signal a contrast that the sentences do not contain."
+   "why": "The sentence grants the counterpoint and then shows why written minutes do not solve the timing problem, so it strengthens the case for live video."
   },
   {
    "n": 33,
    "course": "AP Biology",
-   "unit": "Epistatic ratios",
-   "stem": "In a dihybrid cross where one locus is recessive epistatic to the other, a 9:3:4 ratio appears among 64 offspring. How many of those offspring show the epistatic, double-recessive phenotype?",
+   "unit": "Dihybrid crosses",
+   "stem": "Two plants heterozygous at two independently assorting loci (AaBb) are crossed. What fraction of the offspring are homozygous recessive at the A locus and show the dominant B phenotype?",
    "options": [
-    "16 offspring",
-    "4 offspring",
-    "12 offspring",
-    "36 offspring"
+    "3/16",
+    "1/16",
+    "9/16",
+    "1/4"
    ],
    "answer": "A",
-   "why": "The 4 in a 9:3:4 ratio is one sixteenth of the total, so sixteen of the 64 offspring show the double-recessive phenotype that masks the second locus."
+   "why": "The A locus gives a 1/4 chance of aa and the B locus a 3/4 chance of the dominant phenotype, so the combined probability is 1/4 times 3/4, or 3/16."
   }
  ],
  "sets": [
   {
    "set": 1,
-   "generated": "2026-11-15",
-   "questions": [
-    {
-     "n": 1,
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A spermatocyte from a species with 2n = 8 completes meiosis. Which statement correctly describes the chromosome number in the resulting cells at each stage?",
-     "options": [
-      "Two cells with 4 chromosomes each after meiosis I, then four cells with 4 chromosomes each after meiosis II.",
-      "Two cells with 8 chromosomes each after meiosis I, then four cells with 4 chromosomes each after meiosis II.",
-      "Four cells with 2 chromosomes each, because replication reduces the chromosome number twice.",
-      "Two cells with 4 chromosomes each after meiosis I, then four cells with 2 chromosomes each after meiosis II."
-     ],
-     "answer": "A",
-     "why": "Meiosis I separates homologous pairs, halving 2n = 8 to n = 4 per cell; meiosis II separates sister chromatids, so chromosome number stays 4 while DNA content halves."
-    },
-    {
-     "n": 2,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A student writes: \"Online instruction is ineffective (Johnson 2019), and a district survey found that 62 percent of teachers preferred in-person classes.\" Which statement best identifies the weakness of the second piece of evidence?",
-     "options": [
-      "It is unusable because a survey of teachers is never a legitimate source in an academic argument.",
-      "It reports what teachers prefer, which does not establish whether online instruction works.",
-      "It lacks a parenthetical citation, so readers cannot verify the number.",
-      "It contradicts the Johnson study, and an argument cannot cite conflicting sources."
-     ],
-     "answer": "B",
-     "why": "Preference is not a measure of effectiveness, so the second sentence does not support the claim even though it is accurately reported."
-    },
-    {
-     "n": 3,
-     "course": "AP Biology",
-     "unit": "Mendelian genetics",
-     "stem": "In a dihybrid cross of AaBb x AaBb with the two genes on different chromosomes, what fraction of the offspring is expected to show both recessive traits?",
-     "options": [
-      "1/4",
-      "3/16",
-      "1/16",
-      "9/16"
-     ],
-     "answer": "C",
-     "why": "Each gene independently gives 1/4 homozygous recessive, and independent assortment multiplies the probabilities: 1/4 x 1/4 = 1/16."
-    },
-    {
-     "n": 4,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "An essay argues that because the school's recycling program collected less material last year, participation is declining. Which unstated assumption does the argument depend on?",
-     "options": [
-      "That recycling is a worthwhile activity for a school to sponsor.",
-      "That the decline was concentrated among this year's senior class.",
-      "That the school has enough bins placed around the building.",
-      "That the amount collected reflects participation rather than a change in what can be recycled or how collection is measured."
-     ],
-     "answer": "D",
-     "why": "The leap from less material to fewer participants only holds if the measurement itself did not change; that is the missing warrant."
-    },
-    {
-     "n": 5,
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "Two genes lie 40 map units apart on the same chromosome and are followed in a testcross. What proportion of the offspring is expected to be recombinant?",
-     "options": [
-      "40 percent",
-      "20 percent",
-      "10 percent",
-      "80 percent"
-     ],
-     "answer": "A",
-     "why": "Map units equal recombination frequency, so a 40 map unit distance predicts 40 percent recombinant offspring, which is the ceiling before double crossovers make the distance unreliable."
-    },
-    {
-     "n": 6,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "An essay claims that a new cafeteria schedule reduced crowding. Which evidence most directly supports that claim?",
-     "options": [
-      "A survey found that students reported liking the new schedule better than the old one.",
-      "Average wait time in the lunch line fell from nine minutes to four after the schedule changed.",
-      "The number of students responding to the school's climate survey rose by 200.",
-      "Two neighboring districts adopted similar lunch schedules the same year."
-     ],
-     "answer": "B",
-     "why": "Wait time is the quantity the claim is about, so a measured drop supports crowding directly rather than by proxy."
-    },
-    {
-     "n": 7,
-     "course": "AP Biology",
-     "unit": "Pedigree analysis",
-     "stem": "Two unaffected parents have a child with a recessive disorder. Their unaffected daughter marries an unrelated unaffected man, and carriers of the allele occur in 1 in 50 people in that population. What is the probability that their first child is affected?",
-     "options": [
-      "About 1 in 200",
-      "About 1 in 4",
-      "About 1 in 300",
-      "About 1 in 150"
-     ],
-     "answer": "C",
-     "why": "The daughter is a carrier with probability 2/3 given that she is unaffected; multiplied by the partner's 1/50 carrier chance and the 1/4 chance of two carriers having an affected child, the result is about 1/300."
-    },
-    {
-     "n": 8,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "A writer concludes: \"Because two studies found a correlation between sleep and grades, schools must start later.\" Which revision most strengthens the argument?",
-     "options": [
-      "Delete the studies and argue instead from the writer's own experience of being tired in class.",
-      "Add an anecdote about one student who improved after sleeping more.",
-      "Broaden the claim so that it covers every school schedule in the country.",
-      "Narrow the claim to what correlational evidence supports and name the specific students and outcomes it would affect."
-     ],
-     "answer": "D",
-     "why": "The original overreaches from correlation to a mandate, so limiting the claim to what the studies show removes the weakest link."
-    },
-    {
-     "n": 9,
-     "course": "AP Biology",
-     "unit": "Cell cycle checkpoint regulation",
-     "stem": "A drug allows microtubules to attach to kinetochores but blocks tension across them. Treated cells arrest in metaphase. Which best explains the arrest?",
-     "options": [
-      "The spindle assembly checkpoint stays unsatisfied without tension, so activation of the anaphase-promoting complex is delayed.",
-      "DNA damage detected at the kinetochore halts the cell before S phase can be completed.",
-      "Cyclin B accumulates because cytokinesis cannot begin without attached microtubules.",
-      "The cell cannot duplicate its centrosome, so the spindle never forms a bipolar array."
-     ],
-     "answer": "A",
-     "why": "The checkpoint monitors attachment and tension; without tension the signal that triggers APC activation and separase release never arrives, so anaphase does not start."
-    },
-    {
-     "n": 10,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A writer on school funding describes \"a chemistry lab with fume hoods that vent into the same room students sit in, and a teacher who has learned to teach around the smell.\" The description chiefly serves to",
-     "options": [
-      "establish the writer's technical credentials in laboratory safety.",
-      "make an abstract budget figure concrete and urgent for readers who have never been in the building.",
-      "concede that the district has spent money on science facilities.",
-      "mock the district administration for incompetence."
-     ],
-     "answer": "B",
-     "why": "The sensory detail converts a budget number into a felt cost, which is what moves readers with no direct experience of the school."
-    },
-    {
-     "n": 11,
-     "course": "AP Biology",
-     "unit": "Population genetics",
-     "stem": "In a population at Hardy-Weinberg equilibrium, 9 percent of individuals express a recessive trait. What proportion of the population is expected to be carriers?",
-     "options": [
-      "0.30",
-      "0.21",
-      "0.42",
-      "0.49"
-     ],
-     "answer": "C",
-     "why": "q squared = 0.09 gives q = 0.3 and p = 0.7, so heterozygotes are 2pq = 2(0.7)(0.3) = 0.42; 0.30 is q itself, the recessive allele frequency."
-    },
-    {
-     "n": 12,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "An op-ed cites a think tank's report that the district spends \"above average\" per student. Before using the figure, a writer should most importantly ask",
-     "options": [
-      "whether the think tank's staff have been quoted in national news coverage.",
-      "how many pages the full report runs and whether it includes an appendix.",
-      "whether the same figure appeared in the district's own press release.",
-      "how the think tank defines and adjusts per-student spending, since the comparison depends on that measure."
-     ],
-     "answer": "D",
-     "why": "\"Above average\" is meaningless until the measure is specified: excluding capital costs, special education, or pension obligations can reverse the comparison."
-    },
-    {
-     "n": 13,
-     "course": "AP Biology",
-     "unit": "Sex-linked inheritance",
-     "stem": "A color-blind man and a woman who is a carrier of the same X-linked allele have children. Which statement about their offspring is correct?",
-     "options": [
-      "Half the daughters are expected to be color-blind and half carriers, and half the sons are expected to be color-blind.",
-      "All daughters will be color-blind, because they inherit an affected X from their father.",
-      "All sons will be color-blind, because the allele passes from mother to son.",
-      "No daughters can be affected, because the trait is recessive and the mother is only a carrier."
-     ],
-     "answer": "A",
-     "why": "Each daughter receives the father's affected X plus either maternal X, and each son receives the mother's X at a 50 percent chance, so both sexes show roughly a 1:1 split for their respective outcomes."
-    },
-    {
-     "n": 14,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "A student arguing for later start times writes: \"Critics say later starts would disrupt athletics, but districts that shifted their bus schedules report little conflict.\" The sentence chiefly",
-     "options": [
-      "abandons the original claim in favor of a narrower one about buses.",
-      "concedes an objection and answers it with evidence, which strengthens the claim it is defending.",
-      "introduces a second argument that the essay never develops.",
-      "appeals to authority without offering any supporting evidence."
-     ],
-     "answer": "B",
-     "why": "Naming the strongest objection and rebutting it with evidence is refutation, and it makes the surrounding case harder to dismiss."
-    },
-    {
-     "n": 15,
-     "course": "AP Biology",
-     "unit": "Chromosomal inheritance",
-     "stem": "A girl with Turner syndrome (45, X) is found to have inherited her single X chromosome from her mother. Which parental event best explains this?",
-     "options": [
-      "Nondisjunction in the mother's meiosis I produced an egg with two X chromosomes.",
-      "Nondisjunction in the mother's meiosis II produced an egg with two identical X chromosomes.",
-      "Nondisjunction in the father's meiosis produced a sperm lacking a sex chromosome.",
-      "A mitotic error after fertilization eliminated one X chromosome from the embryo."
-     ],
-     "answer": "C",
-     "why": "If her only X came from her mother, the paternal gamete must have carried no sex chromosome, which points to nondisjunction on the father's side."
-    },
-    {
-     "n": 16,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A report states that \"students who attended the college fair were twice as likely to apply to a four-year school.\" A writer presents this as proof that the fair causes applications. The strongest objection is that",
-     "options": [
-      "the report did not survey every student in the district.",
-      "fair attendance may have fallen in the years after the report.",
-      "correlational findings can never inform any school policy.",
-      "students already inclined toward college may be the ones who chose to attend the fair."
-     ],
-     "answer": "D",
-     "why": "Self-selection means the comparison groups differ before the fair, so the difference in application rates cannot be credited to the fair."
-    },
-    {
-     "n": 17,
-     "course": "AP Biology",
-     "unit": "RNA processing",
-     "stem": "A mutation destroys the 3' splice site at the end of intron 2 in a gene. Which outcome is most likely?",
-     "options": [
-      "Intron 2 is retained in the mature mRNA, shifting the reading frame downstream of the exon 2 boundary.",
-      "Intron 2 is translated in its normal frame, leaving the protein unchanged.",
-      "Exon 2 is removed from the mRNA along with the intron.",
-      "The primary transcript is exported and translated without any splicing at all."
-     ],
-     "answer": "A",
-     "why": "Without a recognized 3' site the spliceosome cannot cut there, so the intron stays in the message and any ribosome reading it will frame-shift after exon 2."
-    },
-    {
-     "n": 18,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "A column argues: \"Our principal cut the arts budget, and this year's test scores dropped, so cutting the arts lowered scores.\" The reasoning is most vulnerable because it",
-     "options": [
-      "attacks the principal's motives instead of the decision itself.",
-      "treats two events in sequence as cause and effect without ruling out other explanations.",
-      "relies on an undefined technical term that readers cannot interpret.",
-      "assumes the audience already supports arts funding."
-     ],
-     "answer": "B",
-     "why": "Post hoc reasoning: a budget cut followed by a score drop does not show the cut produced the drop, since staffing, test format, or cohort could explain it."
-    },
-    {
-     "n": 19,
-     "course": "AP Biology",
-     "unit": "Biotechnology and quantification",
-     "stem": "A quantitative PCR assay reports a very low Ct value for a sample. What does this indicate about the sample?",
-     "options": [
-      "The sample contained very little target, so more cycles were needed to reach threshold.",
-      "The primers formed dimers, which suppresses amplification of the target.",
-      "The target sequence was abundant, so threshold fluorescence was reached after few cycles.",
-      "The template was degraded, so amplification started later than expected."
-     ],
-     "answer": "C",
-     "why": "Ct is the cycle at which signal crosses threshold; fewer cycles means more starting template, so a low Ct signals high target abundance."
-    },
-    {
-     "n": 20,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "An essay on a city's flood response is written mostly in long, clause-heavy sentences, but one paragraph switches to three short ones: \"The water rose. The sirens never sounded. Nobody came.\" The shift chiefly",
-     "options": [
-      "signals that the writer is uncertain about the facts being reported.",
-      "parodies the official style of the city's emergency notices.",
-      "marks the essay's turn to a counterargument about preparedness.",
-      "slows the reader at the moment of failure and makes the absence of response feel stark."
-     ],
-     "answer": "D",
-     "why": "Syntax is doing the work here: stripped, end-stopped sentences isolate each fact so the failure lands one beat at a time."
-    },
-    {
-     "n": 21,
-     "course": "AP Biology",
-     "unit": "Cellular respiration",
-     "stem": "A skeletal muscle cell is deprived of oxygen during sprinting. Which pair of changes best explains its ATP yield?",
-     "options": [
-      "Glycolysis continues with NAD+ regenerated by lactate formation, so net yield falls to about two ATP per glucose.",
-      "The electron transport chain keeps running on stored oxygen, so yield stays near thirty ATP per glucose.",
-      "The Krebs cycle accelerates to compensate, producing ATP directly from pyruvate.",
-      "Glycolysis stops entirely because pyruvate cannot enter the mitochondrion."
-     ],
-     "answer": "A",
-     "why": "Without oxygen as the final electron acceptor, NADH cannot be reoxidized by the chain, so fermentation regenerates NAD+ and only substrate-level phosphorylation remains."
-    },
-    {
-     "n": 22,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "Two studies measure the same tutoring program: a district report finds large gains, and a university study finds none. Which approach best strengthens an argument about the program?",
-     "options": [
-      "Cite only the district report, because local evidence is always more relevant than outside research.",
-      "Compare the two designs, including duration, control group, and outcome measure, and argue from what the stronger design supports.",
-      "Average the two results and report a moderate improvement.",
-      "Note that the sources disagree and decline to recommend anything."
-     ],
-     "answer": "B",
-     "why": "The disagreement is information about method, and identifying which design better supports a causal claim is what makes the conclusion defensible."
-    },
-    {
-     "n": 23,
-     "course": "AP Biology",
-     "unit": "Enzyme kinetics",
-     "stem": "An inhibitor is added to an enzyme assay. Vmax is unchanged, but Km increases. Which describes the inhibition and its remedy?",
-     "options": [
-      "Noncompetitive inhibition; raising substrate concentration restores the maximum rate by displacing the inhibitor from an allosteric site.",
-      "Uncompetitive inhibition; the inhibitor binds only the enzyme-substrate complex and lowers Km.",
-      "Competitive inhibition; raising substrate concentration restores the maximum rate because the inhibitor competes for the active site.",
-      "Irreversible inhibition; the enzyme is permanently inactivated and no amount of substrate helps."
-     ],
-     "answer": "C",
-     "why": "A substrate-displaceable inhibitor that leaves Vmax intact is competitive, so more substrate outcompetes it; noncompetitive inhibition lowers Vmax instead."
-    },
-    {
-     "n": 24,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "An opinion piece on later start times opens: \"I know parents are tired of schedules being rewritten. I am one.\" The opening chiefly",
-     "options": [
-      "concedes the argument outright and leaves the writer's claim abandoned.",
-      "establishes the writer's expert knowledge of adolescent sleep science.",
-      "signals an ironic tone toward parents who oppose the change.",
-      "establishes shared ground with skeptical readers before the argument asks anything of them."
-     ],
-     "answer": "D",
-     "why": "The sentence acknowledges the audience's legitimate fatigue and places the writer inside that group, which earns a hearing for the proposal that follows."
-    },
-    {
-     "n": 25,
-     "course": "AP Biology",
-     "unit": "Membrane transport",
-     "stem": "A cell keeps cytosolic Na+ low, and glucose enters against its gradient through a Na+/glucose symporter. What powers the uptake?",
-     "options": [
-      "The Na+ electrochemical gradient, established by the Na+/K+ pump hydrolyzing ATP, drives the symporter.",
-      "Direct ATP hydrolysis by the symporter at its cytosolic face.",
-      "Facilitated diffusion of glucose through a channel that flips between conformations.",
-      "The glucose gradient itself, since the symporter moves both molecules down their gradients."
-     ],
-     "answer": "A",
-     "why": "Secondary active transport couples glucose movement to Na+ moving down the gradient the pump paid for; the symporter itself never hydrolyzes ATP."
-    },
-    {
-     "n": 26,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A writer on school safety quotes a researcher who studied 200 schools, then adds: \"That does not settle the question; it only means we have reason to look.\" The move chiefly",
-     "options": [
-      "undercuts the writer's own case by admitting the evidence is irrelevant.",
-      "uses expert evidence while limiting what it can prove, which makes the claim more credible.",
-      "shifts the burden of proof onto readers who have not done research.",
-      "replaces statistical evidence with an emotional appeal about children."
-     ],
-     "answer": "B",
-     "why": "Bounding a claim to its evidence is a deliberate ethos move: the writer keeps authority without overclaiming what one study establishes."
-    },
-    {
-     "n": 27,
-     "course": "AP Biology",
-     "unit": "Homeostasis and endocrine feedback",
-     "stem": "A patient's blood calcium falls well below normal. Which response best restores homeostasis?",
-     "options": [
-      "Calcitonin is secreted, increasing calcium deposition in bone.",
-      "Insulin is secreted, driving calcium into skeletal muscle with glucose.",
-      "Parathyroid hormone is secreted, raising osteoclast activity and renal calcium reabsorption.",
-      "Aldosterone is secreted, increasing calcium reabsorption in the collecting duct."
-     ],
-     "answer": "C",
-     "why": "Low blood calcium triggers PTH, which mobilizes bone calcium and reclaims it at the kidney; calcitonin does the opposite and responds to high calcium."
-    },
-    {
-     "n": 28,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A student's essay on campus safety rests entirely on two anecdotes from classmates. The most useful revision is to",
-     "options": [
-      "remove both anecdotes and rely only on statistics from the district website.",
-      "add three more anecdotes so that the sample is larger and more persuasive.",
-      "replace the anecdotes with a survey of the writer's own friends.",
-      "keep one anecdote as illustration and add data on incident rates and existing safety measures."
-     ],
-     "answer": "D",
-     "why": "One vivid case can carry a reader into the issue, but a policy claim needs measured evidence for the rate and scale of the problem."
-    },
-    {
-     "n": 29,
-     "course": "AP Biology",
-     "unit": "Population ecology",
-     "stem": "A population grows logistically. At which point is the number of individuals added per unit time greatest?",
-     "options": [
-      "When the population is at about half the carrying capacity.",
-      "When the population has just reached the carrying capacity.",
-      "When the population is smallest, immediately after founding.",
-      "When per-capita growth rate is highest, which occurs at carrying capacity."
-     ],
-     "answer": "A",
-     "why": "Logistic growth multiplies a per-capita rate that shrinks with density by a population size that grows, and the product peaks at K/2; at K growth is zero."
-    },
-    {
-     "n": 30,
-     "course": "AP English Language",
-     "unit": "Argument structure",
-     "stem": "Which thesis best supports an essay arguing that the district's homework policy should change?",
-     "options": [
-      "Homework is a topic about which many students in the district hold strong opinions.",
-      "Because the current policy assigns equal homework across unequal course loads, the district should cap homework by course difficulty rather than by grade level.",
-      "The district's homework policy is bad and needs to be fixed soon.",
-      "This essay will discuss the homework policy at the district's high school."
-     ],
-     "answer": "B",
-     "why": "A workable thesis is specific and arguable: it names the problem, a mechanism, and a concrete change, unlike the vague or merely descriptive alternatives."
-    },
-    {
-     "n": 31,
-     "course": "AP Biology",
-     "unit": "Protein trafficking",
-     "stem": "A protein with an ER signal sequence is translated in vitro, first without microsomes and then with them. With microsomes the protein is about 3 kDa shorter. Which best explains the difference?",
-     "options": [
-      "The protein was partially degraded by proteases released from the microsomes.",
-      "An intron was removed from the mRNA once the transcript reached the ER.",
-      "The signal peptide was cleaved after SRP-directed insertion of the growing chain into the ER membrane.",
-      "The ribosome reinitiated translation at a downstream start codon."
-     ],
-     "answer": "C",
-     "why": "Cotranslational translocation delivers the chain into the ER lumen, where signal peptidase removes the signal sequence, accounting for the mass difference."
-    },
-    {
-     "n": 32,
-     "course": "AP English Language",
-     "unit": "Audience and occasion",
-     "stem": "A student makes the same recommendation in a research paper and in a letter to the school board. Which difference between the two matters most to control?",
-     "options": [
-      "The length of the sentences and whether the recommendation appears first or last.",
-      "Whether the document uses headings and whether it includes a title page.",
-      "The citation style required, since one format is more persuasive than the other.",
-      "The prior knowledge assumed and the amount of evidence each audience expects before acting."
-     ],
-     "answer": "D",
-     "why": "A board acts on a decision it must defend publicly, while a paper's readers judge method and evidence, so the assumptions and burden of proof change most."
-    },
-    {
-     "n": 33,
-     "course": "AP Biology",
-     "unit": "Ecology of ecosystems",
-     "stem": "Fertilizer runoff raises algal growth in a lake, and fish die weeks later. Which sequence best explains the deaths?",
-     "options": [
-      "Nutrient influx raises primary production, and bacterial decomposition of the excess algae depletes dissolved oxygen.",
-      "Nitrogen compounds concentrate up the food chain and reach toxic levels in fish tissue.",
-      "The algae release oxygen faster than water can hold it, and the supersaturated oxygen is toxic.",
-      "Nitrogen binds to fish gill surfaces and blocks gas exchange directly."
-     ],
-     "answer": "A",
-     "why": "Eutrophication kills by oxygen drawdown: the algae die, heterotrophs consume them and the oxygen, and the resulting hypoxia suffocates fish."
-    }
-   ]
-  },
-  {
-   "set": 2,
    "generated": "2026-11-16",
    "questions": [
     {
@@ -1405,7 +937,7 @@
    ]
   },
   {
-   "set": 3,
+   "set": 2,
    "generated": "2026-11-24",
    "questions": [
     {
@@ -1873,7 +1405,7 @@
    ]
   },
   {
-   "set": 4,
+   "set": 3,
    "generated": "2026-12-08",
    "questions": [
     {
@@ -2337,6 +1869,474 @@
      ],
      "answer": "A",
      "why": "The 4 in a 9:3:4 ratio is one sixteenth of the total, so sixteen of the 64 offspring show the double-recessive phenotype that masks the second locus."
+    }
+   ]
+  },
+  {
+   "set": 4,
+   "generated": "2026-12-09",
+   "questions": [
+    {
+     "n": 1,
+     "course": "AP Biology",
+     "unit": "Nondisjunction",
+     "stem": "A sperm delivers two copies of chromosome 21 and the egg delivers one, so the zygote is trisomic. Which meiotic event in the father could produce a sperm carrying two copies of chromosome 21?",
+     "options": [
+      "Failure of the homologous chromosome 21 pair to separate in meiosis I",
+      "Failure of the egg to complete meiosis II after fertilization",
+      "Crossing over between chromosome 21 and its homolog",
+      "Independent assortment of chromosome 21 and chromosome 22"
+     ],
+     "answer": "A",
+     "why": "Nondisjunction in meiosis I sends both homologs of pair 21 into one secondary spermatocyte, so every sperm from that line carries two copies of the chromosome."
+    },
+    {
+     "n": 2,
+     "course": "AP English Language",
+     "unit": "Sentence combining",
+     "stem": "Passage: The team finished the survey in April. The results sat in a shared folder. Nobody analyzed them until October. Which revision best combines the sentences without repetition or choppy flow?",
+     "options": [
+      "The team finished the survey in April, and the results sat in a shared folder, and nobody analyzed them until October.",
+      "Although the team finished the survey in April, the results sat unanalyzed in a shared folder until October.",
+      "The team finished the survey in April; the results sat in a shared folder; nobody analyzed them until October.",
+      "The results sat in a shared folder until October, and the team finished the survey in April."
+     ],
+     "answer": "B",
+     "why": "Choice B subordinates the early finish to the delayed analysis and keeps the order of events. The others string clauses together or reverse the sequence."
+    },
+    {
+     "n": 3,
+     "course": "AP Biology",
+     "unit": "Chromosome structure",
+     "stem": "A child's karyotype shows 46 chromosomes, but one chromosome 5 is missing part of its short arm. Which description best fits this finding?",
+     "options": [
+      "Aneuploidy caused by nondisjunction",
+      "A balanced reciprocal translocation",
+      "A structural deletion on one homolog",
+      "Monosomy of chromosome 5"
+     ],
+     "answer": "C",
+     "why": "The chromosome count is normal, but a segment is absent from one homolog, which is a deletion. Monosomy and aneuploidy change the count, and a balanced translocation leaves no DNA missing."
+    },
+    {
+     "n": 4,
+     "course": "AP English Language",
+     "unit": "Thesis and main idea",
+     "stem": "Passage: The district budgets $40,000 a year for busing to games. It spends $6,000 on instruments. Coaches' stipends come from a separate athletic fund. Arts parents raise their own money for sheet music. Which sentence states the writer's thesis?",
+     "options": [
+      "The district spends $40,000 a year on busing to games.",
+      "Coaches' stipends come from a separate athletic fund.",
+      "Arts parents raise their own money for sheet music.",
+      "Athletic costs are built into the district budget while arts programs depend on private fundraising."
+     ],
+     "answer": "D",
+     "why": "D generalizes the pattern the details establish: athletics is funded by the district, the arts are not. A, B and C are details that support it."
+    },
+    {
+     "n": 5,
+     "course": "AP Biology",
+     "unit": "Multiple alleles",
+     "stem": "A mother with blood type A and a father with blood type B have a child with type O. Which pair of parental genotypes accounts for that outcome?",
+     "options": [
+      "IAi and IBi",
+      "IAIA and IBIB",
+      "IAi and IBIB",
+      "IAIA and IBi"
+     ],
+     "answer": "A",
+     "why": "Type O requires an ii child, so each parent must donate an i allele; only the IAi by IBi cross lets both A and B parents carry the recessive i."
+    },
+    {
+     "n": 6,
+     "course": "AP English Language",
+     "unit": "Transitions",
+     "stem": "Passage: The new policy cut tardies by half in the first month. Teachers report that students still arrive without passes. Which transition best opens the second sentence?",
+     "options": [
+      "Therefore,",
+      "Nevertheless,",
+      "For instance,",
+      "As a result,"
+     ],
+     "answer": "B",
+     "why": "The second sentence limits the success of the first, so a contrast signal is needed. Therefore and As a result would claim a cause that does not exist."
+    },
+    {
+     "n": 7,
+     "course": "AP Biology",
+     "unit": "Lethal alleles",
+     "stem": "In mice the yellow allele (AY) is dominant for coat color but lethal when homozygous, so AYAY embryos die. Two yellow mice are crossed. What ratio is expected among the surviving offspring?",
+     "options": [
+      "3 yellow : 1 agouti",
+      "1 yellow : 1 agouti",
+      "2 yellow : 1 agouti",
+      "1 yellow : 2 agouti"
+     ],
+     "answer": "C",
+     "why": "The cross gives 1 AYAY (dead), 2 AY A (yellow) and 1 AA (agouti), so among survivors the ratio is 2 yellow to 1 agouti."
+    },
+    {
+     "n": 8,
+     "course": "AP English Language",
+     "unit": "Add/delete information",
+     "stem": "A paragraph argues that the school should keep its late bus. One sentence reads: 'The late bus costs $46,000 a year, which the transportation office confirmed in a June memo.' Which decision about keeping or deleting the sentence is best?",
+     "options": [
+      "Delete it, because cost figures weaken an argument about student safety.",
+      "Delete it, because the paragraph never mentions the transportation office again.",
+      "Keep it, because it restates the paragraph's main claim in different words.",
+      "Keep it, because it supplies a specific cost figure the argument must answer."
+     ],
+     "answer": "D",
+     "why": "A concrete figure with a source is evidence the argument has to address, not a repetition. Deleting it would leave the cost objection unexamined."
+    },
+    {
+     "n": 9,
+     "course": "AP Biology",
+     "unit": "Epistasis",
+     "stem": "A dihybrid cross produces 12 white : 3 yellow : 1 green offspring. Which gene interaction best explains that ratio?",
+     "options": [
+      "Dominant epistasis",
+      "Recessive epistasis",
+      "Incomplete dominance",
+      "Codominance"
+     ],
+     "answer": "A",
+     "why": "A 12:3:1 ratio appears when a dominant allele at one locus masks the second locus, leaving only the double recessive class able to show the third phenotype."
+    },
+    {
+     "n": 10,
+     "course": "AP English Language",
+     "unit": "Thesis and main idea",
+     "stem": "An essay describes a cafeteria composting program that cut food waste by 40 percent, notes the district pays $18,000 a year for hauling, and reports that only two of eight schools have joined. Which sentence best states the essay's thesis?",
+     "options": [
+      "The composting program cut food waste by 40 percent.",
+      "The district should expand a program that already cuts both waste and hauling costs.",
+      "The district pays $18,000 a year to haul cafeteria waste.",
+      "Only two of the district's eight schools have joined the program."
+     ],
+     "answer": "B",
+     "why": "B converts the evidence into a claim about what the district should do. The others restate the details or the recommendation alone."
+    },
+    {
+     "n": 11,
+     "course": "AP Biology",
+     "unit": "Sex linkage",
+     "stem": "A color-blind man and a woman homozygous for normal color vision have children. Which statement about their offspring is correct?",
+     "options": [
+      "All of their sons will be color-blind.",
+      "Half of their sons will be color-blind.",
+      "No son will be color-blind, but every daughter will be a carrier.",
+      "Half of their daughters will be color-blind."
+     ],
+     "answer": "C",
+     "why": "Sons get the father's Y, so they inherit the mother's normal X and see normally; daughters get the father's affected X and become carriers."
+    },
+    {
+     "n": 12,
+     "course": "AP English Language",
+     "unit": "Sentence combining",
+     "stem": "Passage: The grant funded new microscopes for the biology lab. The lab had requested them for three years. The request had been denied twice. Which revision best combines the sentences into one clear statement?",
+     "options": [
+      "The grant funded new microscopes, and the lab had requested them for three years, and the request had been denied twice.",
+      "The lab had requested new microscopes for three years, and twice denied, and now the grant funded them.",
+      "The grant funded new microscopes for the biology lab, which had requested them, and the requests were denied twice.",
+      "New microscopes, which the biology lab had requested for three years and been denied twice, are now funded by the grant."
+     ],
+     "answer": "D",
+     "why": "D folds the history of the request into a relative clause and keeps one main clause. The others chain independent clauses or misplace the denial."
+    },
+    {
+     "n": 13,
+     "course": "AP Biology",
+     "unit": "Testcross",
+     "stem": "A tall pea plant of unknown genotype is crossed with a short plant and produces 42 tall and 39 short offspring. Which conclusion is best supported?",
+     "options": [
+      "The tall parent was heterozygous (Tt).",
+      "The tall parent was homozygous dominant (TT).",
+      "Short is dominant to tall in this cross.",
+      "This cross cannot distinguish the parental genotypes."
+     ],
+     "answer": "A",
+     "why": "Roughly equal numbers of tall and short offspring mean the tall parent passed a recessive allele half the time, which only a heterozygote can do."
+    },
+    {
+     "n": 14,
+     "course": "AP English Language",
+     "unit": "Transitions",
+     "stem": "Passage: The district's summer reading list has not changed since 2019. Its math curriculum was rewritten twice in the same period. Which transition best opens the second sentence?",
+     "options": [
+      "Similarly,",
+      "In contrast,",
+      "Consequently,",
+      "For example,"
+     ],
+     "answer": "B",
+     "why": "The two facts point in opposite directions, so the second sentence needs a contrast signal. Similarly would falsely claim the two changes match."
+    },
+    {
+     "n": 15,
+     "course": "AP Biology",
+     "unit": "Linkage mapping",
+     "stem": "In a testcross, 18 percent of the offspring are recombinant for two linked genes. What map distance does that frequency indicate?",
+     "options": [
+      "9 map units",
+      "36 map units",
+      "18 map units",
+      "82 map units"
+     ],
+     "answer": "C",
+     "why": "Recombination frequency in percent equals map distance in centimorgans, so 18 percent recombinant offspring means 18 map units apart."
+    },
+    {
+     "n": 16,
+     "course": "AP English Language",
+     "unit": "Add/delete information",
+     "stem": "A paragraph argues that the school should publish its course syllabi online. One sentence reads: 'Syllabi from the neighboring district are posted on its website.' Which decision about the sentence is best?",
+     "options": [
+      "Delete it, because other districts' policies are irrelevant to any argument.",
+      "Delete it, because the sentence mentions a website the paragraph never describes.",
+      "Keep it, because it restates the paragraph's claim about transparency.",
+      "Keep it, because a nearby district's example shows the practice is feasible."
+     ],
+     "answer": "D",
+     "why": "The sentence answers the obvious objection that publishing syllabi cannot be done, so it earns its place as precedent rather than repetition."
+    },
+    {
+     "n": 17,
+     "course": "AP Biology",
+     "unit": "Pedigree analysis",
+     "stem": "A pedigree shows an affected daughter born to two unaffected parents, and all four of her brothers are unaffected. Which mode of inheritance is most likely?",
+     "options": [
+      "Autosomal recessive, because both unaffected parents can be carriers.",
+      "X-linked dominant, because only females are affected.",
+      "Y-linked, because no males are affected.",
+      "Autosomal dominant, because the parents show no trait."
+     ],
+     "answer": "A",
+     "why": "Two unaffected parents producing an affected child requires a recessive allele on both sides, and an autosomal locus fits either sex. Dominant inheritance cannot skip the parents."
+    },
+    {
+     "n": 18,
+     "course": "AP English Language",
+     "unit": "Thesis and main idea",
+     "stem": "Passage: Teachers report that phones in class cut discussion. The current policy leaves enforcement to each teacher. Three of five schools have no consistent rule. Which sentence best states the thesis of this opening?",
+     "options": [
+      "Teachers report that phones cut discussion in class.",
+      "The district needs one enforceable phone policy instead of leaving the decision to individual teachers.",
+      "Three of five schools have no consistent rule about phones.",
+      "Some students use phones for research during class."
+     ],
+     "answer": "B",
+     "why": "B states the claim the three details build toward. The others are supporting facts or an unrelated concession."
+    },
+    {
+     "n": 19,
+     "course": "AP Biology",
+     "unit": "Codominance",
+     "stem": "Two people with blood type AB have a child. What phenotypic ratio is expected among their offspring?",
+     "options": [
+      "3 type AB : 1 type O",
+      "1 type A : 1 type AB : 1 type B",
+      "1 type A : 2 type AB : 1 type B",
+      "All offspring will be type AB"
+     ],
+     "answer": "C",
+     "why": "Each parent passes IA or IB at random, giving IAIA (A), two IAIB (AB) and IBIB (B) in a 1:2:1 genotypic and phenotypic ratio."
+    },
+    {
+     "n": 20,
+     "course": "AP English Language",
+     "unit": "Transitions",
+     "stem": "Passage: The committee reviewed the cost estimates twice. It approved the plan without a single revision. Which transition best opens the second sentence?",
+     "options": [
+      "Therefore,",
+      "Likewise,",
+      "Meanwhile,",
+      "Nevertheless,"
+     ],
+     "answer": "D",
+     "why": "The second sentence reports an outcome that runs against what careful review would predict, so a concession signal is the right relation."
+    },
+    {
+     "n": 21,
+     "course": "AP Biology",
+     "unit": "Polygenic inheritance",
+     "stem": "Two pairs of genes with additive effects control grain color in a plant. Which observation would show that the trait is polygenic rather than controlled by one gene with two alleles?",
+     "options": [
+      "Offspring show a continuous range of shades rather than a few distinct classes.",
+      "Offspring fall into exactly two phenotype classes in a 3:1 ratio.",
+      "Affected offspring appear in only one sex.",
+      "Every offspring matches one parent exactly."
+     ],
+     "answer": "A",
+     "why": "Additive alleles at several loci produce many intermediate phenotypes, which a single two-allele locus cannot do; two classes or sex-specific patterns point elsewhere."
+    },
+    {
+     "n": 22,
+     "course": "AP English Language",
+     "unit": "Thesis and main idea",
+     "stem": "An essay notes that the cafeteria closes at 1:30, that most athletes practice until 5, and that campus has no other food service after lunch. Which sentence best states the essay's thesis?",
+     "options": [
+      "The cafeteria closes at 1:30 each school day.",
+      "The cafeteria's closing time leaves athletes with no meal option and should be extended.",
+      "Campus has no other food service after 1:30.",
+      "Athletes should bring food from home."
+     ],
+     "answer": "B",
+     "why": "B states the problem the three facts establish and proposes the response. The others restate details or jump to an unrelated solution."
+    },
+    {
+     "n": 23,
+     "course": "AP Biology",
+     "unit": "Epistasis",
+     "stem": "Two white-flowered plants are crossed and all the offspring are purple. When those offspring self, 9/16 are purple and 7/16 are white. Which interaction explains this result?",
+     "options": [
+      "One gene with incomplete dominance",
+      "Recessive epistasis in a 9:3:4 ratio",
+      "Two genes in one pathway, needing a dominant allele at both for color",
+      "Codominance between two alleles at a single locus"
+     ],
+     "answer": "C",
+     "why": "A 9:7 ratio means color appears only when a dominant allele is present at both loci; the parents were homozygous different whites, and the F1 carried both dominants."
+    },
+    {
+     "n": 24,
+     "course": "AP English Language",
+     "unit": "Sentence combining",
+     "stem": "Passage: The city repaved the road in June. The road had potholes again by September. Residents say the work was rushed. Which revision best combines the sentences into one sentence?",
+     "options": [
+      "The city repaved the road in June, and it had potholes again by September, and residents say the work was rushed.",
+      "Residents say the work was rushed, and the road was repaved in June, and potholes returned by September.",
+      "The city repaved the road in June; the road had potholes by September; residents say rushed.",
+      "The road, repaved in June, had potholes again by September, which residents blame on rushed work."
+     ],
+     "answer": "D",
+     "why": "D keeps the sequence and the causal claim inside one main clause with modifiers. The others stack independent clauses or drop the residents' claim."
+    },
+    {
+     "n": 25,
+     "course": "AP Biology",
+     "unit": "Probability in crosses",
+     "stem": "Two parents are both carriers of an autosomal recessive disorder and already have one affected child. What is the probability that their next two children are both unaffected?",
+     "options": [
+      "9/16",
+      "3/4",
+      "1/16",
+      "3/8"
+     ],
+     "answer": "A",
+     "why": "Each child independently has a 3/4 chance of being unaffected, so two in a row is 3/4 times 3/4, or 9/16."
+    },
+    {
+     "n": 26,
+     "course": "AP English Language",
+     "unit": "Add/delete information",
+     "stem": "A paragraph argues that the school should run a late bus for athletes. One sentence reads: 'A 2019 survey of 400 parents ranked transportation as the top obstacle to after-school programs.' Which decision about the sentence is best?",
+     "options": [
+      "Delete it, because 2019 data is too old to use in an argument.",
+      "Keep it, because the survey supplies direct evidence for the problem the argument addresses.",
+      "Delete it, because the paragraph concerns students rather than parents.",
+      "Keep it, because it repeats the argument's main claim."
+     ],
+     "answer": "B",
+     "why": "The survey is evidence of the specific obstacle the proposal targets, so it strengthens the paragraph. It is neither a repetition nor irrelevant to students."
+    },
+    {
+     "n": 27,
+     "course": "AP Biology",
+     "unit": "X inactivation",
+     "stem": "A woman heterozygous for an X-linked recessive disorder has mild symptoms her homozygous sister does not. Which explanation best fits?",
+     "options": [
+      "The mutant allele behaves dominantly in females.",
+      "Her father contributed two X chromosomes.",
+      "Random X inactivation leaves some of her cells expressing the mutant allele.",
+      "The disorder must actually be autosomal dominant."
+     ],
+     "answer": "C",
+     "why": "In each cell one X is inactivated at random, so a heterozygote has patches of cells using the mutant allele, which can produce mild symptoms."
+    },
+    {
+     "n": 28,
+     "course": "AP English Language",
+     "unit": "Transitions",
+     "stem": "Passage: The new lab safety rules took effect in September. Two classrooms still lack eyewash stations. Which transition best opens the second sentence?",
+     "options": [
+      "Therefore,",
+      "Likewise,",
+      "Namely,",
+      "Still,"
+     ],
+     "answer": "D",
+     "why": "The second sentence reports a gap that persists despite the rules, which is a contrast relation. Therefore and Namely claim the wrong logical link."
+    },
+    {
+     "n": 29,
+     "course": "AP Biology",
+     "unit": "Chromosome structure",
+     "stem": "A chromosome segment breaks and reattaches in reverse order at the same position, with no DNA lost. Which term applies, and what consequence is most likely?",
+     "options": [
+      "An inversion; the genes remain but may be disrupted or misregulated.",
+      "A deletion; the genes in that segment are lost.",
+      "A translocation; the segment joins a different chromosome.",
+      "A duplication; the segment now appears twice."
+     ],
+     "answer": "A",
+     "why": "Reattaching a segment reversed at the same locus is an inversion. No DNA is lost, but a breakpoint can disrupt a gene or change how it is expressed."
+    },
+    {
+     "n": 30,
+     "course": "AP English Language",
+     "unit": "Thesis and main idea",
+     "stem": "Passage: The district prints 40,000 pages of worksheets a month. Most teachers post the same materials online. Students say they rarely use the paper copies. Which sentence best states the paragraph's point?",
+     "options": [
+      "The district prints 40,000 pages of worksheets a month.",
+      "The district wastes money on paper materials that are already available online.",
+      "Students say they rarely use the paper copies.",
+      "Teachers should assign less homework."
+     ],
+     "answer": "B",
+     "why": "B draws the conclusion the three details support. The other choices restate a single detail or change the subject to homework load."
+    },
+    {
+     "n": 31,
+     "course": "AP Biology",
+     "unit": "Independent assortment",
+     "stem": "Which observation from a dihybrid cross of two heterozygotes would support independent assortment of the two genes?",
+     "options": [
+      "All offspring resemble one of the parents.",
+      "The F2 shows a 3:1 ratio for a single trait.",
+      "The F2 shows four phenotype classes near a 9:3:3:1 ratio.",
+      "Only the parental allele combinations appear in the offspring."
+     ],
+     "answer": "C",
+     "why": "Independent assortment predicts the four combined phenotypes in a 9:3:3:1 ratio. Only parental combinations appearing would indicate linkage instead."
+    },
+    {
+     "n": 32,
+     "course": "AP English Language",
+     "unit": "Add/delete information",
+     "stem": "A paragraph argues that the school board should televise its meetings. One sentence reads: 'Minutes from every meeting appear online, but only after the next meeting has already happened.' Which decision about the sentence is best?",
+     "options": [
+      "Delete it, because it contradicts the argument for televising meetings.",
+      "Delete it, because minutes and video are the same thing.",
+      "Keep it, because it repeats the paragraph's main claim.",
+      "Keep it, because it concedes that minutes exist but shows they arrive too late to inform the public."
+     ],
+     "answer": "D",
+     "why": "The sentence grants the counterpoint and then shows why written minutes do not solve the timing problem, so it strengthens the case for live video."
+    },
+    {
+     "n": 33,
+     "course": "AP Biology",
+     "unit": "Dihybrid crosses",
+     "stem": "Two plants heterozygous at two independently assorting loci (AaBb) are crossed. What fraction of the offspring are homozygous recessive at the A locus and show the dominant B phenotype?",
+     "options": [
+      "3/16",
+      "1/16",
+      "9/16",
+      "1/4"
+     ],
+     "answer": "A",
+     "why": "The A locus gives a 1/4 chance of aa and the B locus a 3/4 chance of the dominant phenotype, so the combined probability is 1/4 times 3/4, or 3/16."
     }
    ]
   }
