@@ -1,678 +1,12 @@
 {
  "id": "apbio",
  "title": "AP Biology — Unit 5 Heredity",
- "generated": "2026-12-12",
+ "generated": "2026-12-15",
  "source": "Teacher slide decks Ch 13 (slides 1-51), Ch 14 (1-75), Ch 15 (1-49) plus Carter's Punnett practice page and 'Genetics Practice 4: Pedigrees' worksheet. Unit 5 test: Friday 2026-12-11.",
  "courses": [
   "AP Biology"
  ],
  "sets": [
-  {
-   "set": 3,
-   "generated": "2026-12-09",
-   "questions": [
-    {
-     "n": 1,
-     "course": "AP Biology",
-     "unit": "Recessive signature",
-     "stem": "A trait appears in a child whose two parents are unaffected. Which mode does this prove?",
-     "options": [
-      "Recessive, because the allele hid in both parents",
-      "Dominant, because the allele hid in both parents",
-      "Y-linked, because only one parent carries the allele",
-      "Mitochondrial, because only one parent carries the allele"
-     ],
-     "answer": "A",
-     "why": "A dominant allele cannot hide; when neither parent shows the trait but a child does, both parents must be carriers.",
-     "option_words": [
-      8,
-      8,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 2,
-     "course": "AP Biology",
-     "unit": "Dominant signature",
-     "stem": "Every affected person in a pedigree has an affected parent. Which mode does this fit?",
-     "options": [
-      "Recessive, because the allele never skips a generation",
-      "Dominant, because the allele never skips a generation",
-      "Mitochondrial, because fathers transmit it to sons",
-      "Y-linked, because every affected parent is male"
-     ],
-     "answer": "B",
-     "why": "Continuous vertical transmission is the signature of a dominant allele, which shows whenever it is present.",
-     "option_words": [
-      8,
-      8,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 3,
-     "course": "AP Biology",
-     "unit": "X-linked recessive",
-     "stem": "Only males are affected and no affected father has an affected son. Which mode fits?",
-     "options": [
-      "X-linked dominant, transmitted by carrier mothers",
-      "Autosomal recessive, transmitted by carrier mothers",
-      "X-linked recessive, transmitted by carrier mothers",
-      "Autosomal dominant, transmitted by carrier mothers"
-     ],
-     "answer": "C",
-     "why": "Fathers give sons a Y, so an X-linked allele cannot pass father to son; affected males inherit it from carrier mothers.",
-     "option_words": [
-      6,
-      6,
-      6,
-      6
-     ]
-    },
-    {
-     "n": 4,
-     "course": "AP Biology",
-     "unit": "X-linked dominant",
-     "stem": "An affected father has four daughters, all affected, and three sons, none affected. Which mode fits?",
-     "options": [
-      "X-linked recessive, because daughters inherit his only X",
-      "Autosomal dominant, because half the children are affected",
-      "Y-linked, because only his sons could inherit the allele",
-      "X-linked dominant, because daughters inherit his only X"
-     ],
-     "answer": "D",
-     "why": "A dominant allele on his single X reaches every daughter, and sons receive the unaffected Y, which is diagnostic.",
-     "option_words": [
-      8,
-      8,
-      9,
-      8
-     ]
-    },
-    {
-     "n": 5,
-     "course": "AP Biology",
-     "unit": "Y-linked",
-     "stem": "A trait appears in every son of an affected father and in no daughter. Which mode fits?",
-     "options": [
-      "Y-linked, because only males carry and transmit the Y",
-      "X-linked recessive, because only males show the trait",
-      "Mitochondrial, because fathers transmit it to children",
-      "Autosomal dominant, because every generation is affected"
-     ],
-     "answer": "A",
-     "why": "The Y passes from father to son only, so a Y-linked allele appears in every son and never in a daughter.",
-     "option_words": [
-      9,
-      8,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 6,
-     "course": "AP Biology",
-     "unit": "Mitochondrial",
-     "stem": "An affected mother passes a disorder to all her children; an affected father passes it to none. Which mode?",
-     "options": [
-      "X-linked dominant, because mothers pass X to all children",
-      "Mitochondrial, because the egg supplies all the cytoplasm",
-      "Autosomal dominant, because one copy is enough to show",
-      "Y-linked, because only fathers transmit the allele"
-     ],
-     "answer": "B",
-     "why": "Mitochondria come from the egg, so maternal inheritance reaches all children while paternal mitochondria are not inherited.",
-     "option_words": [
-      9,
-      8,
-      9,
-      7
-     ]
-    },
-    {
-     "n": 7,
-     "course": "AP Biology",
-     "unit": "Recessive genotypes",
-     "stem": "Unaffected parents have an affected child. What are the parents' genotypes?",
-     "options": [
-      "Both parents are homozygous for the dominant allele",
-      "One parent is homozygous recessive and one is not",
-      "Both parents are heterozygous carriers of the allele",
-      "One parent is homozygous dominant and one is not"
-     ],
-     "answer": "C",
-     "why": "Each parent must contribute a recessive allele, so both are Aa and neither shows the trait.",
-     "option_words": [
-      8,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 8,
-     "course": "AP Biology",
-     "unit": "Carrier probability",
-     "stem": "An unaffected sibling of an affected child in a recessive family. What is the chance this sibling is a carrier?",
-     "options": [
-      "One quarter, because only one genotype class is a carrier",
-      "One half, because half of all offspring are carriers",
-      "One third, because only one class out of three is unaffected",
-      "Two thirds, because unaffected children split one to two"
-     ],
-     "answer": "D",
-     "why": "Among the unaffected children the ratio is 1 AA to 2 Aa, so two of every three unaffected siblings carry the allele.",
-     "option_words": [
-      10,
-      9,
-      11,
-      9
-     ]
-    },
-    {
-     "n": 9,
-     "course": "AP Biology",
-     "unit": "Carrier mother sons",
-     "stem": "A carrier mother and an unaffected father have sons. What fraction of sons are affected by an X-linked recessive trait?",
-     "options": [
-      "One half, because half the sons receive her recessive X",
-      "One quarter, because half the sons receive her recessive X",
-      "All sons, because every son receives an X from her",
-      "No sons, because the father contributes the Y chromosome"
-     ],
-     "answer": "A",
-     "why": "Each son takes one of the mother's two X chromosomes, so half inherit the allele and show the trait.",
-     "option_words": [
-      10,
-      10,
-      10,
-      9
-     ]
-    },
-    {
-     "n": 10,
-     "course": "AP Biology",
-     "unit": "Carrier mother daughters",
-     "stem": "Those same parents have daughters. What fraction of the daughters are affected by the X-linked recessive trait?",
-     "options": [
-      "One half, because each daughter receives a normal X from her father",
-      "None, because each daughter receives a normal X from her father",
-      "All, because each daughter receives a normal X from her father",
-      "One quarter, because each daughter receives a normal X from her father"
-     ],
-     "answer": "B",
-     "why": "A daughter gets the father's only X, which is normal, so she can be a carrier but never affected in this cross.",
-     "option_words": [
-      12,
-      11,
-      11,
-      12
-     ]
-    },
-    {
-     "n": 11,
-     "course": "AP Biology",
-     "unit": "Carrier daughters",
-     "stem": "A carrier mother and unaffected father have daughters. What fraction are carriers?",
-     "options": [
-      "One quarter, because each daughter takes one maternal X",
-      "All daughters, because the mother carries the allele",
-      "One half, because each daughter takes one maternal X",
-      "No daughters, because the father's X is normal"
-     ],
-     "answer": "C",
-     "why": "Half the daughters inherit the mother's recessive X and become carriers, while the rest inherit her normal X.",
-     "option_words": [
-      9,
-      8,
-      9,
-      8
-     ]
-    },
-    {
-     "n": 12,
-     "course": "AP Biology",
-     "unit": "Affected father",
-     "stem": "An affected father with an X-linked recessive trait has daughters with a homozygous normal woman. What are the daughters?",
-     "options": [
-      "All affected, because they inherit his affected X",
-      "Half carriers, because they inherit his affected X",
-      "None carriers, because they inherit his affected X",
-      "All carriers, because they inherit his affected X"
-     ],
-     "answer": "D",
-     "why": "Daughters receive his only X, which carries the allele, but the mother's normal X keeps them unaffected, so all are carriers.",
-     "option_words": [
-      8,
-      8,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 13,
-     "course": "AP Biology",
-     "unit": "X-linked dominant",
-     "stem": "An affected mother with an X-linked dominant trait has children with an unaffected father. What fraction are affected?",
-     "options": [
-      "One half of all children, sons and daughters alike",
-      "All daughters and no sons, whatever the father is",
-      "One quarter of all children, sons and daughters alike",
-      "All sons and no daughters, whatever the father is"
-     ],
-     "answer": "A",
-     "why": "She has one affected and one normal X, so each child has a ½ chance regardless of sex; the father contributes the normal X to daughters.",
-     "option_words": [
-      9,
-      9,
-      9,
-      9
-     ]
-    },
-    {
-     "n": 14,
-     "course": "AP Biology",
-     "unit": "Y-linked limit",
-     "stem": "Why does a Y-linked trait never appear in a female?",
-     "options": [
-      "Females have two Y chromosomes that mask the allele",
-      "Females have no Y chromosome to carry the allele",
-      "Females inactivate the Y chromosome in every cell",
-      "Females inherit the allele only from their mothers"
-     ],
-     "answer": "B",
-     "why": "The allele exists only on the Y, and a female's sex chromosomes are XX, so she cannot carry or express it.",
-     "option_words": [
-      9,
-      9,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 15,
-     "course": "AP Biology",
-     "unit": "Mitochondrial limit",
-     "stem": "An affected father has children with an unaffected woman. What fraction inherit his mitochondrial disorder?",
-     "options": [
-      "All, because he passes his mitochondria to every child",
-      "Half, because each child inherits one set of mitochondria",
-      "None, because sperm mitochondria are not passed on",
-      "All daughters but no sons, because daughters inherit cytoplasm"
-     ],
-     "answer": "C",
-     "why": "Mitochondria are inherited through the egg, so a father's mitochondrial mutation reaches none of his children.",
-     "option_words": [
-      9,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 16,
-     "course": "AP Biology",
-     "unit": "ZW system",
-     "stem": "In birds, which sex chromosomes belong to which sex?",
-     "options": [
-      "Males are ZW and females are ZZ",
-      "Males are XX and females are XY",
-      "Males are XY and females are XX",
-      "Males are ZZ and females are ZW"
-     ],
-     "answer": "D",
-     "why": "Birds reverse the mammal pattern: the male is ZZ and the female is ZW, which makes the female the heterogametic sex.",
-     "option_words": [
-      7,
-      7,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 17,
-     "course": "AP Biology",
-     "unit": "ZW inheritance",
-     "stem": "In birds, which parent's gamete determines the sex of the offspring?",
-     "options": [
-      "The female's, because she can contribute Z or W",
-      "The male's, because he can contribute Z or W",
-      "Either parent equally, because both are heterogametic",
-      "Neither, because sex is set by incubation temperature"
-     ],
-     "answer": "A",
-     "why": "The male gives Z to every offspring, so the female's Z egg or W egg decides whether the chick is ZZ or ZW.",
-     "option_words": [
-      9,
-      9,
-      7,
-      8
-     ]
-    },
-    {
-     "n": 18,
-     "course": "AP Biology",
-     "unit": "ZW sex ratio",
-     "stem": "A ZZ male is crossed with a ZW female. What sex ratio do the offspring show?",
-     "options": [
-      "All male, because the father contributes only Z sperm",
-      "One to one, because the female makes equal Z and W eggs",
-      "All female, because the mother contributes only W eggs",
-      "Three to one male, because Z is dominant over W"
-     ],
-     "answer": "B",
-     "why": "The female's eggs are half Z and half W, so half the offspring are ZZ sons and half ZW daughters.",
-     "option_words": [
-      9,
-      12,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 19,
-     "course": "AP Biology",
-     "unit": "ZW recessive",
-     "stem": "A recessive allele sits on the Z chromosome of birds. Why does a daughter express it with only one copy?",
-     "options": [
-      "She is ZZ, so she has two Z chromosomes that mask it",
-      "She has no Z chromosome, so the allele is unopposed",
-      "She is ZW, so she has just one Z chromosome",
-      "She inherits two W chromosomes that express the allele"
-     ],
-     "answer": "C",
-     "why": "A ZW daughter has a single Z, so one recessive allele is enough, unlike a ZZ son who carries two copies.",
-     "option_words": [
-      12,
-      10,
-      10,
-      9
-     ]
-    },
-    {
-     "n": 20,
-     "course": "AP Biology",
-     "unit": "ZW daughters",
-     "stem": "A Z^B Z^b male is crossed with a Z^B W female. What phenotypes do the daughters show?",
-     "options": [
-      "All dominant, because the father gives a dominant Z",
-      "All recessive, because the mother gives a W chromosome",
-      "Half recessive and half lethal, because W carries no allele",
-      "Half dominant and half recessive, because the mother gives Z or W"
-     ],
-     "answer": "D",
-     "why": "Daughters take the father's Z, which is B or b half the time, plus W; the b daughter has no second Z to mask it.",
-     "option_words": [
-      9,
-      9,
-      10,
-      12
-     ]
-    },
-    {
-     "n": 21,
-     "course": "AP Biology",
-     "unit": "ZW sons",
-     "stem": "Which phenotypes appear among the sons of a Z^B Z^b male and a Z^B W female?",
-     "options": [
-      "All dominant, because every son carries at least one Z^B",
-      "Half dominant and half recessive, because they take Z or W",
-      "All recessive, because the mother contributes the allele",
-      "All dominant only if the mother is homozygous dominant"
-     ],
-     "answer": "A",
-     "why": "Sons are ZZ: one Z from the father and one from the mother, and the mother's Z^B is dominant, so all sons show it.",
-     "option_words": [
-      10,
-      11,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 22,
-     "course": "AP Biology",
-     "unit": "mtDNA age",
-     "stem": "Why are age-related mitochondrial mutations in females more consequential for the next generation?",
-     "options": [
-      "Her mutations are repaired before fertilization occurs",
-      "Her oocytes pass the mutations to every child she has",
-      "Her mutations affect only her own somatic tissues",
-      "Her mutations are removed by the father's mitochondria"
-     ],
-     "answer": "B",
-     "why": "Oocytes are made early and carry their mitochondrial DNA forward, so mutations accumulated by the mother reach all her children.",
-     "option_words": [
-      7,
-      10,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 23,
-     "course": "AP Biology",
-     "unit": "Paternal mtDNA",
-     "stem": "Why does a father's mitochondrial mutation not reach his children?",
-     "options": [
-      "Sperm mitochondria are destroyed before they mutate",
-      "Sperm mitochondria are inherited only by daughters",
-      "Sperm contribute essentially no mitochondria to the zygote",
-      "Sperm mitochondria are replaced by nuclear genes"
-     ],
-     "answer": "C",
-     "why": "The zygote's mitochondria come from the egg, so paternal mitochondrial DNA is effectively excluded from inheritance.",
-     "option_words": [
-      7,
-      7,
-      8,
-      7
-     ]
-    },
-    {
-     "n": 24,
-     "course": "AP Biology",
-     "unit": "Rule out X-linked dominant",
-     "stem": "An affected father has an unaffected daughter. Which mode is ruled out?",
-     "options": [
-      "X-linked recessive, because all his daughters would be affected",
-      "Autosomal dominant, because half his daughters would be affected",
-      "Mitochondrial, because all his children would be affected",
-      "X-linked dominant, because all his daughters would be affected"
-     ],
-     "answer": "D",
-     "why": "A dominant allele on his only X must reach every daughter, so one unaffected daughter rules X-linked dominant out.",
-     "option_words": [
-      9,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 25,
-     "course": "AP Biology",
-     "unit": "Rule out recessive",
-     "stem": "Both parents are affected and they have an unaffected child. Which mode is ruled out?",
-     "options": [
-      "Recessive, because affected parents would give all affected children",
-      "Dominant, because affected parents would give all affected children",
-      "X-linked recessive, because affected parents would give all affected children",
-      "Y-linked, because affected fathers give affected sons always"
-     ],
-     "answer": "A",
-     "why": "If the trait were recessive, both parents would be homozygous recessive and every child would have to be affected.",
-     "option_words": [
-      9,
-      9,
-      10,
-      8
-     ]
-    },
-    {
-     "n": 26,
-     "course": "AP Biology",
-     "unit": "Unaffected sibling genotype",
-     "stem": "An unaffected child in a recessive pedigree has two carrier parents. What genotype is possible?",
-     "options": [
-      "Only homozygous dominant, because carriers show the trait",
-      "Either homozygous dominant or heterozygous, in a one to two ratio",
-      "Only heterozygous, because one recessive allele is present",
-      "Either homozygous recessive or heterozygous, in a one to two ratio"
-     ],
-     "answer": "B",
-     "why": "The child has no recessive phenotype, so the genotype is AA or Aa, and those classes occur one to two.",
-     "option_words": [
-      8,
-      11,
-      8,
-      11
-     ]
-    },
-    {
-     "n": 27,
-     "course": "AP Biology",
-     "unit": "Two carrier parents",
-     "stem": "Two carriers of a recessive allele have a child. What is the chance the child is affected?",
-     "options": [
-      "One half, because only the homozygous recessive class is affected",
-      "Three quarters, because only the homozygous recessive class is affected",
-      "One quarter, because only the homozygous recessive class is affected",
-      "None, because both parents are phenotypically normal"
-     ],
-     "answer": "C",
-     "why": "Aa × Aa gives ¼ aa, and only that class lacks a dominant allele to prevent the disorder.",
-     "option_words": [
-      10,
-      10,
-      10,
-      7
-     ]
-    },
-    {
-     "n": 28,
-     "course": "AP Biology",
-     "unit": "Two children",
-     "stem": "Two carriers have two children. What is the chance both are affected?",
-     "options": [
-      "One eighth, because the two conceptions are independent",
-      "One quarter, because the two conceptions are independent",
-      "One half, because the two conceptions are independent",
-      "One sixteenth, because the two conceptions are independent"
-     ],
-     "answer": "D",
-     "why": "Each child has a ¼ chance and neither outcome changes the other, so the joint probability is 1/16.",
-     "option_words": [
-      8,
-      8,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 29,
-     "course": "AP Biology",
-     "unit": "Allele source",
-     "stem": "An affected son has an X-linked recessive trait. Where did his allele come from?",
-     "options": [
-      "His mother, because his X chromosome is maternal",
-      "His father, because his X chromosome is paternal",
-      "Either parent, because both give him an X chromosome",
-      "A new mutation, because his mother is unaffected"
-     ],
-     "answer": "A",
-     "why": "Sons receive Y from the father and X from the mother, so an X-linked allele always traces through the mother.",
-     "option_words": [
-      8,
-      8,
-      9,
-      8
-     ]
-    },
-    {
-     "n": 30,
-     "course": "AP Biology",
-     "unit": "Mito vs X-linked",
-     "stem": "How does mitochondrial inheritance differ from X-linked inheritance?",
-     "options": [
-      "Fathers pass mitochondria but no X to daughters",
-      "Fathers pass X to daughters but pass no mitochondria",
-      "Mothers pass neither X nor mitochondria to sons",
-      "Mothers pass mitochondria only to their daughters"
-     ],
-     "answer": "B",
-     "why": "Both are maternal in effect for sons, but a father still gives his daughters an X, while he gives no mitochondria to anyone.",
-     "option_words": [
-      8,
-      9,
-      8,
-      7
-     ]
-    },
-    {
-     "n": 31,
-     "course": "AP Biology",
-     "unit": "Y vs X-linked",
-     "stem": "An affected father passes a trait to every son. How do you tell Y-linked from X-linked recessive?",
-     "options": [
-      "Y-linked affects about half the sons; X-linked recessive affects all",
-      "Y-linked is passed through daughters; X-linked recessive is not",
-      "Y-linked affects all sons; X-linked recessive affects about half",
-      "Y-linked shows in both sexes; X-linked recessive only in males"
-     ],
-     "answer": "C",
-     "why": "An X-linked recessive allele from an affected father goes to daughters, not sons, so all sons affected means Y-linked.",
-     "option_words": [
-      10,
-      9,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 32,
-     "course": "AP Biology",
-     "unit": "Dominant probability",
-     "stem": "An affected heterozygote for an autosomal dominant trait has children with an unaffected partner. What fraction of children are affected?",
-     "options": [
-      "One quarter, because each child inherits one allele from each parent",
-      "All children, because the trait is dominant and never skips",
-      "None, because the unaffected parent masks the allele",
-      "One half, because each child inherits one allele from each parent"
-     ],
-     "answer": "D",
-     "why": "The affected parent has one dominant and one recessive allele, so each child has a ½ chance of inheriting the dominant one.",
-     "option_words": [
-      11,
-      10,
-      8,
-      11
-     ]
-    },
-    {
-     "n": 33,
-     "course": "AP Biology",
-     "unit": "Sex bias reading",
-     "stem": "Females are affected about twice as often as males in a pedigree. Which mode does that suggest?",
-     "options": [
-      "X-linked dominant, because affected fathers reach every daughter",
-      "X-linked recessive, because affected fathers reach every daughter",
-      "Y-linked, because affected fathers reach every daughter",
-      "Autosomal recessive, because affected fathers reach every daughter"
-     ],
-     "answer": "A",
-     "why": "An affected father passes an X-linked dominant allele to all daughters and no sons, which skews the sex ratio toward females.",
-     "option_words": [
-      8,
-      8,
-      7,
-      8
-     ]
-    }
-   ]
-  },
   {
    "set": 4,
    "generated": "2026-12-09",
@@ -2670,666 +2004,1332 @@
      "answer": "A"
     }
    ]
+  },
+  {
+   "set": 7,
+   "generated": "2026-12-15",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "epistasis",
+     "stem": "In a flower, enzyme A converts a colorless precursor to a yellow intermediate, and enzyme B converts that intermediate to red pigment. A plant heterozygous for both genes is self-fertilized. Assuming independent assortment, what fraction of the offspring are red?",
+     "correct": "9/16, because red pigment requires at least one functional A allele and one functional B allele.",
+     "distractors": [
+      "3/16, because the B enzyme can make red pigment directly from the colorless precursor.",
+      "1/16, because only a plant homozygous dominant at both loci can complete the pathway.",
+      "7/16, because any plant with a dominant allele at either locus makes red pigment."
+     ],
+     "why": "Red requires A_ B_ (9/16). If aa blocks the first step, B cannot produce red from the precursor, so 3/16 and 7/16 reflect the misconception that either enzyme alone suffices.",
+     "n": 1,
+     "options": [
+      "9/16, because red pigment requires at least one functional A allele and one functional B allele.",
+      "7/16, because any plant with a dominant allele at either locus makes red pigment.",
+      "1/16, because only a plant homozygous dominant at both loci can complete the pathway.",
+      "3/16, because the B enzyme can make red pigment directly from the colorless precursor."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-inactivation",
+     "stem": "A female cat heterozygous at an X-linked coat-color locus shows patches of orange and black fur, while a male cat with the same heterozygous genotype cannot exist. Which mechanism best explains the patches?",
+     "correct": "One X chromosome is randomly inactivated in each early embryonic cell, and that choice is inherited by the cell's descendants.",
+     "distractors": [
+      "Crossing over between the two X chromosomes during meiosis produces patches in the adult skin.",
+      "The orange allele is expressed only in cells that have lost their Y chromosome.",
+      "Nondisjunction during early mitosis produces patches of cells lacking the black allele."
+     ],
+     "why": "Random X-inactivation after fertilization creates clonal patches of orange and black cells. The crossover option mistakes meiotic recombination for a somatic event, and the other options propose chromosome loss rather than inactivation.",
+     "n": 2,
+     "options": [
+      "The orange allele is expressed only in cells that have lost their Y chromosome.",
+      "One X chromosome is randomly inactivated in each early embryonic cell, and that choice is inherited by the cell's descendants.",
+      "Nondisjunction during early mitosis produces patches of cells lacking the black allele.",
+      "Crossing over between the two X chromosomes during meiosis produces patches in the adult skin."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "meiosis cohesion",
+     "stem": "In meiosis, cohesion along chromosome arms is removed in anaphase I, but cohesion at the centromere is protected until anaphase II. What does this protection accomplish?",
+     "correct": "Sister chromatids remain attached through meiosis I and separate only in meiosis II.",
+     "distractors": [
+      "Homologous chromosomes fail to pair during prophase I.",
+      "Crossing over is prevented between nonsister chromatids.",
+      "Chromosome number doubles before meiosis II."
+     ],
+     "why": "Centromeric cohesin keeps sister chromatids attached after homologs separate in anaphase I, so meiosis II can separate sisters. The pairing option confuses cohesion with synapsis, and the doubling option ignores that meiosis II follows without S phase.",
+     "n": 3,
+     "options": [
+      "Chromosome number doubles before meiosis II.",
+      "Crossing over is prevented between nonsister chromatids.",
+      "Sister chromatids remain attached through meiosis I and separate only in meiosis II.",
+      "Homologous chromosomes fail to pair during prophase I."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "polyploidy",
+     "stem": "A triploid plant (3n) is viable but produces almost no viable gametes. Which best explains this?",
+     "correct": "During meiosis, three homologs cannot segregate evenly, so gametes receive unbalanced chromosome sets.",
+     "distractors": [
+      "Triploids cannot replicate DNA because there are three copies of each chromosome.",
+      "Crossing over cannot occur in triploids, so all chromosomes remain attached.",
+      "Triploids undergo mitosis instead of meiosis and produce diploid gametes."
+     ],
+     "why": "Three homologs cannot pair and segregate evenly, so most gametes are aneuploid. The replication option mistakes extra chromosome copies for a block to DNA synthesis, and the mitosis option invents a switch in division type.",
+     "n": 4,
+     "options": [
+      "Crossing over cannot occur in triploids, so all chromosomes remain attached.",
+      "Triploids undergo mitosis instead of meiosis and produce diploid gametes.",
+      "Triploids cannot replicate DNA because there are three copies of each chromosome.",
+      "During meiosis, three homologs cannot segregate evenly, so gametes receive unbalanced chromosome sets."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "chromosomal inheritance",
+     "stem": "A white-eyed female Drosophila (X^wX^w) is crossed with a red-eyed male (X^+Y). Rarely, a white-eyed daughter and a red-eyed son appear. Which maternal event best explains these two exceptional offspring?",
+     "correct": "Maternal nondisjunction produces an X^wX^w egg fertilized by a Y sperm and an O egg fertilized by an X^+ sperm.",
+     "distractors": [
+      "Paternal nondisjunction produces an X^+Y sperm that fertilizes an X^w egg, and an O sperm fertilizes another X^w egg.",
+      "Crossing over in the mother produces X^w and X^+ eggs, which are fertilized by Y and X^+ sperm.",
+      "A mutation changes the father's X^+ allele to X^w in some sperm, producing white daughters and red sons."
+     ],
+     "why": "The white daughter is X^wX^wY (XXY female) from an XX egg plus Y sperm, and the red son is X^+O (XO male) from an O egg plus X^+ sperm. The paternal option reverses which parent supplied the abnormal gamete.",
+     "n": 5,
+     "options": [
+      "Maternal nondisjunction produces an X^wX^w egg fertilized by a Y sperm and an O egg fertilized by an X^+ sperm.",
+      "Paternal nondisjunction produces an X^+Y sperm that fertilizes an X^w egg, and an O sperm fertilizes another X^w egg.",
+      "A mutation changes the father's X^+ allele to X^w in some sperm, producing white daughters and red sons.",
+      "Crossing over in the mother produces X^w and X^+ eggs, which are fertilized by Y and X^+ sperm."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "multiple alleles",
+     "stem": "A parent with blood type AB and a parent with blood type O have a child. Which set of ABO phenotypes is possible among their children?",
+     "correct": "Type A or type B only.",
+     "distractors": [
+      "Type A, type B, type AB, or type O",
+      "Type AB only",
+      "Type O only"
+     ],
+     "why": "The AB parent contributes IA or IB, and the O parent contributes i, so children are IAi (A) or IBi (B). The four-type option wrongly assumes each parent can contribute both i and A/B alleles.",
+     "n": 6,
+     "options": [
+      "Type AB only",
+      "Type A or type B only.",
+      "Type A, type B, type AB, or type O",
+      "Type O only"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "incomplete dominance",
+     "stem": "In snapdragons, flower color shows incomplete dominance: red (C^R C^R) crossed with white (C^W C^W) gives pink F1 plants. The F1 plants are self-fertilized. What phenotypic ratio is expected in the F2?",
+     "correct": "1 red : 2 pink : 1 white",
+     "distractors": [
+      "3 red : 1 white",
+      "1 red : 2 white : 1 pink",
+      "9 red : 3 pink : 4 white"
+     ],
+     "why": "Heterozygotes are pink, so the 1:2:1 genotypic ratio is also the phenotypic ratio; the 3:1 option wrongly applies complete dominance to a single-dose intermediate phenotype.",
+     "n": 7,
+     "options": [
+      "1 red : 2 white : 1 pink",
+      "3 red : 1 white",
+      "1 red : 2 pink : 1 white",
+      "9 red : 3 pink : 4 white"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "complete linkage",
+     "stem": "In a plant, genes A and B are completely linked on the same chromosome with no crossing over between them. A plant of genotype AABB is crossed with aabb, and the F1 is self-fertilized. What phenotypic ratio is expected in the F2?",
+     "correct": "3 dominant for both : 1 recessive for both",
+     "distractors": [
+      "9 dominant for both : 3 dominant A : 3 dominant B : 1 recessive for both",
+      "1 dominant for both : 2 dominant A only : 1 dominant B only",
+      "1 dominant for both : 1 dominant A only : 1 dominant B only : 1 recessive for both"
+     ],
+     "why": "The F1 produces only AB and ab gametes because the genes are completely linked, so the F2 is 3 A_B_ : 1 aabb. The 9:3:3:1 option assumes independent assortment.",
+     "n": 8,
+     "options": [
+      "1 dominant for both : 1 dominant A only : 1 dominant B only : 1 recessive for both",
+      "1 dominant for both : 2 dominant A only : 1 dominant B only",
+      "9 dominant for both : 3 dominant A : 3 dominant B : 1 recessive for both",
+      "3 dominant for both : 1 recessive for both"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "linkage phase",
+     "stem": "A testcross of a heterozygous plant produces 460 offspring with both dominant traits, 440 with both recessive traits, 55 with dominant A and recessive b, and 45 with recessive a and dominant B. Which arrangement of alleles is in the heterozygous parent?",
+     "correct": "The dominant alleles are coupled: AB on one chromosome and ab on the other.",
+     "distractors": [
+      "The dominant alleles are in repulsion: Ab on one chromosome and aB on the other.",
+      "The genes assort independently because all four classes appear.",
+      "The genes are on different chromosomes but one is sex-linked."
+     ],
+     "why": "The two most frequent classes (both dominant and both recessive) are parental, so A and B are on the same homolog and a and b on the other. The repulsion option would make the mixed classes the most frequent.",
+     "n": 9,
+     "options": [
+      "The dominant alleles are coupled: AB on one chromosome and ab on the other.",
+      "The genes are on different chromosomes but one is sex-linked.",
+      "The genes assort independently because all four classes appear.",
+      "The dominant alleles are in repulsion: Ab on one chromosome and aB on the other."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "chromosomal translocation",
+     "stem": "A phenotypically normal person has 45 chromosomes, including a Robertsonian translocation that joins the long arms of chromosome 14 and chromosome 21 onto one centromere. Why is the person phenotypically normal?",
+     "correct": "Almost all genes from both chromosomes are still present in two copies, even though two chromosomes are attached as one.",
+     "distractors": [
+      "The translocation deletes all genes on the short arms, which do not affect phenotype.",
+      "The person is haploid for chromosome 21, so no imbalance occurs.",
+      "The translocation creates an extra chromosome 21, causing Down syndrome."
+     ],
+     "why": "Joining two long arms reduces chromosome count by one but preserves nearly all gene copies; the extra-copy option confuses a balanced translocation with trisomy 21.",
+     "n": 10,
+     "options": [
+      "The translocation deletes all genes on the short arms, which do not affect phenotype.",
+      "Almost all genes from both chromosomes are still present in two copies, even though two chromosomes are attached as one.",
+      "The translocation creates an extra chromosome 21, causing Down syndrome.",
+      "The person is haploid for chromosome 21, so no imbalance occurs."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "inversion heterozygote",
+     "stem": "An inversion heterozygote forms a loop when homologous chromosomes synapse in prophase I. A crossover inside the loop produces chromatids with duplications and deletions. What is the usual consequence for the recombinant gametes?",
+     "correct": "They are unbalanced and often inviable, so recombination inside the inversion is effectively suppressed.",
+     "distractors": [
+      "They are normal because the loop restores the original gene order.",
+      "They carry double crossovers that restore balance.",
+      "They are duplicated for the entire chromosome set, producing polyploid gametes."
+     ],
+     "why": "A crossover within an inversion loop yields unbalanced chromatids with duplications or deletions, so balanced recombinants are rare; the loop-restores-order option ignores the altered gene order.",
+     "n": 11,
+     "options": [
+      "They are duplicated for the entire chromosome set, producing polyploid gametes.",
+      "They carry double crossovers that restore balance.",
+      "They are unbalanced and often inviable, so recombination inside the inversion is effectively suppressed.",
+      "They are normal because the loop restores the original gene order."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Lethal alleles",
+     "stem": "In a mouse strain, two yellow mice are mated repeatedly. Among 143 offspring, 94 are yellow and 49 are non-yellow. All non-yellow offspring breed true. Which conclusion is best supported?",
+     "correct": "The yellow allele is dominant for coat color and is lethal when homozygous.",
+     "distractors": [
+      "The yellow allele is recessive and the non-yellow allele is dominant.",
+      "The two loci show incomplete dominance, producing an intermediate coat color.",
+      "The yellow allele is sex-linked and carried on the X chromosome."
+     ],
+     "why": "The 94:49 split is about 2:1; yellow parents producing non-yellow young shows yellow is dominant, and the missing homozygous yellow class indicates lethality. The recessive distractor ignores that yellow × yellow cannot produce non-yellow offspring.",
+     "n": 12,
+     "options": [
+      "The yellow allele is recessive and the non-yellow allele is dominant.",
+      "The two loci show incomplete dominance, producing an intermediate coat color.",
+      "The yellow allele is sex-linked and carried on the X chromosome.",
+      "The yellow allele is dominant for coat color and is lethal when homozygous."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Polygenic inheritance",
+     "stem": "Two true-breeding wheat lines with intermediate red grain color are crossed. The F1 plants are intermediate. Among 2,560 F2 plants, five color classes appear in counts 160, 640, 960, 640, and 160. Which conclusion is best supported?",
+     "correct": "Two independently assorting genes with additive effects control grain color.",
+     "distractors": [
+      "One gene with incomplete dominance controls grain color.",
+      "The two genes are completely linked and inherited as a single unit.",
+      "One dominant allele at either of two loci produces red pigment, giving a 9:7 ratio."
+     ],
+     "why": "The counts fit 1:4:6:4:1, the binomial expansion for two additive loci. The incomplete-dominance distractor expects three classes, and the 9:7 distractor expects complementary epistasis, not five classes.",
+     "n": 13,
+     "options": [
+      "Two independently assorting genes with additive effects control grain color.",
+      "The two genes are completely linked and inherited as a single unit.",
+      "One gene with incomplete dominance controls grain color.",
+      "One dominant allele at either of two loci produces red pigment, giving a 9:7 ratio."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hardy-Weinberg",
+     "stem": "A sample of 1,000 individuals from a large population includes 640 with the dominant phenotype and 360 with the recessive phenotype. If the population is at Hardy-Weinberg equilibrium, how many of the 1,000 individuals are expected to be heterozygous?",
+     "correct": "480 individuals",
+     "distractors": [
+      "640 individuals",
+      "360 individuals",
+      "160 individuals"
+     ],
+     "why": "Recessive phenotype gives q² = 0.36, so q = 0.6 and p = 0.4; 2pq = 0.48, or 480 heterozygotes. The wrong choices confuse the heterozygote count with the dominant phenotype count, the recessive count, or p².",
+     "n": 14,
+     "options": [
+      "160 individuals",
+      "480 individuals",
+      "640 individuals",
+      "360 individuals"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Multiple alleles",
+     "stem": "Two parents have four children whose ABO blood types are A, B, AB, and O. Neither parent has type O blood. What are the parents' genotypes?",
+     "correct": "I^A i and I^B i",
+     "distractors": [
+      "I^A I^A and I^B i",
+      "I^A I^B and I^B i",
+      "I^A i and I^B I^B"
+     ],
+     "why": "An O child must be ii, so each parent must contribute i; the A and B phenotypes then require I^A i and I^B i. The wrong genotypes leave at least one parent unable to contribute i, making an O child impossible.",
+     "n": 15,
+     "options": [
+      "I^A I^B and I^B i",
+      "I^A I^A and I^B i",
+      "I^A i and I^B i",
+      "I^A i and I^B I^B"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Epistasis",
+     "stem": "Two black Labrador retrievers are mated repeatedly. Of 320 puppies, 180 are black, 60 are chocolate, and 80 are yellow. Which conclusion is best supported?",
+     "correct": "A recessive allele at the E locus masks the B/b locus, producing yellow dogs.",
+     "distractors": [
+      "The B and E genes are completely linked and inherited as a single unit.",
+      "Yellow coat color is dominant to black and chocolate.",
+      "Coat color shows incomplete dominance between black and chocolate."
+     ],
+     "why": "The 180:60:80 counts simplify to 9:3:4, the signature of recessive epistasis in which ee masks B/b. Complete linkage would not give three classes in these proportions, and incomplete dominance would produce an intermediate color.",
+     "n": 16,
+     "options": [
+      "The B and E genes are completely linked and inherited as a single unit.",
+      "Coat color shows incomplete dominance between black and chocolate.",
+      "Yellow coat color is dominant to black and chocolate.",
+      "A recessive allele at the E locus masks the B/b locus, producing yellow dogs."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Mitochondrial inheritance",
+     "stem": "A woman with a mitochondrial disorder has four children: one severely affected, two mildly affected, and one unaffected. An affected man with the same disorder has two daughters and one son, all unaffected. Which conclusion is best supported?",
+     "correct": "The disorder is inherited through mitochondria and varies in severity because of heteroplasmy.",
+     "distractors": [
+      "The disorder is X-linked dominant, so an affected father passes it to all daughters.",
+      "The disorder is autosomal dominant, so each child of an affected parent has a 50% chance of being affected.",
+      "The disorder is Y-linked, so only sons of affected fathers are affected."
+     ],
+     "why": "Affected mothers transmit the disorder with variable severity, while an affected father transmits it to none of his children, fitting mitochondrial inheritance with heteroplasmy. X-linked dominant would affect the father's daughters, and Y-linked would affect his son.",
+     "n": 17,
+     "options": [
+      "The disorder is inherited through mitochondria and varies in severity because of heteroplasmy.",
+      "The disorder is autosomal dominant, so each child of an affected parent has a 50% chance of being affected.",
+      "The disorder is Y-linked, so only sons of affected fathers are affected.",
+      "The disorder is X-linked dominant, so an affected father passes it to all daughters."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Sex-influenced traits",
+     "stem": "In a goat breed, a horned male and a hornless female produce 16 offspring: 6 horned males, 2 hornless males, 2 horned females, and 6 hornless females. Both parents are heterozygous Hh. Which conclusion is best supported?",
+     "correct": "The H allele is dominant in males but recessive in females.",
+     "distractors": [
+      "Horns are X-linked recessive, with the mother a carrier and the father horned.",
+      "The H allele is autosomal dominant in both sexes, but penetrance is incomplete.",
+      "Horns show incomplete dominance, producing an intermediate horn phenotype."
+     ],
+     "why": "The 3:1 horned ratio in males and 1:3 ratio in females from two heterozygotes fits sex-influenced expression. X-linked inheritance would tie the phenotypes to sex chromosomes, and autosomal dominance would give the same ratio in both sexes.",
+     "n": 18,
+     "options": [
+      "Horns are X-linked recessive, with the mother a carrier and the father horned.",
+      "The H allele is dominant in males but recessive in females.",
+      "The H allele is autosomal dominant in both sexes, but penetrance is incomplete.",
+      "Horns show incomplete dominance, producing an intermediate horn phenotype."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pleiotropy",
+     "stem": "A mutation in one gene is found in 30 cats. All 30 have white fur and all 30 are deaf. Cats without the mutation have neither trait. Which conclusion is best supported?",
+     "correct": "The gene is pleiotropic, affecting both fur color and hearing.",
+     "distractors": [
+      "The two traits are polygenic and controlled by many genes.",
+      "Deafness is epistatic to fur color and masks the pigment gene.",
+      "Both traits show incomplete dominance in heterozygotes."
+     ],
+     "why": "One mutation consistently producing two distinct phenotypes indicates pleiotropy. The polygenic distractor requires multiple genes, epistasis would involve masking between loci, and incomplete dominance would produce intermediate phenotypes.",
+     "n": 19,
+     "options": [
+      "The two traits are polygenic and controlled by many genes.",
+      "Both traits show incomplete dominance in heterozygotes.",
+      "The gene is pleiotropic, affecting both fur color and hearing.",
+      "Deafness is epistatic to fur color and masks the pigment gene."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gene-environment interaction",
+     "stem": "Genetically identical cuttings from one plant are grown at 15°C, 22°C, and 30°C. Their mean heights are 12 cm, 24 cm, and 18 cm, respectively. Which conclusion is best supported?",
+     "correct": "Temperature affects height, so the phenotype is not determined by genotype alone.",
+     "distractors": [
+      "Height is controlled by a single gene with incomplete dominance.",
+      "The cuttings grown at 22°C carry a taller allele than the others.",
+      "Temperature caused new mutations that increased height."
+     ],
+     "why": "Because the cuttings are genetically identical, the height differences must come from the environment. The single-gene distractor ignores that identical genotypes changed phenotype, and the mutation distractor invents an unsupported genetic change.",
+     "n": 20,
+     "options": [
+      "Height is controlled by a single gene with incomplete dominance.",
+      "The cuttings grown at 22°C carry a taller allele than the others.",
+      "Temperature caused new mutations that increased height.",
+      "Temperature affects height, so the phenotype is not determined by genotype alone."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Haplodiploid sex determination",
+     "stem": "In honeybees, a queen's unfertilized eggs develop into males with 16 chromosomes, while her fertilized eggs develop into females with 32 chromosomes. A queen produces many offspring of both sexes. Which conclusion is best supported?",
+     "correct": "Sex is determined by fertilization and ploidy; males are haploid and females are diploid.",
+     "distractors": [
+      "Sex is determined by X and Y chromosomes, as in humans.",
+      "Males are diploid and females are haploid, so females produce eggs by mitosis.",
+      "Temperature during larval development determines whether an egg becomes male or female."
+     ],
+     "why": "Unfertilized eggs are haploid males and fertilized eggs are diploid females, showing haplodiploid sex determination. The X/Y distractor cannot explain the chromosome-number difference, and the environmental distractor ignores fertilization status.",
+     "n": 21,
+     "options": [
+      "Sex is determined by fertilization and ploidy; males are haploid and females are diploid.",
+      "Males are diploid and females are haploid, so females produce eggs by mitosis.",
+      "Temperature during larval development determines whether an egg becomes male or female.",
+      "Sex is determined by X and Y chromosomes, as in humans."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Incomplete penetrance",
+     "stem": "A dominant allele for a rare condition is found in 20 members of a family. Fourteen show symptoms and six do not; the six non-symptomatic carriers each have an affected parent or child. Which conclusion is best supported?",
+     "correct": "The allele shows incomplete penetrance.",
+     "distractors": [
+      "The condition is autosomal recessive.",
+      "The allele produces different degrees of severity among affected people.",
+      "The allele is polygenic and requires several loci to cause symptoms."
+     ],
+     "why": "Some people carry the dominant allele but show no phenotype, which is incomplete penetrance. Variable expressivity would change severity among affected people, not produce unaffected carriers, and autosomal recessive would not fit a dominant allele with affected parents or children.",
+     "n": 22,
+     "options": [
+      "The allele is polygenic and requires several loci to cause symptoms.",
+      "The allele shows incomplete penetrance.",
+      "The allele produces different degrees of severity among affected people.",
+      "The condition is autosomal recessive."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "A researcher treats dividing meiocytes with a drug that prevents assembly of the synaptonemal complex. Chromosomes still condense and a spindle forms. What is the most direct consequence in prophase I?",
+     "correct": "Homologs fail to pair properly, so chiasmata and crossing over are greatly reduced.",
+     "distractors": [
+      "Sister chromatids fail to stay attached at their centromeres, causing anaphase I nondisjunction.",
+      "Homologs separate prematurely, producing haploid cells before meiosis I is complete.",
+      "Crossing over increases because chromosomes cannot stay paired along their arms."
+     ],
+     "why": "The synaptonemal complex holds homologs together for chiasma formation; without it, recombination between homologs drops. The distractors confuse it with centromeric cohesion or with premature separation.",
+     "n": 23,
+     "options": [
+      "Sister chromatids fail to stay attached at their centromeres, causing anaphase I nondisjunction.",
+      "Crossing over increases because chromosomes cannot stay paired along their arms.",
+      "Homologs fail to pair properly, so chiasmata and crossing over are greatly reduced.",
+      "Homologs separate prematurely, producing haploid cells before meiosis I is complete."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hardy-Weinberg equilibrium",
+     "stem": "A recessive disorder affects 1 in 2,500 newborns in a large population at Hardy-Weinberg equilibrium. Approximately what fraction of the population is expected to be heterozygous carriers?",
+     "correct": "About 3.9%",
+     "distractors": [
+      "About 2%",
+      "About 0.04%",
+      "About 98%"
+     ],
+     "why": "q² = 1/2500, so q = 0.02 and 2pq ≈ 2(0.98)(0.02) = 0.039. The 2% distractor is q, and 0.04% is q².",
+     "n": 24,
+     "options": [
+      "About 98%",
+      "About 2%",
+      "About 0.04%",
+      "About 3.9%"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Genomic imprinting",
+     "stem": "A microdeletion on chromosome 15 causes Prader-Willi syndrome when inherited from the father but Angelman syndrome when inherited from the mother. Which term best describes this parent-of-origin effect?",
+     "correct": "Genomic imprinting",
+     "distractors": [
+      "Pleiotropy",
+      "Epistasis",
+      "Incomplete dominance"
+     ],
+     "why": "The same chromosome region produces different phenotypes depending on which parent supplied it, the defining pattern of genomic imprinting. Pleiotropy and epistasis describe one gene affecting multiple traits or modifying another gene, not parent of origin.",
+     "n": 25,
+     "options": [
+      "Genomic imprinting",
+      "Epistasis",
+      "Pleiotropy",
+      "Incomplete dominance"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Mosaicism",
+     "stem": "A girl has a mosaic karyotype: 80% of her lymphocytes are 46,XX and 20% are 45,X. Which event best explains the 45,X cell line?",
+     "correct": "Loss of one X chromosome during a mitotic division in an early embryo",
+     "distractors": [
+      "Nondisjunction of the X chromosome during meiosis I in her father",
+      "Nondisjunction of the X chromosome during meiosis II in her mother",
+      "Failure of homologous X chromosomes to synapse during her own meiosis"
+     ],
+     "why": "A 46,XX/45,X mixture arises when one X is lost in a mitotic division after fertilization, producing a mosaic. Meiotic nondisjunction would produce a uniform chromosomal constitution in the zygote, not two cell lines.",
+     "n": 26,
+     "options": [
+      "Nondisjunction of the X chromosome during meiosis I in her father",
+      "Loss of one X chromosome during a mitotic division in an early embryo",
+      "Failure of homologous X chromosomes to synapse during her own meiosis",
+      "Nondisjunction of the X chromosome during meiosis II in her mother"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Complementation",
+     "stem": "Two pure-breeding Drosophila strains each have recessive white eyes. When males from strain 1 are crossed with females from strain 2, all F1 offspring have red eyes. What does this result show?",
+     "correct": "The two strains carry recessive mutations in different genes, so each supplies a normal copy of the other's gene.",
+     "distractors": [
+      "The two strains carry mutations in the same gene, so the F1 remains heterozygous for white eyes.",
+      "The white-eye mutation in one strain is dominant and masks the recessive mutation in the other.",
+      "The white-eye trait is X-linked, so all F1 males would be white-eyed."
+     ],
+     "why": "Red F1 offspring show complementation: each parent contributes a normal allele at the locus mutated in the other strain. If both mutations were in the same gene, the F1 would lack a normal copy and be white-eyed.",
+     "n": 27,
+     "options": [
+      "The two strains carry mutations in the same gene, so the F1 remains heterozygous for white eyes.",
+      "The white-eye trait is X-linked, so all F1 males would be white-eyed.",
+      "The two strains carry recessive mutations in different genes, so each supplies a normal copy of the other's gene.",
+      "The white-eye mutation in one strain is dominant and masks the recessive mutation in the other."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Sex-limited inheritance",
+     "stem": "A bull homozygous for an autosomal allele for high milk yield is crossed with cows that lack the allele. All daughters produce more milk, but all sons do not. Which term describes this pattern?",
+     "correct": "Sex-limited inheritance",
+     "distractors": [
+      "Sex-linked inheritance",
+      "Sex-influenced inheritance",
+      "Genomic imprinting"
+     ],
+     "why": "The allele is autosomal and inherited by both sexes, but its phenotype appears only in females, which is sex-limited. Sex-linked means the gene is on a sex chromosome, and sex-influenced traits appear in both sexes but with different dominance.",
+     "n": 28,
+     "options": [
+      "Genomic imprinting",
+      "Sex-influenced inheritance",
+      "Sex-linked inheritance",
+      "Sex-limited inheritance"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Sex determination",
+     "stem": "A sterile 46,XX man is found to carry a small piece of the Y chromosome attached to one X. Which conclusion is best supported?",
+     "correct": "The fragment likely carries SRY, which triggers testis development even without a whole Y chromosome.",
+     "distractors": [
+      "His two X chromosomes normally cause male development when both are active.",
+      "The attached Y fragment caused nondisjunction of chromosome 21 during meiosis.",
+      "His male phenotype must result from a mutation in a mitochondrial gene."
+     ],
+     "why": "SRY on the Y chromosome is the testis-determining signal; its translocation to an X can produce a 46,XX male. The two-X distractor ignores that XX usually produces female development, and the mitochondrial distractor confuses sex determination with maternal inheritance.",
+     "n": 29,
+     "options": [
+      "The fragment likely carries SRY, which triggers testis development even without a whole Y chromosome.",
+      "The attached Y fragment caused nondisjunction of chromosome 21 during meiosis.",
+      "His two X chromosomes normally cause male development when both are active.",
+      "His male phenotype must result from a mutation in a mitochondrial gene."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Allopolyploidy",
+     "stem": "Two diploid grass species, each with 2n = 14, are crossed. The hybrid is sterile, but after chromosome doubling a fertile plant is recovered. What is the chromosome number of the fertile plant and why is it fertile?",
+     "correct": "28 chromosomes; each chromosome now has a homolog, so meiosis can proceed normally.",
+     "distractors": [
+      "14 chromosomes; the hybrid becomes fertile because crossing over restores pairing.",
+      "21 chromosomes; triploid meiosis produces balanced gametes with seven chromosomes each.",
+      "28 chromosomes; fertility returns because meiosis is replaced by mitosis in germ cells."
+     ],
+     "why": "The hybrid starts with one set from each species (14 chromosomes) and no homologs, so it is sterile. Doubling produces an allopolyploid with 28 chromosomes and paired homologs, restoring meiosis. The 21-chromosome distractor mistakes doubling for adding one set.",
+     "n": 30,
+     "options": [
+      "14 chromosomes; the hybrid becomes fertile because crossing over restores pairing.",
+      "28 chromosomes; each chromosome now has a homolog, so meiosis can proceed normally.",
+      "28 chromosomes; fertility returns because meiosis is replaced by mitosis in germ cells.",
+      "21 chromosomes; triploid meiosis produces balanced gametes with seven chromosomes each."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Maternal effect",
+     "stem": "In a snail, dextral coiling is determined by the mother's genotype: D_ mothers produce dextral offspring, while dd mothers produce sinistral offspring regardless of the offspring's own genotype. A dd mother is crossed with a DD father. What phenotype will the offspring show?",
+     "correct": "All sinistral, because the mother's dd genotype sets the coiling direction.",
+     "distractors": [
+      "All dextral, because the offspring all inherit a dominant D allele from the father.",
+      "Three dextral to one sinistral, because the offspring genotypes segregate 3:1.",
+      "All dextral, because the father's genotype determines the offspring's coiling."
+     ],
+     "why": "In maternal-effect inheritance, the mother's genotype, not the zygote's genotype, determines the phenotype; a dd mother produces sinistral offspring even when they are Dd. The 3:1 distractor applies ordinary Mendelian segregation to the offspring's own genotype.",
+     "n": 31,
+     "options": [
+      "Three dextral to one sinistral, because the offspring genotypes segregate 3:1.",
+      "All dextral, because the father's genotype determines the offspring's coiling.",
+      "All sinistral, because the mother's dd genotype sets the coiling direction.",
+      "All dextral, because the offspring all inherit a dominant D allele from the father."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Environmental sex determination",
+     "stem": "In a turtle species, eggs incubated at 26°C produce only males, while eggs incubated at 32°C produce only females. Which conclusion is best supported?",
+     "correct": "Sex in this species is determined by incubation temperature rather than by sex chromosomes alone.",
+     "distractors": [
+      "Females are the heterogametic sex because they develop at the higher temperature.",
+      "High temperature causes nondisjunction of sex chromosomes, producing females.",
+      "Males develop at 32°C because their sex chromosomes are expressed only when warm."
+     ],
+     "why": "The temperature treatment alone predicts sex, so this is environmental sex determination. The distractors assume a chromosomal mechanism such as heterogamety or nondisjunction without evidence.",
+     "n": 32,
+     "options": [
+      "High temperature causes nondisjunction of sex chromosomes, producing females.",
+      "Females are the heterogametic sex because they develop at the higher temperature.",
+      "Males develop at 32°C because their sex chromosomes are expressed only when warm.",
+      "Sex in this species is determined by incubation temperature rather than by sex chromosomes alone."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Variable expressivity",
+     "stem": "Every member of a family who inherits a dominant allele has symptoms, but some have only mild skin spots and others have severe tumors. Which statement best explains this?",
+     "correct": "The allele shows variable expressivity, so the same genotype produces a range of phenotypes.",
+     "distractors": [
+      "The allele shows incomplete penetrance, because some carriers have no symptoms at all.",
+      "The trait is polygenic, so several genes must be inherited to produce any symptoms.",
+      "The allele is pleiotropic, so it must affect every organ in the body equally."
+     ],
+     "why": "All carriers express the trait, but severity varies, which is variable expressivity. Incomplete penetrance would mean some carriers show no symptoms; pleiotropy means one gene affects multiple traits, not that severity varies within one trait.",
+     "n": 33,
+     "options": [
+      "The allele shows variable expressivity, so the same genotype produces a range of phenotypes.",
+      "The allele is pleiotropic, so it must affect every organ in the body equally.",
+      "The allele shows incomplete penetrance, because some carriers have no symptoms at all.",
+      "The trait is polygenic, so several genes must be inherited to produce any symptoms."
+     ],
+     "answer": "A"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Meiosis II in oogenesis",
-   "stem": "A human secondary oocyte is arrested at metaphase II. How many chromosomes and chromatids does it contain?",
-   "correct": "23 chromosomes, each with two chromatids",
+   "unit": "epistasis",
+   "stem": "In a flower, enzyme A converts a colorless precursor to a yellow intermediate, and enzyme B converts that intermediate to red pigment. A plant heterozygous for both genes is self-fertilized. Assuming independent assortment, what fraction of the offspring are red?",
+   "correct": "9/16, because red pigment requires at least one functional A allele and one functional B allele.",
    "distractors": [
-    "46 chromosomes, each with two chromatids",
-    "23 chromosomes, each with one chromatid",
-    "46 chromosomes, each with one chromatid"
+    "3/16, because the B enzyme can make red pigment directly from the colorless precursor.",
+    "1/16, because only a plant homozygous dominant at both loci can complete the pathway.",
+    "7/16, because any plant with a dominant allele at either locus makes red pigment."
    ],
-   "why": "Meiosis I separated homologs, so the cell is haploid, but sister chromatids remain attached until anaphase II. The distractors exploit counting chromatids as chromosomes or thinking meiosis I separates sister chromatids.",
+   "why": "Red requires A_ B_ (9/16). If aa blocks the first step, B cannot produce red from the precursor, so 3/16 and 7/16 reflect the misconception that either enzyme alone suffices.",
    "n": 1,
    "options": [
-    "23 chromosomes, each with two chromatids",
-    "46 chromosomes, each with two chromatids",
-    "23 chromosomes, each with one chromatid",
-    "46 chromosomes, each with one chromatid"
+    "9/16, because red pigment requires at least one functional A allele and one functional B allele.",
+    "7/16, because any plant with a dominant allele at either locus makes red pigment.",
+    "1/16, because only a plant homozygous dominant at both loci can complete the pathway.",
+    "3/16, because the B enzyme can make red pigment directly from the colorless precursor."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Anaphase I",
-   "stem": "An animal cell with 2n = 10 enters meiosis. At anaphase I, how many chromosomes are moving toward each pole?",
-   "correct": "5 chromosomes, each still consisting of two chromatids",
+   "unit": "X-inactivation",
+   "stem": "A female cat heterozygous at an X-linked coat-color locus shows patches of orange and black fur, while a male cat with the same heterozygous genotype cannot exist. Which mechanism best explains the patches?",
+   "correct": "One X chromosome is randomly inactivated in each early embryonic cell, and that choice is inherited by the cell's descendants.",
    "distractors": [
-    "10 chromosomes, each consisting of one chromatid",
-    "5 chromosomes, each consisting of one chromatid",
-    "10 chromosomes, each consisting of two chromatids"
+    "Crossing over between the two X chromosomes during meiosis produces patches in the adult skin.",
+    "The orange allele is expressed only in cells that have lost their Y chromosome.",
+    "Nondisjunction during early mitosis produces patches of cells lacking the black allele."
    ],
-   "why": "Anaphase I separates homologous chromosomes, so each pole receives one chromosome from each pair while sister chromatids stay together. The wrong options confuse anaphase I with anaphase II or mitosis.",
+   "why": "Random X-inactivation after fertilization creates clonal patches of orange and black cells. The crossover option mistakes meiotic recombination for a somatic event, and the other options propose chromosome loss rather than inactivation.",
    "n": 2,
    "options": [
-    "10 chromosomes, each consisting of one chromatid",
-    "5 chromosomes, each still consisting of two chromatids",
-    "10 chromosomes, each consisting of two chromatids",
-    "5 chromosomes, each consisting of one chromatid"
+    "The orange allele is expressed only in cells that have lost their Y chromosome.",
+    "One X chromosome is randomly inactivated in each early embryonic cell, and that choice is inherited by the cell's descendants.",
+    "Nondisjunction during early mitosis produces patches of cells lacking the black allele.",
+    "Crossing over between the two X chromosomes during meiosis produces patches in the adult skin."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Dihybrid expected counts",
-   "stem": "In a cross between two AaBb individuals, the two genes assort independently. If 320 offspring are produced, how many are expected to show both dominant traits?",
-   "correct": "180",
+   "unit": "meiosis cohesion",
+   "stem": "In meiosis, cohesion along chromosome arms is removed in anaphase I, but cohesion at the centromere is protected until anaphase II. What does this protection accomplish?",
+   "correct": "Sister chromatids remain attached through meiosis I and separate only in meiosis II.",
    "distractors": [
-    "240",
-    "80",
-    "60"
+    "Homologous chromosomes fail to pair during prophase I.",
+    "Crossing over is prevented between nonsister chromatids.",
+    "Chromosome number doubles before meiosis II."
    ],
-   "why": "In a dihybrid F2, 9/16 of offspring show both dominant traits, and 9/16 × 320 = 180. The distractors come from treating each dominant trait as 3/4 independently and multiplying or adding incorrectly.",
+   "why": "Centromeric cohesin keeps sister chromatids attached after homologs separate in anaphase I, so meiosis II can separate sisters. The pairing option confuses cohesion with synapsis, and the doubling option ignores that meiosis II follows without S phase.",
    "n": 3,
    "options": [
-    "60",
-    "240",
-    "180",
-    "80"
+    "Chromosome number doubles before meiosis II.",
+    "Crossing over is prevented between nonsister chromatids.",
+    "Sister chromatids remain attached through meiosis I and separate only in meiosis II.",
+    "Homologous chromosomes fail to pair during prophase I."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Pedigree probability",
-   "stem": "Two unaffected parents have a daughter with an autosomal recessive disorder. What is the probability that their next child is an affected son?",
-   "correct": "1/8",
+   "unit": "polyploidy",
+   "stem": "A triploid plant (3n) is viable but produces almost no viable gametes. Which best explains this?",
+   "correct": "During meiosis, three homologs cannot segregate evenly, so gametes receive unbalanced chromosome sets.",
    "distractors": [
-    "1/4",
-    "1/2",
-    "3/8"
+    "Triploids cannot replicate DNA because there are three copies of each chromosome.",
+    "Crossing over cannot occur in triploids, so all chromosomes remain attached.",
+    "Triploids undergo mitosis instead of meiosis and produce diploid gametes."
    ],
-   "why": "The parents must both be carriers, so P(affected) = 1/4 and P(son) = 1/2, giving 1/8. The distractors ignore the sex condition or treat the carrier parents as affected.",
+   "why": "Three homologs cannot pair and segregate evenly, so most gametes are aneuploid. The replication option mistakes extra chromosome copies for a block to DNA synthesis, and the mitosis option invents a switch in division type.",
    "n": 4,
    "options": [
-    "3/8",
-    "1/2",
-    "1/4",
-    "1/8"
+    "Crossing over cannot occur in triploids, so all chromosomes remain attached.",
+    "Triploids undergo mitosis instead of meiosis and produce diploid gametes.",
+    "Triploids cannot replicate DNA because there are three copies of each chromosome.",
+    "During meiosis, three homologs cannot segregate evenly, so gametes receive unbalanced chromosome sets."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Linkage mapping",
-   "stem": "Two genes are 12 map units apart on the same chromosome. A testcross produces 500 offspring. How many offspring are expected to be recombinant?",
-   "correct": "60",
+   "unit": "chromosomal inheritance",
+   "stem": "A white-eyed female Drosophila (X^wX^w) is crossed with a red-eyed male (X^+Y). Rarely, a white-eyed daughter and a red-eyed son appear. Which maternal event best explains these two exceptional offspring?",
+   "correct": "Maternal nondisjunction produces an X^wX^w egg fertilized by a Y sperm and an O egg fertilized by an X^+ sperm.",
    "distractors": [
-    "12",
-    "120",
-    "250"
+    "Paternal nondisjunction produces an X^+Y sperm that fertilizes an X^w egg, and an O sperm fertilizes another X^w egg.",
+    "Crossing over in the mother produces X^w and X^+ eggs, which are fertilized by Y and X^+ sperm.",
+    "A mutation changes the father's X^+ allele to X^w in some sperm, producing white daughters and red sons."
    ],
-   "why": "Twelve map units means a 12% recombination frequency, so 0.12 × 500 = 60 recombinant offspring. The wrong options treat map units as a raw count or as the parental fraction.",
+   "why": "The white daughter is X^wX^wY (XXY female) from an XX egg plus Y sperm, and the red son is X^+O (XO male) from an O egg plus X^+ sperm. The paternal option reverses which parent supplied the abnormal gamete.",
    "n": 5,
    "options": [
-    "60",
-    "250",
-    "120",
-    "12"
+    "Maternal nondisjunction produces an X^wX^w egg fertilized by a Y sperm and an O egg fertilized by an X^+ sperm.",
+    "Paternal nondisjunction produces an X^+Y sperm that fertilizes an X^w egg, and an O sperm fertilizes another X^w egg.",
+    "A mutation changes the father's X^+ allele to X^w in some sperm, producing white daughters and red sons.",
+    "Crossing over in the mother produces X^w and X^+ eggs, which are fertilized by Y and X^+ sperm."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Chi-square expected values",
-   "stem": "A monohybrid cross is expected to produce a 1:2:1 genotypic ratio. In a sample of 400 offspring, what are the expected counts for the three genotypes?",
-   "correct": "100, 200, 100",
+   "unit": "multiple alleles",
+   "stem": "A parent with blood type AB and a parent with blood type O have a child. Which set of ABO phenotypes is possible among their children?",
+   "correct": "Type A or type B only.",
    "distractors": [
-    "200, 100, 100",
-    "100, 100, 200",
-    "133, 133, 133"
+    "Type A, type B, type AB, or type O",
+    "Type AB only",
+    "Type O only"
    ],
-   "why": "A 1:2:1 ratio divides 400 into 100, 200, and 100. The distractors confuse the genotypic ratio with the 3:1 phenotypic ratio or assume equal expected classes.",
+   "why": "The AB parent contributes IA or IB, and the O parent contributes i, so children are IAi (A) or IBi (B). The four-type option wrongly assumes each parent can contribute both i and A/B alleles.",
    "n": 6,
    "options": [
-    "100, 100, 200",
-    "100, 200, 100",
-    "133, 133, 133",
-    "200, 100, 100"
+    "Type AB only",
+    "Type A or type B only.",
+    "Type A, type B, type AB, or type O",
+    "Type O only"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Chi-square degrees of freedom",
-   "stem": "A chi-square test is used to compare observed offspring genotypes to an expected 1:2:1 ratio. How many degrees of freedom should be used?",
-   "correct": "2",
+   "unit": "incomplete dominance",
+   "stem": "In snapdragons, flower color shows incomplete dominance: red (C^R C^R) crossed with white (C^W C^W) gives pink F1 plants. The F1 plants are self-fertilized. What phenotypic ratio is expected in the F2?",
+   "correct": "1 red : 2 pink : 1 white",
    "distractors": [
-    "1",
-    "3",
-    "4"
+    "3 red : 1 white",
+    "1 red : 2 white : 1 pink",
+    "9 red : 3 pink : 4 white"
    ],
-   "why": "Degrees of freedom equal the number of categories minus one; there are three genotypes, so df = 2. The distractors use the number of alleles, the number of categories, or the phenotypic ratio instead.",
+   "why": "Heterozygotes are pink, so the 1:2:1 genotypic ratio is also the phenotypic ratio; the 3:1 option wrongly applies complete dominance to a single-dose intermediate phenotype.",
    "n": 7,
    "options": [
-    "3",
-    "1",
-    "2",
-    "4"
+    "1 red : 2 white : 1 pink",
+    "3 red : 1 white",
+    "1 red : 2 pink : 1 white",
+    "9 red : 3 pink : 4 white"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "ZW sex linkage",
-   "stem": "In birds, a Z^b Z^b male is crossed with a Z^B W female. The B allele is dominant. What phenotype do all daughters show?",
-   "correct": "All recessive",
+   "unit": "complete linkage",
+   "stem": "In a plant, genes A and B are completely linked on the same chromosome with no crossing over between them. A plant of genotype AABB is crossed with aabb, and the F1 is self-fertilized. What phenotypic ratio is expected in the F2?",
+   "correct": "3 dominant for both : 1 recessive for both",
    "distractors": [
-    "All dominant",
-    "Half dominant and half recessive",
-    "Three-fourths dominant and one-fourth recessive"
+    "9 dominant for both : 3 dominant A : 3 dominant B : 1 recessive for both",
+    "1 dominant for both : 2 dominant A only : 1 dominant B only",
+    "1 dominant for both : 1 dominant A only : 1 dominant B only : 1 recessive for both"
    ],
-   "why": "Daughters receive Z^b from the father and W from the mother, so their genotype is Z^b W and they show the recessive phenotype. The distractors assume daughters get their Z from the mother or that W carries a dominant allele.",
+   "why": "The F1 produces only AB and ab gametes because the genes are completely linked, so the F2 is 3 A_B_ : 1 aabb. The 9:3:3:1 option assumes independent assortment.",
    "n": 8,
    "options": [
-    "Three-fourths dominant and one-fourth recessive",
-    "All dominant",
-    "Half dominant and half recessive",
-    "All recessive"
+    "1 dominant for both : 1 dominant A only : 1 dominant B only : 1 recessive for both",
+    "1 dominant for both : 2 dominant A only : 1 dominant B only",
+    "9 dominant for both : 3 dominant A : 3 dominant B : 1 recessive for both",
+    "3 dominant for both : 1 recessive for both"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Polyploidy arithmetic",
-   "stem": "A plant species is triploid with 3n = 36. How many chromosomes are in a normal gamete produced by its diploid relative?",
-   "correct": "12",
+   "unit": "linkage phase",
+   "stem": "A testcross of a heterozygous plant produces 460 offspring with both dominant traits, 440 with both recessive traits, 55 with dominant A and recessive b, and 45 with recessive a and dominant B. Which arrangement of alleles is in the heterozygous parent?",
+   "correct": "The dominant alleles are coupled: AB on one chromosome and ab on the other.",
    "distractors": [
-    "18",
-    "24",
-    "36"
+    "The dominant alleles are in repulsion: Ab on one chromosome and aB on the other.",
+    "The genes assort independently because all four classes appear.",
+    "The genes are on different chromosomes but one is sex-linked."
    ],
-   "why": "If 3n = 36, then n = 12; a diploid relative's gamete is haploid and contains 12 chromosomes. The distractors divide incorrectly or report the diploid somatic number.",
+   "why": "The two most frequent classes (both dominant and both recessive) are parental, so A and B are on the same homolog and a and b on the other. The repulsion option would make the mixed classes the most frequent.",
    "n": 9,
    "options": [
-    "12",
-    "36",
-    "18",
-    "24"
+    "The dominant alleles are coupled: AB on one chromosome and ab on the other.",
+    "The genes are on different chromosomes but one is sex-linked.",
+    "The genes assort independently because all four classes appear.",
+    "The dominant alleles are in repulsion: Ab on one chromosome and aB on the other."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Chi-square conclusion",
-   "stem": "A testcross yields 60 tall and 40 short offspring. A chi-square test against a 1:1 expectation gives chi-square = 4.0 with df = 1. The critical value at p = 0.05 is 3.84. What is the appropriate conclusion?",
-   "correct": "Reject the null hypothesis; the observed ratio differs significantly from 1:1.",
+   "unit": "chromosomal translocation",
+   "stem": "A phenotypically normal person has 45 chromosomes, including a Robertsonian translocation that joins the long arms of chromosome 14 and chromosome 21 onto one centromere. Why is the person phenotypically normal?",
+   "correct": "Almost all genes from both chromosomes are still present in two copies, even though two chromosomes are attached as one.",
    "distractors": [
-    "Fail to reject the null hypothesis; the difference is due to chance.",
-    "Reject the null hypothesis; the two genes must be linked.",
-    "Accept the null hypothesis; the observed ratio is exactly 1:1."
+    "The translocation deletes all genes on the short arms, which do not affect phenotype.",
+    "The person is haploid for chromosome 21, so no imbalance occurs.",
+    "The translocation creates an extra chromosome 21, causing Down syndrome."
    ],
-   "why": "Because 4.0 exceeds the critical value of 3.84, the null hypothesis is rejected at the 5% level. The distractors reverse the chi-square decision or overinterpret a single-gene testcross as evidence of linkage.",
+   "why": "Joining two long arms reduces chromosome count by one but preserves nearly all gene copies; the extra-copy option confuses a balanced translocation with trisomy 21.",
    "n": 10,
    "options": [
-    "Fail to reject the null hypothesis; the difference is due to chance.",
-    "Reject the null hypothesis; the observed ratio differs significantly from 1:1.",
-    "Accept the null hypothesis; the observed ratio is exactly 1:1.",
-    "Reject the null hypothesis; the two genes must be linked."
+    "The translocation deletes all genes on the short arms, which do not affect phenotype.",
+    "Almost all genes from both chromosomes are still present in two copies, even though two chromosomes are attached as one.",
+    "The translocation creates an extra chromosome 21, causing Down syndrome.",
+    "The person is haploid for chromosome 21, so no imbalance occurs."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked carrier probability",
-   "stem": "A woman has an affected brother, but both of her parents are unaffected. The disorder is X-linked recessive. What is the probability that she is a carrier?",
-   "correct": "1/2",
+   "unit": "inversion heterozygote",
+   "stem": "An inversion heterozygote forms a loop when homologous chromosomes synapse in prophase I. A crossover inside the loop produces chromatids with duplications and deletions. What is the usual consequence for the recombinant gametes?",
+   "correct": "They are unbalanced and often inviable, so recombination inside the inversion is effectively suppressed.",
    "distractors": [
-    "2/3",
-    "1/4",
-    "1"
+    "They are normal because the loop restores the original gene order.",
+    "They carry double crossovers that restore balance.",
+    "They are duplicated for the entire chromosome set, producing polyploid gametes."
    ],
-   "why": "The mother must be a carrier, and the woman inherits a normal X from her unaffected father; she has a 1/2 chance of inheriting the mutant X from her mother. The distractors use the autosomal 2/3 sibling probability or assume she is definitely a carrier.",
+   "why": "A crossover within an inversion loop yields unbalanced chromatids with duplications or deletions, so balanced recombinants are rare; the loop-restores-order option ignores the altered gene order.",
    "n": 11,
    "options": [
-    "1",
-    "1/4",
-    "1/2",
-    "2/3"
+    "They are duplicated for the entire chromosome set, producing polyploid gametes.",
+    "They carry double crossovers that restore balance.",
+    "They are unbalanced and often inviable, so recombination inside the inversion is effectively suppressed.",
+    "They are normal because the loop restores the original gene order."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis and sexual life cycles",
-   "stem": "A diploid cell with 2n = 12 is in G1. It completes S phase and enters prophase I. What does its nucleus contain at prophase I?",
-   "correct": "12 chromosomes, each with two sister chromatids (24 chromatids)",
+   "unit": "Lethal alleles",
+   "stem": "In a mouse strain, two yellow mice are mated repeatedly. Among 143 offspring, 94 are yellow and 49 are non-yellow. All non-yellow offspring breed true. Which conclusion is best supported?",
+   "correct": "The yellow allele is dominant for coat color and is lethal when homozygous.",
    "distractors": [
-    "24 chromosomes, each with one chromatid (24 chromatids)",
-    "6 chromosomes, each with two sister chromatids (12 chromatids)",
-    "12 chromosomes, each with one chromatid (12 chromatids)"
+    "The yellow allele is recessive and the non-yellow allele is dominant.",
+    "The two loci show incomplete dominance, producing an intermediate coat color.",
+    "The yellow allele is sex-linked and carried on the X chromosome."
    ],
-   "why": "S phase replicates each chromosome into two sister chromatids but does not change chromosome number, so 12 duplicated chromosomes remain.",
+   "why": "The 94:49 split is about 2:1; yellow parents producing non-yellow young shows yellow is dominant, and the missing homozygous yellow class indicates lethality. The recessive distractor ignores that yellow × yellow cannot produce non-yellow offspring.",
    "n": 12,
    "options": [
-    "24 chromosomes, each with one chromatid (24 chromatids)",
-    "6 chromosomes, each with two sister chromatids (12 chromatids)",
-    "12 chromosomes, each with one chromatid (12 chromatids)",
-    "12 chromosomes, each with two sister chromatids (24 chromatids)"
+    "The yellow allele is recessive and the non-yellow allele is dominant.",
+    "The two loci show incomplete dominance, producing an intermediate coat color.",
+    "The yellow allele is sex-linked and carried on the X chromosome.",
+    "The yellow allele is dominant for coat color and is lethal when homozygous."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis and sexual life cycles",
-   "stem": "A cell is diploid at metaphase I but its daughter cells are haploid at metaphase II. Which event directly makes this change?",
-   "correct": "Separation of homologous chromosomes in anaphase I",
+   "unit": "Polygenic inheritance",
+   "stem": "Two true-breeding wheat lines with intermediate red grain color are crossed. The F1 plants are intermediate. Among 2,560 F2 plants, five color classes appear in counts 160, 640, 960, 640, and 160. Which conclusion is best supported?",
+   "correct": "Two independently assorting genes with additive effects control grain color.",
    "distractors": [
-    "Replication of DNA during S phase before meiosis I",
-    "Separation of sister chromatids in anaphase II",
-    "Crossing over between non-sister chromatids in prophase I"
+    "One gene with incomplete dominance controls grain color.",
+    "The two genes are completely linked and inherited as a single unit.",
+    "One dominant allele at either of two loci produces red pigment, giving a 9:7 ratio."
    ],
-   "why": "Homologs carry the two copies of each chromosome type; once they separate into different cells, each cell has one set and is haploid.",
+   "why": "The counts fit 1:4:6:4:1, the binomial expansion for two additive loci. The incomplete-dominance distractor expects three classes, and the 9:7 distractor expects complementary epistasis, not five classes.",
    "n": 13,
    "options": [
-    "Separation of homologous chromosomes in anaphase I",
-    "Separation of sister chromatids in anaphase II",
-    "Replication of DNA during S phase before meiosis I",
-    "Crossing over between non-sister chromatids in prophase I"
+    "Two independently assorting genes with additive effects control grain color.",
+    "The two genes are completely linked and inherited as a single unit.",
+    "One gene with incomplete dominance controls grain color.",
+    "One dominant allele at either of two loci produces red pigment, giving a 9:7 ratio."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis and sexual life cycles",
-   "stem": "A cell enters meiosis II immediately after meiosis I without a new S phase. Why is a second S phase unnecessary?",
-   "correct": "Each chromosome still consists of two sister chromatids, which meiosis II will separate",
+   "unit": "Hardy-Weinberg",
+   "stem": "A sample of 1,000 individuals from a large population includes 640 with the dominant phenotype and 360 with the recessive phenotype. If the population is at Hardy-Weinberg equilibrium, how many of the 1,000 individuals are expected to be heterozygous?",
+   "correct": "480 individuals",
    "distractors": [
-    "Homologous chromosomes have not yet separated, so they must be replicated again",
-    "Crossing over has restored the original diploid DNA content",
-    "The cell is haploid, so it cannot replicate DNA before division"
+    "640 individuals",
+    "360 individuals",
+    "160 individuals"
    ],
-   "why": "DNA was already replicated in the pre-meiotic S phase; meiosis II only separates the sister chromatids that are already present.",
+   "why": "Recessive phenotype gives q² = 0.36, so q = 0.6 and p = 0.4; 2pq = 0.48, or 480 heterozygotes. The wrong choices confuse the heterozygote count with the dominant phenotype count, the recessive count, or p².",
    "n": 14,
    "options": [
-    "The cell is haploid, so it cannot replicate DNA before division",
-    "Each chromosome still consists of two sister chromatids, which meiosis II will separate",
-    "Crossing over has restored the original diploid DNA content",
-    "Homologous chromosomes have not yet separated, so they must be replicated again"
+    "160 individuals",
+    "480 individuals",
+    "640 individuals",
+    "360 individuals"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis and sexual life cycles",
-   "stem": "Two unlinked genes, A and B, sit on different chromosome pairs. What mechanism produces AB, Ab, aB, and ab gametes in roughly equal numbers from an AaBb cell?",
-   "correct": "Random orientation of the two homolog pairs at metaphase I",
+   "unit": "Multiple alleles",
+   "stem": "Two parents have four children whose ABO blood types are A, B, AB, and O. Neither parent has type O blood. What are the parents' genotypes?",
+   "correct": "I^A i and I^B i",
    "distractors": [
-    "Crossing over between nonhomologous chromosomes during prophase I",
-    "Separation of sister chromatids during anaphase II",
-    "Random fusion of sperm and egg at fertilization"
+    "I^A I^A and I^B i",
+    "I^A I^B and I^B i",
+    "I^A i and I^B I^B"
    ],
-   "why": "Independent assortment results from how each homolog pair aligns independently at metaphase I, not from crossing over between nonhomologs or fertilization.",
+   "why": "An O child must be ii, so each parent must contribute i; the A and B phenotypes then require I^A i and I^B i. The wrong genotypes leave at least one parent unable to contribute i, making an O child impossible.",
    "n": 15,
    "options": [
-    "Random fusion of sperm and egg at fertilization",
-    "Separation of sister chromatids during anaphase II",
-    "Random orientation of the two homolog pairs at metaphase I",
-    "Crossing over between nonhomologous chromosomes during prophase I"
+    "I^A I^B and I^B i",
+    "I^A I^A and I^B i",
+    "I^A i and I^B i",
+    "I^A i and I^B I^B"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Mendelian genetics",
-   "stem": "Parents AAbb and aaBB are crossed, and the F1 is selfed. If the two genes are unlinked, which F2 phenotypes are the recombinant types?",
-   "correct": "A-B- and aabb",
+   "unit": "Epistasis",
+   "stem": "Two black Labrador retrievers are mated repeatedly. Of 320 puppies, 180 are black, 60 are chocolate, and 80 are yellow. Which conclusion is best supported?",
+   "correct": "A recessive allele at the E locus masks the B/b locus, producing yellow dogs.",
    "distractors": [
-    "A-bb and aaB-",
-    "A-B- and A-bb",
-    "Only aabb"
+    "The B and E genes are completely linked and inherited as a single unit.",
+    "Yellow coat color is dominant to black and chocolate.",
+    "Coat color shows incomplete dominance between black and chocolate."
    ],
-   "why": "The original parents contributed Ab and aB combinations; A-B- and aabb require new combinations produced by independent assortment.",
+   "why": "The 180:60:80 counts simplify to 9:3:4, the signature of recessive epistasis in which ee masks B/b. Complete linkage would not give three classes in these proportions, and incomplete dominance would produce an intermediate color.",
    "n": 16,
    "options": [
-    "Only aabb",
-    "A-bb and aaB-",
-    "A-B- and A-bb",
-    "A-B- and aabb"
+    "The B and E genes are completely linked and inherited as a single unit.",
+    "Coat color shows incomplete dominance between black and chocolate.",
+    "Yellow coat color is dominant to black and chocolate.",
+    "A recessive allele at the E locus masks the B/b locus, producing yellow dogs."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Pedigree analysis",
-   "stem": "In a pedigree, an affected daughter has an unaffected father. Which mode of inheritance is ruled out by this observation alone?",
-   "correct": "X-linked recessive",
+   "unit": "Mitochondrial inheritance",
+   "stem": "A woman with a mitochondrial disorder has four children: one severely affected, two mildly affected, and one unaffected. An affected man with the same disorder has two daughters and one son, all unaffected. Which conclusion is best supported?",
+   "correct": "The disorder is inherited through mitochondria and varies in severity because of heteroplasmy.",
    "distractors": [
-    "Autosomal recessive",
-    "Autosomal dominant",
-    "Mitochondrial"
+    "The disorder is X-linked dominant, so an affected father passes it to all daughters.",
+    "The disorder is autosomal dominant, so each child of an affected parent has a 50% chance of being affected.",
+    "The disorder is Y-linked, so only sons of affected fathers are affected."
    ],
-   "why": "An affected daughter must inherit an X from her father; if the trait were X-linked recessive, her father would have to be affected.",
+   "why": "Affected mothers transmit the disorder with variable severity, while an affected father transmits it to none of his children, fitting mitochondrial inheritance with heteroplasmy. X-linked dominant would affect the father's daughters, and Y-linked would affect his son.",
    "n": 17,
    "options": [
-    "X-linked recessive",
-    "Mitochondrial",
-    "Autosomal dominant",
-    "Autosomal recessive"
+    "The disorder is inherited through mitochondria and varies in severity because of heteroplasmy.",
+    "The disorder is autosomal dominant, so each child of an affected parent has a 50% chance of being affected.",
+    "The disorder is Y-linked, so only sons of affected fathers are affected.",
+    "The disorder is X-linked dominant, so an affected father passes it to all daughters."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Gene linkage and mapping",
-   "stem": "In a three-point testcross, which offspring class is used to identify double crossovers, and why?",
-   "correct": "The least frequent class, because two crossovers are rarer than one",
+   "unit": "Sex-influenced traits",
+   "stem": "In a goat breed, a horned male and a hornless female produce 16 offspring: 6 horned males, 2 hornless males, 2 horned females, and 6 hornless females. Both parents are heterozygous Hh. Which conclusion is best supported?",
+   "correct": "The H allele is dominant in males but recessive in females.",
    "distractors": [
-    "The most frequent class, because double crossovers restore parental combinations",
-    "The two middle-frequency classes, because they are single crossovers",
-    "Any class with equal numbers, because crossovers are random"
+    "Horns are X-linked recessive, with the mother a carrier and the father horned.",
+    "The H allele is autosomal dominant in both sexes, but penetrance is incomplete.",
+    "Horns show incomplete dominance, producing an intermediate horn phenotype."
    ],
-   "why": "A double crossover requires two separate crossover events between the genes, so it is expected to be the rarest class.",
+   "why": "The 3:1 horned ratio in males and 1:3 ratio in females from two heterozygotes fits sex-influenced expression. X-linked inheritance would tie the phenotypes to sex chromosomes, and autosomal dominance would give the same ratio in both sexes.",
    "n": 18,
    "options": [
-    "The most frequent class, because double crossovers restore parental combinations",
-    "The least frequent class, because two crossovers are rarer than one",
-    "The two middle-frequency classes, because they are single crossovers",
-    "Any class with equal numbers, because crossovers are random"
+    "Horns are X-linked recessive, with the mother a carrier and the father horned.",
+    "The H allele is dominant in males but recessive in females.",
+    "The H allele is autosomal dominant in both sexes, but penetrance is incomplete.",
+    "Horns show incomplete dominance, producing an intermediate horn phenotype."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Gene linkage and mapping",
-   "stem": "A single crossover occurs between two linked genes in one tetrad during prophase I. Why do the two recombinant offspring classes appear in equal numbers in a testcross?",
-   "correct": "A crossover exchanges reciprocal segments between two non-sister chromatids, producing one chromatid of each recombinant type",
+   "unit": "Pleiotropy",
+   "stem": "A mutation in one gene is found in 30 cats. All 30 have white fur and all 30 are deaf. Cats without the mutation have neither trait. Which conclusion is best supported?",
+   "correct": "The gene is pleiotropic, affecting both fur color and hearing.",
    "distractors": [
-    "Both chromatids of each homolog cross over, making four recombinant chromatids",
-    "The two genes assort independently, so all four gamete types are equally likely",
-    "Sister chromatids separate in meiosis II, creating equal parental and recombinant classes"
+    "The two traits are polygenic and controlled by many genes.",
+    "Deafness is epistatic to fur color and masks the pigment gene.",
+    "Both traits show incomplete dominance in heterozygotes."
    ],
-   "why": "One crossover involves two non-sister chromatids and yields two reciprocal recombinant chromatids, so each recombinant class is produced once per crossover.",
+   "why": "One mutation consistently producing two distinct phenotypes indicates pleiotropy. The polygenic distractor requires multiple genes, epistasis would involve masking between loci, and incomplete dominance would produce intermediate phenotypes.",
    "n": 19,
    "options": [
-    "Both chromatids of each homolog cross over, making four recombinant chromatids",
-    "Sister chromatids separate in meiosis II, creating equal parental and recombinant classes",
-    "A crossover exchanges reciprocal segments between two non-sister chromatids, producing one chromatid of each recombinant type",
-    "The two genes assort independently, so all four gamete types are equally likely"
+    "The two traits are polygenic and controlled by many genes.",
+    "Both traits show incomplete dominance in heterozygotes.",
+    "The gene is pleiotropic, affecting both fur color and hearing.",
+    "Deafness is epistatic to fur color and masks the pigment gene."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Chi-square analysis",
-   "stem": "A student tests whether a dihybrid cross fits a 9:3:3:1 ratio. What is the correct order of steps in the chi-square analysis?",
-   "correct": "State the null hypothesis, calculate expected counts, compute chi-square, compare with the critical value, then decide whether to reject",
+   "unit": "Gene-environment interaction",
+   "stem": "Genetically identical cuttings from one plant are grown at 15°C, 22°C, and 30°C. Their mean heights are 12 cm, 24 cm, and 18 cm, respectively. Which conclusion is best supported?",
+   "correct": "Temperature affects height, so the phenotype is not determined by genotype alone.",
    "distractors": [
-    "Calculate expected counts, state the null hypothesis, compare with the critical value, compute chi-square, then decide",
-    "Compute chi-square, state the null hypothesis, calculate expected counts, decide, then compare with the critical value",
-    "State the null hypothesis, compute chi-square, decide, calculate expected counts, then compare with the critical value"
+    "Height is controlled by a single gene with incomplete dominance.",
+    "The cuttings grown at 22°C carry a taller allele than the others.",
+    "Temperature caused new mutations that increased height."
    ],
-   "why": "The null hypothesis defines the expected ratio, and chi-square must be computed before it can be compared with the critical value.",
+   "why": "Because the cuttings are genetically identical, the height differences must come from the environment. The single-gene distractor ignores that identical genotypes changed phenotype, and the mutation distractor invents an unsupported genetic change.",
    "n": 20,
    "options": [
-    "Compute chi-square, state the null hypothesis, calculate expected counts, decide, then compare with the critical value",
-    "State the null hypothesis, compute chi-square, decide, calculate expected counts, then compare with the critical value",
-    "Calculate expected counts, state the null hypothesis, compare with the critical value, compute chi-square, then decide",
-    "State the null hypothesis, calculate expected counts, compute chi-square, compare with the critical value, then decide whether to reject"
+    "Height is controlled by a single gene with incomplete dominance.",
+    "The cuttings grown at 22°C carry a taller allele than the others.",
+    "Temperature caused new mutations that increased height.",
+    "Temperature affects height, so the phenotype is not determined by genotype alone."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Sordaria and centromere mapping",
-   "stem": "In Sordaria, a crossover occurs between the spore-color gene and the centromere. Why does this produce a second-division segregation pattern instead of 4:4?",
-   "correct": "The crossover places different alleles on sister chromatids, so they separate only when sister chromatids separate in meiosis II",
+   "unit": "Haplodiploid sex determination",
+   "stem": "In honeybees, a queen's unfertilized eggs develop into males with 16 chromosomes, while her fertilized eggs develop into females with 32 chromosomes. A queen produces many offspring of both sexes. Which conclusion is best supported?",
+   "correct": "Sex is determined by fertilization and ploidy; males are haploid and females are diploid.",
    "distractors": [
-    "The crossover moves the gene to a different chromosome, so homologs separate later",
-    "The crossover prevents homolog separation in meiosis I, causing nondisjunction",
-    "The crossover duplicates the gene, so four alleles must segregate in meiosis II"
+    "Sex is determined by X and Y chromosomes, as in humans.",
+    "Males are diploid and females are haploid, so females produce eggs by mitosis.",
+    "Temperature during larval development determines whether an egg becomes male or female."
    ],
-   "why": "Without a crossover, sister chromatids carry the same allele; the crossover makes them heterozygous, delaying allele separation to meiosis II.",
+   "why": "Unfertilized eggs are haploid males and fertilized eggs are diploid females, showing haplodiploid sex determination. The X/Y distractor cannot explain the chromosome-number difference, and the environmental distractor ignores fertilization status.",
    "n": 21,
    "options": [
-    "The crossover places different alleles on sister chromatids, so they separate only when sister chromatids separate in meiosis II",
-    "The crossover duplicates the gene, so four alleles must segregate in meiosis II",
-    "The crossover prevents homolog separation in meiosis I, causing nondisjunction",
-    "The crossover moves the gene to a different chromosome, so homologs separate later"
+    "Sex is determined by fertilization and ploidy; males are haploid and females are diploid.",
+    "Males are diploid and females are haploid, so females produce eggs by mitosis.",
+    "Temperature during larval development determines whether an egg becomes male or female.",
+    "Sex is determined by X and Y chromosomes, as in humans."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis and mitosis comparison",
-   "stem": "A diploid cell with 2n = 10 enters mitosis. At anaphase, how many chromosomes move toward each pole?",
-   "correct": "10 chromosomes, each now a single chromatid",
+   "unit": "Incomplete penetrance",
+   "stem": "A dominant allele for a rare condition is found in 20 members of a family. Fourteen show symptoms and six do not; the six non-symptomatic carriers each have an affected parent or child. Which conclusion is best supported?",
+   "correct": "The allele shows incomplete penetrance.",
    "distractors": [
-    "5 chromosomes, each with two chromatids",
-    "10 chromosomes, each with two chromatids",
-    "20 chromosomes, each now a single chromatid"
+    "The condition is autosomal recessive.",
+    "The allele produces different degrees of severity among affected people.",
+    "The allele is polygenic and requires several loci to cause symptoms."
    ],
-   "why": "In mitosis, sister chromatids separate, so each pole receives the diploid number of single-chromatid chromosomes; no homolog pairing reduces the number.",
+   "why": "Some people carry the dominant allele but show no phenotype, which is incomplete penetrance. Variable expressivity would change severity among affected people, not produce unaffected carriers, and autosomal recessive would not fit a dominant allele with affected parents or children.",
    "n": 22,
    "options": [
-    "5 chromosomes, each with two chromatids",
-    "10 chromosomes, each now a single chromatid",
-    "20 chromosomes, each now a single chromatid",
-    "10 chromosomes, each with two chromatids"
+    "The allele is polygenic and requires several loci to cause symptoms.",
+    "The allele shows incomplete penetrance.",
+    "The allele produces different degrees of severity among affected people.",
+    "The condition is autosomal recessive."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Dihybrid F2 data",
-   "stem": "A dihybrid cross yields 556 offspring: 315 round yellow, 108 round green, 101 wrinkled yellow, and 32 wrinkled green. For unlinked genes the expected ratio is 9:3:3:1. Which conclusion is best supported?",
-   "correct": "The two genes assort independently; the counts are close to the 9:3:3:1 expectation.",
+   "unit": "Meiosis",
+   "stem": "A researcher treats dividing meiocytes with a drug that prevents assembly of the synaptonemal complex. Chromosomes still condense and a spindle forms. What is the most direct consequence in prophase I?",
+   "correct": "Homologs fail to pair properly, so chiasmata and crossing over are greatly reduced.",
    "distractors": [
-    "The genes are linked in coupling; the parental classes greatly exceed the expected counts.",
-    "The genes are linked in repulsion; the recombinant classes greatly exceed the expected counts.",
-    "One gene shows complete dominance while the other shows incomplete dominance."
+    "Sister chromatids fail to stay attached at their centromeres, causing anaphase I nondisjunction.",
+    "Homologs separate prematurely, producing haploid cells before meiosis I is complete.",
+    "Crossing over increases because chromosomes cannot stay paired along their arms."
    ],
-   "why": "The counts approximate 313:104:104:35, so they fit independent assortment; treating a small deviation as linkage is the common error.",
+   "why": "The synaptonemal complex holds homologs together for chiasma formation; without it, recombination between homologs drops. The distractors confuse it with centromeric cohesion or with premature separation.",
    "n": 23,
    "options": [
-    "The genes are linked in repulsion; the recombinant classes greatly exceed the expected counts.",
-    "The genes are linked in coupling; the parental classes greatly exceed the expected counts.",
-    "The two genes assort independently; the counts are close to the 9:3:3:1 expectation.",
-    "One gene shows complete dominance while the other shows incomplete dominance."
+    "Sister chromatids fail to stay attached at their centromeres, causing anaphase I nondisjunction.",
+    "Crossing over increases because chromosomes cannot stay paired along their arms.",
+    "Homologs fail to pair properly, so chiasmata and crossing over are greatly reduced.",
+    "Homologs separate prematurely, producing haploid cells before meiosis I is complete."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Chi-square conclusion",
-   "stem": "A monohybrid cross of two heterozygotes produces 120 offspring: 85 dominant and 35 recessive. Expected counts are 90 and 30. Chi-square is about 1.11 with 1 degree of freedom, and the critical value at p = 0.05 is 3.84. What is the correct conclusion?",
-   "correct": "Fail to reject the null hypothesis; the deviation from a 3:1 ratio is not statistically significant.",
+   "unit": "Hardy-Weinberg equilibrium",
+   "stem": "A recessive disorder affects 1 in 2,500 newborns in a large population at Hardy-Weinberg equilibrium. Approximately what fraction of the population is expected to be heterozygous carriers?",
+   "correct": "About 3.9%",
    "distractors": [
-    "Reject the null hypothesis; the observed ratio differs significantly from 3:1.",
-    "Reject the null hypothesis; the expected counts are too small for chi-square.",
-    "Fail to reject the null hypothesis because the observed ratio is exactly 3:1."
+    "About 2%",
+    "About 0.04%",
+    "About 98%"
    ],
-   "why": "Since 1.11 is below 3.84, the deviation is consistent with chance; treating any deviation from 3:1 as real is the misconception.",
+   "why": "q² = 1/2500, so q = 0.02 and 2pq ≈ 2(0.98)(0.02) = 0.039. The 2% distractor is q, and 0.04% is q².",
    "n": 24,
    "options": [
-    "Reject the null hypothesis; the observed ratio differs significantly from 3:1.",
-    "Fail to reject the null hypothesis because the observed ratio is exactly 3:1.",
-    "Reject the null hypothesis; the expected counts are too small for chi-square.",
-    "Fail to reject the null hypothesis; the deviation from a 3:1 ratio is not statistically significant."
+    "About 98%",
+    "About 2%",
+    "About 0.04%",
+    "About 3.9%"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Recombination frequency",
-   "stem": "A testcross for two linked genes gives 410 offspring with both dominant traits, 390 with both recessive traits, 95 dominant-recessive, and 105 recessive-dominant. What is the recombination frequency and map distance?",
-   "correct": "20 percent, or 20 map units.",
+   "unit": "Genomic imprinting",
+   "stem": "A microdeletion on chromosome 15 causes Prader-Willi syndrome when inherited from the father but Angelman syndrome when inherited from the mother. Which term best describes this parent-of-origin effect?",
+   "correct": "Genomic imprinting",
    "distractors": [
-    "10 percent, or 10 map units.",
-    "40 percent, or 40 map units.",
-    "80 percent, or 80 map units."
+    "Pleiotropy",
+    "Epistasis",
+    "Incomplete dominance"
    ],
-   "why": "Recombinants are 95 + 105 = 200 of 1000, so RF = 20%; counting only one recombinant class gives the 10% distractor.",
+   "why": "The same chromosome region produces different phenotypes depending on which parent supplied it, the defining pattern of genomic imprinting. Pleiotropy and epistasis describe one gene affecting multiple traits or modifying another gene, not parent of origin.",
    "n": 25,
    "options": [
-    "20 percent, or 20 map units.",
-    "40 percent, or 40 map units.",
-    "80 percent, or 80 map units.",
-    "10 percent, or 10 map units."
+    "Genomic imprinting",
+    "Epistasis",
+    "Pleiotropy",
+    "Incomplete dominance"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis stage counts",
-   "stem": "An organism has 2n = 12. A table records four cells: Cell 1 has 12 chromosomes and 24 chromatids; Cell 2 has 6 chromosomes and 12 chromatids; Cell 3 has 6 chromosomes and 6 chromatids; Cell 4 has 12 chromosomes and 12 chromatids. Which cell is in metaphase II of meiosis?",
-   "correct": "Cell 2, with 6 chromosomes each consisting of two chromatids.",
+   "unit": "Mosaicism",
+   "stem": "A girl has a mosaic karyotype: 80% of her lymphocytes are 46,XX and 20% are 45,X. Which event best explains the 45,X cell line?",
+   "correct": "Loss of one X chromosome during a mitotic division in an early embryo",
    "distractors": [
-    "Cell 1, with 12 duplicated chromosomes aligned as homolog pairs.",
-    "Cell 3, with 6 unduplicated chromosomes.",
-    "Cell 4, with 12 unduplicated chromosomes."
+    "Nondisjunction of the X chromosome during meiosis I in her father",
+    "Nondisjunction of the X chromosome during meiosis II in her mother",
+    "Failure of homologous X chromosomes to synapse during her own meiosis"
    ],
-   "why": "After meiosis I the cell is haploid (n = 6) but each chromosome still has two sister chromatids, so 6 chromosomes and 12 chromatids; confusing haploid with unduplicated DNA is the error.",
+   "why": "A 46,XX/45,X mixture arises when one X is lost in a mitotic division after fertilization, producing a mosaic. Meiotic nondisjunction would produce a uniform chromosomal constitution in the zygote, not two cell lines.",
    "n": 26,
    "options": [
-    "Cell 4, with 12 unduplicated chromosomes.",
-    "Cell 2, with 6 chromosomes each consisting of two chromatids.",
-    "Cell 3, with 6 unduplicated chromosomes.",
-    "Cell 1, with 12 duplicated chromosomes aligned as homolog pairs."
+    "Nondisjunction of the X chromosome during meiosis I in her father",
+    "Loss of one X chromosome during a mitotic division in an early embryo",
+    "Failure of homologous X chromosomes to synapse during her own meiosis",
+    "Nondisjunction of the X chromosome during meiosis II in her mother"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Nondisjunction timing",
-   "stem": "A child with Down syndrome has three copies of chromosome 21. At one marker the mother is heterozygous (alleles 1 and 2) and the father is homozygous (allele 3). The child's three copies carry alleles 1, 2, and 3. In which division did nondisjunction most likely occur?",
-   "correct": "Meiosis I in the mother, because both maternal homologs were inherited.",
+   "unit": "Complementation",
+   "stem": "Two pure-breeding Drosophila strains each have recessive white eyes. When males from strain 1 are crossed with females from strain 2, all F1 offspring have red eyes. What does this result show?",
+   "correct": "The two strains carry recessive mutations in different genes, so each supplies a normal copy of the other's gene.",
    "distractors": [
-    "Meiosis II in the mother, because sister chromatids failed to separate.",
-    "Meiosis I in the father, because the child has a paternal allele.",
-    "Mitosis after fertilization, because three different alleles are present."
+    "The two strains carry mutations in the same gene, so the F1 remains heterozygous for white eyes.",
+    "The white-eye mutation in one strain is dominant and masks the recessive mutation in the other.",
+    "The white-eye trait is X-linked, so all F1 males would be white-eyed."
    ],
-   "why": "Two different maternal alleles mean the two homologs stayed together in meiosis I; meiosis II nondisjunction would duplicate one maternal allele, not both.",
+   "why": "Red F1 offspring show complementation: each parent contributes a normal allele at the locus mutated in the other strain. If both mutations were in the same gene, the F1 would lack a normal copy and be white-eyed.",
    "n": 27,
    "options": [
-    "Mitosis after fertilization, because three different alleles are present.",
-    "Meiosis II in the mother, because sister chromatids failed to separate.",
-    "Meiosis I in the mother, because both maternal homologs were inherited.",
-    "Meiosis I in the father, because the child has a paternal allele."
+    "The two strains carry mutations in the same gene, so the F1 remains heterozygous for white eyes.",
+    "The white-eye trait is X-linked, so all F1 males would be white-eyed.",
+    "The two strains carry recessive mutations in different genes, so each supplies a normal copy of the other's gene.",
+    "The white-eye mutation in one strain is dominant and masks the recessive mutation in the other."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "S phase DNA content",
-   "stem": "A cell with 2n = 8 is followed through interphase and meiosis. A table records DNA molecules per cell: Sample W has 8; Sample X has 16; Sample Y has 8 in each of two cells; Sample Z has 4 in each of four cells. Which sample was taken immediately after S phase?",
-   "correct": "Sample X, with 16 DNA molecules and 8 chromosomes.",
+   "unit": "Sex-limited inheritance",
+   "stem": "A bull homozygous for an autosomal allele for high milk yield is crossed with cows that lack the allele. All daughters produce more milk, but all sons do not. Which term describes this pattern?",
+   "correct": "Sex-limited inheritance",
    "distractors": [
-    "Sample W, with 8 DNA molecules before replication.",
-    "Sample Y, with 8 DNA molecules in each haploid cell after meiosis I.",
-    "Sample Z, with 4 DNA molecules in each gamete."
+    "Sex-linked inheritance",
+    "Sex-influenced inheritance",
+    "Genomic imprinting"
    ],
-   "why": "S phase doubles DNA from 8 to 16 molecules while chromosome number stays 8; choosing the post-meiotic sample confuses DNA replication with chromosome segregation.",
+   "why": "The allele is autosomal and inherited by both sexes, but its phenotype appears only in females, which is sex-limited. Sex-linked means the gene is on a sex chromosome, and sex-influenced traits appear in both sexes but with different dominance.",
    "n": 28,
    "options": [
-    "Sample Y, with 8 DNA molecules in each haploid cell after meiosis I.",
-    "Sample W, with 8 DNA molecules before replication.",
-    "Sample Z, with 4 DNA molecules in each gamete.",
-    "Sample X, with 16 DNA molecules and 8 chromosomes."
+    "Genomic imprinting",
+    "Sex-influenced inheritance",
+    "Sex-linked inheritance",
+    "Sex-limited inheritance"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked pedigree probability",
-   "stem": "A woman is unaffected, but her father has an X-linked recessive disorder. She has a son with an unaffected man. What is the probability that this son is affected?",
-   "correct": "1/2, because the woman is an obligate carrier and passes the mutant X to half her sons.",
+   "unit": "Sex determination",
+   "stem": "A sterile 46,XX man is found to carry a small piece of the Y chromosome attached to one X. Which conclusion is best supported?",
+   "correct": "The fragment likely carries SRY, which triggers testis development even without a whole Y chromosome.",
    "distractors": [
-    "0, because the father is unaffected and cannot pass the trait.",
-    "1/4, because both parents must contribute a recessive allele.",
-    "1, because an affected father makes all daughters carriers who then have affected sons."
+    "His two X chromosomes normally cause male development when both are active.",
+    "The attached Y fragment caused nondisjunction of chromosome 21 during meiosis.",
+    "His male phenotype must result from a mutation in a mitochondrial gene."
    ],
-   "why": "Her affected father gave her the mutant X, so she is X^A X^a; each son receives either X^A or X^a from her, giving a 1/2 chance. Assuming the unaffected husband must contribute is the error.",
+   "why": "SRY on the Y chromosome is the testis-determining signal; its translocation to an X can produce a 46,XX male. The two-X distractor ignores that XX usually produces female development, and the mitochondrial distractor confuses sex determination with maternal inheritance.",
    "n": 29,
    "options": [
-    "1/2, because the woman is an obligate carrier and passes the mutant X to half her sons.",
-    "1, because an affected father makes all daughters carriers who then have affected sons.",
-    "1/4, because both parents must contribute a recessive allele.",
-    "0, because the father is unaffected and cannot pass the trait."
+    "The fragment likely carries SRY, which triggers testis development even without a whole Y chromosome.",
+    "The attached Y fragment caused nondisjunction of chromosome 21 during meiosis.",
+    "His two X chromosomes normally cause male development when both are active.",
+    "His male phenotype must result from a mutation in a mitochondrial gene."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Sordaria centromere distance",
-   "stem": "A table of 200 Sordaria asci shows 180 with a 4:4 spore pattern and 20 with a 2:2:2:2 pattern. What is the distance from the spore-color gene to the centromere?",
-   "correct": "5 map units.",
+   "unit": "Allopolyploidy",
+   "stem": "Two diploid grass species, each with 2n = 14, are crossed. The hybrid is sterile, but after chromosome doubling a fertile plant is recovered. What is the chromosome number of the fertile plant and why is it fertile?",
+   "correct": "28 chromosomes; each chromosome now has a homolog, so meiosis can proceed normally.",
    "distractors": [
-    "10 map units.",
-    "20 map units.",
-    "2.5 map units."
+    "14 chromosomes; the hybrid becomes fertile because crossing over restores pairing.",
+    "21 chromosomes; triploid meiosis produces balanced gametes with seven chromosomes each.",
+    "28 chromosomes; fertility returns because meiosis is replaced by mitosis in germ cells."
    ],
-   "why": "Second-division asci are 20/200 = 10%; distance is half that fraction times 100, or 5 map units; forgetting to halve gives 10.",
+   "why": "The hybrid starts with one set from each species (14 chromosomes) and no homologs, so it is sterile. Doubling produces an allopolyploid with 28 chromosomes and paired homologs, restoring meiosis. The 21-chromosome distractor mistakes doubling for adding one set.",
    "n": 30,
    "options": [
-    "2.5 map units.",
-    "5 map units.",
-    "10 map units.",
-    "20 map units."
+    "14 chromosomes; the hybrid becomes fertile because crossing over restores pairing.",
+    "28 chromosomes; each chromosome now has a homolog, so meiosis can proceed normally.",
+    "28 chromosomes; fertility returns because meiosis is replaced by mitosis in germ cells.",
+    "21 chromosomes; triploid meiosis produces balanced gametes with seven chromosomes each."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Karyotype interpretation",
-   "stem": "A table lists four karyotypes: 46,XX; 47,XY,+21; 45,X; and 69,XXY. Which conclusion is correct?",
-   "correct": "47,XY,+21 is aneuploidy, while 69,XXY is polyploidy.",
+   "unit": "Maternal effect",
+   "stem": "In a snail, dextral coiling is determined by the mother's genotype: D_ mothers produce dextral offspring, while dd mothers produce sinistral offspring regardless of the offspring's own genotype. A dd mother is crossed with a DD father. What phenotype will the offspring show?",
+   "correct": "All sinistral, because the mother's dd genotype sets the coiling direction.",
    "distractors": [
-    "45,X is polyploidy, while 47,XY,+21 is haploid.",
-    "69,XXY is aneuploidy, while 45,X is polyploidy.",
-    "47,XY,+21 is polyploidy, while 69,XXY is trisomy."
+    "All dextral, because the offspring all inherit a dominant D allele from the father.",
+    "Three dextral to one sinistral, because the offspring genotypes segregate 3:1.",
+    "All dextral, because the father's genotype determines the offspring's coiling."
    ],
-   "why": "Aneuploidy means one extra or missing chromosome (trisomy 21); polyploidy means extra complete sets (triploid 69). Swapping these terms is the misconception.",
+   "why": "In maternal-effect inheritance, the mother's genotype, not the zygote's genotype, determines the phenotype; a dd mother produces sinistral offspring even when they are Dd. The 3:1 distractor applies ordinary Mendelian segregation to the offspring's own genotype.",
    "n": 31,
    "options": [
-    "47,XY,+21 is polyploidy, while 69,XXY is trisomy.",
-    "69,XXY is aneuploidy, while 45,X is polyploidy.",
-    "47,XY,+21 is aneuploidy, while 69,XXY is polyploidy.",
-    "45,X is polyploidy, while 47,XY,+21 is haploid."
+    "Three dextral to one sinistral, because the offspring genotypes segregate 3:1.",
+    "All dextral, because the father's genotype determines the offspring's coiling.",
+    "All sinistral, because the mother's dd genotype sets the coiling direction.",
+    "All dextral, because the offspring all inherit a dominant D allele from the father."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Monohybrid genotype expectation",
-   "stem": "Two heterozygous tall pea plants produce 400 offspring, of which 300 are tall and 100 are dwarf. How many of the 400 are expected to be homozygous dominant?",
-   "correct": "100",
+   "unit": "Environmental sex determination",
+   "stem": "In a turtle species, eggs incubated at 26°C produce only males, while eggs incubated at 32°C produce only females. Which conclusion is best supported?",
+   "correct": "Sex in this species is determined by incubation temperature rather than by sex chromosomes alone.",
    "distractors": [
-    "200",
-    "300",
-    "75"
+    "Females are the heterogametic sex because they develop at the higher temperature.",
+    "High temperature causes nondisjunction of sex chromosomes, producing females.",
+    "Males develop at 32°C because their sex chromosomes are expressed only when warm."
    ],
-   "why": "The 1:2:1 genotypic ratio gives 100 AA, 200 Aa, and 100 aa; equating the 3/4 tall phenotype with homozygous dominant is the error.",
+   "why": "The temperature treatment alone predicts sex, so this is environmental sex determination. The distractors assume a chromosomal mechanism such as heterogamety or nondisjunction without evidence.",
    "n": 32,
    "options": [
-    "200",
-    "75",
-    "300",
-    "100"
+    "High temperature causes nondisjunction of sex chromosomes, producing females.",
+    "Females are the heterogametic sex because they develop at the higher temperature.",
+    "Males develop at 32°C because their sex chromosomes are expressed only when warm.",
+    "Sex in this species is determined by incubation temperature rather than by sex chromosomes alone."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis & variation",
-   "stem": "An organism has 2n = 6. Assuming no crossing over occurs, how many different chromosome combinations can its gametes contain because of independent assortment alone?",
-   "correct": "8",
+   "unit": "Variable expressivity",
+   "stem": "Every member of a family who inherits a dominant allele has symptoms, but some have only mild skin spots and others have severe tumors. Which statement best explains this?",
+   "correct": "The allele shows variable expressivity, so the same genotype produces a range of phenotypes.",
    "distractors": [
-    "6",
-    "3",
-    "12"
+    "The allele shows incomplete penetrance, because some carriers have no symptoms at all.",
+    "The trait is polygenic, so several genes must be inherited to produce any symptoms.",
+    "The allele is pleiotropic, so it must affect every organ in the body equally."
    ],
-   "why": "With n = 3 chromosome pairs, independent assortment yields 2^3 = 8 combinations. The wrong choices count 2n (6), use n directly (3), or double 2n (12) rather than raising 2 to the haploid number.",
+   "why": "All carriers express the trait, but severity varies, which is variable expressivity. Incomplete penetrance would mean some carriers show no symptoms; pleiotropy means one gene affects multiple traits, not that severity varies within one trait.",
    "n": 33,
    "options": [
-    "8",
-    "6",
-    "3",
-    "12"
+    "The allele shows variable expressivity, so the same genotype produces a range of phenotypes.",
+    "The allele is pleiotropic, so it must affect every organ in the body equally.",
+    "The allele shows incomplete penetrance, because some carriers have no symptoms at all.",
+    "The trait is polygenic, so several genes must be inherited to produce any symptoms."
    ],
    "answer": "A"
   }
