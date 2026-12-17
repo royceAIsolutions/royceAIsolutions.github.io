@@ -82,9 +82,29 @@
     "percent": 73.19,
     "status": "OK",
     "need": null,
-    "lever": "Quizzes/Projects (30% of grade) 46.7% → 68.3%",
+    "lever": null,
     "lever_stale": true,
-    "lever_from": "2026-12-03"
+    "lever_from": "2026-12-16",
+    "categories": {
+     "Classwork/Homework": {
+      "pct": 97.92,
+      "n": 13,
+      "earned": 94.0,
+      "possible": 96.0
+     },
+     "Summative Assessments": {
+      "pct": 62.4,
+      "n": 4,
+      "earned": 78.0,
+      "possible": 125.0
+     },
+     "Quizzes/Projects": {
+      "pct": 74.7,
+      "n": 9,
+      "earned": 62.0,
+      "possible": 83.0
+     }
+    }
    },
    {
     "course": "AP Biology A - Fall semester",
@@ -93,9 +113,35 @@
     "percent": 66.2,
     "status": "BELOW-C",
     "need": 3.8,
-    "lever": "Tests (50% of grade) 58.9% → 66.8%",
-    "lever_stale": true,
-    "lever_from": "2026-12-03"
+    "lever": "Tests (50% of grade) 57.4% → 59.0%",
+    "lever_stale": false,
+    "lever_from": "2026-12-16",
+    "categories": {
+     "Quizzes": {
+      "pct": 65.0,
+      "n": 16,
+      "earned": 104.0,
+      "possible": 160.0
+     },
+     "Mastering": {
+      "pct": 85.49,
+      "n": 14,
+      "earned": 57.28,
+      "possible": 67.0
+     },
+     "Tests": {
+      "pct": 57.38,
+      "n": 5,
+      "earned": 136.0,
+      "possible": 237.0
+     },
+     "Homework/Classwork": {
+      "pct": 91.57,
+      "n": 4,
+      "earned": 64.1,
+      "possible": 70.0
+     }
+    }
    },
    {
     "course": "Physics In Un A - Fall semester",
@@ -103,21 +149,69 @@
     "mark": "B",
     "percent": null,
     "status": "UNKNOWN",
-    "why": "mark is on a 'points' scale, not a percent"
+    "why": "mark is on a 'points' scale, not a percent",
+    "categories": {
+     "Formative": {
+      "pct": 115.91,
+      "n": 29,
+      "earned": 97.65,
+      "possible": 84.25
+     },
+     "Participation": {
+      "pct": null,
+      "n": 3,
+      "earned": 0.0,
+      "possible": 0.0
+     },
+     "Summative": {
+      "pct": null,
+      "n": 6,
+      "earned": 15.9,
+      "possible": 0.0
+     }
+    }
    },
    {
     "course": "Math II A Solid - Fall semester",
     "teacher": "Hobson",
     "mark": "A",
     "percent": 95.48,
-    "status": "OK"
+    "status": "OK",
+    "categories": {
+     "Math Practice": {
+      "pct": 100.0,
+      "n": 25,
+      "earned": 76.0,
+      "possible": 76.0
+     },
+     "Assessments": {
+      "pct": 94.36,
+      "n": 12,
+      "earned": 452.93,
+      "possible": 480.0
+     }
+    }
    },
    {
     "course": "US History - Fall semester",
     "teacher": "Meussner",
     "mark": "A",
     "percent": 93.37,
-    "status": "OK"
+    "status": "OK",
+    "categories": {
+     "Process": {
+      "pct": 100.0,
+      "n": 17,
+      "earned": 170.0,
+      "possible": 170.0
+     },
+     "Assessment": {
+      "pct": 91.17,
+      "n": 7,
+      "earned": 163.2,
+      "possible": 179.0
+     }
+    }
    }
   ],
   "grades_as_of": "2026-12-16",
