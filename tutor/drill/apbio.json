@@ -671,675 +671,1335 @@
       8
      ]
     }
-   ],
-   "answer_balance": {
-    "A": 9,
-    "B": 8,
-    "C": 8,
-    "D": 8
-   }
+   ]
+  },
+  {
+   "set": 2,
+   "generated": "2026-12-16",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — DNA as genetic material",
+     "stem": "An extract from heat-killed S pneumococci transforms living R cells. Extracts were treated as shown, then mixed with R cells and plated: Treatment | S colonies none | 480 protease | 455 RNase | 470 DNase | 0 Which conclusion do these results best support?",
+     "correct": "DNA is required for transformation; neither protein nor RNA is.",
+     "distractors": [
+      "Protein carries the transforming activity, because most colonies survived protease treatment.",
+      "RNA carries the transforming activity, because RNase treatment barely changed the colony count.",
+      "Heat-killed S cells themselves grow into colonies, because colonies appeared in the untreated sample."
+     ],
+     "why": "Only DNase abolished transformation, so DNA is the transforming agent. The wrong options read an unchanged colony count as evidence that the surviving component is the genetic material, or assume heat-killed S cells can themselves grow into colonies.",
+     "n": 1,
+     "options": [
+      "DNA is required for transformation; neither protein nor RNA is.",
+      "RNA carries the transforming activity, because RNase treatment barely changed the colony count.",
+      "Heat-killed S cells themselves grow into colonies, because colonies appeared in the untreated sample.",
+      "Protein carries the transforming activity, because most colonies survived protease treatment."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — DNA replication models",
+     "stem": "E. coli grown for many generations in 15N medium were transferred to 14N medium, and DNA was centrifuged after each round of replication: Rounds in 14N | hybrid band | light band 1 | 100% | 0 2 | 50% | 50% 3 | 25% | 75% If replication continues, which result is predicted for round 4?",
+     "correct": "About 12.5% of the DNA molecules would be hybrid, and the rest light.",
+     "distractors": [
+      "About 25% would be hybrid and 75% light, so the pattern stops changing after round 3.",
+      "About 12.5% would be heavy and 87.5% hybrid, since parental strands stay together.",
+      "About 50% would be hybrid and 50% light, alternating with each round."
+     ],
+     "why": "Hybrid molecules are the two that still contain a parental 15N strand out of 2^4 = 16 total molecules, so 2/16 = 12.5% are hybrid at round 4. Assuming the hybrid share stays fixed, or that heavy molecules reappear, misreads the halving pattern of semiconservative replication.",
+     "n": 2,
+     "options": [
+      "About 25% would be hybrid and 75% light, so the pattern stops changing after round 3.",
+      "About 12.5% of the DNA molecules would be hybrid, and the rest light.",
+      "About 50% would be hybrid and 50% light, alternating with each round.",
+      "About 12.5% would be heavy and 87.5% hybrid, since parental strands stay together."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — Chargaff's rules",
+     "stem": "Base composition (percentages of total bases) of DNA from four organisms: Organism | A | T | G | C human | 30 | 30 | 20 | 20 sea urchin | 33 | 33 | 17 | 17 calf | 29 | 29 | 21 | 21 bacterium | 12 | 12 | 38 | 38 Which conclusion do these data best support?",
+     "correct": "Within each organism A equals T and G equals C, but the ratio of A+T to G+C differs among organisms.",
+     "distractors": [
+      "The percentage of purines differs among the four organisms, which is why their base ratios differ.",
+      "Base composition is the same in all four organisms, because A equals T in every sample.",
+      "The bacterial DNA must be single-stranded, because its G+C content is far higher than in the others."
+     ],
+     "why": "A = T and G = C in every sample, keeping purines at 50%, yet the A+T to G+C ratio differs among organisms. Treating A = T as proof of identical composition, or taking high G+C as single-strandedness, is the misconception.",
+     "n": 3,
+     "options": [
+      "The percentage of purines differs among the four organisms, which is why their base ratios differ.",
+      "The bacterial DNA must be single-stranded, because its G+C content is far higher than in the others.",
+      "Within each organism A equals T and G equals C, but the ratio of A+T to G+C differs among organisms.",
+      "Base composition is the same in all four organisms, because A equals T in every sample."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — complementary base pairing",
+     "stem": "One strand of a double-stranded DNA molecule contains, as a percentage of that strand's bases, 30% A, 20% T, 26% G and 24% C. What is the base composition of the other strand?",
+     "correct": "20% A, 30% T, 24% G, 26% C",
+     "distractors": [
+      "30% A, 20% T, 26% G, 24% C",
+      "20% A, 30% T, 26% G, 24% C",
+      "26% A, 24% T, 20% G, 30% C"
+     ],
+     "why": "Each base pairs with its complement, so the other strand has T where this one has A and C where it has G: 20% A, 30% T, 24% G, 26% C. Copying the strand, or swapping only A and T, confuses complementary with identical.",
+     "n": 4,
+     "options": [
+      "20% A, 30% T, 26% G, 24% C",
+      "30% A, 20% T, 26% G, 24% C",
+      "26% A, 24% T, 20% G, 30% C",
+      "20% A, 30% T, 24% G, 26% C"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — Hershey–Chase experiment",
+     "stem": "In a Hershey–Chase trial, 32P-labeled phages infected bacteria; the mixture was blended, centrifuged, and counted: Fraction | 32P (% of total) bacterial pellet | 78 supernatant | 22 Which explanation best accounts for the 22% in the supernatant?",
+     "correct": "Some phages never attached or never injected their DNA, so that DNA stayed outside and separated with the coats.",
+     "distractors": [
+      "32P also labels the phage protein coat, so part of the labeled coat stayed outside the bacteria.",
+      "The blending step pulled most of the injected DNA back out of the bacteria into the medium.",
+      "Bacterial cells cannot take up phosphorus, so any 32P must have remained outside the cells."
+     ],
+     "why": "DNA that never entered the cells stays outside with unattached or empty phages, so a small share of 32P in the supernatant is background. The 78% in the pellet shows injected DNA; reading the 22% as 32P-labeled coat protein confuses the labels.",
+     "n": 5,
+     "options": [
+      "Some phages never attached or never injected their DNA, so that DNA stayed outside and separated with the coats.",
+      "32P also labels the phage protein coat, so part of the labeled coat stayed outside the bacteria.",
+      "The blending step pulled most of the injected DNA back out of the bacteria into the medium.",
+      "Bacterial cells cannot take up phosphorus, so any 32P must have remained outside the cells."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — hydrogen bonding in DNA",
+     "stem": "A double-stranded DNA fragment is 200 base pairs long, and 60 of its bases are adenine. How many hydrogen bonds hold the two strands of this fragment together?",
+     "correct": "540",
+     "distractors": [
+      "600",
+      "400",
+      "460"
+     ],
+     "why": "60 A bases pair with 60 T bases, giving 60 A–T pairs (2 bonds each = 120); the remaining 140 pairs are G–C (3 bonds each = 420), for 540 total. Counting two bonds for every pair ignores the third bond in G–C pairs.",
+     "n": 6,
+     "options": [
+      "460",
+      "540",
+      "400",
+      "600"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Unit 6 — Hershey–Chase logic",
+     "stem": "Hershey and Chase grew phages in medium containing either 35S or 32P, let them infect bacteria, blended and centrifuged the mixture, then tracked where each label went. Suppose protein rather than DNA were the hereditary material. Which result would that hypothesis predict?",
+     "correct": "Most of the 35S would enter the bacteria and appear in the pellet, and some would be passed to progeny phages.",
+     "distractors": [
+      "Most of the 32P would enter the bacteria and appear in the pellet, while the 35S stayed outside.",
+      "Both labels would stay in the supernatant, because phages leave their coats and contents outside the cell.",
+      "Most 35S would enter the cells, but no labeled material would reach progeny because proteins are degraded after entry."
+     ],
+     "why": "If protein were the hereditary material, sulfur-labeled coat protein would have to enter the cells and be inherited, putting 35S in the pellet and in progeny. The option placing 32P in the pellet describes the DNA hypothesis, not the protein one.",
+     "n": 7,
+     "options": [
+      "Most of the 32P would enter the bacteria and appear in the pellet, while the 35S stayed outside.",
+      "Most 35S would enter the cells, but no labeled material would reach progeny because proteins are degraded after entry.",
+      "Most of the 35S would enter the bacteria and appear in the pellet, and some would be passed to progeny phages.",
+      "Both labels would stay in the supernatant, because phages leave their coats and contents outside the cell."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Genetics — linked genes",
+     "stem": "A fruit fly heterozygous for two genes (AaBb) is testcrossed to aabb. Among 1,000 offspring: AaBb | 410 aabb | 390 Aabb | 95 aaBb | 105 Which conclusion do the data support?",
+     "correct": "The two genes are linked, about 20 map units apart.",
+     "distractors": [
+      "The two genes assort independently, because all four offspring classes appear.",
+      "The two genes are linked, about 10 map units apart.",
+      "The two genes are linked, about 50 map units apart, because recombinants cannot exceed 50%."
+     ],
+     "why": "Recombinants are (95 + 105)/1000 = 20%, so the genes are 20 map units apart, and the parental classes dominate. Halving to 10 cM, or treating any four-class result as independent assortment (which requires 1:1:1:1), misreads the data.",
+     "n": 8,
+     "options": [
+      "The two genes assort independently, because all four offspring classes appear.",
+      "The two genes are linked, about 10 map units apart.",
+      "The two genes are linked, about 50 map units apart, because recombinants cannot exceed 50%.",
+      "The two genes are linked, about 20 map units apart."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Genetics — epistasis",
+     "stem": "Two true-breeding white-coated Labrador retrievers are crossed, and all F1 pups are black. When the F1 dogs are intercrossed, the 64 F2 pups include 36 black, 12 chocolate and 16 yellow. Which mechanism best explains the F2 results?",
+     "correct": "Recessive epistasis: a homozygous recessive genotype at one locus blocks pigment production, so those dogs are yellow regardless of the second locus.",
+     "distractors": [
+      "Independent assortment with complete dominance at both loci, because the counts approximate a 9:3:3:1 dihybrid ratio.",
+      "Incomplete dominance: heterozygotes blend black and chocolate pigment into yellow.",
+      "Multiple alleles: a third allele at one coat-color locus adds yellow to the dominance hierarchy."
+     ],
+     "why": "36:12:16 reduces to 9:3:4, the signature of recessive epistasis in which a homozygous recessive pair blocks pigment and yields yellow regardless of the second locus. It is not a 9:3:3:1 ratio, and single-locus models cannot give two pigments plus a blocked class.",
+     "n": 9,
+     "options": [
+      "Recessive epistasis: a homozygous recessive genotype at one locus blocks pigment production, so those dogs are yellow regardless of the second locus.",
+      "Multiple alleles: a third allele at one coat-color locus adds yellow to the dominance hierarchy.",
+      "Incomplete dominance: heterozygotes blend black and chocolate pigment into yellow.",
+      "Independent assortment with complete dominance at both loci, because the counts approximate a 9:3:3:1 dihybrid ratio."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis — nondisjunction",
+     "stem": "A single human cell (2n = 46) completes meiosis and produces four cells with chromosome counts 24, 22, 23 and 23. Which event best explains these counts?",
+     "correct": "Sister chromatids failed to separate in meiosis II of one cell, so one product has 24 and one has 22 while the other two are normal.",
+     "distractors": [
+      "Homologous chromosomes failed to separate in meiosis I, so all four products carry an abnormal chromosome count.",
+      "The primary meiocyte replicated its DNA twice, so every product received an extra chromatid.",
+      "Crossing over between homologs transferred a chromosome, changing the chromosome count in one product."
+     ],
+     "why": "Two products are normal at 23 while one is 24 and one is 22, the pattern of meiosis II nondisjunction in a single cell; meiosis I nondisjunction would make all four products abnormal, with two at 24 and two at 22.",
+     "n": 10,
+     "options": [
+      "Homologous chromosomes failed to separate in meiosis I, so all four products carry an abnormal chromosome count.",
+      "Sister chromatids failed to separate in meiosis II of one cell, so one product has 24 and one has 22 while the other two are normal.",
+      "The primary meiocyte replicated its DNA twice, so every product received an extra chromatid.",
+      "Crossing over between homologs transferred a chromosome, changing the chromosome count in one product."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Genetics — sex-linked inheritance",
+     "stem": "In a Drosophila cross, a red-eyed female and a red-eyed male produce 152 red-eyed females, 75 red-eyed males, 73 white-eyed males and 0 white-eyed females. Which explanation fits these data?",
+     "correct": "The white-eye allele is X-linked recessive, and the female parent was heterozygous.",
+     "distractors": [
+      "The white-eye allele is X-linked dominant, and the female parent was heterozygous.",
+      "The white-eye allele is autosomal recessive, and both parents were heterozygous.",
+      "The white-eye allele is Y-linked, and the male parent carried it."
+     ],
+     "why": "Only sons are white-eyed, in a 1:1 ratio with red-eyed sons, exactly as X^W X^w × X^W Y predicts; an autosomal recessive cross would also yield white-eyed daughters, and Y-linked inheritance would make every son white-eyed.",
+     "n": 11,
+     "options": [
+      "The white-eye allele is X-linked dominant, and the female parent was heterozygous.",
+      "The white-eye allele is autosomal recessive, and both parents were heterozygous.",
+      "The white-eye allele is X-linked recessive, and the female parent was heterozygous.",
+      "The white-eye allele is Y-linked, and the male parent carried it."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hershey–Chase",
+     "stem": "In a Hershey–Chase trial, phages labeled with 35S were allowed to infect bacteria. The culture was then centrifuged without blending, and the bacterial pellet and supernatant were counted. Where would most 35S be found, and why?",
+     "correct": "In the pellet, because unremoved phage coats carrying 35S stay attached to the bacteria.",
+     "distractors": [
+      "In the supernatant, because 35S-labeled protein is never injected into bacteria.",
+      "In the pellet, because 35S-labeled DNA is injected and becomes part of the bacterial chromosome.",
+      "In the supernatant, because centrifuging separates phage protein from bacterial cells even without blending."
+     ],
+     "why": "Blending normally shears phage coats off the bacteria; without it, 35S-labeled protein coats remain with the pellet. The common error is assuming 35S enters the cell or always appears in the supernatant.",
+     "n": 12,
+     "options": [
+      "In the pellet, because 35S-labeled DNA is injected and becomes part of the bacterial chromosome.",
+      "In the supernatant, because 35S-labeled protein is never injected into bacteria.",
+      "In the supernatant, because centrifuging separates phage protein from bacterial cells even without blending.",
+      "In the pellet, because unremoved phage coats carrying 35S stay attached to the bacteria."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chargaff's Rules",
+     "stem": "A DNA sample contains 22% A, 22% T, 28% G, and 28% C. A student says the sample violates Chargaff's rules because the percentage of G does not equal the percentage of A. Is the student correct?",
+     "correct": "No; the sample satisfies A = T and G = C, and Chargaff's rules do not require G = A.",
+     "distractors": [
+      "Yes; Chargaff's rules require all four bases to be equal in any double-stranded DNA.",
+      "Yes; a violation occurs whenever the G percentage differs from the A percentage.",
+      "No; the sample must be single-stranded because G is more abundant than A."
+     ],
+     "why": "Chargaff's data show A = T and G = C within a double-stranded DNA; they do not require A = G. The distractor treating G ≠ A as a violation is the common misconception.",
+     "n": 13,
+     "options": [
+      "No; the sample satisfies A = T and G = C, and Chargaff's rules do not require G = A.",
+      "Yes; Chargaff's rules require all four bases to be equal in any double-stranded DNA.",
+      "Yes; a violation occurs whenever the G percentage differs from the A percentage.",
+      "No; the sample must be single-stranded because G is more abundant than A."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA Structure",
+     "stem": "One strand of a DNA double helix has the sequence 5'-GATTAC-3'. Which sequence is the complementary strand, written in the 5' to 3' direction?",
+     "correct": "5'-GTAATC-3'",
+     "distractors": [
+      "5'-CTAATG-3'",
+      "5'-CATTAG-3'",
+      "5'-GATTAC-3'"
+     ],
+     "why": "The complementary strand must be both base-paired (G–C, A–T) and antiparallel, so the complement is reversed when written 5' to 3'. 'CTAATG' is the common error of writing the complement in the same direction.",
+     "n": 14,
+     "options": [
+      "5'-GATTAC-3'",
+      "5'-GTAATC-3'",
+      "5'-CATTAG-3'",
+      "5'-CTAATG-3'"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA Replication Models",
+     "stem": "E. coli grown for many generations in 15N medium are shifted to 14N medium and allowed to replicate for two generations. If DNA replication were dispersive, what density band pattern would the centrifuge tube show after the second generation?",
+     "correct": "A single band with a density between that of hybrid DNA and light DNA.",
+     "distractors": [
+      "One hybrid band and one light band, in equal amounts.",
+      "One heavy band and one light band, with no hybrid DNA.",
+      "A single band with the same density as the original heavy DNA."
+     ],
+     "why": "Dispersive replication breaks parental DNA into pieces, so after two rounds each molecule carries about 25% 15N and 75% 14N, giving one band between hybrid and light. The two-band options describe semiconservative or conservative replication.",
+     "n": 15,
+     "options": [
+      "One heavy band and one light band, with no hybrid DNA.",
+      "A single band with the same density as the original heavy DNA.",
+      "A single band with a density between that of hybrid DNA and light DNA.",
+      "One hybrid band and one light band, in equal amounts."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA Structure",
+     "stem": "A nuclease cuts only the phosphodiester bonds along one strand of a DNA double helix, leaving the hydrogen bonds between bases intact. What is the immediate result?",
+     "correct": "That strand is broken into short pieces, but the pieces can remain hydrogen-bonded to the intact complementary strand.",
+     "distractors": [
+      "The two strands separate into two intact single strands.",
+      "Both strands are broken into nucleotides because the helix must fall apart.",
+      "The double helix unwinds but remains a single continuous molecule."
+     ],
+     "why": "Phosphodiester bonds form the sugar-phosphate backbone of each strand, while hydrogen bonds hold the two strands together. Cutting only the backbone of one strand fragments that strand without immediately separating the paired bases.",
+     "n": 16,
+     "options": [
+      "Both strands are broken into nucleotides because the helix must fall apart.",
+      "The double helix unwinds but remains a single continuous molecule.",
+      "The two strands separate into two intact single strands.",
+      "That strand is broken into short pieces, but the pieces can remain hydrogen-bonded to the intact complementary strand."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Transformation",
+     "stem": "A few living R pneumococci are mixed with DNA extracted from heat-killed S pneumococci. After incubation, a colony that appears smooth is isolated and streaked onto fresh medium. What kind of colonies will grow from this streak?",
+     "correct": "Smooth colonies, because the transformed S genotype is inherited by the descendants of the transformed cell.",
+     "distractors": [
+      "Rough colonies, because the S DNA is only temporarily present and is not inherited.",
+      "A mixture of rough and smooth colonies, because transformation must be repeated each generation.",
+      "No colonies, because DNA from heat-killed cells cannot support growth."
+     ],
+     "why": "Transformation changes the R cell's genotype, and replication passes the new S trait to daughter cells, so the streak yields smooth colonies. The common error is treating transformation as a temporary phenotype.",
+     "n": 17,
+     "options": [
+      "Smooth colonies, because the transformed S genotype is inherited by the descendants of the transformed cell.",
+      "No colonies, because DNA from heat-killed cells cannot support growth.",
+      "Rough colonies, because the S DNA is only temporarily present and is not inherited.",
+      "A mixture of rough and smooth colonies, because transformation must be repeated each generation."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hershey–Chase",
+     "stem": "In Hershey and Chase's experiment, which result would have supported the hypothesis that protein, rather than DNA, is the genetic material?",
+     "correct": "Most of the 35S label would enter the bacteria and appear in the progeny phages.",
+     "distractors": [
+      "Most of the 32P label would enter the bacteria and appear in the progeny phages.",
+      "Most of the 35S label would remain in the supernatant after blending.",
+      "Both 35S and 32P would remain outside the bacteria after blending."
+     ],
+     "why": "If protein were inherited, the 35S-labeled coat protein would need to enter the cell and show up in progeny. The actual Hershey–Chase result—35S outside, 32P inside—supports DNA instead.",
+     "n": 18,
+     "options": [
+      "Most of the 32P label would enter the bacteria and appear in the progeny phages.",
+      "Most of the 35S label would enter the bacteria and appear in the progeny phages.",
+      "Most of the 35S label would remain in the supernatant after blending.",
+      "Both 35S and 32P would remain outside the bacteria after blending."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree Probability",
+     "stem": "Cystic fibrosis is an autosomal recessive condition. Two unaffected parents have one child with cystic fibrosis. What is the probability that their next child will be a carrier of the cystic fibrosis allele but not affected?",
+     "correct": "1/2",
+     "distractors": [
+      "1/4",
+      "2/3",
+      "3/4"
+     ],
+     "why": "Both parents must be heterozygotes (Aa). Each child has a 1/2 chance of being a carrier (Aa), independent of previous children; 2/3 is the conditional probability only if the child is already known to be unaffected.",
+     "n": 19,
+     "options": [
+      "2/3",
+      "1/4",
+      "1/2",
+      "3/4"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis and Independent Assortment",
+     "stem": "A diploid cell has 2n = 6 chromosomes. Assuming no crossing over and independent assortment of all chromosome pairs during meiosis, how many genetically distinct types of gametes can this cell produce?",
+     "correct": "8",
+     "distractors": [
+      "4",
+      "16",
+      "64"
+     ],
+     "why": "Independent assortment gives 2^n combinations, where n is the haploid number (3), so 2^3 = 8. Using 2n = 6 as the exponent gives 64, a common error.",
+     "n": 20,
+     "options": [
+      "64",
+      "16",
+      "4",
+      "8"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linked Genes",
+     "stem": "Two genes are 18 map units apart on the same chromosome. A heterozygous individual with both dominant alleles on one chromosome and both recessive alleles on the other is testcrossed. Out of 1,000 offspring, how many recombinant offspring are expected?",
+     "correct": "180",
+     "distractors": [
+      "90",
+      "360",
+      "820"
+     ],
+     "why": "One map unit is 1% recombination, so 18 map units predicts 18% recombinants: 0.18 × 1,000 = 180. Dividing by 2 gives 90, the error of counting only one recombinant class.",
+     "n": 21,
+     "options": [
+      "180",
+      "360",
+      "820",
+      "90"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Multiple Alleles",
+     "stem": "A woman with blood type A is heterozygous (I^A i), and a man with blood type B is heterozygous (I^B i). What is the probability that their child will have blood type O?",
+     "correct": "1/4",
+     "distractors": [
+      "0",
+      "1/2",
+      "3/4"
+     ],
+     "why": "Type O requires genotype ii, which occurs only when both heterozygous parents pass the i allele: 1/2 × 1/2 = 1/4. The error of 0 assumes A and B alleles cannot coexist with a hidden i allele.",
+     "n": 22,
+     "options": [
+      "0",
+      "1/4",
+      "3/4",
+      "1/2"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication models",
+     "stem": "E. coli grown in 15N medium is shifted to 14N medium. After one round of replication, all DNA forms a single band at hybrid density. A student concludes that dispersive replication has been disproven. Is the conclusion valid?",
+     "correct": "No; both semiconservative and dispersive replication predict a single hybrid band after one round.",
+     "distractors": [
+      "Yes; dispersive replication would produce separate heavy and light bands after one round.",
+      "Yes; conservative replication is the only model that predicts a hybrid band after one round.",
+      "No; all three models predict a single hybrid band after one round."
+     ],
+     "why": "One hybrid band rules out conservative replication, but semiconservative and dispersive models both give a hybrid band after one round; the second round distinguishes them.",
+     "n": 23,
+     "options": [
+      "No; all three models predict a single hybrid band after one round.",
+      "Yes; dispersive replication would produce separate heavy and light bands after one round.",
+      "No; both semiconservative and dispersive replication predict a single hybrid band after one round.",
+      "Yes; conservative replication is the only model that predicts a hybrid band after one round."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hershey–Chase labeling",
+     "stem": "A mutant bacteriophage has a phosphorylated amino acid in its coat protein. If this phage is grown in 32P medium and used in a Hershey–Chase-style experiment, what is the main problem?",
+     "correct": "32P would label both DNA and coat protein, so radioactivity in bacteria would not specifically indicate DNA entry.",
+     "distractors": [
+      "35S would label DNA instead of protein, reversing the labels.",
+      "The phage could not attach to bacteria because its coat lacks sulfur.",
+      "32P would destroy the phage DNA before it could be injected."
+     ],
+     "why": "32P is assumed to label DNA specifically because proteins normally lack phosphorus; a phosphorylated coat makes that assumption false.",
+     "n": 24,
+     "options": [
+      "35S would label DNA instead of protein, reversing the labels.",
+      "The phage could not attach to bacteria because its coat lacks sulfur.",
+      "32P would destroy the phage DNA before it could be injected.",
+      "32P would label both DNA and coat protein, so radioactivity in bacteria would not specifically indicate DNA entry."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chargaff's rules",
+     "stem": "A newly isolated virus has a single-stranded DNA genome with 30% A, 20% T, 30% G, and 20% C. A student claims these percentages violate Chargaff's rules. Which response is most accurate?",
+     "correct": "Chargaff's A = T and G = C relationships apply to double-stranded DNA, so a single-stranded genome need not show them.",
+     "distractors": [
+      "The sample must actually be double-stranded because purines equal pyrimidines.",
+      "The sample violates the rules only because G does not equal A.",
+      "The sample is impossible because A and T must always be equal in any DNA."
+     ],
+     "why": "Chargaff's regularities arise from base pairing in double-stranded DNA; in single-stranded DNA, A need not equal T and G need not equal C.",
+     "n": 25,
+     "options": [
+      "Chargaff's A = T and G = C relationships apply to double-stranded DNA, so a single-stranded genome need not show them.",
+      "The sample is impossible because A and T must always be equal in any DNA.",
+      "The sample violates the rules only because G does not equal A.",
+      "The sample must actually be double-stranded because purines equal pyrimidines."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Griffith's transformation",
+     "stem": "Griffith heated S pneumococci long enough to kill the cells, then injected the heat-killed material together with live R cells. Mice died and living S cells were recovered. Which best explains why the transforming material survived heating?",
+     "correct": "The genetic material, DNA, was not destroyed by the heat treatment, so some remained able to transform R cells.",
+     "distractors": [
+      "The polysaccharide capsule survived heating and converted R cells into S cells.",
+      "The heat-killed S cells revived inside the mouse and resumed dividing.",
+      "Heat caused R cells to mutate directly into S cells without taking up material."
+     ],
+     "why": "Heat kills cells and denatures proteins, but some DNA can remain intact; a capsule alone cannot change the heritable phenotype of R cells.",
+     "n": 26,
+     "options": [
+      "The polysaccharide capsule survived heating and converted R cells into S cells.",
+      "The genetic material, DNA, was not destroyed by the heat treatment, so some remained able to transform R cells.",
+      "Heat caused R cells to mutate directly into S cells without taking up material.",
+      "The heat-killed S cells revived inside the mouse and resumed dividing."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meselson–Stahl isotope",
+     "stem": "In the Meselson–Stahl experiment, E. coli was grown in 15N medium so its DNA would be denser. A student says the 15N labels the phosphate groups of DNA. Which correction is most accurate?",
+     "correct": "15N labels the nitrogenous bases, which contain nitrogen; phosphate groups do not.",
+     "distractors": [
+      "15N labels the deoxyribose sugars, which contain nitrogen.",
+      "15N labels the phosphate groups, but only in RNA.",
+      "15N labels the hydrogen bonds between base pairs."
+     ],
+     "why": "Phosphate groups and deoxyribose lack nitrogen, while the bases contain nitrogen; 15N incorporated into bases makes DNA denser.",
+     "n": 27,
+     "options": [
+      "15N labels the deoxyribose sugars, which contain nitrogen.",
+      "15N labels the phosphate groups, but only in RNA.",
+      "15N labels the nitrogenous bases, which contain nitrogen; phosphate groups do not.",
+      "15N labels the hydrogen bonds between base pairs."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-ray diffraction of DNA",
+     "stem": "Photo 51 showed a repeating pattern every 3.4 nm along the DNA fiber. Which feature of the Watson–Crick model does this measurement support?",
+     "correct": "One complete turn of the double helix spans about 10 base pairs.",
+     "distractors": [
+      "The two strands are held together by covalent bonds.",
+      "One nucleotide is about 3.4 nm long.",
+      "The helix has a uniform diameter of 3.4 nm."
+     ],
+     "why": "The 3.4 nm spacing is the helix pitch, about 10 base pairs per turn; base spacing is 0.34 nm and the diameter is about 2 nm.",
+     "n": 28,
+     "options": [
+      "The helix has a uniform diameter of 3.4 nm.",
+      "The two strands are held together by covalent bonds.",
+      "One nucleotide is about 3.4 nm long.",
+      "One complete turn of the double helix spans about 10 base pairs."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Lethal alleles",
+     "stem": "In a breed of mice, a short-tail allele is autosomal dominant. Mice homozygous for the short-tail allele die before birth. Two short-tailed heterozygous mice are mated. Among the live-born offspring, what fraction is expected to be heterozygous?",
+     "correct": "2/3",
+     "distractors": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "why": "The cross gives 1/4 homozygous dominant lethal, 1/2 heterozygous, and 1/4 homozygous recessive; excluding the lethal class leaves 2/3 heterozygous.",
+     "n": 29,
+     "options": [
+      "2/3",
+      "1/4",
+      "1/2",
+      "3/4"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis and crossing over",
+     "stem": "A diploid cell with 2n = 4 has one crossover between two nonsister chromatids of one homologous pair during prophase I. Assuming no other crossovers, what fraction of the four gametes produced will be recombinant for genes on that pair?",
+     "correct": "One-half, because two of the four chromatids are recombinant.",
+     "distractors": [
+      "All four, because crossing over affects the whole tetrad.",
+      "None, because crossing over exchanges identical alleles.",
+      "One-fourth, because only one chromatid is recombinant."
+     ],
+     "why": "A single crossover involves two nonsister chromatids, yielding two recombinant and two parental chromatids out of four, so the recombinant fraction is 1/2.",
+     "n": 30,
+     "options": [
+      "All four, because crossing over affects the whole tetrad.",
+      "One-half, because two of the four chromatids are recombinant.",
+      "One-fourth, because only one chromatid is recombinant.",
+      "None, because crossing over exchanges identical alleles."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Independent assortment",
+     "stem": "A pea plant is heterozygous for three genes on different chromosomes: AaBbCc. It self-fertilizes. What fraction of the offspring is expected to be homozygous recessive for all three genes (aabbcc)?",
+     "correct": "1/64",
+     "distractors": [
+      "1/8",
+      "1/16",
+      "1/32"
+     ],
+     "why": "For each unlinked gene, a self-cross of a heterozygote gives a 1/4 chance of the homozygous recessive genotype; (1/4)^3 = 1/64. Using 1/8 confuses this with the chance of producing an abc gamete.",
+     "n": 31,
+     "options": [
+      "1/32",
+      "1/16",
+      "1/64",
+      "1/8"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Sex-linked inheritance",
+     "stem": "A woman whose father has hemophilia (X-linked recessive) and whose mother is homozygous normal marries an unaffected man. What is the probability that their first child will be an affected son?",
+     "correct": "1/4",
+     "distractors": [
+      "1/2",
+      "1/8",
+      "0"
+     ],
+     "why": "The woman is an obligate carrier (X^H X^h); with an unaffected man, a child is an affected son with probability 1/2 (son) × 1/2 (inherits X^h) = 1/4. The 1/2 distractor counts only among sons.",
+     "n": 32,
+     "options": [
+      "1/8",
+      "1/2",
+      "0",
+      "1/4"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree inheritance",
+     "stem": "Two unaffected parents have an affected daughter and an affected son. No other family history is given. Which inheritance pattern is most consistent with these observations?",
+     "correct": "Autosomal recessive, because unaffected parents can be carriers and affected children can be of either sex.",
+     "distractors": [
+      "X-linked recessive, because the affected son could inherit the allele from his mother.",
+      "Autosomal dominant, because the trait appears in both sexes.",
+      "Y-linked, because an affected son inherits the trait from his father."
+     ],
+     "why": "Two unaffected parents producing affected children of both sexes fits autosomal recessive; X-linked recessive would not allow an affected daughter with an unaffected father.",
+     "n": 33,
+     "options": [
+      "Autosomal recessive, because unaffected parents can be carriers and affected children can be of either sex.",
+      "Y-linked, because an affected son inherits the trait from his father.",
+      "X-linked recessive, because the affected son could inherit the allele from his mother.",
+      "Autosomal dominant, because the trait appears in both sexes."
+     ],
+     "answer": "A"
+    }
+   ]
   }
  ],
  "questions": [
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — DNA as genetic material",
+   "stem": "An extract from heat-killed S pneumococci transforms living R cells. Extracts were treated as shown, then mixed with R cells and plated: Treatment | S colonies none | 480 protease | 455 RNase | 470 DNase | 0 Which conclusion do these results best support?",
+   "correct": "DNA is required for transformation; neither protein nor RNA is.",
+   "distractors": [
+    "Protein carries the transforming activity, because most colonies survived protease treatment.",
+    "RNA carries the transforming activity, because RNase treatment barely changed the colony count.",
+    "Heat-killed S cells themselves grow into colonies, because colonies appeared in the untreated sample."
+   ],
+   "why": "Only DNase abolished transformation, so DNA is the transforming agent. The wrong options read an unchanged colony count as evidence that the surviving component is the genetic material, or assume heat-killed S cells can themselves grow into colonies.",
    "n": 1,
-   "course": "AP Biology",
-   "unit": "Capsule",
-   "stem": "Which statement correctly describes the capsule and its role in bacterial virulence?",
    "options": [
-    "It is a protective coating around pathogenic bacteria that helps them evade clearance",
-    "It is a protective coating around harmless bacteria that helps them evade clearance",
-    "It is a structure that makes bacteria harmless by keeping the immune system out",
-    "It is a structure that kills bacteria by breaking down the bacterial cell wall"
+    "DNA is required for transformation; neither protein nor RNA is.",
+    "RNA carries the transforming activity, because RNase treatment barely changed the colony count.",
+    "Heat-killed S cells themselves grow into colonies, because colonies appeared in the untreated sample.",
+    "Protein carries the transforming activity, because most colonies survived protease treatment."
    ],
-   "answer": "A",
-   "why": "The S strain is pathogenic because its protein/polysaccharide capsule protects it from the host immune system.",
-   "option_words": [
-    13,
-    13,
-    14,
-    14
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — DNA replication models",
+   "stem": "E. coli grown for many generations in 15N medium were transferred to 14N medium, and DNA was centrifuged after each round of replication: Rounds in 14N | hybrid band | light band 1 | 100% | 0 2 | 50% | 50% 3 | 25% | 75% If replication continues, which result is predicted for round 4?",
+   "correct": "About 12.5% of the DNA molecules would be hybrid, and the rest light.",
+   "distractors": [
+    "About 25% would be hybrid and 75% light, so the pattern stops changing after round 3.",
+    "About 12.5% would be heavy and 87.5% hybrid, since parental strands stay together.",
+    "About 50% would be hybrid and 50% light, alternating with each round."
+   ],
+   "why": "Hybrid molecules are the two that still contain a parental 15N strand out of 2^4 = 16 total molecules, so 2/16 = 12.5% are hybrid at round 4. Assuming the hybrid share stays fixed, or that heavy molecules reappear, misreads the halving pattern of semiconservative replication.",
    "n": 2,
-   "course": "AP Biology",
-   "unit": "Pathogenic",
-   "stem": "Which term correctly describes the S strain and the R strain of the bacterium?",
    "options": [
-    "S is non-pathogenic and harmless; R is pathogenic and harmful",
-    "S is pathogenic and harmful; R is non-pathogenic and harmless",
-    "S is pathogenic and harmful; R is pathogenic but harmless",
-    "S is non-pathogenic but harmful; R is non-pathogenic and harmless"
+    "About 25% would be hybrid and 75% light, so the pattern stops changing after round 3.",
+    "About 12.5% of the DNA molecules would be hybrid, and the rest light.",
+    "About 50% would be hybrid and 50% light, alternating with each round.",
+    "About 12.5% would be heavy and 87.5% hybrid, since parental strands stay together."
    ],
-   "answer": "B",
-   "why": "Pathogenic means disease-causing: S carries the capsule and kills the mouse, while R has none and does not.",
-   "option_words": [
-    10,
-    10,
-    10,
-    10
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — Chargaff's rules",
+   "stem": "Base composition (percentages of total bases) of DNA from four organisms: Organism | A | T | G | C human | 30 | 30 | 20 | 20 sea urchin | 33 | 33 | 17 | 17 calf | 29 | 29 | 21 | 21 bacterium | 12 | 12 | 38 | 38 Which conclusion do these data best support?",
+   "correct": "Within each organism A equals T and G equals C, but the ratio of A+T to G+C differs among organisms.",
+   "distractors": [
+    "The percentage of purines differs among the four organisms, which is why their base ratios differ.",
+    "Base composition is the same in all four organisms, because A equals T in every sample.",
+    "The bacterial DNA must be single-stranded, because its G+C content is far higher than in the others."
+   ],
+   "why": "A = T and G = C in every sample, keeping purines at 50%, yet the A+T to G+C ratio differs among organisms. Treating A = T as proof of identical composition, or taking high G+C as single-strandedness, is the misconception.",
    "n": 3,
-   "course": "AP Biology",
-   "unit": "Griffith experiment",
-   "stem": "Which injection of Griffith's experiment killed the mouse how did it kill it?",
    "options": [
-    "Heat-killed S plus living R, because the heat-killed S cells revived",
-    "Living R alone, because the R cells gained a capsule in the mouse",
-    "Heat-killed S plus living R, because the R cells were transformed",
-    "Heat-killed S alone, because dead S cells still carry active toxin"
+    "The percentage of purines differs among the four organisms, which is why their base ratios differ.",
+    "The bacterial DNA must be single-stranded, because its G+C content is far higher than in the others.",
+    "Within each organism A equals T and G equals C, but the ratio of A+T to G+C differs among organisms.",
+    "Base composition is the same in all four organisms, because A equals T in every sample."
    ],
-   "answer": "C",
-   "why": "Transformation: the transforming factor from the dead S cells entered the living R cells and made them pathogenic.",
-   "option_words": [
-    11,
-    13,
-    11,
-    11
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — complementary base pairing",
+   "stem": "One strand of a double-stranded DNA molecule contains, as a percentage of that strand's bases, 30% A, 20% T, 26% G and 24% C. What is the base composition of the other strand?",
+   "correct": "20% A, 30% T, 24% G, 26% C",
+   "distractors": [
+    "30% A, 20% T, 26% G, 24% C",
+    "20% A, 30% T, 26% G, 24% C",
+    "26% A, 24% T, 20% G, 30% C"
+   ],
+   "why": "Each base pairs with its complement, so the other strand has T where this one has A and C where it has G: 20% A, 30% T, 24% G, 26% C. Copying the strand, or swapping only A and T, confuses complementary with identical.",
    "n": 4,
-   "course": "AP Biology",
-   "unit": "Griffith purpose",
-   "stem": "What did Griffith's experiment demonstrate about the genetic material?",
    "options": [
-    "The transforming factor is DNA, moving between cells",
-    "Bacteria reproduce only after cells are heat treated",
-    "Mouse immune systems always kill a harmless bacterium",
-    "A transforming factor moves from cell to cell"
+    "20% A, 30% T, 26% G, 24% C",
+    "30% A, 20% T, 26% G, 24% C",
+    "26% A, 24% T, 20% G, 30% C",
+    "20% A, 30% T, 24% G, 26% C"
    ],
-   "answer": "D",
-   "why": "Griffith showed transformation happens, but he did not identify the substance; Avery, McCarty and MacLeod later showed it was DNA.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — Hershey–Chase experiment",
+   "stem": "In a Hershey–Chase trial, 32P-labeled phages infected bacteria; the mixture was blended, centrifuged, and counted: Fraction | 32P (% of total) bacterial pellet | 78 supernatant | 22 Which explanation best accounts for the 22% in the supernatant?",
+   "correct": "Some phages never attached or never injected their DNA, so that DNA stayed outside and separated with the coats.",
+   "distractors": [
+    "32P also labels the phage protein coat, so part of the labeled coat stayed outside the bacteria.",
+    "The blending step pulled most of the injected DNA back out of the bacteria into the medium.",
+    "Bacterial cells cannot take up phosphorus, so any 32P must have remained outside the cells."
+   ],
+   "why": "DNA that never entered the cells stays outside with unattached or empty phages, so a small share of 32P in the supernatant is background. The 78% in the pellet shows injected DNA; reading the 22% as 32P-labeled coat protein confuses the labels.",
    "n": 5,
-   "course": "AP Biology",
-   "unit": "Avery",
-   "stem": "Which group identified the transforming substance as DNA?",
    "options": [
-    "Avery, McCarty and MacLeod",
-    "Watson and Crick's group",
-    "Hershey and Chase's group",
-    "Meselson and Stahl's group"
+    "Some phages never attached or never injected their DNA, so that DNA stayed outside and separated with the coats.",
+    "32P also labels the phage protein coat, so part of the labeled coat stayed outside the bacteria.",
+    "The blending step pulled most of the injected DNA back out of the bacteria into the medium.",
+    "Bacterial cells cannot take up phosphorus, so any 32P must have remained outside the cells."
    ],
-   "answer": "A",
-   "why": "Avery, McCarty and MacLeod repeated the transformation work with purified fractions and found the activity was DNA.",
-   "option_words": [
-    4,
-    4,
-    4,
-    4
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — hydrogen bonding in DNA",
+   "stem": "A double-stranded DNA fragment is 200 base pairs long, and 60 of its bases are adenine. How many hydrogen bonds hold the two strands of this fragment together?",
+   "correct": "540",
+   "distractors": [
+    "600",
+    "400",
+    "460"
+   ],
+   "why": "60 A bases pair with 60 T bases, giving 60 A–T pairs (2 bonds each = 120); the remaining 140 pairs are G–C (3 bonds each = 420), for 540 total. Counting two bonds for every pair ignores the third bond in G–C pairs.",
    "n": 6,
-   "course": "AP Biology",
-   "unit": "Hershey-Chase labels",
-   "stem": "Which radioactive isotope did Hershey and Chase use to label the phage protein?",
    "options": [
-    "Phosphorus 32, attaching to the phosphate groups in DNA",
-    "Sulfur 35, attaching to amino acids in the coat",
-    "Nitrogen 15, attaching to the bases inside the DNA",
-    "Carbon 14, attaching to the sugars in both molecules"
+    "460",
+    "540",
+    "400",
+    "600"
    ],
-   "answer": "B",
-   "why": "Sulfur is found in the amino acids of the phage coat but not in DNA, so 35S marked the protein.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Unit 6 — Hershey–Chase logic",
+   "stem": "Hershey and Chase grew phages in medium containing either 35S or 32P, let them infect bacteria, blended and centrifuged the mixture, then tracked where each label went. Suppose protein rather than DNA were the hereditary material. Which result would that hypothesis predict?",
+   "correct": "Most of the 35S would enter the bacteria and appear in the pellet, and some would be passed to progeny phages.",
+   "distractors": [
+    "Most of the 32P would enter the bacteria and appear in the pellet, while the 35S stayed outside.",
+    "Both labels would stay in the supernatant, because phages leave their coats and contents outside the cell.",
+    "Most 35S would enter the cells, but no labeled material would reach progeny because proteins are degraded after entry."
+   ],
+   "why": "If protein were the hereditary material, sulfur-labeled coat protein would have to enter the cells and be inherited, putting 35S in the pellet and in progeny. The option placing 32P in the pellet describes the DNA hypothesis, not the protein one.",
    "n": 7,
-   "course": "AP Biology",
-   "unit": "Hershey-Chase result",
-   "stem": "After agitation and centrifugation, where were the 35S and 32P found?",
    "options": [
-    "35S in the pellet, 32P in the liquid above the cells",
-    "Both in the pellet, showing the proteins entered cells",
-    "35S in the liquid, 32P in the pellet with cells",
-    "Both in the liquid, showing no material entered cells"
+    "Most of the 32P would enter the bacteria and appear in the pellet, while the 35S stayed outside.",
+    "Most 35S would enter the cells, but no labeled material would reach progeny because proteins are degraded after entry.",
+    "Most of the 35S would enter the bacteria and appear in the pellet, and some would be passed to progeny phages.",
+    "Both labels would stay in the supernatant, because phages leave their coats and contents outside the cell."
    ],
-   "answer": "C",
-   "why": "The protein coat stayed in the liquid while the labelled DNA entered the bacteria and ended up in the pellet.",
-   "option_words": [
-    11,
-    9,
-    10,
-    9
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Genetics — linked genes",
+   "stem": "A fruit fly heterozygous for two genes (AaBb) is testcrossed to aabb. Among 1,000 offspring: AaBb | 410 aabb | 390 Aabb | 95 aaBb | 105 Which conclusion do the data support?",
+   "correct": "The two genes are linked, about 20 map units apart.",
+   "distractors": [
+    "The two genes assort independently, because all four offspring classes appear.",
+    "The two genes are linked, about 10 map units apart.",
+    "The two genes are linked, about 50 map units apart, because recombinants cannot exceed 50%."
+   ],
+   "why": "Recombinants are (95 + 105)/1000 = 20%, so the genes are 20 map units apart, and the parental classes dominate. Halving to 10 cM, or treating any four-class result as independent assortment (which requires 1:1:1:1), misreads the data.",
    "n": 8,
-   "course": "AP Biology",
-   "unit": "Chargaff rules",
-   "stem": "In a DNA sample 30% of the bases are adenine. What are the percentages of thymine, guanine and cytosine?",
    "options": [
-    "T = 20%, G = 30%, C = 20%",
-    "T = 30%, G = 30%, C = 10%",
-    "T = 30%, G = 20%, C = 30%",
-    "T = 30%, G = 20%, C = 20%"
+    "The two genes assort independently, because all four offspring classes appear.",
+    "The two genes are linked, about 10 map units apart.",
+    "The two genes are linked, about 50 map units apart, because recombinants cannot exceed 50%.",
+    "The two genes are linked, about 20 map units apart."
    ],
-   "answer": "D",
-   "why": "Chargaff's rules: A = T and G = C, so the remaining 40% splits equally between G and C at 20% each.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Genetics — epistasis",
+   "stem": "Two true-breeding white-coated Labrador retrievers are crossed, and all F1 pups are black. When the F1 dogs are intercrossed, the 64 F2 pups include 36 black, 12 chocolate and 16 yellow. Which mechanism best explains the F2 results?",
+   "correct": "Recessive epistasis: a homozygous recessive genotype at one locus blocks pigment production, so those dogs are yellow regardless of the second locus.",
+   "distractors": [
+    "Independent assortment with complete dominance at both loci, because the counts approximate a 9:3:3:1 dihybrid ratio.",
+    "Incomplete dominance: heterozygotes blend black and chocolate pigment into yellow.",
+    "Multiple alleles: a third allele at one coat-color locus adds yellow to the dominance hierarchy."
+   ],
+   "why": "36:12:16 reduces to 9:3:4, the signature of recessive epistasis in which a homozygous recessive pair blocks pigment and yields yellow regardless of the second locus. It is not a 9:3:3:1 ratio, and single-locus models cannot give two pigments plus a blocked class.",
    "n": 9,
-   "course": "AP Biology",
-   "unit": "Chargaff rules",
-   "stem": "Which statement is one of Chargaff's rules for DNA composition?",
    "options": [
-    "The percentage of adenine equals the percentage of thymine",
-    "The percentage of adenine equals the percentage of guanine",
-    "The percentage of thymine equals the percentage of cytosine",
-    "The percentage of guanine equals the percentage of thymine"
+    "Recessive epistasis: a homozygous recessive genotype at one locus blocks pigment production, so those dogs are yellow regardless of the second locus.",
+    "Multiple alleles: a third allele at one coat-color locus adds yellow to the dominance hierarchy.",
+    "Incomplete dominance: heterozygotes blend black and chocolate pigment into yellow.",
+    "Independent assortment with complete dominance at both loci, because the counts approximate a 9:3:3:1 dihybrid ratio."
    ],
-   "answer": "A",
-   "why": "In any species %A = %T and %G = %C, while the overall composition varies from one species to the next.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Meiosis — nondisjunction",
+   "stem": "A single human cell (2n = 46) completes meiosis and produces four cells with chromosome counts 24, 22, 23 and 23. Which event best explains these counts?",
+   "correct": "Sister chromatids failed to separate in meiosis II of one cell, so one product has 24 and one has 22 while the other two are normal.",
+   "distractors": [
+    "Homologous chromosomes failed to separate in meiosis I, so all four products carry an abnormal chromosome count.",
+    "The primary meiocyte replicated its DNA twice, so every product received an extra chromatid.",
+    "Crossing over between homologs transferred a chromosome, changing the chromosome count in one product."
+   ],
+   "why": "Two products are normal at 23 while one is 24 and one is 22, the pattern of meiosis II nondisjunction in a single cell; meiosis I nondisjunction would make all four products abnormal, with two at 24 and two at 22.",
    "n": 10,
-   "course": "AP Biology",
-   "unit": "Purines",
-   "stem": "Which pair of bases are the purines with double-ring structures?",
    "options": [
-    "Thymine and cytosine",
-    "Adenine and guanine",
-    "Adenine and thymine",
-    "Guanine and cytosine"
+    "Homologous chromosomes failed to separate in meiosis I, so all four products carry an abnormal chromosome count.",
+    "Sister chromatids failed to separate in meiosis II of one cell, so one product has 24 and one has 22 while the other two are normal.",
+    "The primary meiocyte replicated its DNA twice, so every product received an extra chromatid.",
+    "Crossing over between homologs transferred a chromosome, changing the chromosome count in one product."
    ],
-   "answer": "B",
-   "why": "Purines are A and G, the larger double-ring bases; pyrimidines are T and C, the single-ring bases.",
-   "option_words": [
-    3,
-    3,
-    3,
-    3
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Genetics — sex-linked inheritance",
+   "stem": "In a Drosophila cross, a red-eyed female and a red-eyed male produce 152 red-eyed females, 75 red-eyed males, 73 white-eyed males and 0 white-eyed females. Which explanation fits these data?",
+   "correct": "The white-eye allele is X-linked recessive, and the female parent was heterozygous.",
+   "distractors": [
+    "The white-eye allele is X-linked dominant, and the female parent was heterozygous.",
+    "The white-eye allele is autosomal recessive, and both parents were heterozygous.",
+    "The white-eye allele is Y-linked, and the male parent carried it."
+   ],
+   "why": "Only sons are white-eyed, in a 1:1 ratio with red-eyed sons, exactly as X^W X^w × X^W Y predicts; an autosomal recessive cross would also yield white-eyed daughters, and Y-linked inheritance would make every son white-eyed.",
    "n": 11,
-   "course": "AP Biology",
-   "unit": "Pairing width",
-   "stem": "Why must a purine pair with a pyrimidine across the double helix?",
    "options": [
-    "That pairing gives the narrowest helix with the most hydrogen bonds",
-    "That pairing keeps the bases on the outside of the sugar backbone",
-    "That pairing gives the uniform helix width the X-ray data showed",
-    "That pairing stops the strands from running in opposite directions"
+    "The white-eye allele is X-linked dominant, and the female parent was heterozygous.",
+    "The white-eye allele is autosomal recessive, and both parents were heterozygous.",
+    "The white-eye allele is X-linked recessive, and the female parent was heterozygous.",
+    "The white-eye allele is Y-linked, and the male parent carried it."
    ],
-   "answer": "C",
-   "why": "Purine plus purine is too wide and pyrimidine plus pyrimidine too narrow, so one of each gives the correct diameter.",
-   "option_words": [
-    11,
-    12,
-    11,
-    10
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Hershey–Chase",
+   "stem": "In a Hershey–Chase trial, phages labeled with 35S were allowed to infect bacteria. The culture was then centrifuged without blending, and the bacterial pellet and supernatant were counted. Where would most 35S be found, and why?",
+   "correct": "In the pellet, because unremoved phage coats carrying 35S stay attached to the bacteria.",
+   "distractors": [
+    "In the supernatant, because 35S-labeled protein is never injected into bacteria.",
+    "In the pellet, because 35S-labeled DNA is injected and becomes part of the bacterial chromosome.",
+    "In the supernatant, because centrifuging separates phage protein from bacterial cells even without blending."
+   ],
+   "why": "Blending normally shears phage coats off the bacteria; without it, 35S-labeled protein coats remain with the pellet. The common error is assuming 35S enters the cell or always appears in the supernatant.",
    "n": 12,
-   "course": "AP Biology",
-   "unit": "Hydrogen bonds",
-   "stem": "How many hydrogen bonds form between a pair of adenine and thymine bases?",
    "options": [
-    "Three hydrogen bonds, which weaker than the G and C pair",
-    "Two hydrogen bonds, which stronger than the G and C pair",
-    "Three hydrogen bonds, which stronger than the G and C pair",
-    "Two hydrogen bonds, which weaker than the G and C pair"
+    "In the pellet, because 35S-labeled DNA is injected and becomes part of the bacterial chromosome.",
+    "In the supernatant, because 35S-labeled protein is never injected into bacteria.",
+    "In the supernatant, because centrifuging separates phage protein from bacterial cells even without blending.",
+    "In the pellet, because unremoved phage coats carrying 35S stay attached to the bacteria."
    ],
-   "answer": "D",
-   "why": "A–T pairs have two hydrogen bonds while G–C pairs have three, which is why a GC pair holds together more strongly.",
-   "option_words": [
-    11,
-    11,
-    11,
-    11
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Chargaff's Rules",
+   "stem": "A DNA sample contains 22% A, 22% T, 28% G, and 28% C. A student says the sample violates Chargaff's rules because the percentage of G does not equal the percentage of A. Is the student correct?",
+   "correct": "No; the sample satisfies A = T and G = C, and Chargaff's rules do not require G = A.",
+   "distractors": [
+    "Yes; Chargaff's rules require all four bases to be equal in any double-stranded DNA.",
+    "Yes; a violation occurs whenever the G percentage differs from the A percentage.",
+    "No; the sample must be single-stranded because G is more abundant than A."
+   ],
+   "why": "Chargaff's data show A = T and G = C within a double-stranded DNA; they do not require A = G. The distractor treating G ≠ A as a violation is the common misconception.",
    "n": 13,
-   "course": "AP Biology",
-   "unit": "Watson-Crick model",
-   "stem": "Which description matches the Watson and Crick model of DNA?",
    "options": [
-    "Two antiparallel backbones outside with complementary bases paired inside",
-    "Two parallel backbones outside with identical bases paired inside",
-    "One long helix with the bases attached to the outside of it",
-    "Two antiparallel backbones inside with the bases pointing outward"
+    "No; the sample satisfies A = T and G = C, and Chargaff's rules do not require G = A.",
+    "Yes; Chargaff's rules require all four bases to be equal in any double-stranded DNA.",
+    "Yes; a violation occurs whenever the G percentage differs from the A percentage.",
+    "No; the sample must be single-stranded because G is more abundant than A."
    ],
-   "answer": "A",
-   "why": "The model has sugar-phosphate backbones on the outside running in opposite directions and bases paired in the interior.",
-   "option_words": [
-    9,
-    9,
-    12,
-    9
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "DNA Structure",
+   "stem": "One strand of a DNA double helix has the sequence 5'-GATTAC-3'. Which sequence is the complementary strand, written in the 5' to 3' direction?",
+   "correct": "5'-GTAATC-3'",
+   "distractors": [
+    "5'-CTAATG-3'",
+    "5'-CATTAG-3'",
+    "5'-GATTAC-3'"
+   ],
+   "why": "The complementary strand must be both base-paired (G–C, A–T) and antiparallel, so the complement is reversed when written 5' to 3'. 'CTAATG' is the common error of writing the complement in the same direction.",
    "n": 14,
-   "course": "AP Biology",
-   "unit": "Photo 51",
-   "stem": "Which researcher produced the X-ray image known as Photo 51 of DNA?",
    "options": [
-    "Maurice Wilkins, who used X-ray diffraction too",
-    "Rosalind Franklin, who used X-ray diffraction",
-    "James Watson, who built models from density data",
-    "Francis Crick, who built models from density data"
+    "5'-GATTAC-3'",
+    "5'-GTAATC-3'",
+    "5'-CATTAG-3'",
+    "5'-CTAATG-3'"
    ],
-   "answer": "B",
-   "why": "Franklin's X-ray diffraction photograph showed the helical form and the 0.34 nm spacing of the bases.",
-   "option_words": [
-    7,
-    6,
-    8,
-    8
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "DNA Replication Models",
+   "stem": "E. coli grown for many generations in 15N medium are shifted to 14N medium and allowed to replicate for two generations. If DNA replication were dispersive, what density band pattern would the centrifuge tube show after the second generation?",
+   "correct": "A single band with a density between that of hybrid DNA and light DNA.",
+   "distractors": [
+    "One hybrid band and one light band, in equal amounts.",
+    "One heavy band and one light band, with no hybrid DNA.",
+    "A single band with the same density as the original heavy DNA."
+   ],
+   "why": "Dispersive replication breaks parental DNA into pieces, so after two rounds each molecule carries about 25% 15N and 75% 14N, giving one band between hybrid and light. The two-band options describe semiconservative or conservative replication.",
    "n": 15,
-   "course": "AP Biology",
-   "unit": "Semiconservative",
-   "stem": "What does the semiconservative model predict about each daughter molecule?",
    "options": [
-    "Each daughter has two new strands and no old",
-    "Each daughter has half of each strand mixed up",
-    "Each daughter keeps one old and one new",
-    "Each daughter has both old strands rejoined"
+    "One heavy band and one light band, with no hybrid DNA.",
+    "A single band with the same density as the original heavy DNA.",
+    "A single band with a density between that of hybrid DNA and light DNA.",
+    "One hybrid band and one light band, in equal amounts."
    ],
-   "answer": "C",
-   "why": "The original double helix unwinds and each old strand acts as a template for one new complementary strand.",
-   "option_words": [
-    9,
-    9,
-    8,
-    7
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "DNA Structure",
+   "stem": "A nuclease cuts only the phosphodiester bonds along one strand of a DNA double helix, leaving the hydrogen bonds between bases intact. What is the immediate result?",
+   "correct": "That strand is broken into short pieces, but the pieces can remain hydrogen-bonded to the intact complementary strand.",
+   "distractors": [
+    "The two strands separate into two intact single strands.",
+    "Both strands are broken into nucleotides because the helix must fall apart.",
+    "The double helix unwinds but remains a single continuous molecule."
+   ],
+   "why": "Phosphodiester bonds form the sugar-phosphate backbone of each strand, while hydrogen bonds hold the two strands together. Cutting only the backbone of one strand fragments that strand without immediately separating the paired bases.",
    "n": 16,
-   "course": "AP Biology",
-   "unit": "Models named",
-   "stem": "Which are the three competing models of DNA replication?",
    "options": [
-    "Conservative, semiconservative and reciprocal",
-    "Conservative, dispersive and translocational",
-    "Semiconservative, dispersive and replicative",
-    "Conservative, semiconservative and dispersive"
+    "Both strands are broken into nucleotides because the helix must fall apart.",
+    "The double helix unwinds but remains a single continuous molecule.",
+    "The two strands separate into two intact single strands.",
+    "That strand is broken into short pieces, but the pieces can remain hydrogen-bonded to the intact complementary strand."
    ],
-   "answer": "D",
-   "why": "The three models are conservative where the original stays intact, semiconservative with one old strand each, and dispersive with mixed strands.",
-   "option_words": [
-    4,
-    4,
-    4,
-    4
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Transformation",
+   "stem": "A few living R pneumococci are mixed with DNA extracted from heat-killed S pneumococci. After incubation, a colony that appears smooth is isolated and streaked onto fresh medium. What kind of colonies will grow from this streak?",
+   "correct": "Smooth colonies, because the transformed S genotype is inherited by the descendants of the transformed cell.",
+   "distractors": [
+    "Rough colonies, because the S DNA is only temporarily present and is not inherited.",
+    "A mixture of rough and smooth colonies, because transformation must be repeated each generation.",
+    "No colonies, because DNA from heat-killed cells cannot support growth."
+   ],
+   "why": "Transformation changes the R cell's genotype, and replication passes the new S trait to daughter cells, so the streak yields smooth colonies. The common error is treating transformation as a temporary phenotype.",
    "n": 17,
-   "course": "AP Biology",
-   "unit": "Meselson-Stahl method",
-   "stem": "Which isotope pair did Meselson and Stahl use in their replication experiment?",
    "options": [
-    "Heavy nitrogen 15 followed by light nitrogen 14",
-    "Heavy sulfur 35 followed by light phosphorus 32",
-    "Heavy carbon 14 followed by light nitrogen 15",
-    "Heavy phosphorus 32 followed by light sulfur 35"
+    "Smooth colonies, because the transformed S genotype is inherited by the descendants of the transformed cell.",
+    "No colonies, because DNA from heat-killed cells cannot support growth.",
+    "Rough colonies, because the S DNA is only temporarily present and is not inherited.",
+    "A mixture of rough and smooth colonies, because transformation must be repeated each generation."
    ],
-   "answer": "A",
-   "why": "Bacteria were grown in 15N first, which made their DNA heavy, then transferred to 14N so new strands would be light.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Hershey–Chase",
+   "stem": "In Hershey and Chase's experiment, which result would have supported the hypothesis that protein, rather than DNA, is the genetic material?",
+   "correct": "Most of the 35S label would enter the bacteria and appear in the progeny phages.",
+   "distractors": [
+    "Most of the 32P label would enter the bacteria and appear in the progeny phages.",
+    "Most of the 35S label would remain in the supernatant after blending.",
+    "Both 35S and 32P would remain outside the bacteria after blending."
+   ],
+   "why": "If protein were inherited, the 35S-labeled coat protein would need to enter the cell and show up in progeny. The actual Hershey–Chase result—35S outside, 32P inside—supports DNA instead.",
    "n": 18,
-   "course": "AP Biology",
-   "unit": "Meselson-Stahl 1",
-   "stem": "After the first replication round, Meselson and Stahl saw one band. What did that rule out?",
    "options": [
-    "The semiconservative model, which would have given two separate bands",
-    "The conservative model, which would have given two separate bands",
-    "The dispersive model, which would have given two separate bands",
-    "The dispersive model, which would have given a single light band"
+    "Most of the 32P label would enter the bacteria and appear in the progeny phages.",
+    "Most of the 35S label would enter the bacteria and appear in the progeny phages.",
+    "Most of the 35S label would remain in the supernatant after blending.",
+    "Both 35S and 32P would remain outside the bacteria after blending."
    ],
-   "answer": "B",
-   "why": "A single intermediate-density band means every molecule has one old and one new strand, which rules out the conservative model.",
-   "option_words": [
-    10,
-    10,
-    10,
-    11
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Pedigree Probability",
+   "stem": "Cystic fibrosis is an autosomal recessive condition. Two unaffected parents have one child with cystic fibrosis. What is the probability that their next child will be a carrier of the cystic fibrosis allele but not affected?",
+   "correct": "1/2",
+   "distractors": [
+    "1/4",
+    "2/3",
+    "3/4"
+   ],
+   "why": "Both parents must be heterozygotes (Aa). Each child has a 1/2 chance of being a carrier (Aa), independent of previous children; 2/3 is the conditional probability only if the child is already known to be unaffected.",
    "n": 19,
-   "course": "AP Biology",
-   "unit": "Meselson-Stahl 2",
-   "stem": "After the second replication round, they saw two bands. What did that rule out?",
    "options": [
-    "The conservative model, predicting one band",
-    "The semiconservative model, predicting one band",
-    "The dispersive model, predicting one band",
-    "The conservative model, predicting three bands"
+    "2/3",
+    "1/4",
+    "1/2",
+    "3/4"
    ],
-   "answer": "C",
-   "why": "The dispersive model predicts all molecules stay mixed at one density, so the light band after round two rules it out.",
-   "option_words": [
-    6,
-    6,
-    6,
-    6
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Meiosis and Independent Assortment",
+   "stem": "A diploid cell has 2n = 6 chromosomes. Assuming no crossing over and independent assortment of all chromosome pairs during meiosis, how many genetically distinct types of gametes can this cell produce?",
+   "correct": "8",
+   "distractors": [
+    "4",
+    "16",
+    "64"
+   ],
+   "why": "Independent assortment gives 2^n combinations, where n is the haploid number (3), so 2^3 = 8. Using 2n = 6 as the exponent gives 64, a common error.",
    "n": 20,
-   "course": "AP Biology",
-   "unit": "Replication template",
-   "stem": "What is the basic principle that lets one DNA strand build its partner?",
    "options": [
-    "The two strands are identical, so each can act as a template",
-    "The two strands are unrelated, so each must be copied from scratch",
-    "The two strands are single, so each must be doubled before copying",
-    "The two strands are complementary, so each can act as a template"
+    "64",
+    "16",
+    "4",
+    "8"
    ],
-   "answer": "D",
-   "why": "Because A pairs with T and G pairs with C, the sequence of one strand specifies the sequence of its new partner.",
-   "option_words": [
-    12,
-    12,
-    12,
-    12
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Linked Genes",
+   "stem": "Two genes are 18 map units apart on the same chromosome. A heterozygous individual with both dominant alleles on one chromosome and both recessive alleles on the other is testcrossed. Out of 1,000 offspring, how many recombinant offspring are expected?",
+   "correct": "180",
+   "distractors": [
+    "90",
+    "360",
+    "820"
+   ],
+   "why": "One map unit is 1% recombination, so 18 map units predicts 18% recombinants: 0.18 × 1,000 = 180. Dividing by 2 gives 90, the error of counting only one recombinant class.",
    "n": 21,
-   "course": "AP Biology",
-   "unit": "Antiparallel",
-   "stem": "What does the term antiparallel mean for the two DNA strands?",
    "options": [
-    "The two strands run in opposite directions from 5' to 3'",
-    "The two strands run in the same direction from 5' to 3'",
-    "The two strands wind in opposite handed helices at once",
-    "The two strands are joined in the middle by the phosphate groups"
+    "180",
+    "360",
+    "820",
+    "90"
    ],
-   "answer": "A",
-   "why": "Each backbone has a 5' end and a 3' end, and the two strands lie in opposite orientations along the helix.",
-   "option_words": [
-    11,
-    12,
-    10,
-    12
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Multiple Alleles",
+   "stem": "A woman with blood type A is heterozygous (I^A i), and a man with blood type B is heterozygous (I^B i). What is the probability that their child will have blood type O?",
+   "correct": "1/4",
+   "distractors": [
+    "0",
+    "1/2",
+    "3/4"
+   ],
+   "why": "Type O requires genotype ii, which occurs only when both heterozygous parents pass the i allele: 1/2 × 1/2 = 1/4. The error of 0 assumes A and B alleles cannot coexist with a hidden i allele.",
    "n": 22,
-   "course": "AP Biology",
-   "unit": "Bonds in DNA",
-   "stem": "What holds the two strands of DNA together and where is it located?",
    "options": [
-    "Covalent bonds between paired bases on the inside",
-    "Hydrogen bonds between paired bases on the inside",
-    "Hydrogen bonds between the backbones on the outside",
-    "Covalent bonds between the backbones on the outside"
+    "0",
+    "1/4",
+    "3/4",
+    "1/2"
    ],
-   "answer": "B",
-   "why": "The bases pair by hydrogen bonds in the interior, while covalent bonds hold each sugar-phosphate backbone together.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "DNA replication models",
+   "stem": "E. coli grown in 15N medium is shifted to 14N medium. After one round of replication, all DNA forms a single band at hybrid density. A student concludes that dispersive replication has been disproven. Is the conclusion valid?",
+   "correct": "No; both semiconservative and dispersive replication predict a single hybrid band after one round.",
+   "distractors": [
+    "Yes; dispersive replication would produce separate heavy and light bands after one round.",
+    "Yes; conservative replication is the only model that predicts a hybrid band after one round.",
+    "No; all three models predict a single hybrid band after one round."
+   ],
+   "why": "One hybrid band rules out conservative replication, but semiconservative and dispersive models both give a hybrid band after one round; the second round distinguishes them.",
    "n": 23,
-   "course": "AP Biology",
-   "unit": "Nucleotide parts",
-   "stem": "Which three components make up one DNA nucleotide?",
    "options": [
-    "A nitrogenous base, an amino acid and a phosphate group",
-    "A nitrogenous base, a sugar and a sulfur group",
-    "A nitrogenous base, a sugar and a phosphate group",
-    "A fatty acid, a sugar and a phosphate group"
+    "No; all three models predict a single hybrid band after one round.",
+    "Yes; dispersive replication would produce separate heavy and light bands after one round.",
+    "No; both semiconservative and dispersive replication predict a single hybrid band after one round.",
+    "Yes; conservative replication is the only model that predicts a hybrid band after one round."
    ],
-   "answer": "C",
-   "why": "Each nucleotide is a base attached to deoxyribose sugar and a phosphate group, and those units form the polymer.",
-   "option_words": [
-    10,
-    9,
-    9,
-    9
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Hershey–Chase labeling",
+   "stem": "A mutant bacteriophage has a phosphorylated amino acid in its coat protein. If this phage is grown in 32P medium and used in a Hershey–Chase-style experiment, what is the main problem?",
+   "correct": "32P would label both DNA and coat protein, so radioactivity in bacteria would not specifically indicate DNA entry.",
+   "distractors": [
+    "35S would label DNA instead of protein, reversing the labels.",
+    "The phage could not attach to bacteria because its coat lacks sulfur.",
+    "32P would destroy the phage DNA before it could be injected."
+   ],
+   "why": "32P is assumed to label DNA specifically because proteins normally lack phosphorus; a phosphorylated coat makes that assumption false.",
    "n": 24,
-   "course": "AP Biology",
-   "unit": "Replication outcome",
-   "stem": "Why does the Meselson and Stahl result support the semiconservative model?",
    "options": [
-    "The intermediate band shows each new molecule keeps both old strands",
-    "The two bands show each new molecule is made of only new strands",
-    "The two bands show the old strands never separate at all",
-    "The intermediate band shows each new molecule keeps one old strand"
+    "35S would label DNA instead of protein, reversing the labels.",
+    "The phage could not attach to bacteria because its coat lacks sulfur.",
+    "32P would destroy the phage DNA before it could be injected.",
+    "32P would label both DNA and coat protein, so radioactivity in bacteria would not specifically indicate DNA entry."
    ],
-   "answer": "D",
-   "why": "One old plus one new strand gives the intermediate density, and a one to one split of the strands gives the light band in round two.",
-   "option_words": [
-    11,
-    13,
-    11,
-    11
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Chargaff's rules",
+   "stem": "A newly isolated virus has a single-stranded DNA genome with 30% A, 20% T, 30% G, and 20% C. A student claims these percentages violate Chargaff's rules. Which response is most accurate?",
+   "correct": "Chargaff's A = T and G = C relationships apply to double-stranded DNA, so a single-stranded genome need not show them.",
+   "distractors": [
+    "The sample must actually be double-stranded because purines equal pyrimidines.",
+    "The sample violates the rules only because G does not equal A.",
+    "The sample is impossible because A and T must always be equal in any DNA."
+   ],
+   "why": "Chargaff's regularities arise from base pairing in double-stranded DNA; in single-stranded DNA, A need not equal T and G need not equal C.",
    "n": 25,
-   "course": "AP Biology",
-   "unit": "Griffith inference",
-   "stem": "Heat-killed S cells did not kill the mouse in Griffith's experiment. What does that show?",
    "options": [
-    "Dead S cells alone cannot cause the disease without living cells",
-    "Dead S cells always lose their capsule, so the mouse survives",
-    "Dead S cells were never pathogenic even when they were alive",
-    "Dead S cells had their DNA destroyed by the heat treatment"
+    "Chargaff's A = T and G = C relationships apply to double-stranded DNA, so a single-stranded genome need not show them.",
+    "The sample is impossible because A and T must always be equal in any DNA.",
+    "The sample violates the rules only because G does not equal A.",
+    "The sample must actually be double-stranded because purines equal pyrimidines."
    ],
-   "answer": "A",
-   "why": "The heat-killed S cells were harmless on their own, but with living R cells they transferred the ability to be pathogenic.",
-   "option_words": [
-    11,
-    11,
-    11,
-    11
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Griffith's transformation",
+   "stem": "Griffith heated S pneumococci long enough to kill the cells, then injected the heat-killed material together with live R cells. Mice died and living S cells were recovered. Which best explains why the transforming material survived heating?",
+   "correct": "The genetic material, DNA, was not destroyed by the heat treatment, so some remained able to transform R cells.",
+   "distractors": [
+    "The polysaccharide capsule survived heating and converted R cells into S cells.",
+    "The heat-killed S cells revived inside the mouse and resumed dividing.",
+    "Heat caused R cells to mutate directly into S cells without taking up material."
+   ],
+   "why": "Heat kills cells and denatures proteins, but some DNA can remain intact; a capsule alone cannot change the heritable phenotype of R cells.",
    "n": 26,
-   "course": "AP Biology",
-   "unit": "Which isotope shows",
-   "stem": "Why did Hershey and Chase use phosphorus 32 to label the DNA?",
    "options": [
-    "DNA contains amino acids and protein contains almost none",
-    "DNA contains phosphate groups and protein contains almost none",
-    "DNA contains sulfur atoms and protein contains almost none",
-    "DNA contains nitrogen bases and protein contains almost none"
+    "The polysaccharide capsule survived heating and converted R cells into S cells.",
+    "The genetic material, DNA, was not destroyed by the heat treatment, so some remained able to transform R cells.",
+    "Heat caused R cells to mutate directly into S cells without taking up material.",
+    "The heat-killed S cells revived inside the mouse and resumed dividing."
    ],
-   "answer": "B",
-   "why": "Phosphorus is concentrated in the phosphate groups of DNA, so 32P labels DNA, while sulfur labels the protein coat.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Meselson–Stahl isotope",
+   "stem": "In the Meselson–Stahl experiment, E. coli was grown in 15N medium so its DNA would be denser. A student says the 15N labels the phosphate groups of DNA. Which correction is most accurate?",
+   "correct": "15N labels the nitrogenous bases, which contain nitrogen; phosphate groups do not.",
+   "distractors": [
+    "15N labels the deoxyribose sugars, which contain nitrogen.",
+    "15N labels the phosphate groups, but only in RNA.",
+    "15N labels the hydrogen bonds between base pairs."
+   ],
+   "why": "Phosphate groups and deoxyribose lack nitrogen, while the bases contain nitrogen; 15N incorporated into bases makes DNA denser.",
    "n": 27,
-   "course": "AP Biology",
-   "unit": "Experimental logic",
-   "stem": "In the transformation experiment, why did the final mixture produce living S cells?",
    "options": [
-    "The heat resurrected the dead S cells inside the mouse body",
-    "The living R cells fused with the dead S cells to become S",
-    "The living R cells took up DNA and began making the capsule",
-    "The mouse's immune system built a capsule around the R cells"
+    "15N labels the deoxyribose sugars, which contain nitrogen.",
+    "15N labels the phosphate groups, but only in RNA.",
+    "15N labels the nitrogenous bases, which contain nitrogen; phosphate groups do not.",
+    "15N labels the hydrogen bonds between base pairs."
    ],
-   "answer": "C",
-   "why": "Transformation changes genotype and phenotype because the living cells assimilate foreign DNA, so they now make S-type capsules.",
-   "option_words": [
-    11,
-    13,
-    12,
-    11
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "X-ray diffraction of DNA",
+   "stem": "Photo 51 showed a repeating pattern every 3.4 nm along the DNA fiber. Which feature of the Watson–Crick model does this measurement support?",
+   "correct": "One complete turn of the double helix spans about 10 base pairs.",
+   "distractors": [
+    "The two strands are held together by covalent bonds.",
+    "One nucleotide is about 3.4 nm long.",
+    "The helix has a uniform diameter of 3.4 nm."
+   ],
+   "why": "The 3.4 nm spacing is the helix pitch, about 10 base pairs per turn; base spacing is 0.34 nm and the diameter is about 2 nm.",
    "n": 28,
-   "course": "AP Biology",
-   "unit": "Replication start",
-   "stem": "What happens to the parental DNA molecule at the start of replication?",
    "options": [
-    "It splits into separate nucleotides first",
-    "It stays intact while a new helix is built",
-    "It condenses into a denser structure first",
-    "It unwinds so its strands act as templates"
+    "The helix has a uniform diameter of 3.4 nm.",
+    "The two strands are held together by covalent bonds.",
+    "One nucleotide is about 3.4 nm long.",
+    "One complete turn of the double helix spans about 10 base pairs."
    ],
-   "answer": "D",
-   "why": "The parent unwinds so each complementary strand can be read as a template for a new strand; that is why the model is semiconservative.",
-   "option_words": [
-    6,
-    9,
-    7,
-    8
-   ]
+   "answer": "D"
   },
   {
+   "course": "AP Biology",
+   "unit": "Lethal alleles",
+   "stem": "In a breed of mice, a short-tail allele is autosomal dominant. Mice homozygous for the short-tail allele die before birth. Two short-tailed heterozygous mice are mated. Among the live-born offspring, what fraction is expected to be heterozygous?",
+   "correct": "2/3",
+   "distractors": [
+    "1/2",
+    "1/4",
+    "3/4"
+   ],
+   "why": "The cross gives 1/4 homozygous dominant lethal, 1/2 heterozygous, and 1/4 homozygous recessive; excluding the lethal class leaves 2/3 heterozygous.",
    "n": 29,
-   "course": "AP Biology",
-   "unit": "Base pairing rule",
-   "stem": "Which base pairing is correct for the Watson and Crick model?",
    "options": [
-    "Adenine pairs with thymine and guanine pairs with cytosine",
-    "Adenine pairs with guanine and thymine pairs with cytosine",
-    "Adenine pairs with cytosine and guanine pairs with thymine",
-    "Adenine pairs with adenine and thymine pairs with thymine"
+    "2/3",
+    "1/4",
+    "1/2",
+    "3/4"
    ],
-   "answer": "A",
-   "why": "The model has A–T and G–C pairing, which keeps a purine paired with a pyrimidine and gives a constant helix width.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
+   "answer": "A"
   },
   {
+   "course": "AP Biology",
+   "unit": "Meiosis and crossing over",
+   "stem": "A diploid cell with 2n = 4 has one crossover between two nonsister chromatids of one homologous pair during prophase I. Assuming no other crossovers, what fraction of the four gametes produced will be recombinant for genes on that pair?",
+   "correct": "One-half, because two of the four chromatids are recombinant.",
+   "distractors": [
+    "All four, because crossing over affects the whole tetrad.",
+    "None, because crossing over exchanges identical alleles.",
+    "One-fourth, because only one chromatid is recombinant."
+   ],
+   "why": "A single crossover involves two nonsister chromatids, yielding two recombinant and two parental chromatids out of four, so the recombinant fraction is 1/2.",
    "n": 30,
-   "course": "AP Biology",
-   "unit": "Two bonds or three",
-   "stem": "A DNA region is rich in G and C pairs. How does that affect its stability?",
    "options": [
-    "Less stable, because GC pairs have two hydrogen bonds only",
-    "More stable, because GC pairs have three hydrogen bonds",
-    "More stable, because GU pairs have two hydrogen bonds only",
-    "Less stable, because GC pairs have three hydrogen bonds"
+    "All four, because crossing over affects the whole tetrad.",
+    "One-half, because two of the four chromatids are recombinant.",
+    "One-fourth, because only one chromatid is recombinant.",
+    "None, because crossing over exchanges identical alleles."
    ],
-   "answer": "B",
-   "why": "G–C pairs have three hydrogen bonds compared with two in A–T, so GC-rich DNA is harder to separate.",
-   "option_words": [
-    10,
-    9,
-    10,
-    9
-   ]
+   "answer": "B"
   },
   {
+   "course": "AP Biology",
+   "unit": "Independent assortment",
+   "stem": "A pea plant is heterozygous for three genes on different chromosomes: AaBbCc. It self-fertilizes. What fraction of the offspring is expected to be homozygous recessive for all three genes (aabbcc)?",
+   "correct": "1/64",
+   "distractors": [
+    "1/8",
+    "1/16",
+    "1/32"
+   ],
+   "why": "For each unlinked gene, a self-cross of a heterozygote gives a 1/4 chance of the homozygous recessive genotype; (1/4)^3 = 1/64. Using 1/8 confuses this with the chance of producing an abc gamete.",
    "n": 31,
-   "course": "AP Biology",
-   "unit": "Which model",
-   "stem": "A scientist proposes each new DNA molecule keeps both original strands. Which model is that?",
    "options": [
-    "The semiconservative model, ruled out in round one",
-    "The dispersive model, ruled out in round one",
-    "The conservative model, ruled out in round one",
-    "The replicative model, ruled out in round two"
+    "1/32",
+    "1/16",
+    "1/64",
+    "1/8"
    ],
-   "answer": "C",
-   "why": "The conservative model predicts the original molecule stays intact and a separate new helix is made, which the single intermediate band rules out.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
+   "answer": "C"
   },
   {
+   "course": "AP Biology",
+   "unit": "Sex-linked inheritance",
+   "stem": "A woman whose father has hemophilia (X-linked recessive) and whose mother is homozygous normal marries an unaffected man. What is the probability that their first child will be an affected son?",
+   "correct": "1/4",
+   "distractors": [
+    "1/2",
+    "1/8",
+    "0"
+   ],
+   "why": "The woman is an obligate carrier (X^H X^h); with an unaffected man, a child is an affected son with probability 1/2 (son) × 1/2 (inherits X^h) = 1/4. The 1/2 distractor counts only among sons.",
    "n": 32,
-   "course": "AP Biology",
-   "unit": "Franklin evidence",
-   "stem": "The X-ray images produced by Franklin let Watson deduce which of the following?",
    "options": [
-    "The exact sequence of bases in the chromosome",
-    "The three dimensional shape of the sugar molecule",
-    "The number of genes that each chromosome carries",
-    "The width of the helix and base spacing"
+    "1/8",
+    "1/2",
+    "0",
+    "1/4"
    ],
-   "answer": "D",
-   "why": "The diffraction images showed the helical pattern, the 0.34 nm spacing and the 2 nm width of the molecule.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
+   "answer": "D"
   },
   {
-   "n": 33,
    "course": "AP Biology",
-   "unit": "Purpose wording",
-   "stem": "What was the purpose of Meselson and Stahl's experiment?",
-   "options": [
-    "To test whether DNA replication is semiconservative",
-    "To test whether DNA replication is conservative",
-    "To show that DNA is composed of two strands only",
-    "To measure the density of the bacterial chromosome"
+   "unit": "Pedigree inheritance",
+   "stem": "Two unaffected parents have an affected daughter and an affected son. No other family history is given. Which inheritance pattern is most consistent with these observations?",
+   "correct": "Autosomal recessive, because unaffected parents can be carriers and affected children can be of either sex.",
+   "distractors": [
+    "X-linked recessive, because the affected son could inherit the allele from his mother.",
+    "Autosomal dominant, because the trait appears in both sexes.",
+    "Y-linked, because an affected son inherits the trait from his father."
    ],
-   "answer": "A",
-   "why": "The experiment tested the three models and the data supported the semiconservative model.",
-   "option_words": [
-    7,
-    7,
-    10,
-    8
-   ]
+   "why": "Two unaffected parents producing affected children of both sexes fits autosomal recessive; X-linked recessive would not allow an affected daughter with an unaffected father.",
+   "n": 33,
+   "options": [
+    "Autosomal recessive, because unaffected parents can be carriers and affected children can be of either sex.",
+    "Y-linked, because an affected son inherits the trait from his father.",
+    "X-linked recessive, because the affected son could inherit the allele from his mother.",
+    "Autosomal dominant, because the trait appears in both sexes."
+   ],
+   "answer": "A"
   }
  ]
 }
