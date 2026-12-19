@@ -1,7 +1,7 @@
 {
  "id": "apbio",
  "title": "AP Biology — Unit 6 Gene Expression and Regulation",
- "generated": "2026-12-16",
+ "generated": "2026-12-19",
  "source": "Teacher's Ch 16 deck slides 1-34 (Griffith, Avery, Hershey-Chase, Chargaff, Watson-Crick, Meselson-Stahl) plus Carter's own priority list 2026-12-16.",
  "courses": [
   "AP Biology"
@@ -2004,666 +2004,1332 @@
      "answer": "A"
     }
    ]
+  },
+  {
+   "set": 4,
+   "generated": "2026-12-19",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Hershey–Chase",
+     "stem": "In a Hershey–Chase trial, infected bacteria are agitated in a blender before centrifugation. What is the main purpose of the blending step?",
+     "correct": "It shears empty phage coats off the bacterial surface so protein stays in the supernatant.",
+     "distractors": [
+      "It lyses the bacterial cells so released DNA can be measured in the pellet.",
+      "It breaks the covalent bonds holding phage protein together so sulfur is released.",
+      "It separates 32P-labeled DNA from 35S-labeled protein inside each phage before infection."
+     ],
+     "why": "Blending detaches phage ghosts still attached to bacteria; it does not lyse cells or digest protein. The misconception is that blending must break cells or separate labels inside intact phages.",
+     "n": 1,
+     "options": [
+      "It shears empty phage coats off the bacterial surface so protein stays in the supernatant.",
+      "It breaks the covalent bonds holding phage protein together so sulfur is released.",
+      "It separates 32P-labeled DNA from 35S-labeled protein inside each phage before infection.",
+      "It lyses the bacterial cells so released DNA can be measured in the pellet."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA Structure",
+     "stem": "A student builds a DNA double helix model with the phosphate groups pointing inward toward the center and the nitrogenous bases projecting outward. Which problem does this arrangement create?",
+     "correct": "The negatively charged phosphates repel each other, and the bases cannot form hydrogen-bonded pairs across the helix.",
+     "distractors": [
+      "The bases become too hydrophilic to remain associated with the sugar-phosphate backbone.",
+      "The two strands would be forced to run parallel instead of antiparallel.",
+      "Covalent phosphodiester bonds could no longer link nucleotides into each strand."
+     ],
+     "why": "In the Watson–Crick model, the charged sugar-phosphate backbone faces outward and paired bases sit inside, stabilized by hydrogen bonds. The wrong options confuse charge repulsion with hydrophobicity or covalent bonding.",
+     "n": 2,
+     "options": [
+      "Covalent phosphodiester bonds could no longer link nucleotides into each strand.",
+      "The negatively charged phosphates repel each other, and the bases cannot form hydrogen-bonded pairs across the helix.",
+      "The two strands would be forced to run parallel instead of antiparallel.",
+      "The bases become too hydrophilic to remain associated with the sugar-phosphate backbone."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Avery’s Experiments",
+     "stem": "In Avery’s transformation experiments, treating an S-cell extract with DNase abolished its ability to transform R cells. A student says DNase destroyed the S-cell capsule. Which correction is most accurate?",
+     "correct": "DNase degrades DNA, not the polysaccharide capsule; the loss of transformation implicates DNA.",
+     "distractors": [
+      "DNase degrades the capsule polysaccharide, but capsule is not the transforming substance.",
+      "DNase destroys both DNA and capsule, so the experiment cannot distinguish them.",
+      "DNase destroys protein in the extract, so the result actually implicates protein."
+     ],
+     "why": "DNase is specific for DNA, and capsule is a polysaccharide unaffected by it. The misconception is that any enzyme treatment removes the capsule or that DNase acts on protein.",
+     "n": 3,
+     "options": [
+      "DNase destroys both DNA and capsule, so the experiment cannot distinguish them.",
+      "DNase degrades the capsule polysaccharide, but capsule is not the transforming substance.",
+      "DNase degrades DNA, not the polysaccharide capsule; the loss of transformation implicates DNA.",
+      "DNase destroys protein in the extract, so the result actually implicates protein."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Hershey–Chase",
+     "stem": "Hershey and Chase grew phages in two separate cultures, one containing 35S and one containing 32P, instead of growing all phages in a single medium with both isotopes. Why was this design important?",
+     "correct": "Separate labels let the researchers track protein and DNA independently rather than mixing the two signals.",
+     "distractors": [
+      "Separate cultures prevented 35S from entering DNA and prevented 32P from entering protein.",
+      "Separate cultures allowed phages to inject both labels together so the pellet could be compared.",
+      "Separate cultures were needed because 35S and 32P cannot be detected in the same centrifuge tube."
+     ],
+     "why": "The two isotopes mark different macromolecules; separate cultures make each signal attributable. The misconception is that isotopes inherently label only one molecule or that mixed labels would still be separable.",
+     "n": 4,
+     "options": [
+      "Separate cultures prevented 35S from entering DNA and prevented 32P from entering protein.",
+      "Separate cultures allowed phages to inject both labels together so the pellet could be compared.",
+      "Separate cultures were needed because 35S and 32P cannot be detected in the same centrifuge tube.",
+      "Separate labels let the researchers track protein and DNA independently rather than mixing the two signals."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA Replication Models",
+     "stem": "A single DNA molecule has one strand labeled with 15N and the other strand labeled with 14N. It replicates once in medium containing only 14N. Under semiconservative replication, what are the densities of the two daughter molecules?",
+     "correct": "One hybrid (15N/14N) molecule and one light (14N/14N) molecule.",
+     "distractors": [
+      "Two hybrid (15N/14N) molecules.",
+      "One heavy (15N/15N) molecule and one hybrid (15N/14N) molecule.",
+      "Two light (14N/14N) molecules."
+     ],
+     "why": "Each parental strand templates a new 14N strand, so the 15N strand yields a hybrid duplex and the 14N strand yields a light duplex. The misconception is that replication always produces two identical hybrid molecules.",
+     "n": 5,
+     "options": [
+      "One hybrid (15N/14N) molecule and one light (14N/14N) molecule.",
+      "One heavy (15N/15N) molecule and one hybrid (15N/14N) molecule.",
+      "Two light (14N/14N) molecules.",
+      "Two hybrid (15N/14N) molecules."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Avery’s Experiments",
+     "stem": "Avery’s group carried out transformation in test tubes rather than in mice. What advantage did this give them for identifying the transforming substance?",
+     "correct": "They could treat extracts with specific enzymes and test directly which treatment stopped transformation.",
+     "distractors": [
+      "Test tubes allowed living R cells to be omitted, so DNA could be tested alone.",
+      "Test tubes prevented the capsule from forming, making transformed cells easier to count.",
+      "Test tubes let them heat-kill S cells without denaturing the DNA."
+     ],
+     "why": "The in vitro assay made it possible to destroy specific classes of molecules and score transformation. The misconception is that Avery’s advantage was avoiding living cells or preventing capsule formation.",
+     "n": 6,
+     "options": [
+      "Test tubes prevented the capsule from forming, making transformed cells easier to count.",
+      "They could treat extracts with specific enzymes and test directly which treatment stopped transformation.",
+      "Test tubes allowed living R cells to be omitted, so DNA could be tested alone.",
+      "Test tubes let them heat-kill S cells without denaturing the DNA."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-Linked Inheritance",
+     "stem": "A man with an X-linked recessive condition marries a woman who is an unaffected carrier of the same condition. What fraction of their daughters are expected to be affected?",
+     "correct": "1/2",
+     "distractors": [
+      "0",
+      "1/4",
+      "3/4"
+     ],
+     "why": "The father passes his X-linked recessive allele to every daughter, and the carrier mother passes it half the time. The misconception is that the father’s affected X makes all daughters affected or that carrier mothers cannot produce affected daughters.",
+     "n": 7,
+     "options": [
+      "1/4",
+      "3/4",
+      "1/2",
+      "0"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ABO Blood Types",
+     "stem": "A woman with blood type A who is heterozygous (I^A i) has children with a man of blood type AB (I^A I^B). Which blood types are possible among their children?",
+     "correct": "A, B, and AB, but not O",
+     "distractors": [
+      "A and AB only",
+      "A, B, AB, and O",
+      "B and AB only"
+     ],
+     "why": "The mother can donate I^A or i, while the father can donate I^A or I^B, so O (ii) is impossible. The misconception is that a type A mother always contributes I^A or that AB parents can produce any blood type.",
+     "n": 8,
+     "options": [
+      "A, B, AB, and O",
+      "A and AB only",
+      "B and AB only",
+      "A, B, and AB, but not O"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Y-Linked Inheritance",
+     "stem": "A trait appears only in males. An affected man has three sons and two daughters; all three sons but neither daughter has the trait. Which inheritance pattern best fits these observations?",
+     "correct": "Y-linked",
+     "distractors": [
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Mitochondrial"
+     ],
+     "why": "A Y-linked allele is passed from father to every son and to no daughters. The misconception is that any male-limited trait must be X-linked recessive, which would not be passed from father to all sons.",
+     "n": 9,
+     "options": [
+      "Y-linked",
+      "Mitochondrial",
+      "Autosomal dominant",
+      "X-linked recessive"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-Linked Inheritance",
+     "stem": "A woman’s brother has an X-linked recessive disorder, while both of her parents have normal phenotypes. What is the probability that she is a carrier of the disorder?",
+     "correct": "1/2",
+     "distractors": [
+      "1/4",
+      "2/3",
+      "0"
+     ],
+     "why": "The brother’s affected X must come from their carrier mother, while the father is normal; a daughter receives a normal X from father and has a 1/2 chance of inheriting the mutant X from mother. The misconception is that she is definitely a carrier or that 2/3 applies as in autosomal recessive pedigrees.",
+     "n": 10,
+     "options": [
+      "2/3",
+      "1/2",
+      "1/4",
+      "0"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Autosomal Dominant Inheritance",
+     "stem": "Two parents who both have an autosomal dominant condition have a child who does not have the condition. What is the probability that their next child will have the condition?",
+     "correct": "3/4",
+     "distractors": [
+      "1/2",
+      "1/4",
+      "0"
+     ],
+     "why": "The unaffected child shows both parents are heterozygous (Aa), so an Aa × Aa cross gives a 3/4 chance of an affected child. The misconception is that an affected parent must be homozygous or that an unaffected child makes the next child likely unaffected.",
+     "n": 11,
+     "options": [
+      "0",
+      "1/2",
+      "3/4",
+      "1/4"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA structure",
+     "stem": "A linear double-stranded DNA molecule contains 1,000 base pairs. How many phosphodiester bonds link nucleotides within the two strands combined?",
+     "correct": "1,998",
+     "distractors": [
+      "2,000",
+      "1,000",
+      "1,999"
+     ],
+     "why": "Each linear strand of 1,000 nucleotides has 999 phosphodiester bonds, so the two strands have 1,998. Choosing 2,000 counts nucleotides instead of bonds; 1,000 counts base pairs.",
+     "n": 12,
+     "options": [
+      "1,999",
+      "1,000",
+      "2,000",
+      "1,998"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA structure",
+     "stem": "A B-DNA segment has 10 base pairs per complete 3.4 nm turn. If the segment is 170 nm long, how many base pairs does it contain?",
+     "correct": "500",
+     "distractors": [
+      "50",
+      "1,700",
+      "5,000"
+     ],
+     "why": "170 nm ÷ 3.4 nm per turn = 50 turns, and 50 turns × 10 base pairs = 500 base pairs. The 50 option stops after finding turns; 1,700 treats 10 bp as 1 nm.",
+     "n": 13,
+     "options": [
+      "500",
+      "1,700",
+      "50",
+      "5,000"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication models",
+     "stem": "E. coli whose DNA is fully labeled with 15N is shifted to 14N medium for one round of replication. If replication were conservative, what density bands would appear after centrifugation?",
+     "correct": "One heavy band and one light band, in equal amounts",
+     "distractors": [
+      "A single hybrid band",
+      "One heavy band and one hybrid band, in equal amounts",
+      "A single light band"
+     ],
+     "why": "Conservative replication keeps the original 15N/15N molecule intact and makes a separate 14N/14N molecule, giving equal heavy and light bands. A single hybrid band is the semiconservative prediction.",
+     "n": 14,
+     "options": [
+      "A single hybrid band",
+      "One heavy band and one light band, in equal amounts",
+      "One heavy band and one hybrid band, in equal amounts",
+      "A single light band"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication models",
+     "stem": "A DNA molecule 2,000 base pairs long is replicated once under the semiconservative model. How many new deoxyribonucleotides are incorporated into the two daughter molecules combined?",
+     "correct": "4,000",
+     "distractors": [
+      "2,000",
+      "8,000",
+      "1,000"
+     ],
+     "why": "Each daughter duplex has one new strand of 2,000 nucleotides, so two daughters require 4,000 new nucleotides. Choosing 2,000 counts only one new strand; 8,000 assumes both strands of both daughters are new.",
+     "n": 15,
+     "options": [
+      "8,000",
+      "1,000",
+      "4,000",
+      "2,000"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chargaff rules",
+     "stem": "In a double-stranded DNA sample, the ratio of adenine to guanine is 1.5. What is the ratio of thymine to cytosine in the same sample?",
+     "correct": "1.5",
+     "distractors": [
+      "0.67",
+      "1.0",
+      "2.25"
+     ],
+     "why": "In double-stranded DNA, thymine equals adenine and cytosine equals guanine, so T/C = A/G = 1.5. The 0.67 option inverts the ratio; 1.0 assumes all base ratios are equal.",
+     "n": 16,
+     "options": [
+      "1.0",
+      "0.67",
+      "2.25",
+      "1.5"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication mechanism",
+     "stem": "A short RNA primer has the sequence 5'-GCTA-3'. DNA polymerase is about to extend this primer. At which end will the next nucleotide be added?",
+     "correct": "The 3' end, next to the adenine",
+     "distractors": [
+      "The 5' end, next to the guanine",
+      "Either end, because both have free hydroxyl groups",
+      "The middle, between cytosine and thymine"
+     ],
+     "why": "DNA polymerase adds nucleotides only to a free 3' OH, so extension occurs at the primer's 3' end. The 5' end distractor reflects the misconception that DNA can grow in either direction.",
+     "n": 17,
+     "options": [
+      "The 3' end, next to the adenine",
+      "The 5' end, next to the guanine",
+      "Either end, because both have free hydroxyl groups",
+      "The middle, between cytosine and thymine"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linked genes",
+     "stem": "In a plant, two genes are 20 map units apart. A plant heterozygous for both genes has both dominant alleles on one chromosome and both recessive alleles on the other (AB/ab). It self-fertilizes. What fraction of offspring are expected to be aabb?",
+     "correct": "16%",
+     "distractors": [
+      "4%",
+      "20%",
+      "40%"
+     ],
+     "why": "Recombinant gametes are 20% total, so parental ab gametes are 40%; aabb requires ab from both parents, 0.40 × 0.40 = 0.16. The 20% option mistakes the recombination frequency for the probability of aabb.",
+     "n": 18,
+     "options": [
+      "4%",
+      "16%",
+      "20%",
+      "40%"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Probability in pedigrees",
+     "stem": "Both members of a couple are heterozygous for the same autosomal recessive condition. They plan to have four children. Assuming independent events, what is the probability that exactly one of the four children is affected?",
+     "correct": "27/64",
+     "distractors": [
+      "81/256",
+      "1/4",
+      "27/256"
+     ],
+     "why": "Each child has probability 1/4 affected, so exactly one affected is 4 × (1/4) × (3/4)^3 = 27/64. The 81/256 option is the probability that all four are unaffected.",
+     "n": 19,
+     "options": [
+      "81/256",
+      "1/4",
+      "27/64",
+      "27/256"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis and ploidy",
+     "stem": "A tetraploid plant has 4n = 12 chromosomes in its somatic cells. Assuming normal meiosis, how many chromosomes will each gamete contain?",
+     "correct": "6",
+     "distractors": [
+      "3",
+      "12",
+      "24"
+     ],
+     "why": "Meiosis halves the chromosome number, so a 4n = 12 cell produces gametes with 6 chromosomes. The 3 option confuses the haploid number n with the gamete chromosome number in a tetraploid.",
+     "n": 20,
+     "options": [
+      "12",
+      "3",
+      "24",
+      "6"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chromosomal variation",
+     "stem": "A trisomic organism has 2n + 1 = 7 chromosomes. During meiosis, the extra chromosome goes to half of the gametes, while all other chromosomes segregate normally. What fraction of gametes have the normal haploid number?",
+     "correct": "1/2",
+     "distractors": [
+      "1/3",
+      "1/4",
+      "2/3"
+     ],
+     "why": "With the stated segregation, half the gametes receive the extra chromosome (4 chromosomes) and half receive the normal set (3 chromosomes), so 1/2 are normal. The 1/3 option wrongly assumes the three homologs split equally.",
+     "n": 21,
+     "options": [
+      "1/2",
+      "1/4",
+      "2/3",
+      "1/3"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Independent assortment",
+     "stem": "In a cross between AaBb and Aabb, the two genes are on different chromosomes. What fraction of the offspring is expected to be homozygous recessive for both genes (aabb)?",
+     "correct": "1/8",
+     "distractors": [
+      "1/4",
+      "1/16",
+      "1/2"
+     ],
+     "why": "Aa × Aa gives aa with probability 1/4, and Bb × bb gives bb with probability 1/2; the product is 1/8. The 1/16 option mistakenly treats both genes as heterozygous crosses.",
+     "n": 22,
+     "options": [
+      "1/16",
+      "1/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication",
+     "stem": "A mutant E. coli strain makes a DNA ligase that is inactive at 42°C. After a round of replication at 42°C, the lagging-strand template is examined. Which molecular defect is most likely?",
+     "correct": "Short Okazaki fragments remain unjoined because DNA ligase seals nicks between adjacent fragments.",
+     "distractors": [
+      "The leading strand is synthesized only in short fragments because it is copied discontinuously.",
+      "Neither strand can initiate because DNA polymerase cannot add the first nucleotide.",
+      "The parental strands cannot unwind because helicase requires ligase."
+     ],
+     "why": "Ligase seals the nicks that join Okazaki fragments on the lagging strand; without it, fragments persist. The initiation distractor confuses ligase with primase.",
+     "n": 23,
+     "options": [
+      "Neither strand can initiate because DNA polymerase cannot add the first nucleotide.",
+      "The leading strand is synthesized only in short fragments because it is copied discontinuously.",
+      "Short Okazaki fragments remain unjoined because DNA ligase seals nicks between adjacent fragments.",
+      "The parental strands cannot unwind because helicase requires ligase."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication",
+     "stem": "A temperature-sensitive mutant of E. coli cannot synthesize the RNA primer required at replication origins. At the restrictive temperature, what is the immediate consequence for DNA replication?",
+     "correct": "DNA synthesis cannot begin on either strand because DNA polymerase can only extend an existing 3'-OH end.",
+     "distractors": [
+      "Only the lagging strand is affected because it alone needs multiple primers.",
+      "DNA polymerase can begin synthesis but only on the leading strand.",
+      "Okazaki fragments are made but cannot be joined by ligase."
+     ],
+     "why": "Both leading and lagging synthesis require a primer to provide a free 3'-OH; DNA polymerase cannot initiate de novo. The lagging-only choice mistakes primer number for primer requirement.",
+     "n": 24,
+     "options": [
+      "Okazaki fragments are made but cannot be joined by ligase.",
+      "DNA polymerase can begin synthesis but only on the leading strand.",
+      "Only the lagging strand is affected because it alone needs multiple primers.",
+      "DNA synthesis cannot begin on either strand because DNA polymerase can only extend an existing 3'-OH end."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA replication models",
+     "stem": "E. coli grown for many generations in 15N medium is shifted to 14N medium and allowed to replicate twice. If replication were conservative rather than semiconservative, what density bands would appear after CsCl centrifugation?",
+     "correct": "One heavy band and one light band, with the heavy DNA making up one-fourth of the total.",
+     "distractors": [
+      "One hybrid band and one light band, with the hybrid DNA making up one-half of the total.",
+      "A single hybrid band containing all the DNA.",
+      "One heavy band and one light band, with the heavy DNA making up one-half of the total."
+     ],
+     "why": "Conservative replication keeps the original heavy duplex intact while all newly made duplexes are light; after two rounds, one of four molecules is heavy. The hybrid-band choices describe semiconservative or dispersive outcomes.",
+     "n": 25,
+     "options": [
+      "One heavy band and one light band, with the heavy DNA making up one-fourth of the total.",
+      "A single hybrid band containing all the DNA.",
+      "One heavy band and one light band, with the heavy DNA making up one-half of the total.",
+      "One hybrid band and one light band, with the hybrid DNA making up one-half of the total."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Transformation",
+     "stem": "In Avery's transformation experiments, suppose treating an S-cell extract with protease had abolished its ability to transform R cells, while treatment with DNase did not. Which conclusion would be best supported?",
+     "correct": "A protein component of the extract is required for transformation.",
+     "distractors": [
+      "DNA is the transforming substance because DNase did not destroy activity.",
+      "RNA is the transforming substance because protease does not affect RNA.",
+      "The capsule polysaccharide is the transforming substance because protease does not digest it."
+     ],
+     "why": "If only protease destroys transforming activity, the active component is most likely protein. The DNA choice reverses the logic: DNase's failure to abolish activity argues against DNA, not for it.",
+     "n": 26,
+     "options": [
+      "DNA is the transforming substance because DNase did not destroy activity.",
+      "A protein component of the extract is required for transformation.",
+      "RNA is the transforming substance because protease does not affect RNA.",
+      "The capsule polysaccharide is the transforming substance because protease does not digest it."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis and ploidy",
+     "stem": "A plant breeder crosses a tetraploid plant (4n = 24) with a diploid plant (2n = 12). The hybrid has 18 chromosomes. Why is this hybrid usually sterile?",
+     "correct": "At meiosis, three homologs of each chromosome set cannot pair and segregate evenly, producing unbalanced gametes.",
+     "distractors": [
+      "The hybrid cannot replicate its DNA because it has an odd number of chromosomes.",
+      "The hybrid lacks homologous chromosomes, so crossing over cannot occur at all.",
+      "The hybrid's chromosomes are all inherited from one parent, so meiosis is suppressed."
+     ],
+     "why": "A triploid has three copies of each chromosome set, so meiosis produces gametes with variable chromosome numbers and unbalanced gene doses. DNA replication is unaffected by ploidy; the hybrid does have homologs.",
+     "n": 27,
+     "options": [
+      "The hybrid cannot replicate its DNA because it has an odd number of chromosomes.",
+      "The hybrid's chromosomes are all inherited from one parent, so meiosis is suppressed.",
+      "At meiosis, three homologs of each chromosome set cannot pair and segregate evenly, producing unbalanced gametes.",
+      "The hybrid lacks homologous chromosomes, so crossing over cannot occur at all."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-inactivation",
+     "stem": "A rare male tortoiseshell cat has patches of black and orange fur, a pattern usually seen only in heterozygous females. A karyotype shows XXY. Which explanation best fits both observations?",
+     "correct": "Nondisjunction produced an XXY male; X-inactivation in different cell lineages creates the black and orange patches.",
+     "distractors": [
+      "A somatic mutation in a male XY embryo produced the second X chromosome in some skin cells.",
+      "The orange allele is on the Y chromosome, and random Y-inactivation produces the patches.",
+      "The cat is a mosaic from a fertilization of two eggs by one sperm, giving XXY and patches."
+     ],
+     "why": "XXY arises by nondisjunction and allows two X chromosomes, one of which is inactivated randomly in each cell lineage; the tortoiseshell pattern follows. The Y chromosome does not carry the coat-color allele and is not inactivated.",
+     "n": 28,
+     "options": [
+      "The cat is a mosaic from a fertilization of two eggs by one sperm, giving XXY and patches.",
+      "The orange allele is on the Y chromosome, and random Y-inactivation produces the patches.",
+      "A somatic mutation in a male XY embryo produced the second X chromosome in some skin cells.",
+      "Nondisjunction produced an XXY male; X-inactivation in different cell lineages creates the black and orange patches."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked inheritance",
+     "stem": "A woman has an X-linked recessive disorder. Her daughter also has the disorder. Assuming no new mutation or chromosome abnormality, which conclusion must be true?",
+     "correct": "The daughter's father must also have the disorder, because she needs an affected X from each parent.",
+     "distractors": [
+      "The daughter's father must be a carrier, because he contributed the affected allele on his X.",
+      "The mother must have had nondisjunction during meiosis I to pass the allele to a daughter.",
+      "The daughter must be heterozygous, because the father contributed a normal X."
+     ],
+     "why": "A daughter with an X-linked recessive disorder has two affected X chromosomes; one comes from her affected mother and the other must come from an affected father. Males cannot be carriers of an X-linked recessive allele, and nondisjunction is unnecessary.",
+     "n": 29,
+     "options": [
+      "The daughter's father must also have the disorder, because she needs an affected X from each parent.",
+      "The daughter's father must be a carrier, because he contributed the affected allele on his X.",
+      "The mother must have had nondisjunction during meiosis I to pass the allele to a daughter.",
+      "The daughter must be heterozygous, because the father contributed a normal X."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Probability in pedigrees",
+     "stem": "A woman's brother has cystic fibrosis, an autosomal recessive condition; both of her parents are unaffected. Her partner is a known carrier of cystic fibrosis. What is the probability that their first child will have cystic fibrosis?",
+     "correct": "1/6",
+     "distractors": [
+      "1/4",
+      "1/3",
+      "1/8"
+     ],
+     "why": "The woman has a 2/3 chance of being a carrier because she is unaffected with an affected sibling; if she is a carrier, two carriers have a 1/4 chance of an affected child, so (2/3)(1/4)=1/6. Choosing 1/4 ignores the uncertain carrier status.",
+     "n": 30,
+     "options": [
+      "1/3",
+      "1/6",
+      "1/8",
+      "1/4"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linked genes",
+     "stem": "In a plant, genes A and B are 20 map units apart on the same chromosome. A plant with genotype Ab/aB self-fertilizes. What fraction of the offspring is expected to be aabb?",
+     "correct": "1%",
+     "distractors": [
+      "16%",
+      "6.25%",
+      "4%"
+     ],
+     "why": "Recombination frequency is 0.20, so ab is a recombinant gamete at frequency 0.10; aabb requires ab from both gametes, (0.10)^2=0.01. The 16% choice uses the parental ab frequency, and 6.25% treats the genes as unlinked.",
+     "n": 31,
+     "options": [
+      "6.25%",
+      "4%",
+      "1%",
+      "16%"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Population genetics",
+     "stem": "In a population at Hardy–Weinberg equilibrium, 9% of males are red-green color-blind, an X-linked recessive condition. What percentage of females are expected to be carriers?",
+     "correct": "16.4%",
+     "distractors": [
+      "9.0%",
+      "0.81%",
+      "49.0%"
+     ],
+     "why": "For an X-linked recessive trait, the male frequency equals q, so q=0.09 and p=0.91; female carriers are 2pq=2(0.91)(0.09)=0.1638, or 16.4%. The 9.0% choice equates female carrier frequency with male phenotype frequency, and 0.81% is q² (affected females).",
+     "n": 32,
+     "options": [
+      "49.0%",
+      "0.81%",
+      "9.0%",
+      "16.4%"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Blood types",
+     "stem": "Two parents both have blood type A. They have a child with blood type O. What is the probability that their next child will have blood type A?",
+     "correct": "3/4",
+     "distractors": [
+      "1/4",
+      "1/2",
+      "2/3"
+     ],
+     "why": "A type O child (ii) shows both parents are I^A i; a cross of two heterozygotes gives 3/4 type A (I^A I^A or I^A i) and 1/4 type O. The 1/2 answer treats only one parent as heterozygous.",
+     "n": 33,
+     "options": [
+      "3/4",
+      "2/3",
+      "1/2",
+      "1/4"
+     ],
+     "answer": "A"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "DNA base pairing",
-   "stem": "During DNA replication, DNA polymerase mistakenly places an adenine opposite a cytosine in the template strand. Which explanation best accounts for the distortion this mismatch causes in the double helix?",
-   "correct": "A and C have mismatched hydrogen-bond donors and acceptors, so they cannot form the stable hydrogen bonding of a correct purine–pyrimidine pair.",
+   "unit": "Hershey–Chase",
+   "stem": "In a Hershey–Chase trial, infected bacteria are agitated in a blender before centrifugation. What is the main purpose of the blending step?",
+   "correct": "It shears empty phage coats off the bacterial surface so protein stays in the supernatant.",
    "distractors": [
-    "A and C are both purines, so the two-ring bases make the helix too wide.",
-    "A and C are both pyrimidines, so the one-ring bases leave a gap in the helix.",
-    "A and C form three hydrogen bonds, so the backbone is pulled too tightly together."
+    "It lyses the bacterial cells so released DNA can be measured in the pellet.",
+    "It breaks the covalent bonds holding phage protein together so sulfur is released.",
+    "It separates 32P-labeled DNA from 35S-labeled protein inside each phage before infection."
    ],
-   "why": "A is a purine and C is a pyrimidine, but their functional groups do not align; the A–T pair uses two hydrogen bonds and the C–G pair uses three. The distractors exploit the purine/pyrimidine ring-count and hydrogen-bond-number misconceptions.",
+   "why": "Blending detaches phage ghosts still attached to bacteria; it does not lyse cells or digest protein. The misconception is that blending must break cells or separate labels inside intact phages.",
    "n": 1,
    "options": [
-    "A and C have mismatched hydrogen-bond donors and acceptors, so they cannot form the stable hydrogen bonding of a correct purine–pyrimidine pair.",
-    "A and C form three hydrogen bonds, so the backbone is pulled too tightly together.",
-    "A and C are both purines, so the two-ring bases make the helix too wide.",
-    "A and C are both pyrimidines, so the one-ring bases leave a gap in the helix."
+    "It shears empty phage coats off the bacterial surface so protein stays in the supernatant.",
+    "It breaks the covalent bonds holding phage protein together so sulfur is released.",
+    "It separates 32P-labeled DNA from 35S-labeled protein inside each phage before infection.",
+    "It lyses the bacterial cells so released DNA can be measured in the pellet."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Semiconservative replication",
-   "stem": "E. coli is grown for many generations in 15N medium, then shifted to 14N medium and allowed to complete three rounds of DNA replication. Under the semiconservative model, what fraction of the resulting DNA molecules will be hybrid, with one 15N strand and one 14N strand?",
-   "correct": "1/4",
+   "unit": "DNA Structure",
+   "stem": "A student builds a DNA double helix model with the phosphate groups pointing inward toward the center and the nitrogenous bases projecting outward. Which problem does this arrangement create?",
+   "correct": "The negatively charged phosphates repel each other, and the bases cannot form hydrogen-bonded pairs across the helix.",
    "distractors": [
-    "1/2",
-    "1/8",
-    "3/4"
+    "The bases become too hydrophilic to remain associated with the sugar-phosphate backbone.",
+    "The two strands would be forced to run parallel instead of antiparallel.",
+    "Covalent phosphodiester bonds could no longer link nucleotides into each strand."
    ],
-   "why": "After three rounds there are 8 molecules; the two original 15N strands each remain paired with a new 14N strand, so 2 of 8, or 1/4, are hybrid. A 1/2 answer treats the hybrid fraction as constant rather than halving each round.",
+   "why": "In the Watson–Crick model, the charged sugar-phosphate backbone faces outward and paired bases sit inside, stabilized by hydrogen bonds. The wrong options confuse charge repulsion with hydrophobicity or covalent bonding.",
    "n": 2,
    "options": [
-    "1/2",
-    "1/4",
-    "3/4",
-    "1/8"
+    "Covalent phosphodiester bonds could no longer link nucleotides into each strand.",
+    "The negatively charged phosphates repel each other, and the bases cannot form hydrogen-bonded pairs across the helix.",
+    "The two strands would be forced to run parallel instead of antiparallel.",
+    "The bases become too hydrophilic to remain associated with the sugar-phosphate backbone."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Chargaff's rules",
-   "stem": "A double-stranded DNA sample contains 18% adenine and 32% guanine. What percentage of the bases in the sample are pyrimidines?",
-   "correct": "50%",
+   "unit": "Avery’s Experiments",
+   "stem": "In Avery’s transformation experiments, treating an S-cell extract with DNase abolished its ability to transform R cells. A student says DNase destroyed the S-cell capsule. Which correction is most accurate?",
+   "correct": "DNase degrades DNA, not the polysaccharide capsule; the loss of transformation implicates DNA.",
    "distractors": [
-    "36%",
-    "64%",
-    "32%"
+    "DNase degrades the capsule polysaccharide, but capsule is not the transforming substance.",
+    "DNase destroys both DNA and capsule, so the experiment cannot distinguish them.",
+    "DNase destroys protein in the extract, so the result actually implicates protein."
    ],
-   "why": "In double-stranded DNA, A pairs with T and G pairs with C, so T is 18% and C is 32%; pyrimidines (T + C) total 50%, equal to the purines. The 36% and 64% distractors come from treating A + T or G + C as the pyrimidine total.",
+   "why": "DNase is specific for DNA, and capsule is a polysaccharide unaffected by it. The misconception is that any enzyme treatment removes the capsule or that DNase acts on protein.",
    "n": 3,
    "options": [
-    "36%",
-    "32%",
-    "50%",
-    "64%"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Complementary strands",
-   "stem": "One strand of a double-stranded DNA molecule contains, as percentages of that strand's bases, 20% A, 30% T, 25% G, and 25% C. What percentage of the bases in the entire double-stranded molecule is adenine?",
-   "correct": "25%",
-   "distractors": [
-    "20%",
-    "30%",
-    "50%"
-   ],
-   "why": "The complementary strand has 30% A because it pairs with the 30% T in the first strand; equal-length strands make the duplex A percentage the average of 20% and 30%, or 25%. Choosing 20% or 30% uses only one strand's adenine value.",
-   "n": 4,
-   "options": [
-    "30%",
-    "50%",
-    "20%",
-    "25%"
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Transformation",
-   "stem": "A student repeats Griffith's mouse experiment but heat-kills both the S suspension and the R suspension before mixing them and injecting the mixture. What is the most likely outcome?",
-   "correct": "The mouse survives, because no living recipient cells remain for transformation to produce living S cells.",
-   "distractors": [
-    "The mouse dies, because S DNA transforms the dead R cells into living S cells.",
-    "The mouse dies, because heat-killed S cells still carry capsules that poison the mouse.",
-    "The mouse survives, because heat destroys the S DNA, so no transforming principle remains."
-   ],
-   "why": "Griffith's heat-killed S cells still transformed living R cells, so heat does not destroy the transforming DNA; here transformation fails because the R cells are also dead. The distractor about destroyed S DNA reverses that key result.",
-   "n": 5,
-   "options": [
-    "The mouse survives, because no living recipient cells remain for transformation to produce living S cells.",
-    "The mouse dies, because heat-killed S cells still carry capsules that poison the mouse.",
-    "The mouse survives, because heat destroys the S DNA, so no transforming principle remains.",
-    "The mouse dies, because S DNA transforms the dead R cells into living S cells."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Replication fork",
-   "stem": "At a DNA replication fork, one new strand is synthesized continuously while the other is synthesized in short separated pieces. Which feature of DNA structure and synthesis best explains this difference?",
-   "correct": "The two template strands are antiparallel, and DNA polymerase can extend a new strand only in the 5'→3' direction.",
-   "distractors": [
-    "One template strand contains thymine while the other contains uracil, so only one can be copied continuously.",
-    "The template for the continuous strand has more hydrogen bonds, so DNA polymerase moves along it faster.",
-    "DNA polymerase can add nucleotides to either end of a new strand, but the two templates have different base sequences."
-   ],
-   "why": "Because the two parental strands run in opposite directions, only one can be copied continuously toward the replication fork; the other must be made in short Okazaki fragments, still 5'→3'. The distractors confuse base composition or hydrogen-bond strength with the directionality constraint.",
-   "n": 6,
-   "options": [
-    "One template strand contains thymine while the other contains uracil, so only one can be copied continuously.",
-    "The two template strands are antiparallel, and DNA polymerase can extend a new strand only in the 5'→3' direction.",
-    "The template for the continuous strand has more hydrogen bonds, so DNA polymerase moves along it faster.",
-    "DNA polymerase can add nucleotides to either end of a new strand, but the two templates have different base sequences."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Multiple alleles",
-   "stem": "A woman with blood type AB (I^A I^B) and a man with blood type O (ii) plan to have children. Which set of blood types is expected, and in what proportions?",
-   "correct": "Type A and type B, each with probability 1/2",
-   "distractors": [
-    "Type AB and type O, each with probability 1/2",
-    "Types A, B, AB, and O, each with probability 1/4",
-    "Type A only, with probability 1"
-   ],
-   "why": "The mother can pass either I^A or I^B, while the father can pass only i; therefore children are I^A i (type A) or I^B i (type B) in equal proportions. The AB/O distractor assumes the parents pass whole phenotype combinations rather than single alleles.",
-   "n": 7,
-   "options": [
-    "Types A, B, AB, and O, each with probability 1/4",
-    "Type A only, with probability 1",
-    "Type A and type B, each with probability 1/2",
-    "Type AB and type O, each with probability 1/2"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Incomplete dominance",
-   "stem": "In snapdragons, flower color shows incomplete dominance: RR is red, rr is white, and Rr is pink. Two pink plants are crossed, and 200 offspring are produced. How many offspring are expected to have red flowers?",
-   "correct": "50",
-   "distractors": [
-    "0",
-    "100",
-    "150"
-   ],
-   "why": "A cross of Rr × Rr gives 1 RR : 2 Rr : 1 rr, so one-fourth of 200, or 50, are expected to be red. The 100 answer treats pink × pink as producing half red, ignoring the 3:1 phenotypic ratio with incomplete dominance.",
-   "n": 8,
-   "options": [
-    "150",
-    "100",
-    "0",
-    "50"
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "X-linked inheritance",
-   "stem": "A man with red-green color blindness (an X-linked recessive trait) marries a woman with normal vision who is homozygous for the normal allele. Which outcome is expected for their children?",
-   "correct": "All daughters are carriers, and all sons have normal vision.",
-   "distractors": [
-    "All daughters are colorblind, and all sons are carriers.",
-    "Half of the sons are colorblind, and half of the daughters are carriers.",
-    "All daughters and all sons have normal vision but are carriers."
-   ],
-   "why": "The father passes his X chromosome with the recessive allele to every daughter, making them carriers, and his Y chromosome to every son; the mother gives a normal X to all. The half-son distractor wrongly assumes the mother is a carrier.",
-   "n": 9,
-   "options": [
-    "All daughters are carriers, and all sons have normal vision.",
-    "All daughters are colorblind, and all sons are carriers.",
-    "All daughters and all sons have normal vision but are carriers.",
-    "Half of the sons are colorblind, and half of the daughters are carriers."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Conditional probability",
-   "stem": "A couple are both heterozygous for an autosomal recessive condition. They have two children, both unaffected. What is the probability that both children are carriers?",
-   "correct": "4/9",
-   "distractors": [
-    "1/4",
-    "1/2",
-    "2/3"
-   ],
-   "why": "For an unaffected child of two carriers, the genotypes are 1/3 AA and 2/3 Aa, so each child has probability 2/3 of being a carrier; independent children give (2/3)^2 = 4/9. The 1/2 answer ignores conditioning on the children being unaffected.",
-   "n": 10,
-   "options": [
-    "1/4",
-    "4/9",
-    "2/3",
-    "1/2"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis nondisjunction",
-   "stem": "A human primary oocyte (2n = 46) undergoes meiosis I, but one homologous pair fails to separate. Meiosis II proceeds normally. Which chromosome counts are expected in the four products?",
-   "correct": "Two cells with 24 chromosomes and two cells with 22 chromosomes",
-   "distractors": [
-    "One cell with 24, one with 22, and two with 23 chromosomes",
-    "Four cells with 23 chromosomes each",
-    "Two cells with 47 chromosomes and two cells with 45 chromosomes"
-   ],
-   "why": "Nondisjunction in meiosis I sends both homologs of one pair to one secondary oocyte and neither to the other; after meiosis II, the products are two n + 1 (24) and two n − 1 (22) gametes. The 24/22/23/23 pattern would result from nondisjunction in meiosis II, not meiosis I.",
-   "n": 11,
-   "options": [
-    "One cell with 24, one with 22, and two with 23 chromosomes",
-    "Four cells with 23 chromosomes each",
-    "Two cells with 24 chromosomes and two cells with 22 chromosomes",
-    "Two cells with 47 chromosomes and two cells with 45 chromosomes"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — DNA as Genetic Material",
-   "stem": "Purified capsule polysaccharide from S pneumococci is mixed with live R pneumococci and injected into a mouse. What is the most likely result?",
-   "correct": "The mouse survives and only R cells are recovered, because capsule material alone does not transform R cells.",
-   "distractors": [
-    "The mouse dies and living S cells are recovered, because the capsule converts R to S.",
-    "The mouse dies and living R cells are recovered, because capsule protects R from the immune system.",
-    "The mouse survives and living S cells are recovered, because R cells take up the capsule and become S."
-   ],
-   "why": "Transformation requires DNA, not the capsule polysaccharide; capsule alone cannot convert R to S, so R remains avirulent. The wrong options treat the capsule itself as the heritable transforming agent.",
-   "n": 12,
-   "options": [
-    "The mouse dies and living S cells are recovered, because the capsule converts R to S.",
-    "The mouse survives and living S cells are recovered, because R cells take up the capsule and become S.",
-    "The mouse dies and living R cells are recovered, because capsule protects R from the immune system.",
-    "The mouse survives and only R cells are recovered, because capsule material alone does not transform R cells."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — Hershey–Chase Experiment",
-   "stem": "A mutant bacteriophage binds to E. coli but cannot inject its DNA. The phage is grown in medium containing 32P and used to infect bacteria; the mixture is blended and centrifuged. Where is most 32P expected?",
-   "correct": "In the supernatant, because the labeled DNA never entered the bacterial cells.",
-   "distractors": [
-    "In the bacterial pellet, because 32P-labeled DNA is inside the cells.",
-    "In the pellet, because the phage coat carries the 32P into the bacteria.",
-    "Equally in pellet and supernatant, because blending releases half the DNA."
-   ],
-   "why": "32P labels phage DNA, which must be injected to reach the bacterial pellet; a mutant that cannot inject leaves DNA with the coats in the supernatant. The pellet answer assumes binding alone delivers DNA, the misconception the mutant tests.",
-   "n": 13,
-   "options": [
-    "In the supernatant, because the labeled DNA never entered the bacterial cells.",
-    "Equally in pellet and supernatant, because blending releases half the DNA.",
-    "In the bacterial pellet, because 32P-labeled DNA is inside the cells.",
-    "In the pellet, because the phage coat carries the 32P into the bacteria."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — DNA Replication Models",
-   "stem": "E. coli grown for many generations in 15N medium is shifted to 14N medium and allowed to replicate for two rounds. DNA is then heated to separate the strands and centrifuged on a CsCl gradient. Which band pattern should appear?",
-   "correct": "A heavy band containing 25% of the strands and a light band containing 75%, with no hybrid band.",
-   "distractors": [
-    "A single hybrid band, because all molecules still contain one 15N strand.",
-    "A heavy band and a hybrid band, each containing half the strands.",
-    "A heavy band, a hybrid band, and a light band, each containing one-third."
-   ],
-   "why": "After two semiconservative rounds, two molecules are hybrid and two are light; heating releases 2 heavy strands and 6 light strands, so 25% heavy and 75% light, with no hybrid molecules. The single-hybrid answer forgets that heating separates the strands.",
-   "n": 14,
-   "options": [
-    "A single hybrid band, because all molecules still contain one 15N strand.",
-    "A heavy band containing 25% of the strands and a light band containing 75%, with no hybrid band.",
-    "A heavy band and a hybrid band, each containing half the strands.",
-    "A heavy band, a hybrid band, and a light band, each containing one-third."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — Meselson–Stahl Experiment",
-   "stem": "A student proposes labeling E. coli DNA with 32P to distinguish parental DNA from newly synthesized DNA after one round of replication, using CsCl density-gradient centrifugation. Why is this plan flawed?",
-   "correct": "32P is detectable but does not appreciably change DNA density, so parental and new DNA would band together.",
-   "distractors": [
-    "32P is incorporated into protein, not DNA, so it cannot label the parent strands.",
-    "32P makes DNA denser than 15N, so all labeled DNA would pellet at the bottom.",
-    "32P cannot enter E. coli, so no DNA would become labeled."
-   ],
-   "why": "CsCl centrifugation separates by density; 15N changes density while 32P mainly provides a radioactive signal, so 32P would not shift the parental band. The wrong options confuse radioactive labeling with density labeling or misstate phosphorus's location.",
-   "n": 15,
-   "options": [
-    "32P is incorporated into protein, not DNA, so it cannot label the parent strands.",
-    "32P cannot enter E. coli, so no DNA would become labeled.",
-    "32P is detectable but does not appreciably change DNA density, so parental and new DNA would band together.",
-    "32P makes DNA denser than 15N, so all labeled DNA would pellet at the bottom."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — Transformation Timing",
-   "stem": "R pneumococci are incubated with S DNA under conditions that allow uptake and recombination. DNase is then added to the medium, and the cells are plated. What is the most likely result?",
-   "correct": "Smooth transformants appear, because the transforming DNA is already inside the cells and DNase acts outside.",
-   "distractors": [
-    "No smooth colonies appear, because DNase degrades the S DNA before it can transform the cells.",
-    "Only rough colonies appear, because DNase kills any cell that took up DNA.",
-    "All colonies are smooth, because DNase stimulates capsule production in R cells."
-   ],
-   "why": "DNase added after uptake cannot reach the DNA already inside the bacteria, so transformation has already occurred; the no-smooth answer wrongly assumes DNase can act on intracellular DNA after the fact.",
-   "n": 16,
-   "options": [
-    "Only rough colonies appear, because DNase kills any cell that took up DNA.",
-    "All colonies are smooth, because DNase stimulates capsule production in R cells.",
-    "No smooth colonies appear, because DNase degrades the S DNA before it can transform the cells.",
-    "Smooth transformants appear, because the transforming DNA is already inside the cells and DNase acts outside."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Unit 6 — Avery's Conclusion",
-   "stem": "Avery's group found that protease and RNase did not stop S extract from transforming R cells, but DNase did. A student concludes that the active extract contained only DNA. Which correction is most accurate?",
-   "correct": "The extract could contain other molecules; the data show DNA is required for transformation, not that it is the only component.",
-   "distractors": [
-    "RNA must also carry the transformation information, because RNase did not stop it.",
-    "Protein must be the transforming substance, because protease did not remove it.",
-    "DNase must have killed the R cells, so no conclusion about DNA is possible."
-   ],
-   "why": "Destroying a molecule and losing activity identifies DNA as necessary for transformation, but it does not prove the extract was pure DNA. The wrong options misread survival after RNase/protease or assume DNase acted on the R cells.",
-   "n": 17,
-   "options": [
-    "The extract could contain other molecules; the data show DNA is required for transformation, not that it is the only component.",
-    "Protein must be the transforming substance, because protease did not remove it.",
-    "RNA must also carry the transformation information, because RNase did not stop it.",
-    "DNase must have killed the R cells, so no conclusion about DNA is possible."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Genetics — Epistasis",
-   "stem": "Two true-breeding white-flowered plant lines are crossed, and all F1 plants have purple flowers. The F1 plants self-fertilize and produce 480 offspring: 271 purple and 209 white. Which genetic explanation best fits these data?",
-   "correct": "Two genes are involved; purple requires at least one dominant allele at both loci, giving a 9:7 ratio.",
-   "distractors": [
-    "One gene with incomplete dominance gives a 1:2:1 ratio of two phenotypes.",
-    "Two genes show recessive epistasis, giving a 9:3:4 ratio with three phenotypes.",
-    "Two genes show dominant epistasis, giving a 12:3:1 ratio with three phenotypes."
-   ],
-   "why": "The 271:209 split is about 270:210, or 9:7, the ratio when both dominant alleles are needed for pigment; the wrong ratios predict three phenotypes or 1:2:1. This is duplicate recessive epistasis (complementary genes).",
-   "n": 18,
-   "options": [
-    "One gene with incomplete dominance gives a 1:2:1 ratio of two phenotypes.",
-    "Two genes are involved; purple requires at least one dominant allele at both loci, giving a 9:7 ratio.",
-    "Two genes show recessive epistasis, giving a 9:3:4 ratio with three phenotypes.",
-    "Two genes show dominant epistasis, giving a 12:3:1 ratio with three phenotypes."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Genetics — Complementation",
-   "stem": "Two true-breeding yeast strains with the same recessive growth defect are mated, and the resulting diploids grow normally. What does this result show?",
-   "correct": "The two strains carry mutations in different genes, so each supplies a functional copy of the other's gene.",
-   "distractors": [
-    "The two strains carry different alleles of the same gene, so the diploid is heterozygous.",
-    "One of the mutations is dominant, so the diploid shows the normal phenotype.",
-    "The two mutations are on the same chromosome, so they fail to complement."
-   ],
-   "why": "Normal growth of the diploid shows complementation: the mutations are recessive and in different genes. The same-gene answer would leave the diploid mutant, and dominance or linkage does not explain restoration of function.",
-   "n": 19,
-   "options": [
-    "The two strains carry different alleles of the same gene, so the diploid is heterozygous.",
-    "One of the mutations is dominant, so the diploid shows the normal phenotype.",
-    "The two strains carry mutations in different genes, so each supplies a functional copy of the other's gene.",
-    "The two mutations are on the same chromosome, so they fail to complement."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Genetics — Mitochondrial Inheritance",
-   "stem": "A woman with a mitochondrial disorder and an unaffected man have four children, two sons and two daughters, all affected. In another family, an affected man and an unaffected woman have two daughters and one son, all unaffected. Which inheritance pattern explains both families?",
-   "correct": "Mitochondrial inheritance, because affected mothers pass the condition to all children while affected fathers pass it to none.",
-   "distractors": [
-    "X-linked dominant inheritance, because affected mothers pass the trait to all children.",
-    "Autosomal dominant inheritance, because each affected parent has a 50% chance per child.",
-    "Y-linked inheritance, because only males can transmit the trait."
-   ],
-   "why": "Mitochondrial DNA is inherited through the egg, so an affected mother transmits the disorder to all children and an affected father to none. The X-linked dominant option wrongly predicts affected daughters from the affected father, and autosomal dominant does not explain the all-or-none pattern.",
-   "n": 20,
-   "options": [
-    "Autosomal dominant inheritance, because each affected parent has a 50% chance per child.",
-    "Y-linked inheritance, because only males can transmit the trait.",
-    "X-linked dominant inheritance, because affected mothers pass the trait to all children.",
-    "Mitochondrial inheritance, because affected mothers pass the condition to all children while affected fathers pass it to none."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Genetics — Sex-Linked Codominance",
-   "stem": "In cats, black and orange coat alleles are X-linked and codominant; heterozygotes are calico. A calico female is mated with a black male. What fraction of their male offspring is expected to be orange?",
-   "correct": "One-half, because sons inherit the Y from the father and either the black or orange X from the heterozygous mother.",
-   "distractors": [
-    "None, because male offspring inherit the father's black X chromosome.",
-    "All, because the mother carries the orange allele on both X chromosomes.",
-    "Three-fourths, because orange is dominant to black in males."
-   ],
-   "why": "Sons get the Y from their father and one of the mother's two X chromosomes; half carry orange and half carry black. The 'none' option wrongly gives sons the father's X, and the others misstate the mother's genotype or dominance.",
-   "n": 21,
-   "options": [
-    "One-half, because sons inherit the Y from the father and either the black or orange X from the heterozygous mother.",
-    "Three-fourths, because orange is dominant to black in males.",
-    "None, because male offspring inherit the father's black X chromosome.",
-    "All, because the mother carries the orange allele on both X chromosomes."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Genetics — Polygenic Inheritance",
-   "stem": "In a plant, height is controlled by three unlinked additive genes. Plants with genotype aabbcc are 30 cm tall, and each dominant allele adds 5 cm. What is the expected height of an AaBbCc plant?",
-   "correct": "45 cm, because the plant has three dominant alleles and 30 + 3(5) = 45 cm.",
-   "distractors": [
-    "60 cm, because three dominant alleles double the base height.",
-    "40 cm, because only two dominant alleles are expressed.",
-    "30 cm, because heterozygous alleles do not add to height."
-   ],
-   "why": "In additive polygenic inheritance, each dominant allele contributes equally, so AaBbCc has three dominant alleles and adds 15 cm to the 30 cm base. The wrong options miscount the dominant alleles or treat heterozygotes as noncontributing.",
-   "n": 22,
-   "options": [
-    "30 cm, because heterozygous alleles do not add to height.",
-    "45 cm, because the plant has three dominant alleles and 30 + 3(5) = 45 cm.",
-    "40 cm, because only two dominant alleles are expressed.",
-    "60 cm, because three dominant alleles double the base height."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Transformation",
-   "stem": "In a transformation assay, 4.0 × 10^7 living R pneumococci are incubated with purified DNA from S pneumococci. If 1 in 5.0 × 10^4 R cells is transformed and each transformed cell forms one colony, how many S colonies should appear?",
-   "correct": "800 colonies",
-   "distractors": [
-    "80 colonies",
-    "8,000 colonies",
-    "200 colonies"
-   ],
-   "why": "4.0 × 10^7 divided by 5.0 × 10^4 equals 800. The other options come from shifting the decimal place or dividing by the wrong factor.",
-   "n": 23,
-   "options": [
-    "8,000 colonies",
-    "200 colonies",
-    "800 colonies",
-    "80 colonies"
+    "DNase destroys both DNA and capsule, so the experiment cannot distinguish them.",
+    "DNase degrades the capsule polysaccharide, but capsule is not the transforming substance.",
+    "DNase degrades DNA, not the polysaccharide capsule; the loss of transformation implicates DNA.",
+    "DNase destroys protein in the extract, so the result actually implicates protein."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
    "unit": "Hershey–Chase",
-   "stem": "A student tries to repeat the Hershey–Chase experiment using 15N to label the phage. What is the main flaw with this choice?",
-   "correct": "15N labels both protein and DNA, so the experiment cannot tell which molecule enters the bacteria.",
+   "stem": "Hershey and Chase grew phages in two separate cultures, one containing 35S and one containing 32P, instead of growing all phages in a single medium with both isotopes. Why was this design important?",
+   "correct": "Separate labels let the researchers track protein and DNA independently rather than mixing the two signals.",
    "distractors": [
-    "15N labels only protein, so DNA entry cannot be detected.",
-    "15N labels only DNA, so protein entry cannot be detected.",
-    "15N is too small to be detected in either protein or DNA."
+    "Separate cultures prevented 35S from entering DNA and prevented 32P from entering protein.",
+    "Separate cultures allowed phages to inject both labels together so the pellet could be compared.",
+    "Separate cultures were needed because 35S and 32P cannot be detected in the same centrifuge tube."
    ],
-   "why": "Nitrogen is present in both amino acids and nucleotide bases, so 15N would label phage protein and DNA together; the single-molecule choices wrongly assume N is unique to one macromolecule.",
-   "n": 24,
+   "why": "The two isotopes mark different macromolecules; separate cultures make each signal attributable. The misconception is that isotopes inherently label only one molecule or that mixed labels would still be separable.",
+   "n": 4,
    "options": [
-    "15N is too small to be detected in either protein or DNA.",
-    "15N labels only protein, so DNA entry cannot be detected.",
-    "15N labels only DNA, so protein entry cannot be detected.",
-    "15N labels both protein and DNA, so the experiment cannot tell which molecule enters the bacteria."
+    "Separate cultures prevented 35S from entering DNA and prevented 32P from entering protein.",
+    "Separate cultures allowed phages to inject both labels together so the pellet could be compared.",
+    "Separate cultures were needed because 35S and 32P cannot be detected in the same centrifuge tube.",
+    "Separate labels let the researchers track protein and DNA independently rather than mixing the two signals."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Griffith/Avery",
-   "stem": "Heat-killed S pneumococci are treated with an enzyme that destroys their polysaccharide capsule, then mixed with live R pneumococci and injected into a mouse. What is the most likely outcome?",
-   "correct": "The mouse dies, and live S pneumococci can be recovered because DNA from the dead S cells transforms the R cells.",
+   "unit": "DNA Replication Models",
+   "stem": "A single DNA molecule has one strand labeled with 15N and the other strand labeled with 14N. It replicates once in medium containing only 14N. Under semiconservative replication, what are the densities of the two daughter molecules?",
+   "correct": "One hybrid (15N/14N) molecule and one light (14N/14N) molecule.",
    "distractors": [
-    "The mouse survives because without a capsule the S DNA cannot transform R cells.",
-    "The mouse survives because the capsule is the transforming substance and it was destroyed.",
-    "The mouse dies immediately from capsule poisoning even though no S cells form."
+    "Two hybrid (15N/14N) molecules.",
+    "One heavy (15N/15N) molecule and one hybrid (15N/14N) molecule.",
+    "Two light (14N/14N) molecules."
    ],
-   "why": "Destroying the capsule does not remove the S DNA, which can still transform R cells into capsule-making S cells; the survival choices treat the capsule itself as the transforming substance.",
-   "n": 25,
+   "why": "Each parental strand templates a new 14N strand, so the 15N strand yields a hybrid duplex and the 14N strand yields a light duplex. The misconception is that replication always produces two identical hybrid molecules.",
+   "n": 5,
    "options": [
-    "The mouse dies, and live S pneumococci can be recovered because DNA from the dead S cells transforms the R cells.",
-    "The mouse survives because the capsule is the transforming substance and it was destroyed.",
-    "The mouse dies immediately from capsule poisoning even though no S cells form.",
-    "The mouse survives because without a capsule the S DNA cannot transform R cells."
+    "One hybrid (15N/14N) molecule and one light (14N/14N) molecule.",
+    "One heavy (15N/15N) molecule and one hybrid (15N/14N) molecule.",
+    "Two light (14N/14N) molecules.",
+    "Two hybrid (15N/14N) molecules."
    ],
    "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Avery’s Experiments",
+   "stem": "Avery’s group carried out transformation in test tubes rather than in mice. What advantage did this give them for identifying the transforming substance?",
+   "correct": "They could treat extracts with specific enzymes and test directly which treatment stopped transformation.",
+   "distractors": [
+    "Test tubes allowed living R cells to be omitted, so DNA could be tested alone.",
+    "Test tubes prevented the capsule from forming, making transformed cells easier to count.",
+    "Test tubes let them heat-kill S cells without denaturing the DNA."
+   ],
+   "why": "The in vitro assay made it possible to destroy specific classes of molecules and score transformation. The misconception is that Avery’s advantage was avoiding living cells or preventing capsule formation.",
+   "n": 6,
+   "options": [
+    "Test tubes prevented the capsule from forming, making transformed cells easier to count.",
+    "They could treat extracts with specific enzymes and test directly which treatment stopped transformation.",
+    "Test tubes allowed living R cells to be omitted, so DNA could be tested alone.",
+    "Test tubes let them heat-kill S cells without denaturing the DNA."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-Linked Inheritance",
+   "stem": "A man with an X-linked recessive condition marries a woman who is an unaffected carrier of the same condition. What fraction of their daughters are expected to be affected?",
+   "correct": "1/2",
+   "distractors": [
+    "0",
+    "1/4",
+    "3/4"
+   ],
+   "why": "The father passes his X-linked recessive allele to every daughter, and the carrier mother passes it half the time. The misconception is that the father’s affected X makes all daughters affected or that carrier mothers cannot produce affected daughters.",
+   "n": 7,
+   "options": [
+    "1/4",
+    "3/4",
+    "1/2",
+    "0"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "ABO Blood Types",
+   "stem": "A woman with blood type A who is heterozygous (I^A i) has children with a man of blood type AB (I^A I^B). Which blood types are possible among their children?",
+   "correct": "A, B, and AB, but not O",
+   "distractors": [
+    "A and AB only",
+    "A, B, AB, and O",
+    "B and AB only"
+   ],
+   "why": "The mother can donate I^A or i, while the father can donate I^A or I^B, so O (ii) is impossible. The misconception is that a type A mother always contributes I^A or that AB parents can produce any blood type.",
+   "n": 8,
+   "options": [
+    "A, B, AB, and O",
+    "A and AB only",
+    "B and AB only",
+    "A, B, and AB, but not O"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Y-Linked Inheritance",
+   "stem": "A trait appears only in males. An affected man has three sons and two daughters; all three sons but neither daughter has the trait. Which inheritance pattern best fits these observations?",
+   "correct": "Y-linked",
+   "distractors": [
+    "X-linked recessive",
+    "Autosomal dominant",
+    "Mitochondrial"
+   ],
+   "why": "A Y-linked allele is passed from father to every son and to no daughters. The misconception is that any male-limited trait must be X-linked recessive, which would not be passed from father to all sons.",
+   "n": 9,
+   "options": [
+    "Y-linked",
+    "Mitochondrial",
+    "Autosomal dominant",
+    "X-linked recessive"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-Linked Inheritance",
+   "stem": "A woman’s brother has an X-linked recessive disorder, while both of her parents have normal phenotypes. What is the probability that she is a carrier of the disorder?",
+   "correct": "1/2",
+   "distractors": [
+    "1/4",
+    "2/3",
+    "0"
+   ],
+   "why": "The brother’s affected X must come from their carrier mother, while the father is normal; a daughter receives a normal X from father and has a 1/2 chance of inheriting the mutant X from mother. The misconception is that she is definitely a carrier or that 2/3 applies as in autosomal recessive pedigrees.",
+   "n": 10,
+   "options": [
+    "2/3",
+    "1/2",
+    "1/4",
+    "0"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Autosomal Dominant Inheritance",
+   "stem": "Two parents who both have an autosomal dominant condition have a child who does not have the condition. What is the probability that their next child will have the condition?",
+   "correct": "3/4",
+   "distractors": [
+    "1/2",
+    "1/4",
+    "0"
+   ],
+   "why": "The unaffected child shows both parents are heterozygous (Aa), so an Aa × Aa cross gives a 3/4 chance of an affected child. The misconception is that an affected parent must be homozygous or that an unaffected child makes the next child likely unaffected.",
+   "n": 11,
+   "options": [
+    "0",
+    "1/2",
+    "3/4",
+    "1/4"
+   ],
+   "answer": "C"
   },
   {
    "course": "AP Biology",
    "unit": "DNA structure",
-   "stem": "A double-stranded DNA molecule is heated enough to break the hydrogen bonds between its bases, but not enough to break covalent bonds. Which result is expected?",
-   "correct": "The two strands separate, but each strand keeps its sugar-phosphate backbone and base sequence.",
+   "stem": "A linear double-stranded DNA molecule contains 1,000 base pairs. How many phosphodiester bonds link nucleotides within the two strands combined?",
+   "correct": "1,998",
    "distractors": [
-    "The molecule breaks into individual nucleotides because the bonds between bases are broken.",
-    "The two strands separate, and each loses its base sequence because the bases are removed.",
-    "The phosphodiester bonds break, producing two shorter double helices."
+    "2,000",
+    "1,000",
+    "1,999"
    ],
-   "why": "Heat disrupts hydrogen bonds between paired bases, separating the strands while covalent phosphodiester bonds keep each backbone and sequence intact; the nucleotide-choice confuses hydrogen bonds with covalent bonds.",
-   "n": 26,
+   "why": "Each linear strand of 1,000 nucleotides has 999 phosphodiester bonds, so the two strands have 1,998. Choosing 2,000 counts nucleotides instead of bonds; 1,000 counts base pairs.",
+   "n": 12,
    "options": [
-    "The molecule breaks into individual nucleotides because the bonds between bases are broken.",
-    "The two strands separate, but each strand keeps its sugar-phosphate backbone and base sequence.",
-    "The two strands separate, and each loses its base sequence because the bases are removed.",
-    "The phosphodiester bonds break, producing two shorter double helices."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Chargaff/purines",
-   "stem": "A double-stranded DNA molecule has 6,000 nucleotides in total. How many of these nucleotides contain a two-ring nitrogenous base?",
-   "correct": "3,000 nucleotides",
-   "distractors": [
-    "1,500 nucleotides",
-    "6,000 nucleotides",
-    "2,000 nucleotides"
-   ],
-   "why": "Each base pair contains one purine (two-ring A or G) and one pyrimidine, so purines make up half of the 6,000 nucleotides, or 3,000. The 1,500 option counts only one purine base.",
-   "n": 27,
-   "options": [
-    "2,000 nucleotides",
-    "6,000 nucleotides",
-    "3,000 nucleotides",
-    "1,500 nucleotides"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis",
-   "stem": "A diploid cell with 2n = 10 undergoes meiosis. Assuming normal chromosome behavior, how many chromatids are present in one daughter cell at metaphase II?",
-   "correct": "10 chromatids",
-   "distractors": [
-    "5 chromatids",
-    "20 chromatids",
-    "40 chromatids"
-   ],
-   "why": "Meiosis I halves the chromosome number to 5 but leaves sister chromatids attached, so metaphase II has 5 chromosomes × 2 chromatids = 10. The 5 option assumes chromatids already separated.",
-   "n": 28,
-   "options": [
-    "40 chromatids",
-    "5 chromatids",
-    "20 chromatids",
-    "10 chromatids"
+    "1,999",
+    "1,000",
+    "2,000",
+    "1,998"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Inheritance patterns",
-   "stem": "In several families, affected fathers and unaffected mothers have only affected daughters and unaffected sons. Affected mothers and unaffected fathers have affected children of both sexes. Which inheritance pattern best fits these observations?",
-   "correct": "X-linked dominant",
+   "unit": "DNA structure",
+   "stem": "A B-DNA segment has 10 base pairs per complete 3.4 nm turn. If the segment is 170 nm long, how many base pairs does it contain?",
+   "correct": "500",
    "distractors": [
-    "X-linked recessive",
-    "Autosomal recessive",
-    "Autosomal dominant"
+    "50",
+    "1,700",
+    "5,000"
    ],
-   "why": "An affected father passes his X chromosome to every daughter and his Y to every son, matching X-linked dominant; affected mothers can pass the allele to children of either sex. Autosomal patterns would not consistently produce this sex pattern.",
-   "n": 29,
+   "why": "170 nm ÷ 3.4 nm per turn = 50 turns, and 50 turns × 10 base pairs = 500 base pairs. The 50 option stops after finding turns; 1,700 treats 10 bp as 1 nm.",
+   "n": 13,
    "options": [
-    "X-linked dominant",
-    "Autosomal recessive",
-    "X-linked recessive",
-    "Autosomal dominant"
+    "500",
+    "1,700",
+    "50",
+    "5,000"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked inheritance",
-   "stem": "A woman with an X-linked recessive condition (X^c X^c) marries a man with normal vision (X^C Y). Which outcome is expected for their children?",
-   "correct": "All sons will be affected, and all daughters will be carriers.",
+   "unit": "DNA replication models",
+   "stem": "E. coli whose DNA is fully labeled with 15N is shifted to 14N medium for one round of replication. If replication were conservative, what density bands would appear after centrifugation?",
+   "correct": "One heavy band and one light band, in equal amounts",
    "distractors": [
-    "All children will be affected.",
-    "All daughters will be affected, and all sons will be carriers.",
-    "Half of the sons will be affected, and half of the daughters will be carriers."
+    "A single hybrid band",
+    "One heavy band and one hybrid band, in equal amounts",
+    "A single light band"
    ],
-   "why": "The mother contributes X^c to every child; sons also get Y from the father and are affected, while daughters get X^C from the father and are carriers. The half-probability choice ignores that the mother is homozygous.",
-   "n": 30,
+   "why": "Conservative replication keeps the original 15N/15N molecule intact and makes a separate 14N/14N molecule, giving equal heavy and light bands. A single hybrid band is the semiconservative prediction.",
+   "n": 14,
    "options": [
-    "All children will be affected.",
-    "All sons will be affected, and all daughters will be carriers.",
-    "Half of the sons will be affected, and half of the daughters will be carriers.",
-    "All daughters will be affected, and all sons will be carriers."
+    "A single hybrid band",
+    "One heavy band and one light band, in equal amounts",
+    "One heavy band and one hybrid band, in equal amounts",
+    "A single light band"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Probability",
-   "stem": "A person heterozygous for an autosomal dominant condition (Aa) and an unaffected partner (aa) plan to have four children. Assuming independent assortment, what is the probability that exactly two of the four children are affected?",
-   "correct": "3/8",
+   "unit": "DNA replication models",
+   "stem": "A DNA molecule 2,000 base pairs long is replicated once under the semiconservative model. How many new deoxyribonucleotides are incorporated into the two daughter molecules combined?",
+   "correct": "4,000",
    "distractors": [
-    "1/4",
-    "1/2",
-    "1/16"
+    "2,000",
+    "8,000",
+    "1,000"
    ],
-   "why": "Each child has probability 1/2 of being affected, and exactly two of four can occur in 6 equally likely orders: 6 × (1/2)^4 = 3/8. The 1/16 option forgets the six possible orders.",
-   "n": 31,
+   "why": "Each daughter duplex has one new strand of 2,000 nucleotides, so two daughters require 4,000 new nucleotides. Choosing 2,000 counts only one new strand; 8,000 assumes both strands of both daughters are new.",
+   "n": 15,
    "options": [
-    "1/4",
-    "1/2",
-    "3/8",
-    "1/16"
+    "8,000",
+    "1,000",
+    "4,000",
+    "2,000"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Mendelian genetics — chi-square goodness of fit",
-   "stem": "Two heterozygous gray mice (Gg × Gg) produce 200 offspring: 128 gray and 72 black. A 3:1 ratio predicts 150 gray and 50 black. Using χ² = Σ(O − E)²/E and a critical value of 3.84 at 1 degree of freedom, what is the best conclusion?",
-   "correct": "Reject the 3:1 hypothesis, because χ² ≈ 12.9 exceeds the critical value of 3.84.",
+   "unit": "Chargaff rules",
+   "stem": "In a double-stranded DNA sample, the ratio of adenine to guanine is 1.5. What is the ratio of thymine to cytosine in the same sample?",
+   "correct": "1.5",
    "distractors": [
-    "Fail to reject the 3:1 hypothesis, because χ² ≈ 1.4 is below the critical value of 3.84.",
-    "Fail to reject the 3:1 hypothesis, because a χ² value above 3.84 means the data fit the expected ratio.",
-    "Accept the 3:1 hypothesis, because a total of 200 offspring is large enough to guarantee the expected ratio."
+    "0.67",
+    "1.0",
+    "2.25"
    ],
-   "why": "χ² = (128 − 150)²/150 + (72 − 50)²/50 ≈ 12.9, which exceeds 3.84, so the deviation is unlikely under a 3:1 ratio. The common errors are miscalculating χ² or reversing the rejection rule.",
-   "n": 32,
+   "why": "In double-stranded DNA, thymine equals adenine and cytosine equals guanine, so T/C = A/G = 1.5. The 0.67 option inverts the ratio; 1.0 assumes all base ratios are equal.",
+   "n": 16,
    "options": [
-    "Fail to reject the 3:1 hypothesis, because a χ² value above 3.84 means the data fit the expected ratio.",
-    "Accept the 3:1 hypothesis, because a total of 200 offspring is large enough to guarantee the expected ratio.",
-    "Fail to reject the 3:1 hypothesis, because χ² ≈ 1.4 is below the critical value of 3.84.",
-    "Reject the 3:1 hypothesis, because χ² ≈ 12.9 exceeds the critical value of 3.84."
+    "1.0",
+    "0.67",
+    "2.25",
+    "1.5"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Mendelian genetics — probability with independent traits",
-   "stem": "Both members of a couple are heterozygous for two different autosomal recessive conditions on different chromosomes (AaBb × AaBb). Assuming independent assortment, what is the probability that their first child is affected by exactly one of the two conditions?",
-   "correct": "3/8, from adding the two mutually exclusive cases: (1/4)(3/4) + (3/4)(1/4).",
+   "unit": "DNA replication mechanism",
+   "stem": "A short RNA primer has the sequence 5'-GCTA-3'. DNA polymerase is about to extend this primer. At which end will the next nucleotide be added?",
+   "correct": "The 3' end, next to the adenine",
    "distractors": [
-    "7/16, counting any child who is affected by at least one of the two conditions.",
-    "3/16, counting children affected by the first condition only and overlooking the symmetric case.",
-    "1/16, requiring the child to be affected by both conditions to count as exactly one."
+    "The 5' end, next to the guanine",
+    "Either end, because both have free hydroxyl groups",
+    "The middle, between cytosine and thymine"
    ],
-   "why": "Each condition independently has probability 1/4 affected and 3/4 unaffected. Exactly one means affected for A and unaffected for B, or vice versa, giving 6/16 = 3/8. The 7/16 option wrongly includes children affected by both.",
+   "why": "DNA polymerase adds nucleotides only to a free 3' OH, so extension occurs at the primer's 3' end. The 5' end distractor reflects the misconception that DNA can grow in either direction.",
+   "n": 17,
+   "options": [
+    "The 3' end, next to the adenine",
+    "The 5' end, next to the guanine",
+    "Either end, because both have free hydroxyl groups",
+    "The middle, between cytosine and thymine"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Linked genes",
+   "stem": "In a plant, two genes are 20 map units apart. A plant heterozygous for both genes has both dominant alleles on one chromosome and both recessive alleles on the other (AB/ab). It self-fertilizes. What fraction of offspring are expected to be aabb?",
+   "correct": "16%",
+   "distractors": [
+    "4%",
+    "20%",
+    "40%"
+   ],
+   "why": "Recombinant gametes are 20% total, so parental ab gametes are 40%; aabb requires ab from both parents, 0.40 × 0.40 = 0.16. The 20% option mistakes the recombination frequency for the probability of aabb.",
+   "n": 18,
+   "options": [
+    "4%",
+    "16%",
+    "20%",
+    "40%"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Probability in pedigrees",
+   "stem": "Both members of a couple are heterozygous for the same autosomal recessive condition. They plan to have four children. Assuming independent events, what is the probability that exactly one of the four children is affected?",
+   "correct": "27/64",
+   "distractors": [
+    "81/256",
+    "1/4",
+    "27/256"
+   ],
+   "why": "Each child has probability 1/4 affected, so exactly one affected is 4 × (1/4) × (3/4)^3 = 27/64. The 81/256 option is the probability that all four are unaffected.",
+   "n": 19,
+   "options": [
+    "81/256",
+    "1/4",
+    "27/64",
+    "27/256"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Meiosis and ploidy",
+   "stem": "A tetraploid plant has 4n = 12 chromosomes in its somatic cells. Assuming normal meiosis, how many chromosomes will each gamete contain?",
+   "correct": "6",
+   "distractors": [
+    "3",
+    "12",
+    "24"
+   ],
+   "why": "Meiosis halves the chromosome number, so a 4n = 12 cell produces gametes with 6 chromosomes. The 3 option confuses the haploid number n with the gamete chromosome number in a tetraploid.",
+   "n": 20,
+   "options": [
+    "12",
+    "3",
+    "24",
+    "6"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Chromosomal variation",
+   "stem": "A trisomic organism has 2n + 1 = 7 chromosomes. During meiosis, the extra chromosome goes to half of the gametes, while all other chromosomes segregate normally. What fraction of gametes have the normal haploid number?",
+   "correct": "1/2",
+   "distractors": [
+    "1/3",
+    "1/4",
+    "2/3"
+   ],
+   "why": "With the stated segregation, half the gametes receive the extra chromosome (4 chromosomes) and half receive the normal set (3 chromosomes), so 1/2 are normal. The 1/3 option wrongly assumes the three homologs split equally.",
+   "n": 21,
+   "options": [
+    "1/2",
+    "1/4",
+    "2/3",
+    "1/3"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Independent assortment",
+   "stem": "In a cross between AaBb and Aabb, the two genes are on different chromosomes. What fraction of the offspring is expected to be homozygous recessive for both genes (aabb)?",
+   "correct": "1/8",
+   "distractors": [
+    "1/4",
+    "1/16",
+    "1/2"
+   ],
+   "why": "Aa × Aa gives aa with probability 1/4, and Bb × bb gives bb with probability 1/2; the product is 1/8. The 1/16 option mistakenly treats both genes as heterozygous crosses.",
+   "n": 22,
+   "options": [
+    "1/16",
+    "1/8",
+    "1/4",
+    "1/2"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "DNA replication",
+   "stem": "A mutant E. coli strain makes a DNA ligase that is inactive at 42°C. After a round of replication at 42°C, the lagging-strand template is examined. Which molecular defect is most likely?",
+   "correct": "Short Okazaki fragments remain unjoined because DNA ligase seals nicks between adjacent fragments.",
+   "distractors": [
+    "The leading strand is synthesized only in short fragments because it is copied discontinuously.",
+    "Neither strand can initiate because DNA polymerase cannot add the first nucleotide.",
+    "The parental strands cannot unwind because helicase requires ligase."
+   ],
+   "why": "Ligase seals the nicks that join Okazaki fragments on the lagging strand; without it, fragments persist. The initiation distractor confuses ligase with primase.",
+   "n": 23,
+   "options": [
+    "Neither strand can initiate because DNA polymerase cannot add the first nucleotide.",
+    "The leading strand is synthesized only in short fragments because it is copied discontinuously.",
+    "Short Okazaki fragments remain unjoined because DNA ligase seals nicks between adjacent fragments.",
+    "The parental strands cannot unwind because helicase requires ligase."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "DNA replication",
+   "stem": "A temperature-sensitive mutant of E. coli cannot synthesize the RNA primer required at replication origins. At the restrictive temperature, what is the immediate consequence for DNA replication?",
+   "correct": "DNA synthesis cannot begin on either strand because DNA polymerase can only extend an existing 3'-OH end.",
+   "distractors": [
+    "Only the lagging strand is affected because it alone needs multiple primers.",
+    "DNA polymerase can begin synthesis but only on the leading strand.",
+    "Okazaki fragments are made but cannot be joined by ligase."
+   ],
+   "why": "Both leading and lagging synthesis require a primer to provide a free 3'-OH; DNA polymerase cannot initiate de novo. The lagging-only choice mistakes primer number for primer requirement.",
+   "n": 24,
+   "options": [
+    "Okazaki fragments are made but cannot be joined by ligase.",
+    "DNA polymerase can begin synthesis but only on the leading strand.",
+    "Only the lagging strand is affected because it alone needs multiple primers.",
+    "DNA synthesis cannot begin on either strand because DNA polymerase can only extend an existing 3'-OH end."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "DNA replication models",
+   "stem": "E. coli grown for many generations in 15N medium is shifted to 14N medium and allowed to replicate twice. If replication were conservative rather than semiconservative, what density bands would appear after CsCl centrifugation?",
+   "correct": "One heavy band and one light band, with the heavy DNA making up one-fourth of the total.",
+   "distractors": [
+    "One hybrid band and one light band, with the hybrid DNA making up one-half of the total.",
+    "A single hybrid band containing all the DNA.",
+    "One heavy band and one light band, with the heavy DNA making up one-half of the total."
+   ],
+   "why": "Conservative replication keeps the original heavy duplex intact while all newly made duplexes are light; after two rounds, one of four molecules is heavy. The hybrid-band choices describe semiconservative or dispersive outcomes.",
+   "n": 25,
+   "options": [
+    "One heavy band and one light band, with the heavy DNA making up one-fourth of the total.",
+    "A single hybrid band containing all the DNA.",
+    "One heavy band and one light band, with the heavy DNA making up one-half of the total.",
+    "One hybrid band and one light band, with the hybrid DNA making up one-half of the total."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Transformation",
+   "stem": "In Avery's transformation experiments, suppose treating an S-cell extract with protease had abolished its ability to transform R cells, while treatment with DNase did not. Which conclusion would be best supported?",
+   "correct": "A protein component of the extract is required for transformation.",
+   "distractors": [
+    "DNA is the transforming substance because DNase did not destroy activity.",
+    "RNA is the transforming substance because protease does not affect RNA.",
+    "The capsule polysaccharide is the transforming substance because protease does not digest it."
+   ],
+   "why": "If only protease destroys transforming activity, the active component is most likely protein. The DNA choice reverses the logic: DNase's failure to abolish activity argues against DNA, not for it.",
+   "n": 26,
+   "options": [
+    "DNA is the transforming substance because DNase did not destroy activity.",
+    "A protein component of the extract is required for transformation.",
+    "RNA is the transforming substance because protease does not affect RNA.",
+    "The capsule polysaccharide is the transforming substance because protease does not digest it."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Meiosis and ploidy",
+   "stem": "A plant breeder crosses a tetraploid plant (4n = 24) with a diploid plant (2n = 12). The hybrid has 18 chromosomes. Why is this hybrid usually sterile?",
+   "correct": "At meiosis, three homologs of each chromosome set cannot pair and segregate evenly, producing unbalanced gametes.",
+   "distractors": [
+    "The hybrid cannot replicate its DNA because it has an odd number of chromosomes.",
+    "The hybrid lacks homologous chromosomes, so crossing over cannot occur at all.",
+    "The hybrid's chromosomes are all inherited from one parent, so meiosis is suppressed."
+   ],
+   "why": "A triploid has three copies of each chromosome set, so meiosis produces gametes with variable chromosome numbers and unbalanced gene doses. DNA replication is unaffected by ploidy; the hybrid does have homologs.",
+   "n": 27,
+   "options": [
+    "The hybrid cannot replicate its DNA because it has an odd number of chromosomes.",
+    "The hybrid's chromosomes are all inherited from one parent, so meiosis is suppressed.",
+    "At meiosis, three homologs of each chromosome set cannot pair and segregate evenly, producing unbalanced gametes.",
+    "The hybrid lacks homologous chromosomes, so crossing over cannot occur at all."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-inactivation",
+   "stem": "A rare male tortoiseshell cat has patches of black and orange fur, a pattern usually seen only in heterozygous females. A karyotype shows XXY. Which explanation best fits both observations?",
+   "correct": "Nondisjunction produced an XXY male; X-inactivation in different cell lineages creates the black and orange patches.",
+   "distractors": [
+    "A somatic mutation in a male XY embryo produced the second X chromosome in some skin cells.",
+    "The orange allele is on the Y chromosome, and random Y-inactivation produces the patches.",
+    "The cat is a mosaic from a fertilization of two eggs by one sperm, giving XXY and patches."
+   ],
+   "why": "XXY arises by nondisjunction and allows two X chromosomes, one of which is inactivated randomly in each cell lineage; the tortoiseshell pattern follows. The Y chromosome does not carry the coat-color allele and is not inactivated.",
+   "n": 28,
+   "options": [
+    "The cat is a mosaic from a fertilization of two eggs by one sperm, giving XXY and patches.",
+    "The orange allele is on the Y chromosome, and random Y-inactivation produces the patches.",
+    "A somatic mutation in a male XY embryo produced the second X chromosome in some skin cells.",
+    "Nondisjunction produced an XXY male; X-inactivation in different cell lineages creates the black and orange patches."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-linked inheritance",
+   "stem": "A woman has an X-linked recessive disorder. Her daughter also has the disorder. Assuming no new mutation or chromosome abnormality, which conclusion must be true?",
+   "correct": "The daughter's father must also have the disorder, because she needs an affected X from each parent.",
+   "distractors": [
+    "The daughter's father must be a carrier, because he contributed the affected allele on his X.",
+    "The mother must have had nondisjunction during meiosis I to pass the allele to a daughter.",
+    "The daughter must be heterozygous, because the father contributed a normal X."
+   ],
+   "why": "A daughter with an X-linked recessive disorder has two affected X chromosomes; one comes from her affected mother and the other must come from an affected father. Males cannot be carriers of an X-linked recessive allele, and nondisjunction is unnecessary.",
+   "n": 29,
+   "options": [
+    "The daughter's father must also have the disorder, because she needs an affected X from each parent.",
+    "The daughter's father must be a carrier, because he contributed the affected allele on his X.",
+    "The mother must have had nondisjunction during meiosis I to pass the allele to a daughter.",
+    "The daughter must be heterozygous, because the father contributed a normal X."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Probability in pedigrees",
+   "stem": "A woman's brother has cystic fibrosis, an autosomal recessive condition; both of her parents are unaffected. Her partner is a known carrier of cystic fibrosis. What is the probability that their first child will have cystic fibrosis?",
+   "correct": "1/6",
+   "distractors": [
+    "1/4",
+    "1/3",
+    "1/8"
+   ],
+   "why": "The woman has a 2/3 chance of being a carrier because she is unaffected with an affected sibling; if she is a carrier, two carriers have a 1/4 chance of an affected child, so (2/3)(1/4)=1/6. Choosing 1/4 ignores the uncertain carrier status.",
+   "n": 30,
+   "options": [
+    "1/3",
+    "1/6",
+    "1/8",
+    "1/4"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Linked genes",
+   "stem": "In a plant, genes A and B are 20 map units apart on the same chromosome. A plant with genotype Ab/aB self-fertilizes. What fraction of the offspring is expected to be aabb?",
+   "correct": "1%",
+   "distractors": [
+    "16%",
+    "6.25%",
+    "4%"
+   ],
+   "why": "Recombination frequency is 0.20, so ab is a recombinant gamete at frequency 0.10; aabb requires ab from both gametes, (0.10)^2=0.01. The 16% choice uses the parental ab frequency, and 6.25% treats the genes as unlinked.",
+   "n": 31,
+   "options": [
+    "6.25%",
+    "4%",
+    "1%",
+    "16%"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Population genetics",
+   "stem": "In a population at Hardy–Weinberg equilibrium, 9% of males are red-green color-blind, an X-linked recessive condition. What percentage of females are expected to be carriers?",
+   "correct": "16.4%",
+   "distractors": [
+    "9.0%",
+    "0.81%",
+    "49.0%"
+   ],
+   "why": "For an X-linked recessive trait, the male frequency equals q, so q=0.09 and p=0.91; female carriers are 2pq=2(0.91)(0.09)=0.1638, or 16.4%. The 9.0% choice equates female carrier frequency with male phenotype frequency, and 0.81% is q² (affected females).",
+   "n": 32,
+   "options": [
+    "49.0%",
+    "0.81%",
+    "9.0%",
+    "16.4%"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Blood types",
+   "stem": "Two parents both have blood type A. They have a child with blood type O. What is the probability that their next child will have blood type A?",
+   "correct": "3/4",
+   "distractors": [
+    "1/4",
+    "1/2",
+    "2/3"
+   ],
+   "why": "A type O child (ii) shows both parents are I^A i; a cross of two heterozygotes gives 3/4 type A (I^A I^A or I^A i) and 1/4 type O. The 1/2 answer treats only one parent as heterozygous.",
    "n": 33,
    "options": [
-    "3/8, from adding the two mutually exclusive cases: (1/4)(3/4) + (3/4)(1/4).",
-    "1/16, requiring the child to be affected by both conditions to count as exactly one.",
-    "3/16, counting children affected by the first condition only and overlooking the symmetric case.",
-    "7/16, counting any child who is affected by at least one of the two conditions."
+    "3/4",
+    "2/3",
+    "1/2",
+    "1/4"
    ],
    "answer": "A"
   }
