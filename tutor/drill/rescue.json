@@ -1,943 +1,475 @@
 {
  "id": "rescue",
  "title": "Grade Rescue",
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "source": "generated",
  "questions": [
   {
    "n": 1,
    "course": "AP Biology",
-   "unit": "Meiosis",
-   "stem": "A cell in meiosis I fails to separate one pair of homologous chromosomes, and meiosis II then proceeds normally. What do the four resulting gametes contain?",
+   "unit": "Cell cycle",
+   "stem": "A cell is about to enter S phase when its cyclin is destroyed early. Cyclin was needed to bind CDK and let it phosphorylate the proteins that start replication. What is the most likely effect?",
    "options": [
-    "Two gametes with n+1 chromosomes and two with n-1",
-    "Four gametes each carrying n+1 chromosomes",
-    "Two gametes with n chromosomes and two with n+2",
-    "Four gametes each with the normal n chromosome number"
+    "Replication begins anyway, because CDK stays active without cyclin",
+    "The cell continues through S phase, but with unrepaired DNA damage",
+    "The replication proteins stay unphosphorylated, so the cell stalls before S phase",
+    "The cell immediately divides by mitosis with half its chromosomes"
    ],
-   "answer": "A",
-   "why": "The homologs that failed to separate go to one pole, so two gametes end with an extra chromosome (n+1) and two end missing one (n-1)."
+   "answer": "C",
+   "why": "CDK needs cyclin to become active, so without cyclin the replication proteins are never phosphorylated and the cell cannot start S phase."
   },
   {
    "n": 2,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "A student's op-ed on school start times argues: 'Later bells would help teenagers sleep, and yes, buses would need rerouting and some coaches would grumble about practice.' What does the inclusion of the objections chiefly accomplish?",
+   "unit": "Evidence and source use",
+   "stem": "A student argues that installing solar panels on school roofs would lower electricity costs. Which source would best support that claim?",
    "options": [
-    "It shifts the essay's tone from argument to complaint",
-    "It concedes real costs, which makes the proposal sound measured rather than naive",
-    "It introduces evidence that weakens the writer's own claim",
-    "It summarizes the audience's view so the writer can dismiss it without answering"
+    "District utility bills for three schools before and after panel installation",
+    "A solar company page describing the efficiency of its newest panels",
+    "A student survey showing most families favor renewable energy",
+    "An article on the history of solar power in state parks"
    ],
-   "answer": "B",
-   "why": "Naming the costs before a reader raises them concedes the objection briefly, so the writer sounds reasonable while keeping the claim intact."
+   "answer": "A",
+   "why": "Actual district bills before and after show whether costs fell, which is direct evidence for the cost claim; the other sources speak to popularity or general background."
   },
   {
    "n": 3,
    "course": "AP Biology",
    "unit": "Meiosis",
-   "stem": "During meiosis, non-sister chromatids of homologous chromosomes exchange matching segments. What is the direct result of this exchange?",
+   "stem": "During prophase I, homologous chromosomes pair and form a synaptonemal complex. What does this pairing make possible?",
    "options": [
-    "Every resulting chromatid carries the identical allele set it had before",
-    "Homologous chromosomes separate one cycle earlier than usual",
-    "Chromatids carry new combinations of alleles from the two parents",
-    "Sister chromatids fail to pair at the metaphase plate"
+    "Replication of each chromosome into two sister chromatids before meiosis",
+    "Crossing over between non-sister chromatids of the homologous pair",
+    "Separation of sister chromatids into daughter cells during this phase",
+    "Addition of telomeres to the ends of each chromatid"
    ],
-   "answer": "C",
-   "why": "Crossing over swaps alleles between homologs, so one chromatid can carry a mix of maternal and paternal alleles it did not have before."
+   "answer": "B",
+   "why": "The synaptonemal complex holds homologs together so non-sister chromatids can exchange segments, producing recombinant chromosomes."
   },
   {
    "n": 4,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student wants to claim that a town's new curbside composting program cut household trash. Which source would best support that claim?",
+   "unit": "Rhetorical analysis",
+   "stem": "An essay on standardized testing argues: 'Scores rise with test preparation, not learning; and yes, some students do study hard for tests.' What does the concession chiefly accomplish?",
    "options": [
-    "The program's own flyer describing how residents sort food scraps",
-    "A neighboring town's opinion piece praising composting in general",
-    "A survey of residents saying they like the new bins",
-    "Public works records showing household trash tonnage before and after the start"
+    "It shifts the essay's claim to the value of studying for tests",
+    "It appeals to the reader's emotions through a sympathetic example",
+    "It introduces counterevidence that weakens the essay's main argument",
+    "It grants a point so the argument appears fair while keeping its claim"
    ],
    "answer": "D",
-   "why": "The claim is about tonnes of trash removed, so before-and-after tonnage records measure it directly; praise or descriptions show approval, not volume."
+   "why": "Acknowledging that some students work hard earns credibility with readers, but the essay still separates that work from actual learning."
   },
   {
    "n": 5,
    "course": "AP Biology",
-   "unit": "Mendelian genetics",
-   "stem": "Two pea plants heterozygous for both seed color and seed shape (YyRr x YyRr) are crossed, with the two traits assorting independently. What fraction of the offspring is expected to show both recessive traits (yyrr)?",
+   "unit": "Linked genes",
+   "stem": "Two genes on the same chromosome are 14 map units apart. A dihybrid test cross yields 1,000 offspring. About how many are expected to be recombinant?",
    "options": [
-    "1/16",
-    "1/4",
-    "3/16",
-    "9/16"
+    "14",
+    "70",
+    "140",
+    "700"
    ],
-   "answer": "A",
-   "why": "Each trait alone gives a 1/4 chance of the recessive phenotype, and independent assortment makes the joint chance 1/4 x 1/4 = 1/16."
+   "answer": "C",
+   "why": "One map unit is 1 percent recombination, so 14 map units means about 14 percent of 1,000 offspring, or 140 recombinants."
   },
   {
    "n": 6,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "An essay on libraries writes: 'A library is not a warehouse. It is not a study hall with shelves. It is the last free courtroom where a student may cross-examine any idea she likes.' What does the sequence of short sentences chiefly accomplish?",
+   "unit": "Evidence and source use",
+   "stem": "An op-ed reports that 'local crime rose 50 percent last year' and demands new curfew laws. What information is most needed before accepting the statistic?",
    "options": [
-    "It lists the services the library offers in order of cost",
-    "It strips away two weak definitions before offering one the writer wants taken seriously",
-    "It concedes that the library has lost its purpose",
-    "It softens the writer's claim with cautious qualifiers"
+    "The names of the police officers who recorded the crime reports",
+    "The actual number of crimes counted and how the rate was calculated",
+    "The number of residents in nearby cities this same year",
+    "Whether the newspaper's editor supports the curfew proposal"
    ],
    "answer": "B",
-   "why": "The writer narrows the reader's idea by ruling out two descriptions, then replaces them with a third, so the rhythm builds toward the claim."
+   "why": "A 50 percent jump can mean two extra crimes, so the reader needs the raw counts and the method to judge whether the change is meaningful."
   },
   {
    "n": 7,
    "course": "AP Biology",
-   "unit": "Mendelian genetics",
-   "stem": "A plant with purple flowers (dominant) is crossed with a white-flowered plant, and half of the offspring are white. What does this tell you about the purple parent?",
+   "unit": "Chi-square analysis",
+   "stem": "A student crosses two heterozygotes and expects a 3:1 phenotypic ratio. She counts 160 offspring: 118 dominant and 42 recessive. What is the chi-square value?",
    "options": [
-    "It is homozygous dominant for flower color",
-    "It carries a masked dominant allele for white flowers",
-    "It is heterozygous for flower color",
-    "It shows incomplete dominance over the white parent"
+    "0.13",
+    "0.67",
+    "1.33",
+    "2.00"
    ],
-   "answer": "C",
-   "why": "White offspring need a recessive allele from both parents, so the purple parent must carry one recessive allele and is heterozygous (Pp)."
+   "answer": "A",
+   "why": "Expected counts are 120 and 40; chi-square is (2 squared / 120) plus (2 squared / 40), which is 0.033 plus 0.1, about 0.13."
   },
   {
    "n": 8,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student's paper argues that later school start times improve attendance and cites a district's press release announcing its own start-time change. Why is this source weak support for that claim?",
+   "unit": "Rhetorical analysis",
+   "stem": "A speech on water rights repeats: 'Clean water for the city. Clean water for the farm. Clean water for the river.' What does this repetition chiefly accomplish?",
    "options": [
-    "Press releases are written by students rather than staff",
-    "It was published too recently to concern attendance rates",
-    "It contains no quoted opinion from parents in the district",
-    "It announces a change but reports no attendance data to test the claim"
+    "It provides statistical evidence for the speaker's policy proposals",
+    "It concedes that farmers and the city compete for water",
+    "It builds urgency by tying one demand to every group affected",
+    "It shifts the speech to a more cautious and qualified tone"
    ],
-   "answer": "D",
-   "why": "The release only says a change happened; without attendance figures from before and after, it cannot show whether attendance improved."
+   "answer": "C",
+   "why": "Repeating the same phrase for each group makes the demand sound universal and urgent rather than dividing people by their interests."
   },
   {
    "n": 9,
    "course": "AP Biology",
-   "unit": "Chi-square analysis",
-   "stem": "A genetics class counts offspring from a cross and calculates chi-square = 6.8 with 3 degrees of freedom. The critical value at p = 0.05 is 7.81. What conclusion follows?",
+   "unit": "Meiosis",
+   "stem": "A dihybrid cross in fruit flies tracks two traits whose genes assort independently. Which observation most directly supports independent assortment?",
    "options": [
-    "The data do not differ significantly from the expected ratio",
-    "The hypothesis is proven true beyond doubt",
-    "The expected ratio is rejected because chi-square is above 5",
-    "The sample size was too small to analyze"
+    "The two traits disappear in the F1 generation and return in F2",
+    "Both traits are controlled by genes located on the same chromosome",
+    "Each trait shows a 1:1 ratio when F1 is crossed with a recessive fly",
+    "The four phenotypic classes appear in about a 1:1:1:1 ratio in a test cross"
    ],
-   "answer": "A",
-   "why": "A chi-square below the 0.05 critical value (6.8 < 7.81) means the deviation is small enough to attribute to chance, so the null is not rejected."
+   "answer": "D",
+   "why": "Independent assortment predicts an equal mix of the four phenotype combinations in a test cross; other ratios point to linkage."
   },
   {
    "n": 10,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "A student's essay on school food writes: 'The cafeteria throws away milk cartons, cooks burn the same trays, and posts a sign asking us to waste less.' What does the parallel list of three actions chiefly do?",
+   "unit": "Evidence and source use",
+   "stem": "A student writes: 'Everyone knows phone use before bed harms sleep.' Which revision most improves the use of evidence?",
    "options": [
-    "It explains the nutritional value of the recycling program",
-    "It stacks the school's habits beside its own message, exposing the mismatch",
-    "It proves the writer has done laboratory research on food waste",
-    "It corrects a misreading of the writer's earlier claim"
+    "Replace the appeal to common knowledge with a cited study on sleep and screen time",
+    "Add the word seriously to emphasize the strength of the claim",
+    "Rewrite the sentence as a dramatic question about bedtime habits",
+    "Keep the sentence but place it at the end of the paragraph"
    ],
-   "answer": "B",
-   "why": "Three parallel concrete actions build a pattern, and ending on the sign puts the school's advice against its practice, which is the gap the writer wants noticed."
+   "answer": "A",
+   "why": "Claiming everyone knows is not evidence; citing a specific study gives the reader something verifiable to weigh."
   },
   {
    "n": 11,
    "course": "AP Biology",
-   "unit": "Chi-square analysis",
-   "stem": "A student tests whether a dihybrid cross produced the expected four phenotype classes. How many degrees of freedom should the chi-square test use?",
+   "unit": "Non-Mendelian inheritance",
+   "stem": "A man with type AB blood and a woman with type O blood have children. What blood types are possible in their offspring?",
    "options": [
-    "1 degree",
-    "2 degrees",
-    "4 degrees",
-    "3 degrees"
+    "Only type AB",
+    "Type A or type B, in about equal numbers",
+    "Only type O",
+    "Types A, B, AB, and O, in about equal numbers"
    ],
-   "answer": "D",
-   "why": "Degrees of freedom for a chi-square goodness-of-fit test are the number of categories minus one; four phenotype classes give 4 - 1 = 3."
+   "answer": "B",
+   "why": "The father contributes either A or B and the mother always contributes O, so offspring are AO (type A) or BO (type B)."
   },
   {
    "n": 12,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student argues that a new homework policy lowered student stress at her school. Which piece of evidence would most directly support her claim?",
+   "unit": "Rhetorical analysis",
+   "stem": "An essay on childhood reading describes 'a book held under the blanket with a flashlight, pages glowing while the house slept.' What does the imagery chiefly do?",
    "options": [
-    "A quote from the principal saying students seem calmer this year",
-    "A national survey showing teenagers worry about workload",
-    "A teacher's opinion that the policy is a good idea",
-    "Counselor visit counts for workload complaints falling after the policy took effect"
+    "It establishes the writer's expertise in children's literature",
+    "It presents evidence for the claim about reading habits",
+    "It argues that flashlights are a common household object",
+    "It makes the experience of night reading vivid and sympathetic"
    ],
    "answer": "D",
-   "why": "The claim is that the policy lowered stress, and fewer workload-related counselor visits after the change measure that directly; opinions describe impressions instead."
+   "why": "The specific sensory picture invites the reader to share the memory, building sympathy before the essay makes its argument."
   },
   {
    "n": 13,
    "course": "AP Biology",
-   "unit": "Chi-square analysis",
-   "stem": "A student crosses plants expected to give a 3:1 purple-to-white ratio and records 1,000 offspring. The chi-square value comes out far above the critical value. Which conclusion best fits these results?",
+   "unit": "Gene expression",
+   "stem": "In a eukaryotic cell, pre-mRNA is processed before leaving the nucleus. What does removing introns and joining exons produce?",
    "options": [
-    "The observed numbers depart enough from 3:1 to reject the null hypothesis",
-    "The cross produced the expected 3:1 ratio as predicted",
-    "The student should change the expected ratio to 1:1 and rerun",
-    "Chi-square cannot be used with offspring counts above 100"
+    "A continuous coding sequence that can be translated into protein",
+    "A DNA copy of the gene that replaces the original chromosome strand",
+    "A transfer RNA molecule carrying the appropriate amino acids",
+    "A ribosomal subunit built to assemble the protein"
    ],
    "answer": "A",
-   "why": "A chi-square well above the critical value means the deviation from 3:1 is too large for chance to explain, so the null hypothesis is rejected."
+   "why": "Splicing removes introns and links exons into a mature mRNA whose continuous codons the ribosome can translate."
   },
   {
    "n": 14,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "A student's essay on school lunch debt closes: 'On Friday the cafeteria line keeps moving; the only thing printed on the tray is a number.' What does the closing detail chiefly accomplish?",
+   "unit": "Evidence and source use",
+   "stem": "A student's paper argues that a new sports drink boosts endurance and cites a study funded by the drink's maker. Why is this source weak support?",
    "options": [
-    "It lists the current prices of school meals in order",
-    "It implies the debt is quietly tracked and treated as routine without stating so",
-    "It gives a statistic that proves the writer's claim numerically",
-    "It admits the problem is less serious than the essay first suggested"
+    "Because endurance cannot be measured in a scientific study",
+    "Because studies of sports drinks are too new to be reviewed",
+    "Because the funder's interest may bias how results are designed and reported",
+    "Because a single study can never prove anything about any product"
    ],
-   "answer": "B",
-   "why": "A bare number on the tray, with no one stopping the line, lets the reader infer that the debt is quietly recorded, so the understatement carries the criticism."
+   "answer": "C",
+   "why": "A company paying for research on its own product has an interest in a favorable result, so the reader should discount the study without independent confirmation."
   },
   {
    "n": 15,
    "course": "AP Biology",
-   "unit": "Chi-square analysis",
-   "stem": "In a genetics cross experiment, a student computes a chi-square value smaller than the critical value at p = 0.05. What is the correct reading of that result?",
+   "unit": "Meiosis",
+   "stem": "A student looks at a cell in meiosis II, before sister chromatids separate. It contains 6 chromatids. What was the diploid chromosome number of the original cell?",
    "options": [
-    "The null hypothesis is accepted as proven true",
-    "The experiment produced too few offspring to interpret",
-    "The observed counts are close enough to expected to be attributed to chance",
-    "The trait is not inherited in a mendelian pattern"
+    "3 chromosomes",
+    "6 chromosomes",
+    "12 chromosomes",
+    "24 chromosomes"
    ],
-   "answer": "C",
-   "why": "Staying below the critical value means the deviation from the expected numbers is small enough that random sampling could explain it, so the null is not rejected."
+   "answer": "B",
+   "why": "Six chromatids in a meiosis II cell means three chromosomes after meiosis I, which is n = 3, so the original diploid number was 2n = 6."
   },
   {
    "n": 16,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student writes: 'Studies show that phone use before bed harms sleep.' Which revision most improves the use of evidence?",
+   "unit": "Rhetorical analysis",
+   "stem": "An op-ed on housing asks: 'Should a teacher who works in this district be able to afford to live in it?' What does the question chiefly persuade the reader to do?",
    "options": [
-    "Change 'harm' to 'may harm' while keeping the rest of the sentence",
-    "Replace it with 'Many people believe phones harm sleep a great deal.'",
-    "Replace it with 'Everyone knows late-night phone use is bad for sleep.'",
-    "Use 'One 2019 study of 400 students found those who used phones in bed fell asleep 20 minutes later.'"
+    "Evaluate the quality of the district's teacher training programs",
+    "Accept the writer's statistics without requiring a source",
+    "Notice that the writer has not stated a clear position",
+    "Supply the obvious answer and consent to the writer's implied claim"
    ],
    "answer": "D",
-   "why": "Replacing an unnamed 'studies show' with a named study, a sample, and a measured result gives the reader concrete evidence that can be checked."
+   "why": "The question has an obvious expected answer, so readers answer it themselves and end up agreeing with the writer's position."
   },
   {
    "n": 17,
    "course": "AP Biology",
-   "unit": "Linked genes",
-   "stem": "In a cross tracking two genes on the same chromosome, 18% of the offspring have new combinations of the two traits. How far apart are the two genes?",
+   "unit": "Mendelian genetics",
+   "stem": "Two parents who are both carriers of an autosomal recessive condition have a child. What is the probability the child is a carrier but unaffected?",
    "options": [
-    "18 map units",
-    "82 map units",
-    "36 map units",
-    "9 map units"
+    "1/4",
+    "1/3",
+    "1/2",
+    "3/4"
    ],
-   "answer": "A",
-   "why": "Recombination frequency converts directly to map units, so 18% recombinants means the genes are 18 map units apart."
+   "answer": "C",
+   "why": "A carrier-by-carrier cross gives 1/4 affected, 1/2 heterozygous carriers, and 1/4 homozygous normal, so the carrier chance is 1/2."
   },
   {
    "n": 18,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "An essay against simply adding staff writes: 'A second oven does not shorten the recipe, and a second teacher does not shorten the reading a student must do.' What does the comparison chiefly accomplish?",
+   "unit": "Evidence and source use",
+   "stem": "A student wants to show that a school garden increased students' vegetable consumption. Which evidence is most relevant to the claim?",
    "options": [
-    "It measures the cost of hiring another teacher directly",
-    "It uses a familiar kitchen case so the school claim sounds like plain sense",
-    "It concedes that adding teachers never helps students",
-    "It reports the results of an experiment on class size"
+    "Quotes from a celebrity chef praising garden programs",
+    "Cafeteria records of vegetables taken before and after the garden opened",
+    "Photos of the garden's beautiful raised beds and flowers",
+    "The number of volunteer hours logged building the beds"
    ],
    "answer": "B",
-   "why": "The oven comparison works because readers already accept it, so the writer carries that acceptance onto the school claim and makes the objection feel obvious."
+   "why": "Cafeteria records before and after directly measure whether students took more vegetables, which is the claim being made."
   },
   {
    "n": 19,
    "course": "AP Biology",
-   "unit": "Sex-linked inheritance",
-   "stem": "A colorblind man and a woman who is a carrier for colorblindness have children. What are the expected outcomes for their sons and daughters?",
+   "unit": "DNA replication",
+   "stem": "During DNA replication, the two strands of a replication bubble are copied differently. Why is one strand made in short fragments?",
    "options": [
-    "All sons are colorblind and no daughter is colorblind",
-    "All daughters are carriers and half the sons are colorblind",
-    "Half the sons are colorblind, and daughters are half colorblind and half carriers",
-    "No child is colorblind, but every daughter is a carrier"
+    "Because the template strand is broken into pieces by helicase during synthesis",
+    "Because the lagging strand is made entirely of RNA nucleotides",
+    "Because the leading strand is copied without a primer",
+    "Because the strands are antiparallel and polymerase works only from 5' to 3'"
    ],
-   "answer": "C",
-   "why": "The mother gives sons either her recessive or dominant X at random, and daughters inherit the father's recessive X, so daughters are half colorblind and half carriers."
+   "answer": "D",
+   "why": "DNA polymerase adds nucleotides only to the 3' end, so on the strand running the other way it must restart repeatedly, forming Okazaki fragments."
   },
   {
    "n": 20,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student's essay claims that school gardens improve student diets and cites a single study of 20 students at one school. What is the best revision to the claim?",
+   "unit": "Thesis and reasoning",
+   "stem": "A student's essay begins: 'School schedules have changed many times in history and affect students.' Which revision makes the thesis strongest?",
    "options": [
-    "Keep the claim as it stands and add the study author's name to the citation",
-    "Remove the study and rely on the writer's own experience with gardens",
-    "Replace the study with a news article describing one school's garden",
-    "Narrow the claim to note that one small study at a single school found a possible effect"
+    "Replace the vague claim with a focused position on a specific schedule change",
+    "Add more adjectives to emphasize the importance of school schedules",
+    "End with a rhetorical question about school schedules instead",
+    "Remove the topic of schedules and describe the student's school"
    ],
-   "answer": "D",
-   "why": "The evidence supports only a limited conclusion from one small sample, so the claim should be narrowed to match the study's size and design."
+   "answer": "A",
+   "why": "A thesis must take a debatable, specific position; the original only states a broad topic with no argument to defend."
   },
   {
    "n": 21,
    "course": "AP Biology",
-   "unit": "Non-Mendelian inheritance",
-   "stem": "Two snapdragon plants heterozygous for flower color (RR' x RR', where R is red and R' is white) are crossed, and incomplete dominance is observed. What is the expected phenotype ratio?",
+   "unit": "Chi-square analysis",
+   "stem": "Before computing chi-square on a dihybrid F2 generation of 200 offspring, a student must calculate expected counts. About how many offspring are expected in the double-recessive class?",
    "options": [
-    "1 red : 2 pink : 1 white",
-    "3 red : 1 white",
-    "1 red : 1 white",
-    "2 red : 1 pink : 1 white"
+    "6.25",
+    "12.5",
+    "25",
+    "50"
    ],
-   "answer": "A",
-   "why": "Under incomplete dominance each genotype has its own color, so RR (red), RR' (pink), and R'R' (white) appear in a 1:2:1 ratio."
+   "answer": "B",
+   "why": "A dihybrid F2 has a 9:3:3:1 ratio, so the double-recessive class is 1/16 of 200, which is 12.5."
   },
   {
    "n": 22,
    "course": "AP English Language",
    "unit": "Rhetorical analysis",
-   "stem": "An essay on a school recycling program describes overflowing bins, then adds: 'The students who cleaned up after the lunch rush are the same ones sent to the office for not paying attention.' What does that sentence chiefly accomplish?",
+   "stem": "An essay on public transit closes: 'The bus arrives on time for the people who no longer ride it.' What does this closing line chiefly accomplish?",
    "options": [
-    "It abandons the essay's topic to report on office discipline records",
-    "It redefines who is doing the valuable work to support the writer's larger point",
-    "It blames the custodial staff for letting the bins overflow",
-    "It provides statistics on how often students are sent out of class"
+    "It summarizes the essay's evidence with a clear statistic",
+    "It offers a practical solution to the transit problem",
+    "It uses irony to emphasize who has been left behind by the service",
+    "It shifts the essay to a neutral, objective tone"
    ],
-   "answer": "B",
-   "why": "The sentence turns from the mess to the ones fixing it and names them as the students assumed to be a problem, which presses the writer's point about who deserves credit."
+   "answer": "C",
+   "why": "The line's surface is positive but its point is bitter: improved service no longer helps the riders who gave up on it, which is irony."
   },
   {
    "n": 23,
    "course": "AP Biology",
-   "unit": "Meiosis",
-   "stem": "A diploid cell has 2n = 12 chromosomes. After meiosis I is complete, how many chromosomes are in one of the two resulting cells?",
+   "unit": "Cellular respiration",
+   "stem": "Cyanide blocks the electron transport chain of cellular respiration. What is the most direct effect on the cell?",
    "options": [
-    "3 chromosomes",
-    "12 chromosomes",
-    "6 chromosomes, each still made of two chromatids",
-    "6 chromosomes, each a single chromatid"
+    "The proton gradient collapses and ATP synthesis stops",
+    "Glycolysis stops because no glucose enters the cell",
+    "Carbon dioxide production increases as pyruvate builds up",
+    "Electrons flow straight to oxygen through ATP synthase"
    ],
-   "answer": "C",
-   "why": "Meiosis I separates homologs and halves the chromosome number to 6, while sister chromatids stay joined until meiosis II."
+   "answer": "A",
+   "why": "With the chain blocked, protons are no longer pumped into the intermembrane space, so the gradient that drives ATP synthase disappears."
   },
   {
    "n": 24,
    "course": "AP English Language",
    "unit": "Evidence and source use",
-   "stem": "A student argues that requiring physical education every year improves graduation rates. Which evidence would be most relevant to that claim?",
+   "stem": "A student argues a breakfast program raised test scores and cites a state report showing scores rose in districts with the program. What flaw most limits this evidence?",
    "options": [
-    "A survey of gym teachers ranking their favorite sports",
-    "A list of colleges with strong athletic teams",
-    "A report on the cost of exercise equipment for schools",
-    "Graduation rates in districts with yearly PE compared with districts without"
+    "The report was published by a government agency rather than a teacher",
+    "Test scores are too difficult to measure in a reliable way",
+    "The report used numbers instead of interviews with students",
+    "Districts that chose the program may differ in other ways that raise scores"
    ],
    "answer": "D",
-   "why": "The claim is about a graduation-rate effect, so rates must be compared across districts with and without yearly PE; other facts do not test that link."
+   "why": "Districts that adopt a program are not otherwise the same, so another difference could explain the higher scores; correlation is not proof."
   },
   {
    "n": 25,
    "course": "AP Biology",
-   "unit": "Meiosis",
-   "stem": "A cell with 2n = 8 undergoes meiosis. One cell fails to separate a pair of sister chromatids during meiosis II. What gametes result?",
+   "unit": "Gene regulation",
+   "stem": "A cell produces a protein only in liver tissue, even though every cell carries the same gene. Which mechanism best explains this?",
    "options": [
-    "Two normal gametes, one with an extra chromosome, and one missing a chromosome",
-    "Four normal gametes with n chromosomes",
-    "Two gametes with n+1 chromosomes and two with n-1",
-    "Four gametes each missing one chromosome"
+    "The gene is destroyed in all cells that do not make the protein",
+    "Transcription factors present only in liver cells activate the gene",
+    "Ribosomes in other tissues cannot read that gene's codons",
+    "Messenger RNA for the gene cannot leave the nucleus in other tissues"
    ],
-   "answer": "A",
-   "why": "Meiosis II nondisjunction affects only one of the two cells, so that cell gives one n+1 and one n-1 gamete while the other cell gives two normal n gametes."
+   "answer": "B",
+   "why": "Cell specialization comes from differential gene expression: tissue-specific transcription factors switch the gene on only where they are present."
   },
   {
    "n": 26,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "An essay on attendance policies writes: 'Should a student with a fever come to class so that the attendance record looks complete?' What does the rhetorical question chiefly persuade the reader to do?",
+   "unit": "Evidence and source use",
+   "stem": "An essay claims that students who eat breakfast earn higher grades and cites a survey showing both together. Which criticism is most accurate?",
    "options": [
-    "Check the school's written attendance policy for a number",
-    "Answer the question the way the writer intends and see the rule as absurd",
-    "Look up how many days a student may miss before failing",
-    "Read a statistic on illness in classrooms before deciding"
+    "The evidence shows an association and does not establish that breakfast causes the grades",
+    "The evidence cannot support the claim because surveys never measure grades",
+    "The claim is invalid because breakfast foods vary by family",
+    "The survey should have asked students to describe their favorite breakfast"
    ],
-   "answer": "B",
-   "why": "The question sets up an obvious answer, so the reader agrees with the writer's objection without the writer having to argue it directly."
+   "answer": "A",
+   "why": "The survey shows the two occur together, but it cannot rule out other causes, so the causal claim is not supported by the data."
   },
   {
    "n": 27,
    "course": "AP Biology",
-   "unit": "Mutations",
-   "stem": "A point mutation changes a codon from UAC (tyrosine) to UAA (stop). What is the most likely effect on the protein produced?",
+   "unit": "Meiosis",
+   "stem": "A human female's primary oocytes remain arrested in prophase I until after puberty, when LH triggers completion of meiosis I. What does this arrest explain?",
    "options": [
-    "One amino acid is replaced with another and the chain continues",
-    "The entire protein is destroyed before translation begins",
-    "Translation stops early, producing a shortened protein",
-    "Nothing changes because the code is degenerate"
+    "Why all four products of female meiosis become functional eggs",
+    "Why egg cells carry the same chromosome number as body cells",
+    "Why crossing over cannot occur during female meiosis",
+    "Why the egg pauses in meiosis II and completes division only after fertilization"
    ],
-   "answer": "C",
-   "why": "UAA is a stop codon, so the ribosome releases a protein cut short at that point instead of adding tyrosine and continuing."
+   "answer": "D",
+   "why": "In human oogenesis the cell pauses first in prophase I and later in meiosis II, finishing the second division only after sperm entry."
   },
   {
    "n": 28,
    "course": "AP English Language",
    "unit": "Rhetorical analysis",
-   "stem": "An essay on city parking writes: 'Some drivers say the new meters are a burden. Between rent and groceries, they may be right. But the city's own numbers show who pays for free parking.' What does the middle sentence chiefly do?",
+   "stem": "A student's essay on city noise begins with a calm description of a quiet morning, then describes a jackhammer outside a hospital window. What does the shift chiefly accomplish?",
    "options": [
-    "It presents evidence that the meters raise city revenue",
-    "It changes the essay's audience from drivers to business owners",
-    "It states the writer's main claim in one clear sentence",
-    "It grants the objection briefly so the writer can move to stronger evidence"
+    "It proves that the city has passed new noise regulations",
+    "It contrasts peace with disruption to highlight the problem's cost",
+    "It lists evidence in order of importance for the reader",
+    "It admits that the writer's earlier description was inaccurate"
    ],
-   "answer": "D",
-   "why": "The short sentence concedes the burden sincerely, so the turn that follows lands as fair argument instead of a dismissal of the objection."
+   "answer": "B",
+   "why": "The sharp change from quiet to noise makes the harm feel real to the reader, which is more forceful than a statistic alone."
   },
   {
    "n": 29,
    "course": "AP Biology",
-   "unit": "DNA replication",
-   "stem": "After DNA replication, each new double helix contains one strand from the original molecule and one newly made strand. What does this show about replication?",
+   "unit": "Mendelian genetics",
+   "stem": "In pea plants, tall (T) is dominant to short (t). A tall plant is crossed with a short plant and produces 50 percent tall and 50 percent short offspring. What is the tall parent's genotype?",
    "options": [
-    "Replication follows a semiconservative model",
-    "Replication is conservative and keeps both original strands together",
-    "Replication copies the protein code directly from RNA",
-    "Both strands in each new helix are newly formed copies"
+    "TT, homozygous tall",
+    "tt, homozygous short",
+    "Tt, heterozygous",
+    "Tt or TT; the data cannot tell them apart"
    ],
-   "answer": "A",
-   "why": "One parental strand plus one new strand in each product is the semiconservative pattern, distinct from conserving the two original strands together."
+   "answer": "C",
+   "why": "Producing any short offspring requires passing on a recessive t allele, so the tall parent must be heterozygous Tt."
   },
   {
    "n": 30,
    "course": "AP English Language",
-   "unit": "Rhetorical analysis",
-   "stem": "A student's essay on school libraries opens: 'In the back of the library, the graphic novels are shelved at exactly the height of a third-grader's shoulder.' What does the opening chiefly do?",
+   "unit": "Evidence and source use",
+   "stem": "A student argues that a later school start time would reduce tardiness and cites a neighboring district's attendance report from after its start-time change. What would most strengthen the argument?",
    "options": [
-    "It reviews a popular book series in detail for the reader",
-    "It offers a small concrete detail that invites the reader to picture a child using the space",
-    "It argues that the library should buy more books for young readers",
-    "It explains how library shelves are measured and installed"
+    "Add a quote from a student who likes sleeping later",
+    "Compare that district's tardiness rate to its own rate before the change",
+    "Mention that other districts have also discussed start times",
+    "Replace the report with a poll of parents' opinions on start times"
    ],
    "answer": "B",
-   "why": "The measured detail asks the reader to picture a small child reaching the shelf, which sets up the essay's point about who the library is built to serve."
+   "why": "Showing that tardiness fell in the same district after the change, relative to its own baseline, controls better for other explanations."
   },
   {
    "n": 31,
    "course": "AP Biology",
-   "unit": "Gene expression",
-   "stem": "In a bacterial cell carrying the lac operon, lactose is present and glucose is scarce. What happens to transcription of the lac genes?",
+   "unit": "Mutations",
+   "stem": "An insertion of one nucleotide occurs in the middle of a gene's coding region. What is the most likely consequence for the protein?",
    "options": [
-    "It is shut off because glucose is missing from the cell",
-    "It is shut off because lactose binds the repressor and blocks transcription",
-    "It is strongly turned on because the repressor is inactive and CAP is active",
-    "It stays at one low steady rate regardless of the sugars present"
+    "Every amino acid coded after the insertion may change because the reading frame shifts",
+    "Only the single amino acid at the insertion site changes and the rest is normal",
+    "The protein is unchanged because the genetic code is redundant",
+    "The entire gene is deleted from the chromosome during replication"
    ],
-   "answer": "C",
-   "why": "Lactose binds the repressor so it releases the operator, and low glucose raises cyclic AMP so CAP helps RNA polymerase, turning transcription on strongly."
+   "answer": "A",
+   "why": "Adding one nucleotide shifts every later codon by one base, so all downstream amino acids are likely to be wrong, then a stop codon appears early."
   },
   {
    "n": 32,
    "course": "AP English Language",
-   "unit": "Evidence and source use",
-   "stem": "A student writes that most students support a later start time and cites a poll of 40 students who attended an optional morning forum. What flaw most limits this source?",
+   "unit": "Thesis and reasoning",
+   "stem": "A student's essay argues against school uniforms and answers opponents by saying 'anyone who likes uniforms just wants to control students.' Which criticism of the reasoning is most accurate?",
    "options": [
-    "The poll sample of 40 is too small to have any use",
-    "The student did not name the location of the forum",
-    "A poll cannot measure opinions about daily schedules",
-    "The people polled chose to be there and may not represent the student body"
+    "The essay relies too heavily on statistical evidence to support its claim",
+    "The essay's conclusion is too narrow and should mention more schools",
+    "The essay uses too many rhetorical questions in its introduction",
+    "The essay attacks opponents' motives instead of answering their arguments"
    ],
    "answer": "D",
-   "why": "Volunteers at an optional forum are a self-selected group whose views may be more interested in the issue than the whole school's, which limits generalizing to all students."
+   "why": "Dismissing opponents by their supposed motives is an ad hominem move that avoids engaging the reasons they actually give."
   },
   {
    "n": 33,
    "course": "AP Biology",
-   "unit": "Mendelian genetics",
-   "stem": "A woman with a recessive genetic disorder has children with an unaffected man. All four of their children are carriers but none show the disorder. What must be true of the father?",
+   "unit": "Photosynthesis",
+   "stem": "A plant is treated with a chemical that blocks carbon dioxide from entering the leaves while light remains available. What is the most immediate effect on photosynthesis?",
    "options": [
-    "He has one copy of the recessive allele but is not affected",
-    "He carries two copies of the dominant allele and no recessive allele",
-    "He has two copies of the recessive allele but the trait skipped him",
-    "He cannot be the biological father of carrier children"
+    "Light absorption by chlorophyll stops and the light reactions shut down",
+    "Oxygen production from water splitting increases sharply",
+    "The Calvin cycle slows because no carbon is available to fix",
+    "ATP production in the light reactions stops at once"
    ],
-   "answer": "A",
-   "why": "Each carrier child got one recessive allele from the mother and one from the father; because he is unaffected, he must carry one recessive allele."
+   "answer": "C",
+   "why": "The Calvin cycle fixes CO2, so cutting off CO2 starves it of carbon; the light reactions still absorb light until their products back up."
   }
  ],
  "sets": [
   {
    "set": 1,
-   "generated": "2026-12-17",
-   "questions": [
-    {
-     "n": 1,
-     "course": "AP Biology",
-     "unit": "DNA as genetic material",
-     "stem": "In Griffith's 1928 experiment, mice injected with heat-killed S strain bacteria survived, but mice injected with heat-killed S strain plus live R strain died, and live S bacteria were recovered from their blood. What did Griffith conclude from this result?",
-     "options": [
-      "A heat-stable factor from dead S cells can transform live R cells into S cells",
-      "Heat-killed S cells regain their capsule when warmed inside the mouse",
-      "Live R cells become pathogenic by mutating their own capsule gene",
-      "The mouse immune system converts R cells into S cells to fight infection"
-     ],
-     "answer": "A",
-     "why": "Heat-killed S cells released a factor that converted harmless live R cells into fatal, capsule-bearing S cells. Griffith could not identify the factor; Avery later showed it was DNA."
-    },
-    {
-     "n": 2,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A city council member argues for protected bike lanes by citing a study of a dense downtown that found a 40% drop in crashes. Our town has wide roads and little foot traffic. Which question about the evidence matters most?",
-     "options": [
-      "Whether the study's author supports bike lanes personally",
-      "Whether the study's dense urban conditions make its crash results transferable to a low-density town",
-      "Whether crash rates fell more than traffic congestion rose in the study city",
-      "Whether the council member has ridden a bicycle in the town"
-     ],
-     "answer": "B",
-     "why": "The claim rests on applying findings from a very different setting; the relevant question is whether that setting resembles the town enough for the results to transfer."
-    },
-    {
-     "n": 3,
-     "course": "AP Biology",
-     "unit": "DNA as genetic material",
-     "stem": "Why did mice injected only with heat-killed S strain bacteria survive in Griffith's experiment, even though those bacteria carried the capsule gene?",
-     "options": [
-      "Heat kills only the capsule, leaving the bacteria able to infect cells",
-      "Heat-denatured bacterial proteins cannot establish an active infection, so the dead cells cannot cause disease",
-      "Heat-killed S cells transform into harmless R cells before injection",
-      "The mouse immune system destroyed the capsule genes before infection began"
-     ],
-     "answer": "B",
-     "why": "Dead S cells cannot replicate or establish infection even though their DNA carrying the capsule gene remains intact and can transform live R cells."
-    },
-    {
-     "n": 4,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A student essay opens: 'Three years ago, our school library had one working printer. Today it has four, and a waiting line for each.' What does the writer chiefly accomplish by pairing these details?",
-     "options": [
-      "It proves the school has spent too much money on printers",
-      "It criticizes students for not learning to print carefully",
-      "It makes the growth in demand vivid, turning a budget statistic into a visible shortage",
-      "It shifts the essay from narrative to a formal definition of the library"
-     ],
-     "answer": "C",
-     "why": "The contrast between added printers and still-waiting lines shows demand outgrew supply; the concrete details make that claim vivid rather than abstract."
-    },
-    {
-     "n": 5,
-     "course": "AP Biology",
-     "unit": "DNA structure",
-     "stem": "In DNA samples from several species, Chargaff found that the amount of adenine roughly equaled thymine and the amount of guanine roughly equaled cytosine. Which conclusion do these data best support?",
-     "options": [
-      "DNA is a protein with repeating sulfur-containing amino acids",
-      "All four bases are present in equal amounts in every organism",
-      "A pairs with T and G pairs with C throughout the double helix",
-      "The total percentage of purines always exceeds that of pyrimidines"
-     ],
-     "answer": "C",
-     "why": "A roughly equaling T and G roughly equaling C reflect complementary base pairing. Chargaff's ratios vary between species, but the pairing rules hold within each sample."
-    },
-    {
-     "n": 6,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "An editorial claims that 'nobody walks downtown anymore' and cites one photo of an empty street taken at 6 a.m. on a holiday. Which weakness is most serious?",
-     "options": [
-      "The photo is too recent to establish a historical trend",
-      "The editorial states an opinion, and opinions cannot be supported",
-      "The claim is too narrow, since a photo shows more than a single walker",
-      "A single atypical moment cannot support a general claim about an entire downtown"
-     ],
-     "answer": "D",
-     "why": "One photo taken when few people would be out is an anecdote, not representative evidence; a sweeping claim needs data from typical times and places."
-    },
-    {
-     "n": 7,
-     "course": "AP Biology",
-     "unit": "DNA structure",
-     "stem": "A DNA molecule is heated until its two strands separate. Which statement correctly predicts which region requires the most heat to separate?",
-     "options": [
-      "An A-T rich region, because A-T pairs are held by three hydrogen bonds",
-      "An A-T rich region, because adenine is a larger base than guanine",
-      "A G-C rich region, because G-C pairs are held by two hydrogen bonds",
-      "A G-C rich region, because G-C pairs share three hydrogen bonds while A-T pairs share two"
-     ],
-     "answer": "D",
-     "why": "G-C pairs have three hydrogen bonds versus two for A-T, so a G-C rich region needs more energy to denature and is harder to separate."
-    },
-    {
-     "n": 8,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A school board meeting opens with: 'Storms are predictable; they arrive on weather maps days before they hit. Budget cuts arrive like earthquakes, on the day the ground moves and not a minute before.' What does the comparison to an earthquake chiefly achieve?",
-     "options": [
-      "It makes the cuts feel sudden and undetected, supporting the case for earlier warnings",
-      "It proves that natural disasters cause most school budget problems",
-      "It shifts the tone from urgent to cheerful",
-      "It argues that weather forecasts are more reliable than school board reports"
-     ],
-     "answer": "A",
-     "why": "Contrasting a forecastable storm with an earthquake characterizes the cuts as arriving without warning, which supports the speaker's call for earlier notice."
-    },
-    {
-     "n": 9,
-     "course": "AP Biology",
-     "unit": "DNA as genetic material",
-     "stem": "In the Hershey-Chase experiment, bacteriophages were grown with either radioactive sulfur (35S) or radioactive phosphorus (32P). After infection, radioactivity from which label entered the bacterial cells, and what did that show?",
-     "options": [
-      "32P entered the cells, showing that DNA is the genetic material injected by phages",
-      "35S entered the cells, showing that protein is the genetic material injected by phages",
-      "Both labels entered equally, showing that DNA and protein enter together",
-      "Neither label entered, showing that phages attach without injecting anything"
-     ],
-     "answer": "A",
-     "why": "Phosphorus is in DNA and sulfur is in protein; only the 32P label entered the bacteria and appeared in new phages, implicating DNA as the inherited material."
-    },
-    {
-     "n": 10,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A student argues that the new cellphone policy failed because referrals rose in its first month, but does not mention that referrals fell in the next four months. Which flaw in the reasoning is most serious?",
-     "options": [
-      "It relies on an expert who is unqualified",
-      "It selects the one month that supports the claim and ignores the rest of the trend",
-      "It uses a sample that is too large to interpret",
-      "It defines the term 'policy' in a circular way"
-     ],
-     "answer": "B",
-     "why": "Choosing only the first month while omitting the subsequent drop is cherry-picking; the full trend may show the opposite of the claim."
-    },
-    {
-     "n": 11,
-     "course": "AP Biology",
-     "unit": "DNA structure",
-     "stem": "Watson and Crick used Franklin's X-ray diffraction data and Chargaff's ratios to build their double helix model. Which feature of that model directly explains how DNA can be copied accurately?",
-     "options": [
-      "The sugar-phosphate backbone runs in the same direction on both strands",
-      "Each strand's bases are complementary to the other strand, so each can serve as a template",
-      "Purines pair with purines on the outside of the helix",
-      "The two strands are held together by covalent bonds between the bases"
-     ],
-     "answer": "B",
-     "why": "Complementary base pairing means each strand carries the information to rebuild its partner, which is the basis of accurate replication."
-    },
-    {
-     "n": 12,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A teacher's letter says: 'Parents ask what we expect of students. Fair enough. We expect students to read at home, arrive with materials, and sleep more than five hours. What we cannot promise is that a single hour in our classroom outweighs all of that.' What does 'Fair enough' chiefly accomplish?",
-     "options": [
-      "It dismisses the parents' question as irrelevant to the letter",
-      "It admits that the teacher's expectations are too low",
-      "It concedes the legitimacy of the question before redirecting the focus to students' home habits",
-      "It shifts responsibility for the letter onto the parents"
-     ],
-     "answer": "C",
-     "why": "Fair enough grants that the question is reasonable, which builds good will before the writer turns the focus toward what happens outside the classroom."
-    },
-    {
-     "n": 13,
-     "course": "AP Biology",
-     "unit": "DNA replication",
-     "stem": "Meselson and Stahl grew E. coli in heavy 15N medium, then moved the cells to 14N medium and tracked DNA density over generations. After one generation, all DNA formed a single intermediate-density band. What did this result rule out?",
-     "options": [
-      "It ruled out semiconservative replication only",
-      "It ruled out all three replication models",
-      "It ruled out conservative replication, because no fully heavy parental duplex remained",
-      "It ruled out dispersive replication, because the band was not intermediate"
-     ],
-     "answer": "C",
-     "why": "A single intermediate band after one generation rules out conservative replication, which would leave a heavy parental band. Semiconservative and dispersive models both fit generation one; generation two separated them."
-    },
-    {
-     "n": 14,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A fundraising brochure says 'the average donation is $180' in a campaign where most gifts are $20 and one donor gave $40,000. Which statement about the brochure's number is most accurate?",
-     "options": [
-      "The average is a lie, because averages cannot be reported",
-      "The average proves that most donors gave $180",
-      "The average is trustworthy because it uses all the donations",
-      "The average is skewed by one large gift, so it overstates the typical donation"
-     ],
-     "answer": "D",
-     "why": "A single very large value pulls the mean far above the typical gift; the median would better represent most donors."
-    },
-    {
-     "n": 15,
-     "course": "AP Biology",
-     "unit": "DNA replication",
-     "stem": "After the second generation in 14N medium, Meselson and Stahl observed two DNA bands: one intermediate density and one light. What does this two-band result best support?",
-     "options": [
-      "Conservative replication, because a heavy band is still present",
-      "Dispersive replication, because the DNA remains at one uniform density",
-      "Neither model, because DNA density changed between generations",
-      "Semiconservative replication, because half the molecules retain one old strand while half are fully new"
-     ],
-     "answer": "D",
-     "why": "Two bands in a 1:1 ratio mean each new duplex keeps one parental strand and one new strand, the semiconservative prediction."
-    },
-    {
-     "n": 16,
-     "course": "AP English Language",
-     "unit": "Argument reasoning",
-     "stem": "A student's essay on school libraries begins: 'When a library closes at 3 p.m., the students who need it most are the ones with no other quiet place to go.' Which sentence would best serve as the thesis of an essay that follows this opening?",
-     "options": [
-      "Keeping school libraries open after class is a matter of equal access, not extra convenience",
-      "School libraries should replace textbooks with more computers",
-      "The history of the library shows how books were first cataloged",
-      "Students who use libraries are more organized than others"
-     ],
-     "answer": "A",
-     "why": "The opening frames the issue as equity for students without another quiet space; the thesis should state that position on access after the bell."
-    },
-    {
-     "n": 17,
-     "course": "AP Biology",
-     "unit": "DNA replication",
-     "stem": "During DNA replication, each new strand is assembled by adding nucleotides that are complementary to the template strand. Which statement best explains why this rule preserves the original genetic information?",
-     "options": [
-      "Complementary pairing forces each new strand to encode the same base sequence as the parental partner strand",
-      "Complementary pairing allows any nucleotide to pair with any other, increasing variation",
-      "Complementary pairing removes the need for the parental strands to separate",
-      "Complementary pairing causes both new duplexes to contain only newly synthesized strands"
-     ],
-     "answer": "A",
-     "why": "Because A pairs with T and G with C, a new strand built against one parental strand carries the same sequence as the other parental strand, restoring the original duplex."
-    },
-    {
-     "n": 18,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A blog post about how to study for AP exams cites a 2012 article and recommends highlighting as the top strategy. Which question about the source should a reader ask first?",
-     "options": [
-      "Whether the blog post has an attractive design",
-      "Whether the advice rests on outdated research and evidence the author can verify",
-      "Whether the author is paid by a rival school",
-      "Whether the post is popular with students"
-     ],
-     "answer": "B",
-     "why": "A 2012 citation for a strategy since re-examined is a currency and accuracy problem; the reader should check whether the advice still matches current research and verifiable evidence."
-    },
-    {
-     "n": 19,
-     "course": "AP Biology",
-     "unit": "Gene interaction",
-     "stem": "Two purple-flowered plants are crossed and produce 96 offspring: 54 purple and 42 white. Which genetic explanation best fits this result?",
-     "options": [
-      "One gene with incomplete dominance, because purple is dominant to white",
-      "Two genes that are both required for pigment, so purple needs a dominant allele at each locus",
-      "A single sex-linked recessive gene, because white appears only in one sex",
-      "Duplicated genes, where a dominant allele at either locus alone produces purple"
-     ],
-     "answer": "B",
-     "why": "A 9:7 ratio is the complementary-gene pattern: 9/16 have at least one dominant allele at both loci and make purple, while the other 7/16 lack pigment."
-    },
-    {
-     "n": 20,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A student's speech on class size says: 'Our chemistry lab has 42 students and 24 goggles. We have planned for the lab; we have not planned for the students.' What does the contrast in the second sentence chiefly accomplish?",
-     "options": [
-      "It argues that safety goggles are optional during labs",
-      "It praises the school for ordering as many goggles as it could",
-      "It uses a concrete shortage to expose a gap between planning and capacity",
-      "It explains how to count students accurately in a lab"
-     ],
-     "answer": "C",
-     "why": "The goggle count makes the overcrowding measurable, and the closing contrast points to planning that ignores the number of students."
-    },
-    {
-     "n": 21,
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A human cell in the ovary undergoes meiosis I and produces a secondary oocyte with 23 chromosomes. What is the chromosome count of the first polar body, and why?",
-     "options": [
-      "46 chromosomes, because meiosis I separates sister chromatids instead of homologous pairs",
-      "12 chromosomes, because meiosis I reduces the chromosome number by half twice",
-      "23 chromosomes, because homologous pairs separated in meiosis I, so each daughter carries one member of each pair",
-      "92 chromosomes, because chromosomes replicate again between meiosis I and meiosis II"
-     ],
-     "answer": "C",
-     "why": "Meiosis I separates homologous chromosomes, reducing 46 duplicated chromosomes to 23 duplicated chromosomes in each daughter cell; the polar body therefore also has 23."
-    },
-    {
-     "n": 22,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A candidate for school board says, 'Our graduation rate is 82%, so one in five students drops out.' What is the main problem with this evidence?",
-     "options": [
-      "Graduation rates are too complicated to be reported to voters",
-      "It is impossible to know how many students attend a school",
-      "The statistic is irrelevant because graduation has nothing to do with school boards",
-      "It treats a four-year graduation rate as a drop-out count, though some students graduate later or earn a diploma another way"
-     ],
-     "answer": "D",
-     "why": "An 82% four-year rate means 18% did not graduate in that window, not necessarily that they dropped out; the claim overreads the statistic."
-    },
-    {
-     "n": 23,
-     "course": "AP Biology",
-     "unit": "Chromosomal inheritance",
-     "stem": "A man with red-green color blindness (an X-linked recessive trait) marries a woman who is homozygous for normal vision. Which outcome is expected for their children?",
-     "options": [
-      "All sons are colorblind and all daughters have normal vision",
-      "All children are colorblind because the father carries the affected allele",
-      "All daughters are colorblind and all sons are carriers",
-      "All sons have normal vision, and all daughters are carriers of the allele"
-     ],
-     "answer": "D",
-     "why": "A father passes his X chromosome to every daughter and his Y to every son, so daughters inherit the allele but have a normal maternal X, while sons inherit normal vision from the mother."
-    },
-    {
-     "n": 24,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "An op-ed reads: 'As a 30-year nurse once told me, \"The hospital is not short of bandages; it is short of hands.\"' What does the quotation chiefly achieve?",
-     "options": [
-      "It translates a staffing statistic into a memorable image from someone who has seen it firsthand",
-      "It proves the hospital has enough bandages for every ward",
-      "It shows that nurses do not trust hospital administrators",
-      "It replaces the need to present any evidence about staffing"
-     ],
-     "answer": "A",
-     "why": "The nurse's line is an insider's phrase that makes the staffing shortfall concrete and memorable, lending experience-based credibility."
-    },
-    {
-     "n": 25,
-     "course": "AP Biology",
-     "unit": "DNA as genetic material",
-     "stem": "Avery, McCarty, and MacLeod treated extracts from heat-killed S cells with enzymes that destroy protein, RNA, or DNA, then tested whether transformation of R cells still occurred. What was the key result?",
-     "options": [
-      "Transformation stopped only when DNA was destroyed, showing DNA is the transforming factor",
-      "Transformation stopped when protein was destroyed, showing protein is the transforming factor",
-      "Transformation increased when RNA was destroyed, showing RNA is the transforming factor",
-      "Transformation never stopped, showing the factor is resistant to all enzymes"
-     ],
-     "answer": "A",
-     "why": "Only DNase abolished the ability of the S-cell extract to transform R cells; destroying protein or RNA did not stop transformation, so DNA carries the trait."
-    },
-    {
-     "n": 26,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "A news article on the district's reading scores compares this year's scores with scores from two years ago, when the test was shorter and graded differently. What is the main problem with that comparison?",
-     "options": [
-      "The scores are from reading, which cannot be compared year to year",
-      "The test changed in length and scoring, so the two years' scores are not comparable measures",
-      "The article did not use a large enough sample of schools",
-      "The district should not report reading scores publicly"
-     ],
-     "answer": "B",
-     "why": "When the test itself changes, the scale changes; comparing scores across those years attributes to achievement what may be a difference in the instrument."
-    },
-    {
-     "n": 27,
-     "course": "AP Biology",
-     "unit": "DNA structure",
-     "stem": "A double-stranded DNA sample contains 30% adenine. Assuming standard complementary base pairing, what percentage of the sample's bases is guanine?",
-     "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-     ],
-     "answer": "B",
-     "why": "A pairs with T, so thymine is also 30%; the remaining 40% is split evenly between the pyrimidine cytosine and the purine guanine, giving 20% guanine."
-    },
-    {
-     "n": 28,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A student writes: 'The district says it values the arts. It has cut the arts budget in each of the last three years.' What is the rhetorical effect of placing these two sentences back to back?",
-     "options": [
-      "It explains the district's reasoning for cutting the arts",
-      "It proposes a specific funding plan for the arts",
-      "It lets the reader see the gap between the stated value and the record without the writer saying so directly",
-      "It apologizes for the district's recent budget decisions"
-     ],
-     "answer": "C",
-     "why": "Placing the claim beside the record invites the reader to draw the contradiction; the juxtaposition does the accusing without an explicit sentence."
-    },
-    {
-     "n": 29,
-     "course": "AP Biology",
-     "unit": "Mutation types",
-     "stem": "A two-base deletion occurs near the start of a protein-coding region. Which consequence is most likely compared with a single-base substitution at the same position?",
-     "options": [
-      "A missense change at only one codon, because the deletion is repaired by proofreading",
-      "No change in the protein, because deletions are silent mutations",
-      "A completely altered amino acid sequence downstream, because the deletion shifts the reading frame",
-      "A longer protein only, because the deleted bases are added back at the stop codon"
-     ],
-     "answer": "C",
-     "why": "A deletion not in a multiple of three shifts every downstream codon, so the sequence after the mutation changes completely, unlike a single-base substitution."
-    },
-    {
-     "n": 30,
-     "course": "AP English Language",
-     "unit": "Evidence and source use",
-     "stem": "An opinion piece about a new school grading policy quotes only the superintendent and a retired teacher who helped write the policy, and no students or parents. What concern about its evidence is most serious?",
-     "options": [
-      "The piece cites too many students and parents",
-      "The superintendent is not a legitimate source for the policy",
-      "Quotations should be removed from opinion writing entirely",
-      "It relies only on sources who support the policy, so readers do not see the strongest objections"
-     ],
-     "answer": "D",
-     "why": "Evidence drawn solely from supporters of the policy may be accurate but incomplete; the missing voices and counterarguments leave the claim untested."
-    },
-    {
-     "n": 31,
-     "course": "AP Biology",
-     "unit": "Cell cycle",
-     "stem": "A cell in G2 phase has 46 chromosomes and 92 chromatids. After it completes mitosis and cytokinesis, what chromosome and chromatid numbers will each daughter cell have?",
-     "options": [
-      "46 chromosomes and 92 chromatids, because sister chromatids remain attached",
-      "23 chromosomes and 46 chromatids, because homologs separate in mitosis",
-      "92 chromosomes and 92 chromatids, because the cell has not finished dividing",
-      "46 chromosomes and 46 chromatids, because sister chromatids separate into individual chromosomes"
-     ],
-     "answer": "D",
-     "why": "Before mitosis the cell has 46 duplicated chromosomes and 92 chromatids; after sister chromatids separate and cytokinesis completes, each daughter has 46 single-chromatid chromosomes."
-    },
-    {
-     "n": 32,
-     "course": "AP English Language",
-     "unit": "Rhetorical analysis",
-     "stem": "A letter to the editor ends: 'If we sold our district's computers, would we finally talk about what students learn on them?' What does the final rhetorical question chiefly suggest?",
-     "options": [
-      "That the debate is focused on devices rather than on the quality of instruction",
-      "That the district should actually sell its computers",
-      "That students should be denied computer access",
-      "That the editor has given up on the district entirely"
-     ],
-     "answer": "A",
-     "why": "The question is not about a sale; it needles the reader to notice the discussion has centered on hardware instead of learning, which is the writer's point."
-    },
-    {
-     "n": 33,
-     "course": "AP Biology",
-     "unit": "Cellular respiration",
-     "stem": "A muscle cell is working so hard that oxygen delivery cannot keep up with its ATP demand. How does the cell continue producing ATP, and what is the cost?",
-     "options": [
-      "It uses glycolysis and regenerates NAD+ by converting pyruvate to lactate, producing only 2 ATP per glucose",
-      "It uses glycolysis and regenerates NAD+ by sending pyruvate to the mitochondrion, producing 30 ATP per glucose",
-      "It switches to oxidative phosphorylation without oxygen, producing the same ATP as before",
-      "It stops ATP production until oxygen returns, so the cell cannot contract"
-     ],
-     "answer": "A",
-     "why": "Without oxygen the electron transport chain cannot run, so the cell relies on glycolysis and lactic acid fermentation to regenerate NAD+ for a small ATP yield."
-    }
-   ]
-  },
-  {
-   "set": 2,
    "generated": "2026-12-18",
    "questions": [
     {
@@ -1405,7 +937,7 @@
    ]
   },
   {
-   "set": 3,
+   "set": 2,
    "generated": "2026-12-19",
    "questions": [
     {
@@ -1873,7 +1405,7 @@
    ]
   },
   {
-   "set": 4,
+   "set": 3,
    "generated": "2026-12-20",
    "questions": [
     {
@@ -2337,6 +1869,474 @@
      ],
      "answer": "A",
      "why": "Each carrier child got one recessive allele from the mother and one from the father; because he is unaffected, he must carry one recessive allele."
+    }
+   ]
+  },
+  {
+   "set": 4,
+   "generated": "2026-12-21",
+   "questions": [
+    {
+     "n": 1,
+     "course": "AP Biology",
+     "unit": "Cell cycle",
+     "stem": "A cell is about to enter S phase when its cyclin is destroyed early. Cyclin was needed to bind CDK and let it phosphorylate the proteins that start replication. What is the most likely effect?",
+     "options": [
+      "Replication begins anyway, because CDK stays active without cyclin",
+      "The cell continues through S phase, but with unrepaired DNA damage",
+      "The replication proteins stay unphosphorylated, so the cell stalls before S phase",
+      "The cell immediately divides by mitosis with half its chromosomes"
+     ],
+     "answer": "C",
+     "why": "CDK needs cyclin to become active, so without cyclin the replication proteins are never phosphorylated and the cell cannot start S phase."
+    },
+    {
+     "n": 2,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student argues that installing solar panels on school roofs would lower electricity costs. Which source would best support that claim?",
+     "options": [
+      "District utility bills for three schools before and after panel installation",
+      "A solar company page describing the efficiency of its newest panels",
+      "A student survey showing most families favor renewable energy",
+      "An article on the history of solar power in state parks"
+     ],
+     "answer": "A",
+     "why": "Actual district bills before and after show whether costs fell, which is direct evidence for the cost claim; the other sources speak to popularity or general background."
+    },
+    {
+     "n": 3,
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "During prophase I, homologous chromosomes pair and form a synaptonemal complex. What does this pairing make possible?",
+     "options": [
+      "Replication of each chromosome into two sister chromatids before meiosis",
+      "Crossing over between non-sister chromatids of the homologous pair",
+      "Separation of sister chromatids into daughter cells during this phase",
+      "Addition of telomeres to the ends of each chromatid"
+     ],
+     "answer": "B",
+     "why": "The synaptonemal complex holds homologs together so non-sister chromatids can exchange segments, producing recombinant chromosomes."
+    },
+    {
+     "n": 4,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "An essay on standardized testing argues: 'Scores rise with test preparation, not learning; and yes, some students do study hard for tests.' What does the concession chiefly accomplish?",
+     "options": [
+      "It shifts the essay's claim to the value of studying for tests",
+      "It appeals to the reader's emotions through a sympathetic example",
+      "It introduces counterevidence that weakens the essay's main argument",
+      "It grants a point so the argument appears fair while keeping its claim"
+     ],
+     "answer": "D",
+     "why": "Acknowledging that some students work hard earns credibility with readers, but the essay still separates that work from actual learning."
+    },
+    {
+     "n": 5,
+     "course": "AP Biology",
+     "unit": "Linked genes",
+     "stem": "Two genes on the same chromosome are 14 map units apart. A dihybrid test cross yields 1,000 offspring. About how many are expected to be recombinant?",
+     "options": [
+      "14",
+      "70",
+      "140",
+      "700"
+     ],
+     "answer": "C",
+     "why": "One map unit is 1 percent recombination, so 14 map units means about 14 percent of 1,000 offspring, or 140 recombinants."
+    },
+    {
+     "n": 6,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "An op-ed reports that 'local crime rose 50 percent last year' and demands new curfew laws. What information is most needed before accepting the statistic?",
+     "options": [
+      "The names of the police officers who recorded the crime reports",
+      "The actual number of crimes counted and how the rate was calculated",
+      "The number of residents in nearby cities this same year",
+      "Whether the newspaper's editor supports the curfew proposal"
+     ],
+     "answer": "B",
+     "why": "A 50 percent jump can mean two extra crimes, so the reader needs the raw counts and the method to judge whether the change is meaningful."
+    },
+    {
+     "n": 7,
+     "course": "AP Biology",
+     "unit": "Chi-square analysis",
+     "stem": "A student crosses two heterozygotes and expects a 3:1 phenotypic ratio. She counts 160 offspring: 118 dominant and 42 recessive. What is the chi-square value?",
+     "options": [
+      "0.13",
+      "0.67",
+      "1.33",
+      "2.00"
+     ],
+     "answer": "A",
+     "why": "Expected counts are 120 and 40; chi-square is (2 squared / 120) plus (2 squared / 40), which is 0.033 plus 0.1, about 0.13."
+    },
+    {
+     "n": 8,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "A speech on water rights repeats: 'Clean water for the city. Clean water for the farm. Clean water for the river.' What does this repetition chiefly accomplish?",
+     "options": [
+      "It provides statistical evidence for the speaker's policy proposals",
+      "It concedes that farmers and the city compete for water",
+      "It builds urgency by tying one demand to every group affected",
+      "It shifts the speech to a more cautious and qualified tone"
+     ],
+     "answer": "C",
+     "why": "Repeating the same phrase for each group makes the demand sound universal and urgent rather than dividing people by their interests."
+    },
+    {
+     "n": 9,
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "A dihybrid cross in fruit flies tracks two traits whose genes assort independently. Which observation most directly supports independent assortment?",
+     "options": [
+      "The two traits disappear in the F1 generation and return in F2",
+      "Both traits are controlled by genes located on the same chromosome",
+      "Each trait shows a 1:1 ratio when F1 is crossed with a recessive fly",
+      "The four phenotypic classes appear in about a 1:1:1:1 ratio in a test cross"
+     ],
+     "answer": "D",
+     "why": "Independent assortment predicts an equal mix of the four phenotype combinations in a test cross; other ratios point to linkage."
+    },
+    {
+     "n": 10,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student writes: 'Everyone knows phone use before bed harms sleep.' Which revision most improves the use of evidence?",
+     "options": [
+      "Replace the appeal to common knowledge with a cited study on sleep and screen time",
+      "Add the word seriously to emphasize the strength of the claim",
+      "Rewrite the sentence as a dramatic question about bedtime habits",
+      "Keep the sentence but place it at the end of the paragraph"
+     ],
+     "answer": "A",
+     "why": "Claiming everyone knows is not evidence; citing a specific study gives the reader something verifiable to weigh."
+    },
+    {
+     "n": 11,
+     "course": "AP Biology",
+     "unit": "Non-Mendelian inheritance",
+     "stem": "A man with type AB blood and a woman with type O blood have children. What blood types are possible in their offspring?",
+     "options": [
+      "Only type AB",
+      "Type A or type B, in about equal numbers",
+      "Only type O",
+      "Types A, B, AB, and O, in about equal numbers"
+     ],
+     "answer": "B",
+     "why": "The father contributes either A or B and the mother always contributes O, so offspring are AO (type A) or BO (type B)."
+    },
+    {
+     "n": 12,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "An essay on childhood reading describes 'a book held under the blanket with a flashlight, pages glowing while the house slept.' What does the imagery chiefly do?",
+     "options": [
+      "It establishes the writer's expertise in children's literature",
+      "It presents evidence for the claim about reading habits",
+      "It argues that flashlights are a common household object",
+      "It makes the experience of night reading vivid and sympathetic"
+     ],
+     "answer": "D",
+     "why": "The specific sensory picture invites the reader to share the memory, building sympathy before the essay makes its argument."
+    },
+    {
+     "n": 13,
+     "course": "AP Biology",
+     "unit": "Gene expression",
+     "stem": "In a eukaryotic cell, pre-mRNA is processed before leaving the nucleus. What does removing introns and joining exons produce?",
+     "options": [
+      "A continuous coding sequence that can be translated into protein",
+      "A DNA copy of the gene that replaces the original chromosome strand",
+      "A transfer RNA molecule carrying the appropriate amino acids",
+      "A ribosomal subunit built to assemble the protein"
+     ],
+     "answer": "A",
+     "why": "Splicing removes introns and links exons into a mature mRNA whose continuous codons the ribosome can translate."
+    },
+    {
+     "n": 14,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student's paper argues that a new sports drink boosts endurance and cites a study funded by the drink's maker. Why is this source weak support?",
+     "options": [
+      "Because endurance cannot be measured in a scientific study",
+      "Because studies of sports drinks are too new to be reviewed",
+      "Because the funder's interest may bias how results are designed and reported",
+      "Because a single study can never prove anything about any product"
+     ],
+     "answer": "C",
+     "why": "A company paying for research on its own product has an interest in a favorable result, so the reader should discount the study without independent confirmation."
+    },
+    {
+     "n": 15,
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "A student looks at a cell in meiosis II, before sister chromatids separate. It contains 6 chromatids. What was the diploid chromosome number of the original cell?",
+     "options": [
+      "3 chromosomes",
+      "6 chromosomes",
+      "12 chromosomes",
+      "24 chromosomes"
+     ],
+     "answer": "B",
+     "why": "Six chromatids in a meiosis II cell means three chromosomes after meiosis I, which is n = 3, so the original diploid number was 2n = 6."
+    },
+    {
+     "n": 16,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "An op-ed on housing asks: 'Should a teacher who works in this district be able to afford to live in it?' What does the question chiefly persuade the reader to do?",
+     "options": [
+      "Evaluate the quality of the district's teacher training programs",
+      "Accept the writer's statistics without requiring a source",
+      "Notice that the writer has not stated a clear position",
+      "Supply the obvious answer and consent to the writer's implied claim"
+     ],
+     "answer": "D",
+     "why": "The question has an obvious expected answer, so readers answer it themselves and end up agreeing with the writer's position."
+    },
+    {
+     "n": 17,
+     "course": "AP Biology",
+     "unit": "Mendelian genetics",
+     "stem": "Two parents who are both carriers of an autosomal recessive condition have a child. What is the probability the child is a carrier but unaffected?",
+     "options": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/4"
+     ],
+     "answer": "C",
+     "why": "A carrier-by-carrier cross gives 1/4 affected, 1/2 heterozygous carriers, and 1/4 homozygous normal, so the carrier chance is 1/2."
+    },
+    {
+     "n": 18,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student wants to show that a school garden increased students' vegetable consumption. Which evidence is most relevant to the claim?",
+     "options": [
+      "Quotes from a celebrity chef praising garden programs",
+      "Cafeteria records of vegetables taken before and after the garden opened",
+      "Photos of the garden's beautiful raised beds and flowers",
+      "The number of volunteer hours logged building the beds"
+     ],
+     "answer": "B",
+     "why": "Cafeteria records before and after directly measure whether students took more vegetables, which is the claim being made."
+    },
+    {
+     "n": 19,
+     "course": "AP Biology",
+     "unit": "DNA replication",
+     "stem": "During DNA replication, the two strands of a replication bubble are copied differently. Why is one strand made in short fragments?",
+     "options": [
+      "Because the template strand is broken into pieces by helicase during synthesis",
+      "Because the lagging strand is made entirely of RNA nucleotides",
+      "Because the leading strand is copied without a primer",
+      "Because the strands are antiparallel and polymerase works only from 5' to 3'"
+     ],
+     "answer": "D",
+     "why": "DNA polymerase adds nucleotides only to the 3' end, so on the strand running the other way it must restart repeatedly, forming Okazaki fragments."
+    },
+    {
+     "n": 20,
+     "course": "AP English Language",
+     "unit": "Thesis and reasoning",
+     "stem": "A student's essay begins: 'School schedules have changed many times in history and affect students.' Which revision makes the thesis strongest?",
+     "options": [
+      "Replace the vague claim with a focused position on a specific schedule change",
+      "Add more adjectives to emphasize the importance of school schedules",
+      "End with a rhetorical question about school schedules instead",
+      "Remove the topic of schedules and describe the student's school"
+     ],
+     "answer": "A",
+     "why": "A thesis must take a debatable, specific position; the original only states a broad topic with no argument to defend."
+    },
+    {
+     "n": 21,
+     "course": "AP Biology",
+     "unit": "Chi-square analysis",
+     "stem": "Before computing chi-square on a dihybrid F2 generation of 200 offspring, a student must calculate expected counts. About how many offspring are expected in the double-recessive class?",
+     "options": [
+      "6.25",
+      "12.5",
+      "25",
+      "50"
+     ],
+     "answer": "B",
+     "why": "A dihybrid F2 has a 9:3:3:1 ratio, so the double-recessive class is 1/16 of 200, which is 12.5."
+    },
+    {
+     "n": 22,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "An essay on public transit closes: 'The bus arrives on time for the people who no longer ride it.' What does this closing line chiefly accomplish?",
+     "options": [
+      "It summarizes the essay's evidence with a clear statistic",
+      "It offers a practical solution to the transit problem",
+      "It uses irony to emphasize who has been left behind by the service",
+      "It shifts the essay to a neutral, objective tone"
+     ],
+     "answer": "C",
+     "why": "The line's surface is positive but its point is bitter: improved service no longer helps the riders who gave up on it, which is irony."
+    },
+    {
+     "n": 23,
+     "course": "AP Biology",
+     "unit": "Cellular respiration",
+     "stem": "Cyanide blocks the electron transport chain of cellular respiration. What is the most direct effect on the cell?",
+     "options": [
+      "The proton gradient collapses and ATP synthesis stops",
+      "Glycolysis stops because no glucose enters the cell",
+      "Carbon dioxide production increases as pyruvate builds up",
+      "Electrons flow straight to oxygen through ATP synthase"
+     ],
+     "answer": "A",
+     "why": "With the chain blocked, protons are no longer pumped into the intermembrane space, so the gradient that drives ATP synthase disappears."
+    },
+    {
+     "n": 24,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student argues a breakfast program raised test scores and cites a state report showing scores rose in districts with the program. What flaw most limits this evidence?",
+     "options": [
+      "The report was published by a government agency rather than a teacher",
+      "Test scores are too difficult to measure in a reliable way",
+      "The report used numbers instead of interviews with students",
+      "Districts that chose the program may differ in other ways that raise scores"
+     ],
+     "answer": "D",
+     "why": "Districts that adopt a program are not otherwise the same, so another difference could explain the higher scores; correlation is not proof."
+    },
+    {
+     "n": 25,
+     "course": "AP Biology",
+     "unit": "Gene regulation",
+     "stem": "A cell produces a protein only in liver tissue, even though every cell carries the same gene. Which mechanism best explains this?",
+     "options": [
+      "The gene is destroyed in all cells that do not make the protein",
+      "Transcription factors present only in liver cells activate the gene",
+      "Ribosomes in other tissues cannot read that gene's codons",
+      "Messenger RNA for the gene cannot leave the nucleus in other tissues"
+     ],
+     "answer": "B",
+     "why": "Cell specialization comes from differential gene expression: tissue-specific transcription factors switch the gene on only where they are present."
+    },
+    {
+     "n": 26,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "An essay claims that students who eat breakfast earn higher grades and cites a survey showing both together. Which criticism is most accurate?",
+     "options": [
+      "The evidence shows an association and does not establish that breakfast causes the grades",
+      "The evidence cannot support the claim because surveys never measure grades",
+      "The claim is invalid because breakfast foods vary by family",
+      "The survey should have asked students to describe their favorite breakfast"
+     ],
+     "answer": "A",
+     "why": "The survey shows the two occur together, but it cannot rule out other causes, so the causal claim is not supported by the data."
+    },
+    {
+     "n": 27,
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "A human female's primary oocytes remain arrested in prophase I until after puberty, when LH triggers completion of meiosis I. What does this arrest explain?",
+     "options": [
+      "Why all four products of female meiosis become functional eggs",
+      "Why egg cells carry the same chromosome number as body cells",
+      "Why crossing over cannot occur during female meiosis",
+      "Why the egg pauses in meiosis II and completes division only after fertilization"
+     ],
+     "answer": "D",
+     "why": "In human oogenesis the cell pauses first in prophase I and later in meiosis II, finishing the second division only after sperm entry."
+    },
+    {
+     "n": 28,
+     "course": "AP English Language",
+     "unit": "Rhetorical analysis",
+     "stem": "A student's essay on city noise begins with a calm description of a quiet morning, then describes a jackhammer outside a hospital window. What does the shift chiefly accomplish?",
+     "options": [
+      "It proves that the city has passed new noise regulations",
+      "It contrasts peace with disruption to highlight the problem's cost",
+      "It lists evidence in order of importance for the reader",
+      "It admits that the writer's earlier description was inaccurate"
+     ],
+     "answer": "B",
+     "why": "The sharp change from quiet to noise makes the harm feel real to the reader, which is more forceful than a statistic alone."
+    },
+    {
+     "n": 29,
+     "course": "AP Biology",
+     "unit": "Mendelian genetics",
+     "stem": "In pea plants, tall (T) is dominant to short (t). A tall plant is crossed with a short plant and produces 50 percent tall and 50 percent short offspring. What is the tall parent's genotype?",
+     "options": [
+      "TT, homozygous tall",
+      "tt, homozygous short",
+      "Tt, heterozygous",
+      "Tt or TT; the data cannot tell them apart"
+     ],
+     "answer": "C",
+     "why": "Producing any short offspring requires passing on a recessive t allele, so the tall parent must be heterozygous Tt."
+    },
+    {
+     "n": 30,
+     "course": "AP English Language",
+     "unit": "Evidence and source use",
+     "stem": "A student argues that a later school start time would reduce tardiness and cites a neighboring district's attendance report from after its start-time change. What would most strengthen the argument?",
+     "options": [
+      "Add a quote from a student who likes sleeping later",
+      "Compare that district's tardiness rate to its own rate before the change",
+      "Mention that other districts have also discussed start times",
+      "Replace the report with a poll of parents' opinions on start times"
+     ],
+     "answer": "B",
+     "why": "Showing that tardiness fell in the same district after the change, relative to its own baseline, controls better for other explanations."
+    },
+    {
+     "n": 31,
+     "course": "AP Biology",
+     "unit": "Mutations",
+     "stem": "An insertion of one nucleotide occurs in the middle of a gene's coding region. What is the most likely consequence for the protein?",
+     "options": [
+      "Every amino acid coded after the insertion may change because the reading frame shifts",
+      "Only the single amino acid at the insertion site changes and the rest is normal",
+      "The protein is unchanged because the genetic code is redundant",
+      "The entire gene is deleted from the chromosome during replication"
+     ],
+     "answer": "A",
+     "why": "Adding one nucleotide shifts every later codon by one base, so all downstream amino acids are likely to be wrong, then a stop codon appears early."
+    },
+    {
+     "n": 32,
+     "course": "AP English Language",
+     "unit": "Thesis and reasoning",
+     "stem": "A student's essay argues against school uniforms and answers opponents by saying 'anyone who likes uniforms just wants to control students.' Which criticism of the reasoning is most accurate?",
+     "options": [
+      "The essay relies too heavily on statistical evidence to support its claim",
+      "The essay's conclusion is too narrow and should mention more schools",
+      "The essay uses too many rhetorical questions in its introduction",
+      "The essay attacks opponents' motives instead of answering their arguments"
+     ],
+     "answer": "D",
+     "why": "Dismissing opponents by their supposed motives is an ad hominem move that avoids engaging the reasons they actually give."
+    },
+    {
+     "n": 33,
+     "course": "AP Biology",
+     "unit": "Photosynthesis",
+     "stem": "A plant is treated with a chemical that blocks carbon dioxide from entering the leaves while light remains available. What is the most immediate effect on photosynthesis?",
+     "options": [
+      "Light absorption by chlorophyll stops and the light reactions shut down",
+      "Oxygen production from water splitting increases sharply",
+      "The Calvin cycle slows because no carbon is available to fix",
+      "ATP production in the light reactions stops at once"
+     ],
+     "answer": "C",
+     "why": "The Calvin cycle fixes CO2, so cutting off CO2 starves it of carbon; the light reactions still absorb light until their products back up."
     }
    ]
   }
