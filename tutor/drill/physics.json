@@ -1,686 +1,478 @@
 {
  "id": "physics",
- "title": "Physics — Unit 3 Momentum and Impulse",
- "generated": "2026-12-14",
- "source": "Teacher's Unit 3 learning targets 3.1-3.3 (momentum, impulse, collision mitigation), CA NGSS HS-PS2-1/2-2/2-3. Test Wednesday 2026-12-16.",
+ "title": "Physics",
+ "generated": "2026-12-21",
+ "source": "generated",
  "courses": [
   "Physics"
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "course": "Physics",
+   "unit": "Momentum: multi-step",
+   "stem": "A 1,200 kg car accelerates from rest to 25 m/s in 20 s. What is its final momentum?",
+   "options": [
+    "30,000 kg·m/s forward",
+    "60,000 kg·m/s forward",
+    "1,500 kg·m/s forward",
+    "48,000 kg·m/s forward"
+   ],
+   "answer": "A",
+   "why": "Momentum is p = mv = 1,200 kg × 25 m/s = 30,000 kg·m/s, in the direction of motion."
+  },
+  {
+   "n": 2,
+   "course": "Physics",
+   "unit": "Impulse: force-time graph",
+   "stem": "A force-time graph shows a constant 40 N acting on a cart for 0.5 s. What impulse does the cart receive?",
+   "options": [
+    "80 N·s",
+    "20 N·s",
+    "2.0 N·s",
+    "8.0 N·s"
+   ],
+   "answer": "B",
+   "why": "Impulse is the area under a force-time graph: J = FΔt = 40 N × 0.5 s = 20 N·s."
+  },
+  {
+   "n": 3,
+   "course": "Physics",
+   "unit": "Rebound: sign change",
+   "stem": "A 0.2 kg ball hits a wall at 6 m/s and rebounds at 4 m/s. Taking toward the wall as positive, what is its change in momentum?",
+   "options": [
+    "−0.4 kg·m/s",
+    "+2.0 kg·m/s",
+    "−2.0 kg·m/s",
+    "−1.6 kg·m/s"
+   ],
+   "answer": "C",
+   "why": "p_i = 0.2 × 6 = +1.2 and p_f = 0.2 × (−4) = −0.8, so Δp = −0.8 − 1.2 = −2.0 kg·m/s."
+  },
+  {
+   "n": 4,
+   "course": "Physics",
+   "unit": "Impulse: average force",
+   "stem": "A 65 kg passenger at 14 m/s stops in 0.10 s during a crash. What average force acts on the passenger?",
+   "options": [
+    "910 N",
+    "6,500 N",
+    "12,000 N",
+    "9,100 N"
+   ],
+   "answer": "D",
+   "why": "F = mΔv/Δt = 65 × 14 / 0.10 = 9,100 N."
+  },
+  {
+   "n": 5,
+   "course": "Physics",
+   "unit": "Conservation: two moving carts",
+   "stem": "A 3 kg cart at 4 m/s east hits a 5 kg cart at 1 m/s west. What is their combined momentum before the collision, taking east as positive?",
+   "options": [
+    "7 kg·m/s east",
+    "17 kg·m/s east",
+    "5 kg·m/s east",
+    "1 kg·m/s east"
+   ],
+   "answer": "A",
+   "why": "p = 3(4) + 5(−1) = 12 − 5 = 7 kg·m/s, still positive, so east."
+  },
+  {
+   "n": 6,
+   "course": "Physics",
+   "unit": "Conservation: two moving carts",
+   "stem": "The 3 kg cart at 4 m/s east and 5 kg cart at 1 m/s west lock together after colliding. What is their shared velocity, east positive?",
+   "options": [
+    "0.5 m/s east",
+    "0.875 m/s east",
+    "1.25 m/s east",
+    "2.5 m/s west"
+   ],
+   "answer": "B",
+   "why": "Total p = 7 kg·m/s east and total mass is 8 kg, so v = 7/8 = 0.875 m/s east."
+  },
+  {
+   "n": 7,
+   "course": "Physics",
+   "unit": "Impulse: two-stage",
+   "stem": "A 2 kg object starts from rest and a constant 10 N force acts on it for 3 s. What is its final speed?",
+   "options": [
+    "30 m/s",
+    "6.7 m/s",
+    "15 m/s",
+    "60 m/s"
+   ],
+   "answer": "C",
+   "why": "J = FΔt = 10 × 3 = 30 N·s, so Δv = J/m = 30/2 = 15 m/s."
+  },
+  {
+   "n": 8,
+   "course": "Physics",
+   "unit": "Momentum: kinetic energy link",
+   "stem": "Two identical balls move at 3 m/s and 6 m/s. How many times larger is the faster ball's momentum?",
+   "options": [
+    "Four times larger",
+    "Six times larger",
+    "Fifty percent larger",
+    "Two times larger"
+   ],
+   "answer": "D",
+   "why": "Momentum is linear in speed (p = mv), so doubling speed doubles p; kinetic energy would quadruple."
+  },
+  {
+   "n": 9,
+   "course": "Physics",
+   "unit": "Impulse: crumple zone",
+   "stem": "A car's crumple zone extends the crash contact time from 0.02 s to 0.10 s. For the same momentum change, the average force becomes:",
+   "options": [
+    "One fifth as large",
+    "Five times as large",
+    "Twice as large",
+    "The same size"
+   ],
+   "answer": "A",
+   "why": "F = Δp/Δt: the momentum change is fixed, so multiplying time by 5 divides force by 5."
+  },
+  {
+   "n": 10,
+   "course": "Physics",
+   "unit": "Newton's second law: data",
+   "stem": "A net force of 18 N acts on a 6 kg box from rest for 2 s. What is the box's speed after the 2 s?",
+   "options": [
+    "3 m/s",
+    "6 m/s",
+    "12 m/s",
+    "36 m/s"
+   ],
+   "answer": "B",
+   "why": "a = F/m = 18/6 = 3 m/s², then v = at = 3 × 2 = 6 m/s."
+  },
+  {
+   "n": 11,
+   "course": "Physics",
+   "unit": "Elastic: kinetic energy",
+   "stem": "A 2 kg cart at 3 m/s hits a stationary 2 kg cart and bounces straight back at 3 m/s while the other moves off at 3 m/s. Which statement is true?",
+   "options": [
+    "Momentum conserved, kinetic energy lost",
+    "Kinetic energy conserved, momentum lost",
+    "Both momentum and kinetic energy are conserved",
+    "Neither momentum nor kinetic energy conserved"
+   ],
+   "answer": "C",
+   "why": "Equal masses swapping velocities keeps total p = 6 kg·m/s and total KE = 9 J, so the collision is elastic."
+  },
+  {
+   "n": 12,
+   "course": "Physics",
+   "unit": "Impulse: minimum time",
+   "stem": "A 0.25 kg ball travels at 12 m/s and must be stopped with a force no larger than 60 N. What is the minimum stopping time?",
+   "options": [
+    "0.005 s",
+    "0.10 s",
+    "0.50 s",
+    "0.050 s"
+   ],
+   "answer": "D",
+   "why": "Δp = 0.25 × 12 = 3.0 kg·m/s; t = Δp/F = 3.0/60 = 0.050 s."
+  },
+  {
+   "n": 13,
+   "course": "Physics",
+   "unit": "Conservation: recoil",
+   "stem": "A 5 kg rifle fires a 0.025 kg bullet at 400 m/s. What is the rifle's recoil speed?",
+   "options": [
+    "2.0 m/s",
+    "0.2 m/s",
+    "4.0 m/s",
+    "10 m/s"
+   ],
+   "answer": "A",
+   "why": "m_b v_b = m_r v_r gives 0.025 × 400 = 10 kg·m/s, so v_r = 10/5 = 2.0 m/s backward."
+  },
+  {
+   "n": 14,
+   "course": "Physics",
+   "unit": "Impulse: graph reading",
+   "stem": "A force-time graph for a kick is a triangle rising from 0 N to a peak of 200 N over 0.02 s and falling back to 0 N. What impulse is delivered?",
+   "options": [
+    "4.0 N·s",
+    "2.0 N·s",
+    "1.0 N·s",
+    "0.50 N·s"
+   ],
+   "answer": "B",
+   "why": "Area of a triangle = ½ × base × height = ½ × 0.02 s × 200 N = 2.0 N·s."
+  },
+  {
+   "n": 15,
+   "course": "Physics",
+   "unit": "Impulse: rebound vs stop",
+   "stem": "A 0.5 kg ball arrives at a wall at 8 m/s. Compared with catching it dead, how much extra impulse does rebounding at 8 m/s require?",
+   "options": [
+    "2.0 N·s more",
+    "8.0 N·s more",
+    "4.0 N·s more",
+    "No extra impulse"
+   ],
+   "answer": "C",
+   "why": "Stopping needs 0.5 × 8 = 4.0 N·s; rebounding needs 0.5 × 16 = 8.0 N·s, so the rebound adds 4.0 N·s."
+  },
+  {
+   "n": 16,
+   "course": "Physics",
+   "unit": "Newton's third law: pair",
+   "stem": "A book rests on a table. Which pair is the Newton's third-law action-reaction pair?",
+   "options": [
+    "Earth pulls book down; table pushes book up",
+    "Book pushes down on table; Earth pulls book down",
+    "Table pushes up on book; table pushes down on floor",
+    "Book pushes down on table; table pushes up on book"
+   ],
+   "answer": "D",
+   "why": "Third-law pairs are the same interaction on two different objects, so it is the book-table contact pair."
+  },
+  {
+   "n": 17,
+   "course": "Physics",
+   "unit": "Conservation: data table",
+   "stem": "Before a collision the system's momentum is +12 kg·m/s; after it is +12 kg·m/s. Which conclusion is best supported?",
+   "options": [
+    "Total momentum is conserved in the collision",
+    "Kinetic energy is also conserved",
+    "The collision is perfectly inelastic",
+    "The system's total mass must have decreased"
+   ],
+   "answer": "A",
+   "why": "Equal total momentum before and after supports conservation of momentum; it says nothing about kinetic energy."
+  },
+  {
+   "n": 18,
+   "course": "Physics",
+   "unit": "Impulse: stiffer padding",
+   "stem": "A pad is replaced by a stiffer material that shortens the stopping time from 0.08 s to 0.04 s. For the same impact, the average force:",
+   "options": [
+    "Halves",
+    "Doubles",
+    "Stays the same",
+    "Quadruples"
+   ],
+   "answer": "B",
+   "why": "F = Δp/Δt, so cutting the time in half doubles the average force."
+  },
+  {
+   "n": 19,
+   "course": "Physics",
+   "unit": "Momentum: unit analysis",
+   "stem": "A calculation gives an impulse of 25 N·s. Which quantity is that equivalent to?",
+   "options": [
+    "25 kg·m/s²",
+    "25 J",
+    "25 kg·m/s",
+    "25 N/m"
+   ],
+   "answer": "C",
+   "why": "1 N·s = 1 kg·m/s² × s = 1 kg·m/s, so an impulse in N·s equals a change in momentum."
+  },
+  {
+   "n": 20,
+   "course": "Physics",
+   "unit": "Conservation: stick together",
+   "stem": "A 1 kg cart at 3 m/s hits a 2 kg cart at rest and they stick together. What is their final speed?",
+   "options": [
+    "1.5 m/s",
+    "2.0 m/s",
+    "0.5 m/s",
+    "1.0 m/s"
+   ],
+   "answer": "D",
+   "why": "p = 1 × 3 = 3 kg·m/s; total mass 3 kg; v = 3/3 = 1.0 m/s."
+  },
+  {
+   "n": 21,
+   "course": "Physics",
+   "unit": "Momentum: zero net force",
+   "stem": "A moving cart feels a net external force of zero for 5 s. What happens to its momentum and velocity?",
+   "options": [
+    "Both stay constant",
+    "Momentum stays constant",
+    "Both increase steadily",
+    "Both decrease steadily"
+   ],
+   "answer": "A",
+   "why": "Zero net external force means no impulse, so p = mv and v stay constant."
+  },
+  {
+   "n": 22,
+   "course": "Physics",
+   "unit": "Impulse: airbag force",
+   "stem": "A 1,000 kg car at 20 m/s crashes and its airbag stops the driver in 0.40 s. What average force does the driver experience?",
+   "options": [
+    "5,000 N",
+    "50,000 N",
+    "20,000 N",
+    "200,000 N"
+   ],
+   "answer": "B",
+   "why": "F = mΔv/Δt = 1,000 × 20 / 0.40 = 50,000 N."
+  },
+  {
+   "n": 23,
+   "course": "Physics",
+   "unit": "Newton's second law: combined change",
+   "stem": "The net force on a cart is tripled while its mass is also tripled. What happens to its acceleration?",
+   "options": [
+    "It triples",
+    "It becomes one third",
+    "It stays the same",
+    "It becomes nine times larger"
+   ],
+   "answer": "C",
+   "why": "a = F/m; multiplying both numerator and denominator by 3 leaves a unchanged."
+  },
+  {
+   "n": 24,
+   "course": "Physics",
+   "unit": "Kinetic energy: speed doubling",
+   "stem": "A car doubles its speed. What happens to its momentum and kinetic energy?",
+   "options": [
+    "Momentum quadruples, kinetic energy doubles",
+    "Both double",
+    "Both quadruple",
+    "Momentum doubles, kinetic energy quadruples"
+   ],
+   "answer": "D",
+   "why": "p = mv is linear in v; KE = ½mv² is quadratic, so doubling v gives 2p and 4KE."
+  },
+  {
+   "n": 25,
+   "course": "Physics",
+   "unit": "Impulse: walker stop",
+   "stem": "A 70 kg walker at 1.4 m/s is stopped by a wall in 0.35 s. What average force does the wall exert?",
+   "options": [
+    "280 N",
+    "28 N",
+    "98 N",
+    "980 N"
+   ],
+   "answer": "A",
+   "why": "Δp = 70 × 1.4 = 98 kg·m/s; F = 98/0.35 = 280 N."
+  },
+  {
+   "n": 26,
+   "course": "Physics",
+   "unit": "Conservation: explosion",
+   "stem": "A 3 kg block at rest explodes into a 1 kg piece moving east at 6 m/s and a 2 kg piece. What is the 2 kg piece's velocity?",
+   "options": [
+    "3 m/s east",
+    "3 m/s west",
+    "6 m/s west",
+    "12 m/s west"
+   ],
+   "answer": "B",
+   "why": "Initial p = 0, so 1(6) + 2(v) = 0 gives v = −3 m/s, i.e. 3 m/s west."
+  },
+  {
+   "n": 27,
+   "course": "Physics",
+   "unit": "Impulse: opposing force",
+   "stem": "A 4 kg object moving at 5 m/s east is struck by a 20 N force pointing west for 2 s. What is its final velocity?",
+   "options": [
+    "+5 m/s",
+    "0 m/s",
+    "−5 m/s",
+    "−10 m/s"
+   ],
+   "answer": "C",
+   "why": "J = −20 × 2 = −40 N·s, so Δv = −10 m/s and v_f = 5 − 10 = −5 m/s."
+  },
+  {
+   "n": 28,
+   "course": "Physics",
+   "unit": "Momentum: solve for mass",
+   "stem": "An object with 45 kg·m/s of momentum is moving at 9 m/s. What is its mass?",
+   "options": [
+    "0.2 kg",
+    "405 kg",
+    "4.0 kg",
+    "5.0 kg"
+   ],
+   "answer": "D",
+   "why": "m = p/v = 45 / 9 = 5.0 kg."
+  },
+  {
+   "n": 29,
+   "course": "Physics",
+   "unit": "Impulse: compare cases",
+   "stem": "Two identical balls hit a wall at the same speed. Ball 1 sticks; ball 2 rebounds at the same speed. Which ball receives the larger impulse, and by what factor?",
+   "options": [
+    "Ball 2, by a factor of two",
+    "Ball 1, by a factor of two",
+    "Both receive the same impulse",
+    "Ball 2, by a factor of four"
+   ],
+   "answer": "A",
+   "why": "Sticking changes momentum by mv; rebounding changes it by 2mv, so ball 2 gets twice the impulse."
+  },
+  {
+   "n": 30,
+   "course": "Physics",
+   "unit": "Newton's first law: constant velocity",
+   "stem": "A package slides at constant velocity across a frictionless floor. Which statement describes the forces on it?",
+   "options": [
+    "A forward force keeps it moving at constant speed",
+    "Net force is zero because velocity is constant",
+    "Net force is forward and constant",
+    "The normal force on the package is zero"
+   ],
+   "answer": "B",
+   "why": "Constant velocity means zero acceleration, so Newton's first law requires zero net force."
+  },
+  {
+   "n": 31,
+   "course": "Physics",
+   "unit": "Conservation: sign convention",
+   "stem": "Two carts collide. Afterward, the combined velocity is −1.5 m/s when east is positive. What does the negative sign mean?",
+   "options": [
+    "They move 1.5 m/s east",
+    "The collision lost momentum",
+    "They move 1.5 m/s west",
+    "The total momentum is negative and decreasing"
+   ],
+   "answer": "C",
+   "why": "With east positive, a negative velocity points west; the sign encodes direction, not loss."
+  },
+  {
+   "n": 32,
+   "course": "Physics",
+   "unit": "Impulse: arrow launch",
+   "stem": "A 0.10 kg arrow reaches 30 m/s from a bow in 0.015 s. What average force does the bow apply?",
+   "options": [
+    "20 N",
+    "45 N",
+    "450 N",
+    "200 N"
+   ],
+   "answer": "D",
+   "why": "Δp = 0.10 × 30 = 3.0 kg·m/s; F = 3.0/0.015 = 200 N."
+  },
+  {
+   "n": 33,
+   "course": "Physics",
+   "unit": "Conservation: equal opposite",
+   "stem": "A 2 kg cart at 3 m/s east collides with a 4 kg cart at 1.5 m/s west and they stick together. What is the final velocity?",
+   "options": [
+    "0 m/s",
+    "0.5 m/s east",
+    "1.5 m/s east",
+    "0.75 m/s west"
+   ],
+   "answer": "A",
+   "why": "p = 2(3) + 4(−1.5) = 6 − 6 = 0 kg·m/s, so the stuck pair is at rest."
+  }
  ],
  "sets": [
   {
    "set": 1,
-   "generated": "2026-12-14",
-   "questions": [
-    {
-     "n": 1,
-     "course": "Physics",
-     "unit": "Distance vs displacement",
-     "stem": "A runner completes three laps of a 100 m track. Distance and displacement?",
-     "options": [
-      "300 m of distance and 0 m of displacement",
-      "300 m of distance and 300 m of displacement",
-      "100 m of distance and 0 m of displacement",
-      "0 m of distance and 300 m of displacement"
-     ],
-     "answer": "A",
-     "why": "Distance counts the whole path, 3 × 100 = 300 m, while displacement is start to finish, which is zero.",
-     "option_words": [
-      9,
-      9,
-      9,
-      9
-     ]
-    },
-    {
-     "n": 2,
-     "course": "Physics",
-     "unit": "Scalar vs vector",
-     "stem": "Which pair are both vector quantities?",
-     "options": [
-      "Distance and speed",
-      "Velocity and displacement",
-      "Speed and time",
-      "Mass and momentum"
-     ],
-     "answer": "B",
-     "why": "Distance and speed have magnitude only; velocity and displacement carry direction.",
-     "option_words": [
-      3,
-      3,
-      3,
-      3
-     ]
-    },
-    {
-     "n": 3,
-     "course": "Physics",
-     "unit": "Vector list",
-     "stem": "Which quantity is a scalar?",
-     "options": [
-      "Velocity",
-      "Acceleration",
-      "Speed",
-      "Momentum"
-     ],
-     "answer": "C",
-     "why": "Speed reports magnitude only, while velocity, acceleration and momentum each carry a direction.",
-     "option_words": [
-      1,
-      1,
-      1,
-      1
-     ]
-    },
-    {
-     "n": 4,
-     "course": "Physics",
-     "unit": "Average speed",
-     "stem": "A cyclist covers 1,200 m of path in 100 s. What is average speed?",
-     "options": [
-      "4 m/s",
-      "120 m/s",
-      "1.2 m/s",
-      "12 m/s"
-     ],
-     "answer": "D",
-     "why": "Average speed uses total path length over time, so 1,200 ÷ 100 = 12 m/s.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 5,
-     "course": "Physics",
-     "unit": "Average velocity",
-     "stem": "The same cyclist finishes 400 m north of the start in 100 s. Average velocity?",
-     "options": [
-      "4 m/s north",
-      "12 m/s north",
-      "4 m/s east",
-      "40 m/s north"
-     ],
-     "answer": "A",
-     "why": "Average velocity uses displacement over time, 400 ÷ 100 = 4 m/s toward the north.",
-     "option_words": [
-      3,
-      3,
-      3,
-      3
-     ]
-    },
-    {
-     "n": 6,
-     "course": "Physics",
-     "unit": "Position graph",
-     "stem": "On a position against time graph, what does the slope represent?",
-     "options": [
-      "Acceleration",
-      "Velocity",
-      "Displacement",
-      "Distance"
-     ],
-     "answer": "B",
-     "why": "Slope is change in position over change in time, which is velocity; a flat line means at rest.",
-     "option_words": [
-      1,
-      1,
-      1,
-      1
-     ]
-    },
-    {
-     "n": 7,
-     "course": "Physics",
-     "unit": "Velocity graph",
-     "stem": "What does the slope of a velocity-time graph mean?",
-     "options": [
-      "Velocity",
-      "Displacement",
-      "Acceleration",
-      "Momentum"
-     ],
-     "answer": "C",
-     "why": "Slope is change in velocity over time, which is acceleration; the area underneath is displacement.",
-     "option_words": [
-      1,
-      1,
-      1,
-      1
-     ]
-    },
-    {
-     "n": 8,
-     "course": "Physics",
-     "unit": "Graph area",
-     "stem": "What does the area under a velocity against time graph give?",
-     "options": [
-      "Acceleration",
-      "Speed",
-      "Force",
-      "Displacement"
-     ],
-     "answer": "D",
-     "why": "Multiplying velocity by time gives a distance, so the area under the curve is the displacement.",
-     "option_words": [
-      1,
-      1,
-      1,
-      1
-     ]
-    },
-    {
-     "n": 9,
-     "course": "Physics",
-     "unit": "Dot diagram",
-     "stem": "A dot diagram shows dots getting farther apart at equal time intervals. What is happening?",
-     "options": [
-      "The object is speeding up",
-      "The object is slowing down",
-      "The object is at rest",
-      "The object is moving backward"
-     ],
-     "answer": "A",
-     "why": "More distance in the same time means a bigger velocity, so the spacing growing means speeding up.",
-     "option_words": [
-      5,
-      5,
-      5,
-      5
-     ]
-    },
-    {
-     "n": 10,
-     "course": "Physics",
-     "unit": "Acceleration equation",
-     "stem": "Which equation gives acceleration?",
-     "options": [
-      "Change in time divided by the change in velocity",
-      "Change in velocity divided by the change in time",
-      "Change in velocity multiplied by the change in time",
-      "Change in position divided by the change in time"
-     ],
-     "answer": "B",
-     "why": "a = Δv/Δt, so the unit is metres per second squared.",
-     "option_words": [
-      9,
-      9,
-      9,
-      9
-     ]
-    },
-    {
-     "n": 11,
-     "course": "Physics",
-     "unit": "Fred problem",
-     "stem": "Fred goes from 20 mph to 60 mph in 8 s. What is his acceleration?",
-     "options": [
-      "8 mph per second forward",
-      "40 mph per second forward",
-      "5 mph per second forward",
-      "2.5 mph per second forward"
-     ],
-     "answer": "C",
-     "why": "Δv = 60 − 20 = 40 mph forward, and 40 ÷ 8 = 5 mph/s forward, keeping her units.",
-     "option_words": [
-      5,
-      5,
-      5,
-      5
-     ]
-    },
-    {
-     "n": 12,
-     "course": "Physics",
-     "unit": "Acceleration standard",
-     "stem": "A car goes from 0 to 30 m/s in 5 s. What is its acceleration?",
-     "options": [
-      "150 m/s²",
-      "0.17 m/s²",
-      "30 m/s²",
-      "6 m/s²"
-     ],
-     "answer": "D",
-     "why": "a = 30 ÷ 5 = 6 m/s², in the direction of the motion.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 13,
-     "course": "Physics",
-     "unit": "Negative acceleration",
-     "stem": "An object accelerates in the direction opposite its motion. What is happening?",
-     "options": [
-      "It is slowing down",
-      "It is speeding up",
-      "It is moving backward",
-      "It has no acceleration"
-     ],
-     "answer": "A",
-     "why": "Acceleration opposite the velocity reduces speed; negative acceleration alone does not mean moving backward.",
-     "option_words": [
-      4,
-      4,
-      4,
-      4
-     ]
-    },
-    {
-     "n": 14,
-     "course": "Physics",
-     "unit": "Newton's first law",
-     "stem": "Which statement is Newton's first law?",
-     "options": [
-      "An object keeps its motion even if a net force acts",
-      "An object keeps its motion unless a net force acts",
-      "An object keeps its motion while a mild net force acts",
-      "An object keeps its motion whenever a net force acts"
-     ],
-     "answer": "B",
-     "why": "Inertia means no change of motion without a net external force acting on that object.",
-     "option_words": [
-      11,
-      10,
-      11,
-      10
-     ]
-    },
-    {
-     "n": 15,
-     "course": "Physics",
-     "unit": "Inertia measure",
-     "stem": "What measures how much inertia an object has?",
-     "options": [
-      "Its weight",
-      "Its speed",
-      "Its mass",
-      "Its volume"
-     ],
-     "answer": "C",
-     "why": "Mass is the measure of inertia; weight is a force and changes with gravity.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 16,
-     "course": "Physics",
-     "unit": "Newton's second law",
-     "stem": "Which statement describes Newton's second law?",
-     "options": [
-      "Acceleration is proportional to mass and inversely to net force",
-      "Acceleration is independent of net force when mass is constant",
-      "Acceleration equals the product of net force and mass",
-      "Acceleration is proportional to net force and inversely to mass"
-     ],
-     "answer": "D",
-     "why": "F = ma: more net force means more acceleration, and more mass means less for the same force.",
-     "option_words": [
-      10,
-      10,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 17,
-     "course": "Physics",
-     "unit": "Newton equation",
-     "stem": "A 4 kg object feels a net force of 12 N. What is its acceleration?",
-     "options": [
-      "3 m/s²",
-      "48 m/s²",
-      "0.33 m/s²",
-      "8 m/s²"
-     ],
-     "answer": "A",
-     "why": "a = F/m = 12/4 = 3 m/s², pointing in the same direction as the net force.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 18,
-     "course": "Physics",
-     "unit": "Newton unit",
-     "stem": "One newton is equivalent to which base-unit combination?",
-     "options": [
-      "1 kg·m/s",
-      "1 kg·m/s²",
-      "1 kg·m²/s²",
-      "1 kg/m/s²"
-     ],
-     "answer": "B",
-     "why": "A newton is one kilogram accelerated at one metre per second squared, so 1 N = 1 kg·m/s².",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 19,
-     "course": "Physics",
-     "unit": "Newton's third law",
-     "stem": "Which sentence states Newton's third law of motion?",
-     "options": [
-      "Every action force produces half an opposite reaction force",
-      "Action and reaction forces cancel because they act on one object",
-      "Every action force has an equal and opposite reaction force",
-      "Reaction forces appear only after the action force has ended"
-     ],
-     "answer": "C",
-     "why": "The pair is equal and opposite but acts on two different objects, which is why they cannot cancel.",
-     "option_words": [
-      9,
-      11,
-      10,
-      10
-     ]
-    },
-    {
-     "n": 20,
-     "course": "Physics",
-     "unit": "Third law objects",
-     "stem": "Why don't action and reaction forces cancel each other?",
-     "options": [
-      "They act on one object at two different times",
-      "They are unequal in size, by definition of force",
-      "They both point in the same direction always",
-      "They act on two different objects in the pair"
-     ],
-     "answer": "D",
-     "why": "Cancelling requires both forces on one object; a third-law pair is split across two bodies.",
-     "option_words": [
-      9,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 21,
-     "course": "Physics",
-     "unit": "Mass vs weight",
-     "stem": "A 25 kg crate sits on Earth. What is its weight, and which way does the vector point?",
-     "options": [
-      "245 N, pushed down",
-      "245 N, pushed east",
-      "245 N, pushed west",
-      "245 N, pushed away"
-     ],
-     "answer": "A",
-     "why": "Weight = mg, so 25 × 9.8 ≈ 245 N directed downward toward Earth's centre.",
-     "option_words": [
-      4,
-      4,
-      4,
-      4
-     ]
-    },
-    {
-     "n": 22,
-     "course": "Physics",
-     "unit": "Mass vs weight",
-     "stem": "Compare mass and weight for the crate that is sitting on Earth.",
-     "options": [
-      "Mass varies, weight is fixed",
-      "Mass is fixed, weight varies",
-      "Both fixed, and never change",
-      "Both vary with local gravity"
-     ],
-     "answer": "B",
-     "why": "Mass is the amount of matter and does not change; weight is mg, so it changes with local gravity.",
-     "option_words": [
-      5,
-      5,
-      5,
-      5
-     ]
-    },
-    {
-     "n": 23,
-     "course": "Physics",
-     "unit": "Mechanical equilibrium",
-     "stem": "What is dynamic equilibrium?",
-     "options": [
-      "At rest with a large net force acting",
-      "Moving with constant acceleration and zero mass",
-      "Moving at constant velocity with zero net force",
-      "Accelerating while the net force stays zero"
-     ],
-     "answer": "C",
-     "why": "Dynamic equilibrium means motion without acceleration, so the forces balance exactly as they do at rest.",
-     "option_words": [
-      8,
-      7,
-      8,
-      7
-     ]
-    },
-    {
-     "n": 24,
-     "course": "Physics",
-     "unit": "Mechanical equilibrium",
-     "stem": "What is static equilibrium?",
-     "options": [
-      "Moving at constant velocity with zero net force",
-      "At rest with a nonzero net force acting",
-      "Moving with a constant acceleration and zero mass",
-      "At rest with zero net force"
-     ],
-     "answer": "D",
-     "why": "Static equilibrium is the at-rest case; dynamic equilibrium is the same balance while moving steadily.",
-     "option_words": [
-      8,
-      8,
-      8,
-      6
-     ]
-    },
-    {
-     "n": 25,
-     "course": "Physics",
-     "unit": "Free body check",
-     "stem": "Which force must appear on the free-body diagram of any object near Earth?",
-     "options": [
-      "Its weight, drawn downward",
-      "Its weight, drawn along the motion",
-      "Its momentum, drawn downward",
-      "Its inertia, drawn opposite the motion"
-     ],
-     "answer": "A",
-     "why": "Weight always acts downward toward Earth's centre, regardless of which way the object moves.",
-     "option_words": [
-      4,
-      6,
-      4,
-      6
-     ]
-    },
-    {
-     "n": 26,
-     "course": "Physics",
-     "unit": "Vector arrows",
-     "stem": "A longer force arrow on a diagram indicates what?",
-     "options": [
-      "A longer time for that force",
-      "A larger magnitude of that force",
-      "A smaller magnitude of that force",
-      "A force acting in the opposite direction"
-     ],
-     "answer": "B",
-     "why": "Arrow length encodes magnitude and the arrowhead encodes direction, so longer always means bigger.",
-     "option_words": [
-      6,
-      6,
-      6,
-      7
-     ]
-    },
-    {
-     "n": 27,
-     "course": "Physics",
-     "unit": "Net force",
-     "stem": "Forces of 8 N east and 3 N west act on one box. What is the net force?",
-     "options": [
-      "5 N, directed toward the west",
-      "11 N, directed toward the east",
-      "5 N, directed toward the east",
-      "24 N, directed toward the east"
-     ],
-     "answer": "C",
-     "why": "The forces oppose, so subtract: 8 − 3 = 5 N toward the east.",
-     "option_words": [
-      6,
-      6,
-      6,
-      6
-     ]
-    },
-    {
-     "n": 28,
-     "course": "Physics",
-     "unit": "Balanced forces",
-     "stem": "An object has balanced forces acting on it. What follows?",
-     "options": [
-      "Its velocity is zero",
-      "Its speed must be zero",
-      "Its mass is zero",
-      "Its acceleration is zero"
-     ],
-     "answer": "D",
-     "why": "Balanced forces mean no acceleration, but the object may be moving steadily at constant velocity.",
-     "option_words": [
-      4,
-      5,
-      4,
-      4
-     ]
-    },
-    {
-     "n": 29,
-     "course": "Physics",
-     "unit": "Momentum rearrangement",
-     "stem": "An object has momentum 24 kg·m/s and mass 6 kg. What is its velocity?",
-     "options": [
-      "4 m/s",
-      "144 m/s",
-      "0.25 m/s",
-      "18 m/s"
-     ],
-     "answer": "A",
-     "why": "v = p/m from p = mv, so 24 ÷ 6 = 4 m/s in the direction of the momentum.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 30,
-     "course": "Physics",
-     "unit": "Momentum rearrangement",
-     "stem": "Find the mass of an object with 30 kg·m/s at 5 m/s.",
-     "options": [
-      "150 kg",
-      "6 kg",
-      "25 kg",
-      "0.17 kg"
-     ],
-     "answer": "B",
-     "why": "m = p/v from p = mv, so 30 ÷ 5 = 6 kg.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 31,
-     "course": "Physics",
-     "unit": "Momentum units",
-     "stem": "What unit is used for momentum?",
-     "options": [
-      "kg·m/s²",
-      "N",
-      "kg·m/s",
-      "J"
-     ],
-     "answer": "C",
-     "why": "Momentum is mass times velocity, so the unit is kilogram metre per second.",
-     "option_words": [
-      1,
-      1,
-      1,
-      1
-     ]
-    },
-    {
-     "n": 32,
-     "course": "Physics",
-     "unit": "Acceleration units",
-     "stem": "What is the correct unit for acceleration?",
-     "options": [
-      "metres per second",
-      "metre seconds",
-      "newtons per metre",
-      "metres per second squared"
-     ],
-     "answer": "D",
-     "why": "Acceleration is velocity change per second, so the unit is metres per second per second, written m/s².",
-     "option_words": [
-      3,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "n": 33,
-     "course": "Physics",
-     "unit": "Slope meaning",
-     "stem": "A position against time graph is a flat horizontal line. What does it show?",
-     "options": [
-      "The object is at rest",
-      "The object is speeding up",
-      "The object is accelerating steadily",
-      "The object is moving backward"
-     ],
-     "answer": "A",
-     "why": "Zero slope means zero velocity, so a flat line on a distance-time graph is a stationary object.",
-     "option_words": [
-      5,
-      5,
-      5,
-      5
-     ]
-    }
-   ],
-   "answer_balance": {
-    "A": 9,
-    "B": 8,
-    "C": 8,
-    "D": 8
-   }
-  },
-  {
-   "set": 2,
    "generated": "2026-12-14",
    "questions": [
     {
@@ -1343,16 +1135,10 @@
       8
      ]
     }
-   ],
-   "answer_balance": {
-    "A": 9,
-    "B": 8,
-    "C": 8,
-    "D": 8
-   }
+   ]
   },
   {
-   "set": 3,
+   "set": 2,
    "generated": "2026-12-14",
    "questions": [
     {
@@ -2015,16 +1801,10 @@
       7
      ]
     }
-   ],
-   "answer_balance": {
-    "A": 9,
-    "B": 8,
-    "C": 8,
-    "D": 8
-   }
+   ]
   },
   {
-   "set": 4,
+   "set": 3,
    "generated": "2026-12-14",
    "questions": [
     {
@@ -2687,674 +2467,474 @@
       9
      ]
     }
-   ],
-   "answer_balance": {
-    "A": 9,
-    "B": 8,
-    "C": 8,
-    "D": 8
-   }
-  }
- ],
- "questions": [
-  {
-   "n": 1,
-   "course": "Physics",
-   "unit": "Time doubles",
-   "stem": "A crash's stopping time doubles while the momentum change stays the same. What happens to the average force?",
-   "options": [
-    "It halves, because force and time trade off",
-    "It doubles, because force and time trade off",
-    "It stays the same, because momentum is conserved",
-    "It quarters, because force and time trade off"
-   ],
-   "answer": "A",
-   "why": "Impulse equals force times time, so doubling the time for the same momentum change halves the average force.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
    ]
   },
   {
-   "n": 2,
-   "course": "Physics",
-   "unit": "Time cut to a third",
-   "stem": "The stopping time is cut to one third, same momentum change. What happens to the average force?",
-   "options": [
-    "It stays the same, because the momentum is fixed",
-    "It triples, because the time is one third",
-    "It drops, because the time is one third",
-    "It becomes one third, because time is smaller"
-   ],
-   "answer": "B",
-   "why": "With the product F × Δt fixed, cutting the time to a third multiplies the average force by three.",
-   "option_words": [
-    9,
-    8,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 3,
-   "course": "Physics",
-   "unit": "Mass doubles",
-   "stem": "Mass doubles and velocity stays the same. What happens to momentum?",
-   "options": [
-    "It stays the same, because velocity has not changed",
-    "It halves, because mass is inversely related here",
-    "It doubles, because momentum is mass times velocity",
-    "It quadruples, because mass is squared in momentum"
-   ],
-   "answer": "C",
-   "why": "Momentum is linear in mass, so doubling the mass at fixed velocity doubles the momentum.",
-   "option_words": [
-    9,
-    8,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 4,
-   "course": "Physics",
-   "unit": "Speed doubles",
-   "stem": "Speed doubles while mass stays fixed. What happens to momentum?",
-   "options": [
-    "It quadruples, because momentum uses speed squared",
-    "It stays the same, because the mass is unchanged",
-    "It halves, because the time between impacts halves",
-    "It doubles, because mass times velocity goes up"
-   ],
-   "answer": "D",
-   "why": "p = mv is linear in velocity, so doubling v doubles p, though kinetic energy would quadruple.",
-   "option_words": [
-    7,
-    9,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 5,
-   "course": "Physics",
-   "unit": "Force doubles",
-   "stem": "Net force doubles on the same mass. What happens to acceleration?",
-   "options": [
-    "It doubles, because acceleration is proportional to force",
-    "It halves, because acceleration is proportional to mass",
-    "It stays the same, because mass has not changed",
-    "It quadruples, because force is squared in the law"
-   ],
-   "answer": "A",
-   "why": "Newton's second law says a = F/m, so at fixed mass doubling the net force doubles the acceleration.",
-   "option_words": [
-    8,
-    8,
-    9,
-    9
-   ]
-  },
-  {
-   "n": 6,
-   "course": "Physics",
-   "unit": "Mass doubles at same force",
-   "stem": "Mass doubles while the net force stays the same. Acceleration?",
-   "options": [
-    "It doubles, because acceleration is inversely proportional to mass",
-    "It halves, because acceleration is inversely proportional to mass",
-    "It stays the same, because the force has not changed",
-    "It quarters, because mass is squared in the law"
-   ],
-   "answer": "B",
-   "why": "a = F/m, so doubling m at fixed force halves the acceleration, which is the inverse proportionality.",
-   "option_words": [
-    9,
-    9,
-    10,
-    9
-   ]
-  },
-  {
-   "n": 7,
-   "course": "Physics",
-   "unit": "Same impulse, double mass",
-   "stem": "The same impulse acts on double the mass. What happens to the velocity change?",
-   "options": [
-    "It doubles, because change in velocity is impulse over mass",
-    "It stays the same, because the impulse has not changed",
-    "It halves, because change in velocity is impulse over mass",
-    "It quarters, because impulse is squared over mass"
-   ],
-   "answer": "C",
-   "why": "Δv = J/m, so the same impulse spread over twice the mass produces half the velocity change.",
-   "option_words": [
-    10,
-    10,
-    10,
-    8
-   ]
-  },
-  {
-   "n": 8,
-   "course": "Physics",
-   "unit": "Time halves at same impulse",
-   "stem": "Contact time halves while the impulse stays the same. Average force?",
-   "options": [
-    "It halves, because force is impulse over a shorter time",
-    "It stays the same, because the impulse has not changed",
-    "It quarters, because the time is squared in force",
-    "It doubles, because force is impulse over a shorter time"
-   ],
-   "answer": "D",
-   "why": "F = J/Δt, so halving the time for the same impulse doubles the average force on the object.",
-   "option_words": [
-    10,
-    10,
-    9,
-    10
-   ]
-  },
-  {
-   "n": 9,
-   "course": "Physics",
-   "unit": "Rebound vs stop",
-   "stem": "A ball stops on a wall. It rebounds instead at the same speed. Change in momentum?",
-   "options": [
-    "It doubles, because the velocity reverses and adds",
-    "It stays the same, because the speed is unchanged",
-    "It halves, because the ball just stops on the wall",
-    "It quadruples, because the speed is squared here"
-   ],
-   "answer": "A",
-   "why": "Stopping changes v from +v to 0; rebounding changes it from +v to −v, which is twice the change.",
-   "option_words": [
-    8,
-    9,
-    10,
-    8
-   ]
-  },
-  {
-   "n": 10,
-   "course": "Physics",
-   "unit": "Airbag removed",
-   "stem": "An airbag is removed from a car. Same crash, what happens to the force?",
-   "options": [
-    "It falls, because the stopping time becomes much shorter",
-    "It rises, because the stopping time becomes much shorter",
-    "It stays the same, because the momentum change is unchanged",
-    "It halves, because the car stops in less time"
-   ],
-   "answer": "B",
-   "why": "Without the airbag the occupant stops against a rigid surface in far less time, so the average force rises sharply.",
-   "option_words": [
-    9,
-    9,
-    10,
-    9
-   ]
-  },
-  {
-   "n": 11,
-   "course": "Physics",
-   "unit": "Crumple zone removed",
-   "stem": "A crumple zone is replaced by a rigid front end. Peak force?",
-   "options": [
-    "It falls, because the stopping time gets shorter",
-    "It stays the same, because the momentum change the same",
-    "It rises, because the stopping time gets shorter",
-    "It halves, because the crumple distance is zero now"
-   ],
-   "answer": "C",
-   "why": "A rigid front end ends the collision almost instantly, so the same momentum change produces a much larger peak force.",
-   "option_words": [
-    8,
-    10,
-    8,
-    9
-   ]
-  },
-  {
-   "n": 12,
-   "course": "Physics",
-   "unit": "Foam added",
-   "stem": "Foam is added to a helmet liner. Peak force on the head?",
-   "options": [
-    "It rises, because the foam lengthens the impact time",
-    "It stays the same, because the impulse is fixed",
-    "It doubles, because the foam halves the impact time",
-    "It falls, because the foam lengthens the impact time"
-   ],
-   "answer": "D",
-   "why": "The head still loses the same momentum, but the foam spreads that change over more time, so the peak force is smaller.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
-  },
-  {
-   "n": 13,
-   "course": "Physics",
-   "unit": "Friction removed",
-   "stem": "Friction is removed from the lab track. What happens to total momentum?",
-   "options": [
-    "It is conserved better, because the external force drops",
-    "It is lost faster, because the external force drops off",
-    "It stays the same, because friction never affected momentum",
-    "It doubles, because the carts can slide without stopping"
-   ],
-   "answer": "A",
-   "why": "Conservation is exact when the net outside force is zero, so removing friction brings the trial closer to it.",
-   "option_words": [
-    9,
-    10,
-    9,
-    9
-   ]
-  },
-  {
-   "n": 14,
-   "course": "Physics",
-   "unit": "No net external force",
-   "stem": "No net external force acts on a system. Total momentum is...",
-   "options": [
-    "Lost, because the objects collide and slow down",
-    "Conserved, because no outside force changes it",
-    "Doubled, because the objects push on one another",
-    "Zero, because every action has a mirror opposite"
-   ],
-   "answer": "B",
-   "why": "That is the conservation condition: internal forces cancel in pairs, so only an outside force can change total momentum.",
-   "option_words": [
-    8,
-    7,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 15,
-   "course": "Physics",
-   "unit": "Car speed doubles",
-   "stem": "A car doubles its speed. What happens to its momentum?",
-   "options": [
-    "It quadruples, because momentum depends on velocity squared",
-    "It stays the same, because the mass has not changed",
-    "It doubles, because momentum is proportional to velocity",
-    "It halves, because the stopping time also doubles"
-   ],
-   "answer": "C",
-   "why": "p = mv is linear in v, so doubling the speed doubles momentum; kinetic energy is the quantity that quadruples.",
-   "option_words": [
-    8,
-    10,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 16,
-   "course": "Physics",
-   "unit": "Rebound impulse",
-   "stem": "A ball rebounds off a wall instead of sticking. The impulse on the wall...",
-   "options": [
-    "Is smaller, because the ball ends at rest instead",
-    "Is the same, because the speed is unchanged both ways",
-    "Is zero, because the wall itself does not move",
-    "Is larger, because the velocity reverses its direction"
-   ],
-   "answer": "D",
-   "why": "A rebound reverses the velocity, so the change in momentum is larger than for a ball that simply stops.",
-   "option_words": [
-    9,
-    10,
-    9,
-    8
-   ]
-  },
-  {
-   "n": 17,
-   "course": "Physics",
-   "unit": "Half the time",
-   "stem": "The same momentum change happens in half the time. Average force?",
-   "options": [
-    "It doubles, because force is change in momentum over time",
-    "It halves, because force is change in momentum over time",
-    "It stays the same, because the momentum change is fixed",
-    "It quarters, because the time is halved in the formula"
-   ],
-   "answer": "A",
-   "why": "F = Δp/Δt, so the same momentum change delivered in half the time requires twice the average force.",
-   "option_words": [
-    10,
-    10,
-    10,
-    10
-   ]
-  },
-  {
-   "n": 18,
-   "course": "Physics",
-   "unit": "Force doubles, time fixed",
-   "stem": "If the force doubles while the contact time is unchanged, the impulse...",
-   "options": [
-    "It halves, because impulse is force times time",
-    "It doubles, because impulse is force times time",
-    "It stays the same, because the time has not changed",
-    "It quadruples, because force is squared in impulse"
-   ],
-   "answer": "B",
-   "why": "Impulse is force multiplied by time, so at fixed time doubling the force doubles the impulse delivered.",
-   "option_words": [
-    8,
-    8,
-    10,
-    8
-   ]
-  },
-  {
-   "n": 19,
-   "course": "Physics",
-   "unit": "Mass doubles, same stop",
-   "stem": "The ball's mass doubles, same speed and same stopping time. Average force?",
-   "options": [
-    "It halves, because the momentum change has doubled",
-    "It stays the same, because stopping time is unchanged",
-    "It doubles, because the momentum change has doubled",
-    "It quarters, because mass is squared in the formula"
-   ],
-   "answer": "C",
-   "why": "Twice the mass at the same speed needs twice the momentum change in the same time, so the average force doubles.",
-   "option_words": [
-    8,
-    9,
-    8,
-    9
-   ]
-  },
-  {
-   "n": 20,
-   "course": "Physics",
-   "unit": "Trial loses momentum",
-   "stem": "In a real trial the carts lose a little momentum. Best explanation?",
-   "options": [
-    "The law of conservation is simply wrong in this case",
-    "The carts lost mass during the collision with each other",
-    "Momentum is only conserved for perfectly elastic collisions",
-    "External forces such as friction, plus measurement error"
-   ],
-   "answer": "D",
-   "why": "Small losses come from friction and timing error, which is the explanation the excelling band expects.",
-   "option_words": [
-    10,
-    10,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 21,
-   "course": "Physics",
-   "unit": "Stick together",
-   "stem": "Two carts stick together after colliding. Their combined speed is...",
-   "options": [
-    "Less than the faster cart's speed before impact",
-    "Greater than the fastest cart's speed before impact",
-    "Equal to the fastest cart's speed before impact",
-    "Zero, because the collision cancels momentum entirely"
-   ],
-   "answer": "A",
-   "why": "The total momentum is now shared by a larger combined mass, so the final speed must be lower than the fastest input.",
-   "option_words": [
-    8,
-    8,
-    8,
-    7
-   ]
-  },
-  {
-   "n": 22,
-   "course": "Physics",
-   "unit": "Heavier at same speed",
-   "stem": "A heavier ball hits at the same speed. Momentum before the collision?",
-   "options": [
-    "It is the same, because the speed has not changed",
-    "It is larger, because momentum scales with mass",
-    "It is smaller, because heavier objects move more slowly",
-    "It quadruples, because mass is squared in momentum"
-   ],
-   "answer": "B",
-   "why": "At the same velocity, the heavier ball carries more momentum because p = mv is proportional to mass.",
-   "option_words": [
-    10,
-    8,
-    9,
-    8
-   ]
-  },
-  {
-   "n": 23,
-   "course": "Physics",
-   "unit": "Seatbelt removed",
-   "stem": "The seatbelt is removed from the crash test. Occupant's stopping time...",
-   "options": [
-    "Longer, so the average force on the body falls",
-    "Shorter, so the average force on the body falls",
-    "Shorter, so the average force on the body rises",
-    "Longer, so the average force on the body rises"
-   ],
-   "answer": "C",
-   "why": "Without the belt the occupant stops against the hard interior almost at once, so the force on the body rises.",
-   "option_words": [
-    9,
-    9,
-    9,
-    9
-   ]
-  },
-  {
-   "n": 24,
-   "course": "Physics",
-   "unit": "Stiffer material",
-   "stem": "A stiffer material replaces foam in the pad. Stopping time and force?",
-   "options": [
-    "Time longer, so force falls below the target",
-    "Time shorter, so force falls below the target",
-    "Time longer, so force rises above the target",
-    "Time shorter, so force rises above the target"
-   ],
-   "answer": "D",
-   "why": "Stiffer material deforms less, so the stop takes less time and the same momentum change produces a larger force.",
-   "option_words": [
-    8,
-    8,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 25,
-   "course": "Physics",
-   "unit": "Zero net force",
-   "stem": "If the net force on a moving object is zero, its velocity...",
-   "options": [
-    "Stays constant, because acceleration is zero",
-    "Becomes zero, because no net force acts",
-    "Increases, because forces always change motion",
-    "Decreases, because friction always acts on it"
-   ],
-   "answer": "A",
-   "why": "Zero net force means zero acceleration, which is dynamic equilibrium: the object keeps its constant velocity.",
-   "option_words": [
-    6,
-    7,
-    6,
-    7
-   ]
-  },
-  {
-   "n": 26,
-   "course": "Physics",
-   "unit": "Both double",
-   "stem": "Doubling the net force and doubling the mass at once gives...",
-   "options": [
-    "Double the acceleration, because force doubled first",
-    "The same acceleration, because both doubled together",
-    "Half the acceleration, because the mass doubled here",
-    "Four times the acceleration, because both squared here"
-   ],
-   "answer": "B",
-   "why": "a = F/m, so doubling both leaves the ratio unchanged and the acceleration is the same as before.",
-   "option_words": [
-    7,
-    7,
-    8,
-    8
-   ]
-  },
-  {
-   "n": 27,
-   "course": "Physics",
-   "unit": "Kinetic energy",
-   "stem": "A moving object has double the speed but same mass. Kinetic energy?",
-   "options": [
-    "Doubles, because kinetic energy scales with velocity",
-    "Stays the same, because the mass has not changed",
-    "Quadruples, because kinetic energy uses velocity squared",
-    "Halves, because the time to stop becomes shorter now"
-   ],
-   "answer": "C",
-   "why": "KE = ½mv², so doubling v multiplies kinetic energy by four, while momentum only doubles.",
-   "option_words": [
-    7,
-    9,
-    7,
-    9
-   ]
-  },
-  {
-   "n": 28,
-   "course": "Physics",
-   "unit": "Cart slows on floor",
-   "stem": "A rolling cart stops on the floor. Why does the total momentum fall?",
-   "options": [
-    "Momentum is never conserved when objects collide hard",
-    "The cart's mass is lost as it slows down",
-    "The floor's momentum cancels the cart's momentum completely",
-    "Friction is an external force acting on the cart"
-   ],
-   "answer": "D",
-   "why": "Friction from the floor is an outside force on the cart, so the system is not closed and its momentum changes.",
-   "option_words": [
-    8,
-    9,
-    8,
-    9
-   ]
-  },
-  {
-   "n": 29,
-   "course": "Physics",
-   "unit": "Egg drop fix",
-   "stem": "Which change would reduce the force on a falling egg most?",
-   "options": [
-    "More crush distance, so the stopping time increases",
-    "Less crush distance, so the stopping time decreases",
-    "A stiffer surface, so the collision ends more quickly",
-    "Less padding, so the egg stops sooner in the drop"
-   ],
-   "answer": "A",
-   "why": "More crush distance means a longer stopping time, and F = Δp/Δt gives a smaller average force.",
-   "option_words": [
-    8,
-    8,
-    9,
-    10
-   ]
-  },
-  {
-   "n": 30,
-   "course": "Physics",
-   "unit": "Equal and opposite",
-   "stem": "Two equal carts approach at +2 and −2 m/s and stick. Total momentum?",
-   "options": [
-    "Four, so the pair moves at 2 m/s forward",
-    "Zero, so the combined pair stays at rest",
-    "Two, so the pair moves at 1 m/s forward",
-    "Eight, so the pair moves at 4 m/s forward"
-   ],
-   "answer": "B",
-   "why": "The momenta cancel to zero before the collision, so the stuck-together pair must also have zero momentum.",
-   "option_words": [
-    9,
-    8,
-    9,
-    9
-   ]
-  },
-  {
-   "n": 31,
-   "course": "Physics",
-   "unit": "Impulse doubled",
-   "stem": "The impulse delivered to a ball is doubled. What happens to its Δv?",
-   "options": [
-    "Halves, because velocity change is impulse over mass",
-    "Stays the same, because mass is unchanged of course",
-    "Doubles, because velocity change is impulse over mass",
-    "Quadruples, because impulse is squared over mass"
-   ],
-   "answer": "C",
-   "why": "Δv = J/m, so doubling the impulse at the same mass doubles the change in velocity.",
-   "option_words": [
-    8,
-    9,
-    8,
-    7
-   ]
-  },
-  {
-   "n": 32,
-   "course": "Physics",
-   "unit": "Mass halved at same impulse",
-   "stem": "A ball's mass is halved, same impulse delivered. Its velocity change?",
-   "options": [
-    "Halves, because velocity change is impulse over mass",
-    "Stays the same, because impulse is unchanged either way",
-    "Quadruples, because mass entered the formula squared",
-    "Doubles, because velocity change is impulse over mass"
-   ],
-   "answer": "D",
-   "why": "Δv = J/m, so halving the mass while delivering the same impulse doubles the velocity change.",
-   "option_words": [
-    8,
-    9,
-    7,
-    8
-   ]
-  },
-  {
-   "n": 33,
-   "course": "Physics",
-   "unit": "Bent knees",
-   "stem": "Why does bending your knees soften a landing?",
-   "options": [
-    "It lengthens the stopping time, lowering average force",
-    "It shortens the stopping time, lowering average force",
-    "It reduces your momentum before the feet touch",
-    "It increases the impulse so the force spreads out"
-   ],
-   "answer": "A",
-   "why": "The landing still removes the same momentum; bending the knees spreads that change over more time.",
-   "option_words": [
-    8,
-    8,
-    8,
-    9
+   "set": 4,
+   "generated": "2026-12-21",
+   "questions": [
+    {
+     "n": 1,
+     "course": "Physics",
+     "unit": "Momentum: multi-step",
+     "stem": "A 1,200 kg car accelerates from rest to 25 m/s in 20 s. What is its final momentum?",
+     "options": [
+      "30,000 kg·m/s forward",
+      "60,000 kg·m/s forward",
+      "1,500 kg·m/s forward",
+      "48,000 kg·m/s forward"
+     ],
+     "answer": "A",
+     "why": "Momentum is p = mv = 1,200 kg × 25 m/s = 30,000 kg·m/s, in the direction of motion."
+    },
+    {
+     "n": 2,
+     "course": "Physics",
+     "unit": "Impulse: force-time graph",
+     "stem": "A force-time graph shows a constant 40 N acting on a cart for 0.5 s. What impulse does the cart receive?",
+     "options": [
+      "80 N·s",
+      "20 N·s",
+      "2.0 N·s",
+      "8.0 N·s"
+     ],
+     "answer": "B",
+     "why": "Impulse is the area under a force-time graph: J = FΔt = 40 N × 0.5 s = 20 N·s."
+    },
+    {
+     "n": 3,
+     "course": "Physics",
+     "unit": "Rebound: sign change",
+     "stem": "A 0.2 kg ball hits a wall at 6 m/s and rebounds at 4 m/s. Taking toward the wall as positive, what is its change in momentum?",
+     "options": [
+      "−0.4 kg·m/s",
+      "+2.0 kg·m/s",
+      "−2.0 kg·m/s",
+      "−1.6 kg·m/s"
+     ],
+     "answer": "C",
+     "why": "p_i = 0.2 × 6 = +1.2 and p_f = 0.2 × (−4) = −0.8, so Δp = −0.8 − 1.2 = −2.0 kg·m/s."
+    },
+    {
+     "n": 4,
+     "course": "Physics",
+     "unit": "Impulse: average force",
+     "stem": "A 65 kg passenger at 14 m/s stops in 0.10 s during a crash. What average force acts on the passenger?",
+     "options": [
+      "910 N",
+      "6,500 N",
+      "12,000 N",
+      "9,100 N"
+     ],
+     "answer": "D",
+     "why": "F = mΔv/Δt = 65 × 14 / 0.10 = 9,100 N."
+    },
+    {
+     "n": 5,
+     "course": "Physics",
+     "unit": "Conservation: two moving carts",
+     "stem": "A 3 kg cart at 4 m/s east hits a 5 kg cart at 1 m/s west. What is their combined momentum before the collision, taking east as positive?",
+     "options": [
+      "7 kg·m/s east",
+      "17 kg·m/s east",
+      "5 kg·m/s east",
+      "1 kg·m/s east"
+     ],
+     "answer": "A",
+     "why": "p = 3(4) + 5(−1) = 12 − 5 = 7 kg·m/s, still positive, so east."
+    },
+    {
+     "n": 6,
+     "course": "Physics",
+     "unit": "Conservation: two moving carts",
+     "stem": "The 3 kg cart at 4 m/s east and 5 kg cart at 1 m/s west lock together after colliding. What is their shared velocity, east positive?",
+     "options": [
+      "0.5 m/s east",
+      "0.875 m/s east",
+      "1.25 m/s east",
+      "2.5 m/s west"
+     ],
+     "answer": "B",
+     "why": "Total p = 7 kg·m/s east and total mass is 8 kg, so v = 7/8 = 0.875 m/s east."
+    },
+    {
+     "n": 7,
+     "course": "Physics",
+     "unit": "Impulse: two-stage",
+     "stem": "A 2 kg object starts from rest and a constant 10 N force acts on it for 3 s. What is its final speed?",
+     "options": [
+      "30 m/s",
+      "6.7 m/s",
+      "15 m/s",
+      "60 m/s"
+     ],
+     "answer": "C",
+     "why": "J = FΔt = 10 × 3 = 30 N·s, so Δv = J/m = 30/2 = 15 m/s."
+    },
+    {
+     "n": 8,
+     "course": "Physics",
+     "unit": "Momentum: kinetic energy link",
+     "stem": "Two identical balls move at 3 m/s and 6 m/s. How many times larger is the faster ball's momentum?",
+     "options": [
+      "Four times larger",
+      "Six times larger",
+      "Fifty percent larger",
+      "Two times larger"
+     ],
+     "answer": "D",
+     "why": "Momentum is linear in speed (p = mv), so doubling speed doubles p; kinetic energy would quadruple."
+    },
+    {
+     "n": 9,
+     "course": "Physics",
+     "unit": "Impulse: crumple zone",
+     "stem": "A car's crumple zone extends the crash contact time from 0.02 s to 0.10 s. For the same momentum change, the average force becomes:",
+     "options": [
+      "One fifth as large",
+      "Five times as large",
+      "Twice as large",
+      "The same size"
+     ],
+     "answer": "A",
+     "why": "F = Δp/Δt: the momentum change is fixed, so multiplying time by 5 divides force by 5."
+    },
+    {
+     "n": 10,
+     "course": "Physics",
+     "unit": "Newton's second law: data",
+     "stem": "A net force of 18 N acts on a 6 kg box from rest for 2 s. What is the box's speed after the 2 s?",
+     "options": [
+      "3 m/s",
+      "6 m/s",
+      "12 m/s",
+      "36 m/s"
+     ],
+     "answer": "B",
+     "why": "a = F/m = 18/6 = 3 m/s², then v = at = 3 × 2 = 6 m/s."
+    },
+    {
+     "n": 11,
+     "course": "Physics",
+     "unit": "Elastic: kinetic energy",
+     "stem": "A 2 kg cart at 3 m/s hits a stationary 2 kg cart and bounces straight back at 3 m/s while the other moves off at 3 m/s. Which statement is true?",
+     "options": [
+      "Momentum conserved, kinetic energy lost",
+      "Kinetic energy conserved, momentum lost",
+      "Both momentum and kinetic energy are conserved",
+      "Neither momentum nor kinetic energy conserved"
+     ],
+     "answer": "C",
+     "why": "Equal masses swapping velocities keeps total p = 6 kg·m/s and total KE = 9 J, so the collision is elastic."
+    },
+    {
+     "n": 12,
+     "course": "Physics",
+     "unit": "Impulse: minimum time",
+     "stem": "A 0.25 kg ball travels at 12 m/s and must be stopped with a force no larger than 60 N. What is the minimum stopping time?",
+     "options": [
+      "0.005 s",
+      "0.10 s",
+      "0.50 s",
+      "0.050 s"
+     ],
+     "answer": "D",
+     "why": "Δp = 0.25 × 12 = 3.0 kg·m/s; t = Δp/F = 3.0/60 = 0.050 s."
+    },
+    {
+     "n": 13,
+     "course": "Physics",
+     "unit": "Conservation: recoil",
+     "stem": "A 5 kg rifle fires a 0.025 kg bullet at 400 m/s. What is the rifle's recoil speed?",
+     "options": [
+      "2.0 m/s",
+      "0.2 m/s",
+      "4.0 m/s",
+      "10 m/s"
+     ],
+     "answer": "A",
+     "why": "m_b v_b = m_r v_r gives 0.025 × 400 = 10 kg·m/s, so v_r = 10/5 = 2.0 m/s backward."
+    },
+    {
+     "n": 14,
+     "course": "Physics",
+     "unit": "Impulse: graph reading",
+     "stem": "A force-time graph for a kick is a triangle rising from 0 N to a peak of 200 N over 0.02 s and falling back to 0 N. What impulse is delivered?",
+     "options": [
+      "4.0 N·s",
+      "2.0 N·s",
+      "1.0 N·s",
+      "0.50 N·s"
+     ],
+     "answer": "B",
+     "why": "Area of a triangle = ½ × base × height = ½ × 0.02 s × 200 N = 2.0 N·s."
+    },
+    {
+     "n": 15,
+     "course": "Physics",
+     "unit": "Impulse: rebound vs stop",
+     "stem": "A 0.5 kg ball arrives at a wall at 8 m/s. Compared with catching it dead, how much extra impulse does rebounding at 8 m/s require?",
+     "options": [
+      "2.0 N·s more",
+      "8.0 N·s more",
+      "4.0 N·s more",
+      "No extra impulse"
+     ],
+     "answer": "C",
+     "why": "Stopping needs 0.5 × 8 = 4.0 N·s; rebounding needs 0.5 × 16 = 8.0 N·s, so the rebound adds 4.0 N·s."
+    },
+    {
+     "n": 16,
+     "course": "Physics",
+     "unit": "Newton's third law: pair",
+     "stem": "A book rests on a table. Which pair is the Newton's third-law action-reaction pair?",
+     "options": [
+      "Earth pulls book down; table pushes book up",
+      "Book pushes down on table; Earth pulls book down",
+      "Table pushes up on book; table pushes down on floor",
+      "Book pushes down on table; table pushes up on book"
+     ],
+     "answer": "D",
+     "why": "Third-law pairs are the same interaction on two different objects, so it is the book-table contact pair."
+    },
+    {
+     "n": 17,
+     "course": "Physics",
+     "unit": "Conservation: data table",
+     "stem": "Before a collision the system's momentum is +12 kg·m/s; after it is +12 kg·m/s. Which conclusion is best supported?",
+     "options": [
+      "Total momentum is conserved in the collision",
+      "Kinetic energy is also conserved",
+      "The collision is perfectly inelastic",
+      "The system's total mass must have decreased"
+     ],
+     "answer": "A",
+     "why": "Equal total momentum before and after supports conservation of momentum; it says nothing about kinetic energy."
+    },
+    {
+     "n": 18,
+     "course": "Physics",
+     "unit": "Impulse: stiffer padding",
+     "stem": "A pad is replaced by a stiffer material that shortens the stopping time from 0.08 s to 0.04 s. For the same impact, the average force:",
+     "options": [
+      "Halves",
+      "Doubles",
+      "Stays the same",
+      "Quadruples"
+     ],
+     "answer": "B",
+     "why": "F = Δp/Δt, so cutting the time in half doubles the average force."
+    },
+    {
+     "n": 19,
+     "course": "Physics",
+     "unit": "Momentum: unit analysis",
+     "stem": "A calculation gives an impulse of 25 N·s. Which quantity is that equivalent to?",
+     "options": [
+      "25 kg·m/s²",
+      "25 J",
+      "25 kg·m/s",
+      "25 N/m"
+     ],
+     "answer": "C",
+     "why": "1 N·s = 1 kg·m/s² × s = 1 kg·m/s, so an impulse in N·s equals a change in momentum."
+    },
+    {
+     "n": 20,
+     "course": "Physics",
+     "unit": "Conservation: stick together",
+     "stem": "A 1 kg cart at 3 m/s hits a 2 kg cart at rest and they stick together. What is their final speed?",
+     "options": [
+      "1.5 m/s",
+      "2.0 m/s",
+      "0.5 m/s",
+      "1.0 m/s"
+     ],
+     "answer": "D",
+     "why": "p = 1 × 3 = 3 kg·m/s; total mass 3 kg; v = 3/3 = 1.0 m/s."
+    },
+    {
+     "n": 21,
+     "course": "Physics",
+     "unit": "Momentum: zero net force",
+     "stem": "A moving cart feels a net external force of zero for 5 s. What happens to its momentum and velocity?",
+     "options": [
+      "Both stay constant",
+      "Momentum stays constant",
+      "Both increase steadily",
+      "Both decrease steadily"
+     ],
+     "answer": "A",
+     "why": "Zero net external force means no impulse, so p = mv and v stay constant."
+    },
+    {
+     "n": 22,
+     "course": "Physics",
+     "unit": "Impulse: airbag force",
+     "stem": "A 1,000 kg car at 20 m/s crashes and its airbag stops the driver in 0.40 s. What average force does the driver experience?",
+     "options": [
+      "5,000 N",
+      "50,000 N",
+      "20,000 N",
+      "200,000 N"
+     ],
+     "answer": "B",
+     "why": "F = mΔv/Δt = 1,000 × 20 / 0.40 = 50,000 N."
+    },
+    {
+     "n": 23,
+     "course": "Physics",
+     "unit": "Newton's second law: combined change",
+     "stem": "The net force on a cart is tripled while its mass is also tripled. What happens to its acceleration?",
+     "options": [
+      "It triples",
+      "It becomes one third",
+      "It stays the same",
+      "It becomes nine times larger"
+     ],
+     "answer": "C",
+     "why": "a = F/m; multiplying both numerator and denominator by 3 leaves a unchanged."
+    },
+    {
+     "n": 24,
+     "course": "Physics",
+     "unit": "Kinetic energy: speed doubling",
+     "stem": "A car doubles its speed. What happens to its momentum and kinetic energy?",
+     "options": [
+      "Momentum quadruples, kinetic energy doubles",
+      "Both double",
+      "Both quadruple",
+      "Momentum doubles, kinetic energy quadruples"
+     ],
+     "answer": "D",
+     "why": "p = mv is linear in v; KE = ½mv² is quadratic, so doubling v gives 2p and 4KE."
+    },
+    {
+     "n": 25,
+     "course": "Physics",
+     "unit": "Impulse: walker stop",
+     "stem": "A 70 kg walker at 1.4 m/s is stopped by a wall in 0.35 s. What average force does the wall exert?",
+     "options": [
+      "280 N",
+      "28 N",
+      "98 N",
+      "980 N"
+     ],
+     "answer": "A",
+     "why": "Δp = 70 × 1.4 = 98 kg·m/s; F = 98/0.35 = 280 N."
+    },
+    {
+     "n": 26,
+     "course": "Physics",
+     "unit": "Conservation: explosion",
+     "stem": "A 3 kg block at rest explodes into a 1 kg piece moving east at 6 m/s and a 2 kg piece. What is the 2 kg piece's velocity?",
+     "options": [
+      "3 m/s east",
+      "3 m/s west",
+      "6 m/s west",
+      "12 m/s west"
+     ],
+     "answer": "B",
+     "why": "Initial p = 0, so 1(6) + 2(v) = 0 gives v = −3 m/s, i.e. 3 m/s west."
+    },
+    {
+     "n": 27,
+     "course": "Physics",
+     "unit": "Impulse: opposing force",
+     "stem": "A 4 kg object moving at 5 m/s east is struck by a 20 N force pointing west for 2 s. What is its final velocity?",
+     "options": [
+      "+5 m/s",
+      "0 m/s",
+      "−5 m/s",
+      "−10 m/s"
+     ],
+     "answer": "C",
+     "why": "J = −20 × 2 = −40 N·s, so Δv = −10 m/s and v_f = 5 − 10 = −5 m/s."
+    },
+    {
+     "n": 28,
+     "course": "Physics",
+     "unit": "Momentum: solve for mass",
+     "stem": "An object with 45 kg·m/s of momentum is moving at 9 m/s. What is its mass?",
+     "options": [
+      "0.2 kg",
+      "405 kg",
+      "4.0 kg",
+      "5.0 kg"
+     ],
+     "answer": "D",
+     "why": "m = p/v = 45 / 9 = 5.0 kg."
+    },
+    {
+     "n": 29,
+     "course": "Physics",
+     "unit": "Impulse: compare cases",
+     "stem": "Two identical balls hit a wall at the same speed. Ball 1 sticks; ball 2 rebounds at the same speed. Which ball receives the larger impulse, and by what factor?",
+     "options": [
+      "Ball 2, by a factor of two",
+      "Ball 1, by a factor of two",
+      "Both receive the same impulse",
+      "Ball 2, by a factor of four"
+     ],
+     "answer": "A",
+     "why": "Sticking changes momentum by mv; rebounding changes it by 2mv, so ball 2 gets twice the impulse."
+    },
+    {
+     "n": 30,
+     "course": "Physics",
+     "unit": "Newton's first law: constant velocity",
+     "stem": "A package slides at constant velocity across a frictionless floor. Which statement describes the forces on it?",
+     "options": [
+      "A forward force keeps it moving at constant speed",
+      "Net force is zero because velocity is constant",
+      "Net force is forward and constant",
+      "The normal force on the package is zero"
+     ],
+     "answer": "B",
+     "why": "Constant velocity means zero acceleration, so Newton's first law requires zero net force."
+    },
+    {
+     "n": 31,
+     "course": "Physics",
+     "unit": "Conservation: sign convention",
+     "stem": "Two carts collide. Afterward, the combined velocity is −1.5 m/s when east is positive. What does the negative sign mean?",
+     "options": [
+      "They move 1.5 m/s east",
+      "The collision lost momentum",
+      "They move 1.5 m/s west",
+      "The total momentum is negative and decreasing"
+     ],
+     "answer": "C",
+     "why": "With east positive, a negative velocity points west; the sign encodes direction, not loss."
+    },
+    {
+     "n": 32,
+     "course": "Physics",
+     "unit": "Impulse: arrow launch",
+     "stem": "A 0.10 kg arrow reaches 30 m/s from a bow in 0.015 s. What average force does the bow apply?",
+     "options": [
+      "20 N",
+      "45 N",
+      "450 N",
+      "200 N"
+     ],
+     "answer": "D",
+     "why": "Δp = 0.10 × 30 = 3.0 kg·m/s; F = 3.0/0.015 = 200 N."
+    },
+    {
+     "n": 33,
+     "course": "Physics",
+     "unit": "Conservation: equal opposite",
+     "stem": "A 2 kg cart at 3 m/s east collides with a 4 kg cart at 1.5 m/s west and they stick together. What is the final velocity?",
+     "options": [
+      "0 m/s",
+      "0.5 m/s east",
+      "1.5 m/s east",
+      "0.75 m/s west"
+     ],
+     "answer": "A",
+     "why": "p = 2(3) + 4(−1.5) = 6 − 6 = 0 kg·m/s, so the stuck pair is at rest."
+    }
    ]
   }
  ]
