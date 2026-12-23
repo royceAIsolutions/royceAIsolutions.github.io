@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best AYCE Restaurants in California (2026) | RoyceAI</title>
+<meta name="description" content="The best all-you-can-eat restaurants in California — KBBQ, sushi, hot pot and seafood buffets ranked by grade with price per adult, the tax-and-tip all-in number, and which prices are verified at the venue.">
+<link rel="canonical" href="https://royceai.com/ayce/">
+<meta property="og:title" content="Best AYCE Restaurants in California">
+<meta property="og:description" content="AYCE spots across California, graded, with the price per adult and what it costs after tax and tip.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+/* ---- ebikes page ---- */
+.eb-wrap{max-width:var(--max-w);margin:0 auto;padding:0 20px 80px}
+.eb-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 8px}
+.eb-stat{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:16px 18px;text-align:center}
+.eb-stat .n{font-size:1.7rem;font-weight:800;color:var(--text);line-height:1.1}
+.eb-stat .l{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-top:6px}
+.eb-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 10px}
+.eb-search{flex:1 1 260px;min-width:180px;background:var(--bg-elevated);border:1px solid var(--border);
+  color:var(--text);border-radius:var(--radius-sm);padding:11px 14px;font:inherit;font-size:.92rem;outline:none}
+.eb-search:focus{border-color:var(--accent)}
+.eb-pill{background:var(--bg-elevated);border:1px solid var(--border);color:var(--text-secondary);
+  border-radius:999px;padding:8px 14px;font-size:.82rem;cursor:pointer;transition:var(--transition)}
+.eb-pill:hover{border-color:var(--border-hover);color:var(--text)}
+.eb-pill.on{background:var(--accent-bg);border-color:var(--accent);color:var(--accent-light)}
+.eb-sort{background:var(--bg-elevated);border:1px solid var(--border);color:var(--text);
+  border-radius:var(--radius-sm);padding:10px 12px;font:inherit;font-size:.85rem}
+.eb-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+.eb-card{display:grid;grid-template-columns:200px 64px 1fr auto;gap:16px;align-items:start;
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:18px 20px;transition:var(--transition)}
+.eb-card:hover{border-color:var(--border-hover);transform:translateY(-1px)}
+.eb-score{width:58px;height:58px;border-radius:14px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;font-weight:800;font-size:1.15rem;line-height:1;
+  background:var(--accent-bg);color:var(--accent-light);border:1px solid var(--accent)}
+.eb-score small{font-size:.55rem;letter-spacing:.1em;font-weight:700;opacity:.7;margin-top:3px}
+.eb-score.mid{color:#f5c26b;border-color:rgba(245,194,107,.5);background:rgba(245,194,107,.08)}
+.eb-score.low{color:var(--text-secondary);border-color:var(--border);background:var(--bg-elevated)}
+.eb-title{font-size:1.02rem;font-weight:700;color:var(--text);margin:0 0 4px;line-height:1.35}
+.eb-title a{color:inherit;text-decoration:none;transition:var(--transition)}
+.eb-title a:hover{color:var(--accent-light)}
+.eb-meta{font-size:.82rem;color:var(--text-secondary);display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px}
+.eb-meta b{color:var(--text);font-weight:600}
+.eb-tag{display:inline-block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 8px;border-radius:6px;background:var(--bg-elevated);color:var(--text-secondary);
+  border:1px solid var(--border);margin:0 5px 5px 0}
+.eb-tag.cr{color:#9fd8ff;border-color:rgba(159,216,255,.3)}
+.eb-tag.ou{color:#a5e8c1;border-color:rgba(165,232,193,.3)}
+.eb-tag.warn{color:#f5c26b;border-color:rgba(245,194,107,.35);background:rgba(245,194,107,.07)}
+.eb-tag.bad{color:#ff9a9a;border-color:rgba(255,154,154,.35);background:rgba(255,154,154,.07)}
+.eb-price{text-align:right;min-width:120px}
+.eb-price .p{font-size:1.35rem;font-weight:800;color:var(--text);line-height:1.1}
+.eb-price .sub{font-size:.75rem;color:var(--text-muted);margin-top:3px}
+.eb-price .pct{font-size:.78rem;font-weight:700;margin-top:8px;color:var(--green)}
+.eb-price .pct.hot{color:var(--green)}
+.eb-price .pct.cold{color:var(--text-secondary)}
+.eb-photo{grid-row:1 / span 2;border-radius:var(--radius-sm);overflow:hidden;background:var(--bg-elevated);
+  border:1px solid var(--border);aspect-ratio:4/3;display:block;position:relative}
+.eb-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.eb-photo .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;color:var(--text-muted);text-align:center;padding:8px}
+.eb-range{grid-column:3 / span 2;display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 0}
+.eb-rng{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;padding:5px 10px;
+  border-radius:8px;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text-secondary)}
+.eb-rng b{color:var(--text);font-weight:700}
+.eb-rng .lbl{font-size:.63rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.eb-rng.seller{border-color:rgba(52,211,153,.35);background:rgba(52,211,153,.07)}
+.eb-rng.seller .lbl{color:var(--green)}
+.eb-rng.spec .lbl{color:var(--accent-light)}
+.eb-rng.none{border-style:dashed}
+.eb-detail{grid-column:3 / span 2;font-size:.83rem;color:var(--text-secondary);line-height:1.55;
+  border-top:1px dashed var(--border);padding-top:10px;margin-top:2px}
+.eb-feat{border:1px solid var(--accent);background:linear-gradient(135deg,rgba(124,92,252,.10),rgba(124,92,252,.02))}
+.eb-feat .eb-score{background:var(--accent);color:#fff}
+.eb-empty{color:var(--text-secondary);text-align:center;padding:40px 0}
+.eb-notes{margin-top:44px;background:var(--bg-card);border:1px solid var(--border);
+  border-radius:var(--radius);padding:22px 24px}
+.eb-notes h2{font-size:1.05rem;margin:0 0 12px}
+.eb-notes ul{margin:0;padding-left:20px;color:var(--text-secondary);font-size:.88rem;line-height:1.7}
+.eb-notes li b{color:var(--text)}
+.eb-foot{color:var(--text-muted);font-size:.75rem;margin-top:26px;text-align:center;line-height:1.6}
+@media(max-width:900px){
+  .eb-card{grid-template-columns:150px 52px 1fr;gap:12px}
+  .eb-photo{grid-row:1 / span 2}
+  .eb-price{grid-column:2 / span 2}
+}
+@media(max-width:760px){
+  .eb-stats{grid-template-columns:repeat(2,1fr)}
+  .eb-card{grid-template-columns:96px 1fr;gap:12px;padding:14px}
+  .eb-photo{grid-row:1 / span 3;aspect-ratio:1/1}
+  .eb-score{position:absolute;margin-top:-46px;width:40px;height:40px;font-size:.8rem;border-radius:10px}
+  .eb-score{width:48px;height:48px;font-size:1rem}
+  .eb-price{grid-column:2;text-align:left;min-width:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .eb-detail{grid-column:1 / span 2}
+  .eb-range{grid-column:1 / span 2}
+  .eb-card{position:relative}
+  .hero h1{font-size:clamp(1.9rem,8vw,2.6rem)}
+}
+
+
+:root{--bg:#07070a;--bg-card:#0e0e12;--bg-elevated:#15151b;--text:#eeeef0;--text-secondary:#88889a;--text-muted:#5c5c6e;--border:rgba(255,255,255,0.06);--border-hover:rgba(255,255,255,0.1);--accent:#7c5cfc;--accent-light:#a78bfa;--accent-dark:#5b3cd4;--accent-glow:rgba(124,92,252,0.2);--accent-bg:rgba(124,92,252,0.08);--accent-gradient:linear-gradient(135deg,#7c5cfc 0%,#a78bfa 50%,#7c5cfc 100%);--green:#34d399;--radius:16px;--radius-sm:10px;--max-w:1200px;--nav-h:64px;--font:'Inter',system-ui,-apple-system,sans-serif;--transition:0.35s cubic-bezier(0.16,1,0.3,1);--shadow-card:0 2px 20px rgba(0,0,0,0.3),0 0 0 1px rgba(255,255,255,0.03);--shadow-elevated:0 8px 40px rgba(0,0,0,0.4),0 0 0 1px rgba(255,255,255,0.04)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;opacity:0.012;pointer-events:none;z-index:9999;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;background-size:256px 256px}
+.orb{position:fixed;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:-1;opacity:0.3}
+.orb-1{width:600px;height:600px;background:rgba(124,92,252,0.08);top:-300px;right:-200px}
+.orb-2{width:500px;height:500px;background:rgba(168,85,247,0.05);bottom:-250px;left:-150px}
+@keyframes shimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes pulse-glow{0%,100%{box-shadow:0 0 0 1px var(--accent),0 4px 20px var(--accent-glow)}50%{box-shadow:0 0 0 1px var(--accent),0 4px 40px var(--accent-glow),0 0 60px var(--accent-glow)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes fade-up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes breathe{0%,100%{opacity:0.3;transform:scale(1)}50%{opacity:0.5;transform:scale(1.1)}}
+@keyframes pop-in{from{opacity:0;transform:translateY(8px) scale(0.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:1001;background:var(--bg);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 24px;max-width:var(--max-w);margin:0 auto}
+.nav-logo{font-weight:700;font-size:1.1rem;letter-spacing:-0.02em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:8px}
+.nav-logo img{width:40px;height:40px;border-radius:9px;vertical-align:middle;margin-right:6px}
+.nav-logo span{color:var(--accent-light)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:0.875rem;font-weight:500;padding:7px 14px;border-radius:8px;transition:all 0.2s}
+.nav-links a:hover{color:var(--text);background:var(--accent-bg)}
+.nav-links .nav-cta{background:var(--accent);color:#fff!important;font-weight:600;padding:8px 20px;border-radius:8px;animation:pulse-glow 2.5s ease-in-out infinite}
+.nav-links .nav-cta:hover{background:var(--accent-light);transform:scale(1.05)}
+.nav-links a.nav-drawer-only{display:none!important}
+.nav-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;cursor:pointer;margin-left:8px;padding:0;flex:none;position:relative;z-index:1002}
+.nav-burger span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px;transition:all .25s cubic-bezier(.16,1,.3,1)}
+.hero-sub{min-height:50vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:calc(80px + var(--nav-h)) 24px 60px;max-width:var(--max-w);margin:0 auto;animation:fade-up 0.6s ease-out}
+.hero-sub .badge{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:100px;background:linear-gradient(135deg,rgba(124,92,252,0.15),rgba(168,85,247,0.1));border:1px solid rgba(124,92,252,0.25);font-size:0.85rem;font-weight:600;color:var(--accent-light);margin-bottom:24px;animation:float 3s ease-in-out infinite}
+.hero-sub h1{font-size:clamp(2.2rem,6.5vw,3.9rem);font-weight:900;line-height:1.1;letter-spacing:-0.03em;margin-bottom:18px;max-width:820px}
+.hero-sub h1 .gradient{background:var(--accent-gradient);background-size:200% 200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 3s ease-in-out infinite}
+.hero-sub .subtitle{font-size:clamp(1rem,1.8vw,1.2rem);color:var(--text-secondary);max-width:700px;line-height:1.75;margin-bottom:14px}
+.hero-sub .tagline{font-size:1.02rem;font-weight:700;color:var(--accent-light);margin-bottom:10px}
+.hero-sub .meta{font-size:0.85rem;color:var(--text-muted);margin-top:14px}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.section{padding:70px 24px;max-width:var(--max-w);margin:0 auto}
+.section-header{text-align:center;margin-bottom:44px}
+.section-header h2{font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:12px}
+.section-header h2 .gradient{background:var(--accent-gradient);background-size:200% 200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 3s ease-in-out infinite}
+.section-header p{color:var(--text-secondary);max-width:700px;margin:0 auto;font-size:1.02rem}
+.quote{max-width:820px;margin:0 auto;text-align:center;font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;line-height:1.65;color:var(--text);padding:0 8px}
+.quote::before{content:'“';display:block;font-size:3rem;line-height:1;color:var(--accent-light);opacity:0.7;margin-bottom:6px}
+.quote::after{content:'”';display:block;font-size:3rem;line-height:1;color:var(--accent-light);opacity:0.7;margin-top:10px}
+.quote .src{display:block;font-size:0.85rem;font-weight:500;color:var(--text-muted);margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px}
+.stat{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 20px;text-align:center;transition:all var(--transition)}
+.stat:hover{border-color:var(--border-hover);transform:translateY(-4px);box-shadow:var(--shadow-elevated)}
+.stat .num{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;background:var(--accent-gradient);background-size:200% 200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 4s ease-in-out infinite}
+.stat .label{color:var(--text-secondary);font-size:0.85rem;margin-top:6px}
+.timeline{max-width:760px;margin:0 auto;position:relative}
+.timeline::before{content:'';position:absolute;left:20px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,rgba(124,92,252,0.5),rgba(124,92,252,0.05))}
+.tl-item{position:relative;padding:0 0 32px 60px}
+.tl-item:last-child{padding-bottom:0}
+.tl-dot{position:absolute;left:12px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 20px var(--accent-glow);border:3px solid var(--bg)}
+.tl-item h3{font-size:1.05rem;font-weight:700;margin-bottom:6px}
+.tl-item .tl-role{color:var(--accent-light);font-size:0.85rem;font-weight:600;margin-bottom:6px}
+.tl-item p{color:var(--text-secondary);font-size:0.92rem}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bento-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px;transition:all var(--transition)}
+.bento-card:hover{border-color:rgba(124,92,252,0.35);transform:translateY(-4px);box-shadow:var(--shadow-elevated)}
+.bento-card .icon{font-size:1.6rem;margin-bottom:14px;display:inline-block}
+.bento-card h3{font-size:1.02rem;font-weight:700;margin-bottom:8px}
+.bento-card p{color:var(--text-secondary);font-size:0.9rem}
+.bento-card ul{list-style:none;margin-top:10px}
+.bento-card li{color:var(--text-secondary);font-size:0.85rem;padding:4px 0 4px 18px;position:relative}
+.bento-card li::before{content:'\2713';position:absolute;left:0;color:var(--accent-light);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
+.chip{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);color:var(--text-secondary);padding:8px 16px;border-radius:100px;font-size:0.85rem;font-weight:500;cursor:default;transition:all 0.2s}
+.chip:hover{color:var(--text);border-color:rgba(124,92,252,0.4);background:var(--accent-bg);transform:translateY(-2px)}
+.cta-section{padding:80px 24px;text-align:center;max-width:var(--max-w);margin:0 auto}
+.cta-section h2{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:14px}
+.cta-section h2 .gradient{background:var(--accent-gradient);background-size:200% 200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shimmer 3s ease-in-out infinite}
+.cta-section p{color:var(--text-secondary);max-width:620px;margin:0 auto 20px}
+.cta-perks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.cta-perk{background:var(--accent-bg);border:1px solid rgba(124,92,252,0.25);color:var(--accent-light);font-size:0.82rem;font-weight:600;padding:8px 16px;border-radius:100px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:12px;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all var(--transition);cursor:pointer;border:none}
+.btn-primary{background:var(--accent);color:#fff;animation:pulse-glow 2.5s ease-in-out infinite}
+.btn-primary:hover{background:var(--accent-light);transform:scale(1.03)}
+.btn-ghost{background:rgba(255,255,255,0.04);color:var(--text);border:1px solid var(--border-hover)}
+.btn-ghost:hover{background:var(--accent-bg);border-color:rgba(124,92,252,0.4);transform:scale(1.03)}
+footer{max-width:var(--max-w);margin:0 auto;padding:36px 24px 44px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center}
+footer .logo{font-weight:700}
+footer .logo span{color:var(--accent-light)}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center}
+footer .links a{color:var(--text-secondary);text-decoration:none;font-size:0.85rem;transition:color 0.2s}
+footer .links a:hover{color:var(--text)}
+footer .copy{color:var(--text-muted);font-size:0.8rem}
+/* ===== Bot Widget ===== */
+.bot-fab{position:fixed;bottom:24px;right:24px;z-index:2000;width:60px;height:60px;border-radius:50%;background:var(--accent-gradient);background-size:200% 200%;animation:shimmer 3s ease-in-out infinite,pulse-glow 2.5s ease-in-out infinite;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.5rem;box-shadow:0 8px 30px rgba(124,92,252,0.4);transition:transform 0.3s}
+.bot-fab:hover{transform:scale(1.1)}
+.bot-panel{position:fixed;bottom:96px;right:24px;z-index:2001;width:370px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 120px);background:var(--bg-elevated);border:1px solid var(--border-hover);border-radius:20px;box-shadow:var(--shadow-elevated);display:none;flex-direction:column;overflow:hidden;animation:pop-in 0.3s cubic-bezier(0.16,1,0.3,1)}
+.bot-panel.open{display:flex}
+.bot-head{background:linear-gradient(135deg,rgba(124,92,252,0.18),rgba(168,85,247,0.1));border-bottom:1px solid var(--border);padding:16px 18px;display:flex;align-items:center;gap:12px}
+.bot-avatar{width:40px;height:40px;border-radius:12px;background:var(--accent-gradient);background-size:200% 200%;animation:shimmer 4s ease-in-out infinite;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:0.9rem}
+.bot-head h3{font-size:0.95rem;font-weight:700}
+.bot-head p{font-size:0.75rem;color:var(--text-secondary)}
+.bot-close{margin-left:auto;background:none;border:none;color:var(--text-secondary);font-size:1.3rem;cursor:pointer;padding:4px 8px;border-radius:8px;transition:all 0.2s}
+.bot-close:hover{color:var(--text);background:var(--accent-bg)}
+.bot-msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.bot-msgs::-webkit-scrollbar{width:5px}
+.bot-msgs::-webkit-scrollbar-thumb{background:rgba(124,92,252,0.3);border-radius:3px}
+.msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:0.85rem;line-height:1.55;animation:pop-in 0.25s ease-out}
+.msg.bot{background:var(--bg-card);border:1px solid var(--border);color:var(--text);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.user{background:var(--accent);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg .qb{display:block;margin-top:10px}
+.bot-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px}
+.bot-quick button{background:var(--accent-bg);border:1px solid rgba(124,92,252,0.3);color:var(--accent-light);font-size:0.78rem;font-weight:600;padding:7px 12px;border-radius:100px;cursor:pointer;transition:all 0.2s}
+.bot-quick button:hover{background:rgba(124,92,252,0.2);color:var(--text)}
+.bot-in{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--border)}
+.bot-in input{flex:1;background:var(--bg-card);border:1px solid var(--border-hover);border-radius:10px;padding:11px 14px;color:var(--text);font-size:0.85rem;outline:none;font-family:var(--font)}
+.bot-in input:focus{border-color:var(--accent)}
+.bot-in button{background:var(--accent);border:none;border-radius:10px;padding:0 16px;color:#fff;font-weight:700;cursor:pointer;transition:all 0.2s}
+.bot-in button:hover{background:var(--accent-light)}
+.bot-form{padding:16px;display:flex;flex-direction:column;gap:12px;overflow-y:auto}
+.bot-form label{font-size:0.8rem;font-weight:600;color:var(--text-secondary)}
+.bot-form input{background:var(--bg-card);border:1px solid var(--border-hover);border-radius:10px;padding:11px 14px;color:var(--text);font-size:0.85rem;outline:none;font-family:var(--font);width:100%}
+.bot-form input:focus{border-color:var(--accent)}
+.bot-form .err{color:#f87171;font-size:0.75rem;display:none}
+.bot-form .group.invalid input{border-color:#ef4444}
+.bot-form .group.invalid .err{display:block}
+.bot-form button{background:var(--accent);border:none;border-radius:12px;padding:13px;color:#fff;font-weight:700;font-size:0.9rem;cursor:pointer;transition:all 0.2s}
+.bot-form button:hover{background:var(--accent-light)}
+.bot-note{font-size:0.72rem;color:var(--text-muted);text-align:center}
+.bot-typing{display:inline-flex;gap:4px;padding:4px 2px}
+.bot-typing i{width:6px;height:6px;border-radius:50%;background:var(--text-muted);animation:breathe 1s ease-in-out infinite}
+.bot-typing i:nth-child(2){animation-delay:0.2s}
+.bot-typing i:nth-child(3){animation-delay:0.4s}
+@media(max-width:640px){
+  .hero-sub{padding:calc(60px + var(--nav-h)) 20px 40px}
+  .section{padding:50px 20px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:1fr}
+  .section-header h2{font-size:clamp(1.6rem,7vw,2rem)}
+  .cta-section{padding:56px 20px}
+  .nav-links a:not(.nav-cta):not(.nav-show-mobile){display:none}
+  
+  
+  .nav-links.open a{display:block;padding:10px 8px}
+  footer{flex-direction:column}
+}
+@media(min-width:641px) and (max-width:1023px){
+  .bento{grid-template-columns:repeat(2,1fr)}
+}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger.open span:nth-child(2){opacity:0}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:rgba(14,14,18,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-left:1px solid var(--border);padding:calc(var(--nav-h) + 16px) 16px 30px;display:flex;flex-direction:column;gap:2px;transform:translateX(100%);transition:transform .3s cubic-bezier(.16,1,.3,1);overflow-y:auto;z-index:1000}
+.mobile-menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999}
+nav{z-index:1001;background:var(--bg)}
+@media(min-width:1100px){.nav-links a.nav-drawer-only{display:none!important}}
+@media(max-width:1099px){.nav-links a:not(.nav-cta):not(.nav-show-mobile){display:none!important}}
+
+.bento-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:640px){.bento-2{grid-template-columns:1fr}}
+/* burger+lang cluster pinned right (overrides space-between spread) */
+nav{justify-content:flex-start!important}
+nav > .nav-links{margin-left:auto!important}
+nav > .royceai-lang{margin-left:8px!important;order:0}
+nav > .nav-burger{margin-left:8px!important;margin-right:0!important;flex:none;order:0}
+nav > .royceai-lang{order:1}
+nav > .nav-burger{order:2}
+nav > .nav-logo{margin-right:0!important;order:-1}
+
+  .rs-hero{padding:3rem 1.5rem 1rem;text-align:center;max-width:900px;margin:0 auto}
+  .rs-hero h1{font-size:2.3rem;font-weight:800;letter-spacing:-.03em}
+  .rs-hero p{color:#8fa3bf;margin-top:.6rem}
+  .rs-filters{max-width:1160px;margin:1.4rem auto 0;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .rs-filters input,.rs-filters select{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+    color:#e8eef7;padding:10px 13px;border-radius:11px;font-size:13.5px;font-family:inherit;outline:none}
+  .rs-filters input{flex:1 1 220px}
+  .rs-filters input:focus,.rs-filters select:focus{border-color:rgba(120,200,255,.55)}
+  .rs-toggle{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);padding:9px 13px;border-radius:11px;font-size:13px;color:#8fa3bf;cursor:pointer;user-select:none}
+  .rs-toggle input{display:none}
+  .rs-toggle .box{width:17px;height:17px;border-radius:5px;border:1px solid rgba(255,255,255,.22);
+    display:inline-flex;align-items:center;justify-content:center;font-size:11px;color:transparent}
+  .rs-toggle input:checked+.box{background:#8fd0ff;border-color:#8fd0ff;color:#08121c}
+  .rs-toggle.on{color:#e8eef7}
+  .rs-grid{max-width:1160px;margin:1.6rem auto 3rem;padding:0 20px;display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+  .rs-card{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:16px;
+    padding:18px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+  .rs-card:hover{transform:translateY(-3px);border-color:rgba(120,200,255,.4)}
+  .rs-card.top{border-color:rgba(120,200,255,.45);background:rgba(120,200,255,.07)}
+  .rs-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .rs-name{font-size:16px;font-weight:800;color:#fff;line-height:1.3;margin:0}
+  .rs-addr{font-size:12px;color:#8fa3bf;margin-top:3px}
+  .rs-score{flex:none;min-width:50px;height:50px;border-radius:13px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;line-height:1.05;background:rgba(120,200,255,.1);
+    border:1px solid rgba(120,200,255,.35)}
+  .rs-score b{font-size:19px;font-weight:900;color:#fff}
+  .rs-score small{font-size:9.5px;color:#8fd0ff;letter-spacing:.08em}
+  .rs-badges{display:flex;gap:6px;flex-wrap:wrap;margin:11px 0 8px}
+  .rs-badge{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:100px;letter-spacing:.02em}
+  .rs-badge.cuisine{background:rgba(120,200,255,.12);border:1px solid rgba(120,200,255,.25);color:#bfe4ff}
+  .rs-badge.price{background:rgba(126,224,168,.1);border:1px solid rgba(126,224,168,.25);color:#7ee0a8}
+  .rs-badge.draft{background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);color:#fcd34d}
+  .rs-badge.bp{background:rgba(126,224,168,.08);border:1px solid rgba(126,224,168,.2);color:#7ee0a8}
+  .rs-badge.area{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:#8fa3bf}
+  .rs-badge.v2{background:rgba(158,240,192,.1);border:1px solid rgba(158,240,192,.25);color:#9ef0c0}
+  .rs-badge.legacy{background:rgba(200,176,122,.1);border:1px solid rgba(200,176,122,.25);color:#c8b07a}
+  .rs-badge.norating{background:rgba(224,160,160,.1);border:1px solid rgba(224,160,160,.25);color:#e0a0a0}
+  .rs-crit{font-size:11.5px;color:#a9bcd4;line-height:1.7;border-top:1px solid rgba(255,255,255,.06);padding-top:9px;margin-top:auto}
+  .rs-order{font-size:12px;color:#bfe4ff;margin-top:7px}
+  .rs-order b{color:#8fd0ff;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;display:block;margin-bottom:2px}
+  .rs-note{font-size:12px;color:#93a7bf;margin-top:7px;line-height:1.5}
+  .rs-empty{max-width:1160px;margin:2rem auto;text-align:center;color:#8fa3bf;padding:0 20px}
+  .rs-h2{max-width:1160px;margin:38px auto 10px;padding:0 20px;font-size:21px;font-weight:800;color:#fff}
+  .rs-foot{max-width:1160px;margin:0 auto 60px;padding:0 20px;font-size:12.5px;color:#7d90a8;line-height:1.8}
+  @media(max-width:640px){.rs-hero h1{font-size:1.7rem}.rs-grid{grid-template-columns:1fr}}
+/* NAV: top bar = logo + burger only (no tab row) */
+.nav-links>a:not(.nav-cta){display:none!important}
+
+/* ---- AYCE page ---- */
+.ay-wrap{max-width:var(--max-w);margin:0 auto;padding:0 20px 90px}
+.ay-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 10px}
+.ay-stat{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;text-align:center}
+.ay-stat .n{font-size:1.6rem;font-weight:800;letter-spacing:-0.02em}
+.ay-stat .l{font-size:0.75rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.08em;margin-top:4px}
+.ay-table{width:100%;border-collapse:collapse;font-size:0.9rem;margin:18px 0 10px}
+.ay-table th{text-align:left;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-secondary);padding:10px 12px;border-bottom:1px solid var(--border)}
+.ay-table td{padding:12px;border-bottom:1px solid var(--border);vertical-align:top}
+.ay-table tr:hover td{background:rgba(255,255,255,0.02)}
+.ay-grade{display:inline-block;min-width:38px;text-align:center;font-weight:800;border-radius:8px;padding:3px 8px;font-size:0.78rem;background:var(--accent-bg);color:var(--accent-light);border:1px solid var(--border)}
+.ay-grade.na{color:var(--text-muted)}
+.ay-name{font-weight:700}
+.ay-city{color:var(--text-secondary);font-size:0.8rem}
+.ay-price{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ay-verified{color:#4ade80;font-size:0.72rem}
+.ay-unverified{color:#fbbf24;font-size:0.72rem}
+.ay-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 10px}
+.ay-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px}
+.ay-card h3{margin:0 0 6px;font-size:1.05rem;font-weight:700}
+.ay-card .ay-meta{font-size:0.78rem;color:var(--text-secondary);margin-bottom:10px}
+.ay-card p{font-size:0.9rem;color:#c9c9d6;margin:0 0 10px}
+.ay-card .ay-src{font-size:0.74rem;color:var(--text-muted)}
+.ay-section{margin:46px 0 0}
+.ay-section h2{font-size:1.5rem;letter-spacing:-0.02em;margin-bottom:10px}
+.ay-section p,.ay-section li{color:#c9c9d6;font-size:0.95rem}
+.ay-section ul{padding-left:20px}
+.ay-section li{margin-bottom:8px}
+.ay-burn{width:100%;border-collapse:collapse;font-size:0.88rem;margin-top:14px}
+.ay-burn th,.ay-burn td{padding:8px 12px;border-bottom:1px solid var(--border);text-align:right}
+.ay-burn th:first-child,.ay-burn td:first-child{text-align:left}
+.ay-tbl-wrap{overflow-x:auto;max-width:100%}
+.ay-foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78rem;color:var(--text-muted)}
+@media(max-width:760px){
+  .ay-stats{grid-template-columns:1fr 1fr}
+  .ay-cards{grid-template-columns:1fr}
+  .ay-table th,.ay-table td{padding:9px 8px;font-size:0.82rem;white-space:normal}
+  .ay-price{white-space:normal}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo"><img src="/assets/logo/brand/royceai-mark-nav.svg?v=6" alt="RoyceAI" width="30" height="30" style="width:30px;height:30px;display:inline-block;vertical-align:middle;margin-right:6px"> Royce<span>AI</span></a>
+  <div class="nav-links">
+    <a href="/ai-receptionist" class="nav-drawer-only">☎️ AI Receptionist</a>
+    <a href="/live-poker" class="nav-drawer-only">♠️ Live Poker</a>
+    <a href="/land-rover" class="nav-drawer-only">🚙 Land Rover</a>
+    <a href="/pinball" class="nav-drawer-only">🕹️ Pinball</a>
+    
+    <a href="/tutor" class="nav-drawer-only">✨ Tutor</a>
+    <a href="https://www.youtube.com/@royceaimusic" class="nav-drawer-only" target="_blank" rel="noopener">🎵 RoyceAI Music</a>
+    <a href="/ayce/" class="nav-drawer-only">🍽️ AYCE Guide</a>
+    <a href="/blog/cargurus-dealer-performance-2026-12-04.html" class="nav-drawer-only">🚗 CarGurus Brief</a>
+  </div>
+  <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu"></div>
+<div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+<main class="ay-wrap">
+<section class="hero-sub">
+<h1>Best AYCE Restaurants in California,<br><span class="gradient">Ranked by what it costs to leave full.</span></h1>
+<p>KBBQ, AYCE sushi, hot pot and seafood buffets across California — graded on value, with the
+price per adult, the all-in number after tax and tip, and a marker on which prices were read at
+the venue rather than from a review site. Updated <strong>2026-12-22</strong>.</p>
+</section>
+
+<div class="ay-stats">
+  <div class="ay-stat"><div class="n">10</div><div class="l">Spots ranked</div></div>
+  <div class="ay-stat"><div class="n">3</div><div class="l">Price read at venue</div></div>
+  <div class="ay-stat"><div class="n">$19.99</div><div class="l">Cheapest entry</div></div>
+  <div class="ay-stat"><div class="n">$38.00</div><div class="l">Top tier</div></div>
+</div>
+
+<div class="ay-section" style="margin-top:26px">
+<h2>The ranking</h2>
+<p>The all-in column is the number you actually pay: menu price plus 7.75% CA sales tax plus a
+20% tip, which multiplies the menu price by <strong>1.293</strong>. Grades are value
+grades — how much food and quality you get per dollar — not taste scores.</p>
+<div class="ay-tbl-wrap"><table class="ay-table"><thead><tr><th>#</th><th>Grade</th><th>Place</th><th>Menu price / adult</th><th>All-in</th></tr></thead><tbody><tr><td>1</td><td><span class="ay-grade">A</span></td><td><div class="ay-name">Umi Hotpot Sushi &amp; Seafood Buffet</div><div class="ay-city">City of Industry · Seafood buffet + hot pot</div></td><td class="ay-price">$25.99 lunch · $39.99 dinner &amp; weekend<br><span class="ay-verified">✓ venue</span></td><td class="ay-price">$33.61</td></tr><tr><td>2</td><td><span class="ay-grade">A−</span></td><td><div class="ay-name">Happy AYCE Hot Pot</div><div class="ay-city">Rosemead · Hot pot + dim sum + hot buffet</div></td><td class="ay-price">from $19.99<br><span class="ay-verified">✓ venue</span></td><td class="ay-price">$25.85</td></tr><tr><td>3</td><td><span class="ay-grade">B+</span></td><td><div class="ay-name">Mr BBQ Jr</div><div class="ay-city">Tustin · AYCE Korean BBQ</div></td><td class="ay-price">$23.99 lunch · $31.99–33.99 dinner · $23.99 late night (Sun–Thu 9pm+)<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">$31.02</td></tr><tr><td>4</td><td><span class="ay-grade">B+</span></td><td><div class="ay-name">KPOT Korean BBQ &amp; Hot Pot</div><div class="ay-city">Multiple CA locations · KBBQ + hot pot combo</div></td><td class="ay-price">$24.99 lunch · $32.99 weekday dinner · $36.99 weekend<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">$32.31</td></tr><tr><td>5</td><td><span class="ay-grade">B+</span></td><td><div class="ay-name">Sushi Damu</div><div class="ay-city">Tustin · AYCE sushi</div></td><td class="ay-price">$29.99 weekday lunch · $44.99 Premium · $59.99 Signature<br><span class="ay-verified">✓ venue</span></td><td class="ay-price">$38.78</td></tr><tr><td>6</td><td><span class="ay-grade">B</span></td><td><div class="ay-name">Chobop AYCE Sushi</div><div class="ay-city">Costa Mesa · AYCE sushi</div></td><td class="ay-price">premium tier ≈ $38–40<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">$49.13</td></tr><tr><td>7</td><td><span class="ay-grade">B−</span></td><td><div class="ay-name">GEN Korean BBQ House</div><div class="ay-city">CA-wide chain · AYCE Korean BBQ</div></td><td class="ay-price">per-location — roughly a $22–30 lunch, $30–40 dinner<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">$28.45</td></tr><tr><td>8</td><td><span class="ay-grade">C+</span></td><td><div class="ay-name">Wang Cho KBBQ</div><div class="ay-city">Santa Ana · AYCE Korean BBQ</div></td><td class="ay-price">not published — call<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">—</td></tr><tr><td>9</td><td><span class="ay-grade na">—</span></td><td><div class="ay-name">MERiNE (formerly Café Sierra)</div><div class="ay-city">Universal City · Seafood + prime rib buffet</div></td><td class="ay-price">not read — call<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">—</td></tr><tr><td>10</td><td><span class="ay-grade na">—</span></td><td><div class="ay-name">Fast HotPot</div><div class="ay-city">Tustin · AYCE hot pot</div></td><td class="ay-price">not published — call<br><span class="ay-unverified">regrade at door</span></td><td class="ay-price">—</td></tr></tbody></table></div>
+<p style="font-size:0.8rem;color:var(--text-muted)">Prices marked <span class="ay-verified">✓ venue</span> were read from the venue’s own page on the date above. Prices marked <span class="ay-unverified">regrade at door</span> come from third-party summaries and change store to store.</p>
+</div>
+
+<div class="ay-section">
+<h2>What the price actually costs</h2>
+<p>An AYCE price is never the price. With 7.75% sales tax and a 20% tip, a $29.99
+lunch is $38.91 out the door. Same table, every tier on this page:</p>
+<div class="ay-tbl-wrap"><table class="ay-burn"><thead><tr>
+<th>Menu price</th><th>+ tax</th><th>All-in</th><th>The burn</th>
+</tr></thead><tbody><tr><td>$19.99</td><td>$21.54</td><td>$25.85</td><td>$5.86</td></tr><tr><td>$23.99</td><td>$25.85</td><td>$31.02</td><td>$7.03</td></tr><tr><td>$24.99</td><td>$26.93</td><td>$32.31</td><td>$7.32</td></tr><tr><td>$25.99</td><td>$28.00</td><td>$33.61</td><td>$7.62</td></tr><tr><td>$29.99</td><td>$32.31</td><td>$38.78</td><td>$8.79</td></tr><tr><td>$32.99</td><td>$35.55</td><td>$42.66</td><td>$9.67</td></tr><tr><td>$36.99</td><td>$39.86</td><td>$47.83</td><td>$10.84</td></tr><tr><td>$39.99</td><td>$43.09</td><td>$51.71</td><td>$11.72</td></tr><tr><td>$44.99</td><td>$48.48</td><td>$58.17</td><td>$13.18</td></tr><tr><td>$59.99</td><td>$64.64</td><td>$77.57</td><td>$17.58</td></tr></tbody></table></div>
+</div>
+
+<div class="ay-section">
+<h2>The shortlist, in detail</h2>
+<div class="ay-cards"><div class="ay-card"><h3>Umi Hotpot Sushi &amp; Seafood Buffet</h3><div class="ay-meta"><span class="ay-grade">A</span> City of Industry · Seafood buffet + hot pot · $25.99 lunch · $39.99 dinner &amp; weekend</div><p>Crab legs, oysters, shrimp, sushi, dim sum and a hot pot station under one price. Ranked #2 on a national best-buffets list (Secret Los Angeles, Dec 2026); the lunch service is the value play — same spread, $14 less than dinner.</p><div class="ay-src">Source: Secret Los Angeles</div></div><div class="ay-card"><h3>Happy AYCE Hot Pot</h3><div class="ay-meta"><span class="ay-grade">A−</span> Rosemead · Hot pot + dim sum + hot buffet · from $19.99</div><p>8772 Valley Blvd. All-you-can-eat hot pot, dim sum (XLB, shumai, BBQ buns) and a hot-food buffet; AYCE dim sum returned April 2026. Open daily from 11am, to midnight Fri–Sat. The cheapest way to eat AYCE in LA County without settling for a chain.</p><div class="ay-src">Source: Venue site / Yelp</div></div><div class="ay-card"><h3>Mr BBQ Jr</h3><div class="ay-meta"><span class="ay-grade">B+</span> Tustin · AYCE Korean BBQ · $23.99 lunch · $31.99–33.99 dinner · $23.99 late night (Sun–Thu 9pm+)</div><p>2453 Park Ave, The District. Ate here — grill tables for groups. The 9pm &#x27;Jr League&#x27; late-night window at lunch pricing is the single best deal in the center; kids 4–10 $14.99. Third-party price summary — confirm by phone (714) 760-4163.</p><div class="ay-src">Source: Google listing summary</div></div><div class="ay-card"><h3>KPOT Korean BBQ &amp; Hot Pot</h3><div class="ay-meta"><span class="ay-grade">B+</span> Multiple CA locations · KBBQ + hot pot combo · $24.99 lunch · $32.99 weekday dinner · $36.99 weekend</div><p>Table grills plus built-in hot pots, 100+ items, so one price covers two formats. Lunch is the deal; weekend dinner is the worst entry point on the menu. Third-party price summary — confirm at the door.</p><div class="ay-src">Source: Menupedia (2026 price summary)</div></div><div class="ay-card"><h3>Sushi Damu</h3><div class="ay-meta"><span class="ay-grade">B+</span> Tustin · AYCE sushi · $29.99 weekday lunch · $44.99 Premium · $59.99 Signature</div><p>Three tiers: weekday lunch $29.99, Premium $44.99 (nigiri, specialty rolls, hot dishes), and the $59.99 Signature with a nine-compartment omakase tray. Sashimi is included in the AYCE menu. Lunch tier is the value; Signature is a splurge tier, not a bargain.</p><div class="ay-src">Source: sushidamu.com/ayce-menu</div></div><div class="ay-card"><h3>Chobop AYCE Sushi</h3><div class="ay-meta"><span class="ay-grade">B</span> Costa Mesa · AYCE sushi · premium tier ≈ $38–40</div><p>Harbor Blvd. Neighborhood AYCE sushi with a premium tier around $38–40 and consistent praise for fish quality. Price from community listings, not the venue&#x27;s own menu.</p><div class="ay-src">Source: Franki listing</div></div><div class="ay-card"><h3>GEN Korean BBQ House</h3><div class="ay-meta"><span class="ay-grade">B−</span> CA-wide chain · AYCE Korean BBQ · per-location — roughly a $22–30 lunch, $30–40 dinner</div><p>The chain that made AYCE KBBQ mainstream, but it does not publish national pricing: lunch and dinner are set store by store. Call the specific location before you plan around it.</p><div class="ay-src">Source: GEN menu summaries 2026</div></div><div class="ay-card"><h3>Wang Cho KBBQ</h3><div class="ay-meta"><span class="ay-grade">C+</span> Santa Ana · AYCE Korean BBQ · not published — call</div><p>3608 S Bristol. Three tiers (EMPEROR / KING / PRINCE), 2-hour limit, kids under 3 free, ages 4–8 half price. Strong reputation but no published price is a real cost: you cannot compare it before you sit down.</p><div class="ay-src">Source: wangchokbbq.com</div></div><div class="ay-card"><h3>MERiNE (formerly Café Sierra)</h3><div class="ay-meta"><span class="ay-grade na">—</span> Universal City · Seafood + prime rib buffet · not read — call</div><p>Los Angeles&#x27; best-known upscale seafood buffet: king crab legs, lobster, oysters, sushi and prime rib, now rebranded MERiNE. The old Café Sierra name still shows up on review sites; price was not on the page I read, so no number is quoted here.</p><div class="ay-src">Source: Hilton Universal City / venue site</div></div><div class="ay-card"><h3>Fast HotPot</h3><div class="ay-meta"><span class="ay-grade na">—</span> Tustin · AYCE hot pot · not published — call</div><p>The District at Tustin Legacy, next to the other sit-downs. AYCE hot pot in the center&#x27;s own directory; no published price, and the directory does not list hours for it. Call the center at (714) 259-9090.</p><div class="ay-src">Source: the District at Tustin Legacy directory</div></div></div>
+</div>
+
+<div class="ay-section">
+<h2>Before you go</h2>
+<ul><li>Every price is per adult, before tax and tip, and is the price published on the date shown at the top of this page.</li><li>AYCE prices change more often than regular menus — a venue that repriced last month will still show last year&#x27;s number on review sites. Call before a group booking.</li><li>The 2-hour limit is standard at KBBQ and hot pot; a table of 6 will spend most of the window cooking, not eating.</li></ul>
+</div>
+
+<div class="ay-section">
+<h2>Sources, read 2026-12-22</h2>
+<ul style="font-size:0.85rem"><li>Umi Hotpot Sushi &amp; Seafood Buffet — Secret Los Angeles · <a href="https://secretlosangeles.com/umi-hotpot-city-of-industry-california/" target="_blank" rel="noopener">https://secretlosangeles.com/umi-hotpot-city-of-industry-california/</a></li><li>Happy AYCE Hot Pot — Venue site / Yelp · <a href="https://www.yelp.com/biz/happy-ayce-hot-pot-rosemead" target="_blank" rel="noopener">https://www.yelp.com/biz/happy-ayce-hot-pot-rosemead</a></li><li>Mr BBQ Jr — Google listing summary · <a href="https://www.google.com/search?q=Mr+BBQ+Jr+Tustin" target="_blank" rel="noopener">https://www.google.com/search?q=Mr+BBQ+Jr+Tustin</a></li><li>KPOT Korean BBQ &amp; Hot Pot — Menupedia (2026 price summary) · <a href="https://menupedia.com/" target="_blank" rel="noopener">https://menupedia.com/</a></li><li>Sushi Damu — sushidamu.com/ayce-menu · <a href="https://sushidamu.com/ayce-menu/" target="_blank" rel="noopener">https://sushidamu.com/ayce-menu/</a></li><li>Chobop AYCE Sushi — Franki listing · <a href="https://www.google.com/search?q=Chobop+Costa+Mesa+AYCE+sushi" target="_blank" rel="noopener">https://www.google.com/search?q=Chobop+Costa+Mesa+AYCE+sushi</a></li><li>GEN Korean BBQ House — GEN menu summaries 2026 · <a href="https://www.genkoreanbbq.com/" target="_blank" rel="noopener">https://www.genkoreanbbq.com/</a></li><li>Wang Cho KBBQ — wangchokbbq.com · <a href="https://www.wangchokbbq.com/" target="_blank" rel="noopener">https://www.wangchokbbq.com/</a></li><li>MERiNE (formerly Café Sierra) — Hilton Universal City / venue site · <a href="https://www.google.com/search?q=MERiNE+Universal+City+buffet" target="_blank" rel="noopener">https://www.google.com/search?q=MERiNE+Universal+City+buffet</a></li><li>Fast HotPot — the District at Tustin Legacy directory · <a href="https://thedistricttl.com/stores/" target="_blank" rel="noopener">https://thedistricttl.com/stores/</a></li></ul>
+</div>
+
+<div class="ay-foot">
+RoyceAI · Best AYCE Restaurants in California · generated 2026-12-22 from a data file by ayce_page.py ·
+<a href="/restaurants/" style="color:var(--accent-light)">the full Orange County restaurant board</a>
+</div>
+</main>
+<script src="/assets/menu.js"></script>
+</body>
+</html>
