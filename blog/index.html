@@ -3,74 +3,148 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="refresh" content="0; url=/blog/jlr/">
 <title>Blog — RoyceAI</title>
-<meta name="description" content="The RoyceAI Blog: data-driven articles on AI, streaming charts, and tools, including the weekly Top 99 movies and shows on Netflix, all in one place.">
-<link rel="canonical" href="https://royceai.com/blog/jlr/">
-<style>
-:root{--bg:#07070a;--bg-card:#0e0e12;--bg-elevated:#15151b;--text:#eeeef0;--text-secondary:#88889a;--text-muted:#5c5c6e;--border:rgba(255,255,255,0.06);--border-hover:rgba(255,255,255,0.1);--accent:#7c5cfc;--accent-light:#a78bfa;--accent-dark:#5b3cd4;--accent-glow:rgba(124,92,252,0.2);--accent-bg:rgba(124,92,252,0.08);--accent-gradient:linear-gradient(135deg,#7c5cfc 0%,#a78bfa 50%,#7c5cfc 100%);--radius:16px;--radius-sm:10px;--max-w:1200px;--nav-h:64px;--font:'Inter',system-ui,-apple-system,sans-serif;--transition:0.35s cubic-bezier(0.16,1,0.3,1);--shadow-card:0 2px 20px rgba(0,0,0,0.3),0 0 0 1px rgba(255,255,255,0.03);--shadow-elevated:0 8px 40px rgba(0,0,0,0.4),0 0 0 1px rgba(255,255,255,0.04)}
-.nav-logo{font-weight:700;font-size:1.1rem;letter-spacing:-0.02em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:8px}
-.nav-logo .logo-icon{width:32px;height:32px;border-radius:9px;display:block;object-fit:cover}
-.nav-logo span{color:var(--accent-light)}
-.nav-links{display:flex;align-items:center;gap:4px}
-.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:0.875rem;font-weight:500;padding:7px 14px;border-radius:8px;transition:all 0.2s}
-.nav-links a:hover{color:var(--text);background:var(--accent-bg)}
-.nav-links .nav-cta{background:var(--accent);color:#fff!important;font-weight:600;padding:8px 20px;border-radius:8px;animation:pulse-glow 2.5s ease-in-out infinite}
-.nav-links .nav-cta:hover{background:var(--accent-light);transform:scale(1.05)}
-  .nav-links a:not(.nav-cta):not(.nav-show-mobile){display:none}
-.nav-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;cursor:pointer;margin-left:8px;padding:0;flex:none;position:relative;z-index:1002}
-.nav-burger span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px;transition:all .25s cubic-bezier(.16,1,.3,1)}
-.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-burger.open span:nth-child(2){opacity:0}
-.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:rgba(14,14,18,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-left:1px solid var(--border);padding:calc(var(--nav-h) + 16px) 16px 30px;display:flex;flex-direction:column;gap:2px;transform:translateX(105%);transition:transform .35s cubic-bezier(.16,1,.3,1);z-index:1000;overflow-y:auto}
-.mobile-menu.open{transform:translateX(0)}
-.mobile-menu a{color:var(--text-secondary);text-decoration:none;font-size:1rem;font-weight:500;padding:12px 14px;border-radius:10px;transition:all .2s}
-.mobile-menu a:hover,.mobile-menu a.active{color:var(--text);background:var(--accent-bg)}
-.mobile-menu .nav-cta{background:var(--accent);color:#fff!important;font-weight:600;margin-top:10px;text-align:center;animation:pulse-glow 2.5s ease-in-out infinite}
-.mobile-menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999}
-.mobile-menu-backdrop.open{opacity:1;pointer-events:auto}
-  .nav-links{width:auto;margin-left:auto;justify-content:flex-end}
-  .nav-links a:not(.nav-cta):not(.nav-show-mobile){display:none!important}
-  .nav-logo{width:auto;justify-content:flex-start}
-  .nav-links a.nav-drawer-only{display:none!important}
-/* burger+lang cluster pinned right (overrides space-between spread) */
-nav{justify-content:flex-start!important}
-nav > .nav-links{margin-left:auto!important}
-nav > .royceai-lang{margin-left:8px!important;order:0}
-nav > .nav-burger{margin-left:8px!important;margin-right:0!important;flex:none;order:0}
-nav > .royceai-lang{order:1}
-nav > .nav-burger{order:2}
-nav > .nav-logo{margin-right:0!important;order:-1}
-/* NAV: top bar = logo + burger only (no tab row) */
-.nav-links>a:not(.nav-cta){display:none!important}
-</style>
+<meta name="description" content="The RoyceAI Blog: research briefs, market analysis, streaming charts and business write-ups, each sourced and dated. Plus the daily Land Rover Blog.">
+<link rel="canonical" href="https://royceai.com/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta property="og:title" content="Blog — RoyceAI">
+<meta property="og:description" content="Research briefs, market analysis, streaming charts and business write-ups — sourced, dated and readable.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://royceai.com/blog/">
 <meta property="og:image" content="https://royceai.com/assets/logo/brand/png/royceai-og-1200x630.png?v=6">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://royceai.com/assets/logo/brand/png/royceai-og-1200x630.png?v=6">
 <link rel="icon" href="/favicon.ico?v=6" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/logo/brand/royceai-mark-nav.svg?v=6">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
-<style>/* wordmark: keep RoyceAI joined (flex gap split the text node) */.nav-logo{gap:0}.nav-logo>img,.nav-logo>.logo-icon{margin-right:10px}.nav-logo>span+span{margin-left:0}</style>
+<style>
+:root{--bg:#07070a;--bg-card:#0e0e12;--bg-elevated:#15151b;--text:#eeeef0;--text-secondary:#88889a;--text-muted:#5c5c6e;--border:rgba(255,255,255,0.06);--accent:#7c5cfc;--accent-light:#a78bfa;--accent-bg:rgba(124,92,252,0.08);--green:#34d399;--red:#ef4444;--nav-h:64px;--max-w:1200px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;background-image:radial-gradient(ellipse 80% 50% at 50% -20%,rgba(124,92,252,0.05) 0%,transparent 70%)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:0 32px;height:var(--nav-h);max-width:var(--max-w);margin:0 auto;border-bottom:1px solid var(--border);background:rgba(7,7,10,.8);backdrop-filter:blur(20px);position:sticky;top:0;z-index:100}
+.nav-logo{font-weight:700;font-size:1.1rem;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:10px}
+.nav-logo span{color:var(--accent-light)}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:.875rem;font-weight:500;padding:8px 16px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{color:var(--text);background:var(--accent-bg)}
+.nav-links .nav-cta{background:var(--accent);color:#fff!important;font-weight:600;padding:8px 22px}
+.hero{max-width:1100px;margin:0 auto;padding:3.5rem 24px 1.5rem}
+.kicker{color:var(--accent-light);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.6rem}
+.hero h1{font-size:clamp(2.1rem,5vw,3.1rem);font-weight:800;letter-spacing:-.03em;line-height:1.12;margin-bottom:.8rem}
+.hero p{color:var(--text-secondary);font-size:1.05rem;max-width:640px}
+.grid{max-width:1100px;margin:0 auto;padding:1.5rem 24px 4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-decoration:none;display:flex;flex-direction:column;transition:all .3s cubic-bezier(.16,1,.3,1);box-shadow:0 2px 20px rgba(0,0,0,.3)}
+.card:hover{transform:translateY(-3px);border-color:rgba(124,92,252,.35);box-shadow:0 8px 40px rgba(0,0,0,.4)}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:.85rem;flex-wrap:wrap}
+.card .tag{background:var(--accent-bg);color:var(--accent-light);padding:3px 10px;border-radius:6px;font-weight:600;font-size:.7rem;letter-spacing:.04em}
+.card .date{color:var(--text-muted);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.card h2{color:#fff;font-size:1.14rem;font-weight:700;line-height:1.35;letter-spacing:-.01em;margin-bottom:.5rem}
+.card h2 a{color:inherit;text-decoration:none}
+.card:hover h2 a{color:#fff}
+.card .more{text-decoration:none}
+.card p{color:var(--text-secondary);font-size:.88rem;line-height:1.6;margin-bottom:1rem}
+.card .more{color:var(--accent-light);font-size:.85rem;font-weight:600;margin-top:auto}
+.issues{margin-top:.9rem;padding-top:.85rem;border-top:1px solid var(--border);color:var(--text-muted);font-size:.76rem;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.issues a{color:var(--text-secondary);text-decoration:none;border:1px solid var(--border);padding:2px 9px;border-radius:999px;font-size:.74rem}
+.issues a:hover{color:var(--accent-light);border-color:rgba(124,92,252,.4)}
+footer{border-top:1px solid var(--border);padding:44px 24px;max-width:var(--max-w);margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer .links{display:flex;gap:20px;flex-wrap:wrap}
+footer .links a{color:var(--text-secondary);text-decoration:none;font-size:.875rem}
+footer .links a:hover{color:var(--accent-light)}
+footer .copy{color:var(--text-muted);font-size:.8rem;width:100%;text-align:center}
+@media(max-width:640px){.hero{padding:2.2rem 16px 1rem}.grid{padding:1rem 16px 3rem;grid-template-columns:1fr}nav{padding:0 16px}.nav-links a:not(.nav-cta){display:none}}
+</style>
+<style>.nav-links>a:not(.nav-cta){display:none!important}</style>
+<style>.nav-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;background:#15151b;border:1px solid rgba(255,255,255,.10);border-radius:10px;cursor:pointer;margin-left:8px;padding:0;position:relative;z-index:1002}.nav-burger span{display:block;width:18px;height:2px;background:#eeeef0;border-radius:2px;transition:all .25s cubic-bezier(.16,1,.3,1)}.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-burger.open span:nth-child(2){opacity:0}.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:rgba(14,14,18,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-left:1px solid rgba(255,255,255,.06);padding:calc(var(--nav-h) + 16px) 16px 30px;display:flex;flex-direction:column;gap:2px;transform:translateX(105%);transition:transform .35s cubic-bezier(.16,1,.3,1);z-index:1000;overflow-y:auto}.mobile-menu.open{transform:translateX(0)}.mobile-menu a{color:#88889a;text-decoration:none;font-size:1rem;font-weight:500;padding:12px 14px;border-radius:10px;transition:all .2s}.mobile-menu a:hover,.mobile-menu a.active{color:#eeeef0;background:rgba(124,92,252,.08)}.mobile-menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999}.mobile-menu-backdrop.open{opacity:1;pointer-events:auto}.nav-links a.nav-drawer-only{display:none!important}@media(max-width:1099px){nav{z-index:1001}}</style>
+<style>.nav-logo{gap:0}.nav-logo>img,.nav-logo>.logo-icon{margin-right:10px}</style>
 </head>
 <body>
 <nav>
-  <a href="/" class="nav-logo"><img src="/assets/logo/brand/royceai-mark-nav.svg?v=6" alt="RoyceAI" width="30" height="30" style="width:30px;height:30px;display:inline-block;vertical-align:middle;margin-right:6px"> Royce<span>AI</span></a>
+  <a href="/" class="nav-logo"><img src="/assets/logo/brand/royceai-mark-nav.svg?v=6" alt="RoyceAI" width="30" height="30" style="width:30px;height:30px;display:inline-block;vertical-align:middle"> Royce<span>AI</span></a>
   <div class="nav-links">
     <a href="/ai-receptionist" class="nav-drawer-only">☎️ AI Receptionist</a>
     <a href="/live-poker" class="nav-drawer-only">♠️ Live Poker</a>
     <a href="/land-rover" class="nav-drawer-only">🚙 Land Rover</a>
     <a href="/pinball" class="nav-drawer-only">🕹️ Pinball</a>
-    
+
     <a href="/tutor" class="nav-drawer-only">✨ Tutor</a>
     <a href="https://www.youtube.com/@royceaimusic" class="nav-drawer-only" target="_blank" rel="noopener">🎵 RoyceAI Music</a>
     <a href="/ayce/" class="nav-drawer-only">🍽️ AYCE Guide</a>
     <a href="/blog/cargurus-dealer-performance-2026-12-04.html" class="nav-drawer-only">🚗 CarGurus Brief</a>
-    <a href="/blog/happiness-california-2026-12-23.html" class="nav-drawer-only">😊 Happiness Brief</a>
+    <a href="/blog" class="nav-drawer-only">📝 Blog</a>
   </div>
   <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-</nav><div class="mobile-menu" id="mobileMenu"></div><div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div><script src="/assets/menu.js" defer></script>
+</nav>
 
-<p>Redirecting to <a href="/blog/jlr/">the RoyceAI blog</a>…</p>
+<div class="hero">
+  <div class="kicker">RoyceAI Blog</div>
+  <h1>Research, markets and business — written down.</h1>
+  <p>Sourced, dated write-ups from the RoyceAI desk: research briefs, market reads, weekly streaming charts and business analyses. Every number carries a source line.</p>
+</div>
+
+<div class="grid">
+    <div class="card">
+      <div class="row"><span class="tag">Research brief · Wellbeing</span><span class="date">December 23, 2026</span></div>
+      <h2><a href="/blog/happiness-california-2026-12-23.html">What the happiest countries do — and how to be happier in California</a></h2>
+      <p>World Happiness Report 2026: Finland, Iceland and Denmark on top, Costa Rica fourth. What the score measures, why those places win, and evidence-based ways to be happier in California.</p>
+      <a class="more" href="/blog/happiness-california-2026-12-23.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Opportunity brief · Automotive retail</span><span class="date">December 4, 2026</span></div>
+      <h2><a href="/blog/cargurus-dealer-performance-2026-12-04.html">What CarGurus is actually hiring for — and how I&#x27;d contribute</a></h2>
+      <p>A reading of CarGurus requisition 8378774: the three problems the Senior Dealer Performance Partner role exists to solve, how dealer software adoption fails, and a 90-day plan to fix it.</p>
+      <a class="more" href="/blog/cargurus-dealer-performance-2026-12-04.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Business analysis · Korea → US</span><span class="date">November 12, 2026</span></div>
+      <h2><a href="/blog/yeokjeon-halmae-2026-11-12.html">역전 할매 (Yeokjeon Halmae): a 2,200-won beer empire that outgrew its own economics</a></h2>
+      <p>Financial analysis of 역전할머니맥주 / 역전에프앤씨: revenue, operating margin collapse from 30% to 3.5%, 250억 in dividends against 38억 of net income, the PEF exit math, a test of the claim that it profits $50,000–100,000 per month, and an appraisal against live Orange County comparables.</p>
+      <a class="more" href="/blog/yeokjeon-halmae-2026-11-12.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Streaming charts</span><span class="date">October 12, 2026</span></div>
+      <h2><a href="/blog/netflix-top-99-2026-10-12.html">Top 99 Movies &amp; Shows on Netflix — Week of October 12, 2026</a></h2>
+      <p></p>
+      <a class="more" href="/blog/netflix-top-99-2026-10-12.html">Read →</a>
+      <div class="issues">Earlier issues: <a href="/blog/netflix-top-99-2026-10-05.html">Oct 5</a><a href="/blog/netflix-top-99-2026-09-28.html">Sep 28</a><a href="/blog/netflix-top-99-2026-09-21.html">Sep 21</a><a href="/blog/netflix-top-99-2026-09-14.html">Sep 14</a><a href="/blog/netflix-top-99-2026-09-07.html">Sep 7</a><a href="/blog/netflix-top-99-2026-08-31.html">Aug 31</a></div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">AI · Weekly update</span><span class="date">August 29, 2026</span></div>
+      <h2><a href="/blog/ai-receptionist-2026-08-29.html">AI Receptionist Weekly — August 29, 2026</a></h2>
+      <p>Weekly AI Solutions update</p>
+      <a class="more" href="/blog/ai-receptionist-2026-08-29.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">AI · Education</span><span class="date">August 29, 2026</span></div>
+      <h2><a href="/blog/ai-tutoring-2026-08-29.html">AI Tutoring Update — August 29, 2026</a></h2>
+      <p>Weekly AI Solutions update</p>
+      <a class="more" href="/blog/ai-tutoring-2026-08-29.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Financial markets</span><span class="date">August 29, 2026</span></div>
+      <h2><a href="/blog/leveraged-etfs-2026-08-29.html">Leveraged ETF Watch — August 29, 2026</a></h2>
+      <p>Weekly Financial Markets update</p>
+      <a class="more" href="/blog/leveraged-etfs-2026-08-29.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Financial markets</span><span class="date">August 29, 2026</span></div>
+      <h2><a href="/blog/market-brief-2026-08-29.html">Market Brief — August 29, 2026</a></h2>
+      <p>Weekly Financial Markets update</p>
+      <a class="more" href="/blog/market-brief-2026-08-29.html">Read →</a>
+    </div>
+    <div class="card">
+      <div class="row"><span class="tag">Daily · Automotive</span><span class="date">Updated daily</span></div>
+      <h2><a href="/blog/jlr">Land Rover Blog</a></h2>
+      <p>Daily Jaguar Land Rover news and analysis — Range Rover, Defender, Discovery, Jaguar, electric and hybrid technology.</p>
+      <a class="more" href="/blog/jlr">Open the Land Rover Blog →</a>
+    </div>
+</div>
+
+<footer>
+  <div class="links"><a href="/">Home</a><a href="/blog">Blog</a><a href="/products">Products</a><a href="/tutor">Tutor</a><a href="/chat">Chat</a></div>
+  <div class="copy">RoyceAI Solutions · Irvine, CA</div>
+</footer>
+<div class="mobile-menu" id="mobileMenu"></div><div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+<script src="/assets/menu.js" defer></script>
 </body>
 </html>
