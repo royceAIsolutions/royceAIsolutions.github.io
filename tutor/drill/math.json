@@ -1,944 +1,674 @@
 {
  "id": "math",
  "title": "Math II (Algebra 2)",
- "generated": "2026-12-17",
+ "generated": "2026-12-24",
  "source": "generated",
  "courses": [
-  "Math II (Algebra 2)"
+  "Math II"
  ],
  "questions": [
   {
+   "course": "Math II",
+   "unit": "Factor by grouping",
+   "stem": "To solve 6x² + x − 15 = 0 by grouping, which pair of numbers must split the middle term, and which roots follow?",
+   "correct": "10 and −9; x = 3/2 and x = −5/3",
+   "distractors": [
+    "5 and −3; x = 3/2 and x = −5/3",
+    "−10 and 9; x = −3/2 and x = 5/3",
+    "10 and −9; x = −3/2 and x = −5/3"
+   ],
+   "why": "The product must be ac = −90 with sum b = 1, giving 10 and −9; grouping gives (2x − 3)(3x + 5), so x = 3/2 or −5/3. Using 5 and −3 uses c instead of ac.",
    "n": 1,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Solve 2x² + 7x + 3 = 0 by factoring.",
    "options": [
-    "x = −3 and x = −1/2",
-    "x = 3 and x = 1/2",
-    "x = −3 and x = 1/2",
-    "x = −3 and x = −1"
+    "10 and −9; x = 3/2 and x = −5/3",
+    "5 and −3; x = 3/2 and x = −5/3",
+    "−10 and 9; x = −3/2 and x = 5/3",
+    "10 and −9; x = −3/2 and x = −5/3"
    ],
-   "answer": "A",
-   "why": "(2x + 1)(x + 3) = 0, so 2x + 1 = 0 gives x = −1/2 and x + 3 = 0 gives x = −3."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Perfect-square factoring",
+   "stem": "The equation 16x² + 24x + 9 = 0 can be written as (4x + 3)² = 0. What is its solution, and how many x-intercepts does y = 16x² + 24x + 9 have?",
+   "correct": "x = −3/4; exactly one x-intercept",
+   "distractors": [
+    "x = 3/4; exactly one x-intercept",
+    "x = −3/4 and x = 3/4; two x-intercepts",
+    "x = −3/4; no x-intercepts"
+   ],
+   "why": "A perfect-square equation has a repeated root because the squared expression equals zero only when 4x + 3 = 0, so x = −3/4 and the parabola touches the x-axis once. Splitting ± gives a false second root.",
    "n": 2,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Factor and solve x² − 12x + 35 = 0.",
    "options": [
-    "x = −5 and x = −7",
-    "x = 5 and x = 7",
-    "x = −5 and x = 7",
-    "x = 1 and x = 35"
+    "x = −3/4; no x-intercepts",
+    "x = −3/4; exactly one x-intercept",
+    "x = 3/4; exactly one x-intercept",
+    "x = −3/4 and x = 3/4; two x-intercepts"
    ],
-   "answer": "B",
-   "why": "(x − 5)(x − 7) = 0 because −5 and −7 multiply to 35 and add to −12, so x = 5 or x = 7."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square",
+   "stem": "A student solves x² + 12x − 5 = 0 by completing the square. Which sequence of equivalent statements is correct?",
+   "correct": "x² + 12x = 5, then (x + 6)² = 41, so x = −6 ± √41",
+   "distractors": [
+    "x² + 12x = 5, then (x + 6)² = 5, so x = −6 ± √5",
+    "x² + 12x = 5, then (x + 12)² = 41, so x = −12 ± √41",
+    "x² + 12x = −5, then (x + 6)² = 31, so x = −6 ± √31"
+   ],
+   "why": "Move the constant first, add (12/2)² = 36 to both sides, giving (x + 6)² = 41. The option with (x + 12)² never halves b, and the one with 31 adds 36 only to the left.",
    "n": 3,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "What are the solutions of x² + 3x − 54 = 0?",
    "options": [
-    "x = −6 and x = 9",
-    "x = 6 and x = 9",
-    "x = −9 and x = 6",
-    "x = −6 and x = −9"
+    "x² + 12x = −5, then (x + 6)² = 31, so x = −6 ± √31",
+    "x² + 12x = 5, then (x + 6)² = 5, so x = −6 ± √5",
+    "x² + 12x = 5, then (x + 6)² = 41, so x = −6 ± √41",
+    "x² + 12x = 5, then (x + 12)² = 41, so x = −12 ± √41"
    ],
-   "answer": "C",
-   "why": "(x − 6)(x + 9) = 0 since 6 · (−9) = −54 and 6 + (−9) = −3, so x = 6 or x = −9."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Vertex form",
+   "stem": "Rewrite y = 3x² − 12x + 7 in vertex form by completing the square, and identify the vertex.",
+   "correct": "y = 3(x − 2)² − 5; vertex (2, −5)",
+   "distractors": [
+    "y = 3(x − 2)² + 7; vertex (2, 7)",
+    "y = 3(x + 2)² − 5; vertex (−2, −5)",
+    "y = 3(x − 4)² − 5; vertex (4, −5)"
+   ],
+   "why": "Factor out 3 first, complete x² − 4x with 4 inside, then subtract 3·4 = 12 from the constant; this gives 3(x − 2)² − 5. The +7 option forgets that subtraction, and the (x + 2) option flips the sign of h.",
    "n": 4,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Factor and solve 9x² − 16 = 0.",
    "options": [
-    "x = 4 and x = −4",
-    "x = 3/4 and x = −3/4",
-    "x = 16/3 and x = −16/3",
-    "x = −4/3 and x = 4/3"
+    "y = 3(x + 2)² − 5; vertex (−2, −5)",
+    "y = 3(x − 4)² − 5; vertex (4, −5)",
+    "y = 3(x − 2)² + 7; vertex (2, 7)",
+    "y = 3(x − 2)² − 5; vertex (2, −5)"
    ],
-   "answer": "D",
-   "why": "9x² − 16 is a difference of squares: (3x − 4)(3x + 4) = 0, so 3x = ±4 and x = ±4/3."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula",
+   "stem": "For 5x² − 2x − 1 = 0, a student writes x = (2 ± √(4 + 20))/10. Which next step and final roots are correct?",
+   "correct": "√24 = 2√6, then divide by 2: x = (1 ± √6)/5",
+   "distractors": [
+    "√24 = 2√6, then divide only 2 by 2: x = (1 ± 2√6)/5",
+    "√24 = 4√6, then divide by 2: x = (1 ± 2√6)/5",
+    "√24 = 2√6, then change the sign: x = (−1 ± √6)/5"
+   ],
+   "why": "The radical simplifies to 2√6, and both terms in the numerator share factor 2 with the denominator 10, leaving (1 ± √6)/5. Dividing only the constant term is an uneven-division error, and √24 is not 4√6.",
    "n": 5,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Solve 3x² − 8x + 5 = 0 by factoring.",
    "options": [
-    "x = 1 and x = 5/3",
-    "x = −5/3 and x = −1",
-    "x = 5/3 and x = −1",
-    "x = 5 and x = 3"
+    "√24 = 2√6, then divide by 2: x = (1 ± √6)/5",
+    "√24 = 2√6, then change the sign: x = (−1 ± √6)/5",
+    "√24 = 2√6, then divide only 2 by 2: x = (1 ± 2√6)/5",
+    "√24 = 4√6, then divide by 2: x = (1 ± 2√6)/5"
    ],
-   "answer": "A",
-   "why": "(3x − 5)(x − 1) = 0, so 3x − 5 = 0 gives x = 5/3 and x − 1 = 0 gives x = 1."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Complex roots",
+   "stem": "Solve 2x² + 8x + 11 = 0 using the quadratic formula. Which pair of solutions is correct?",
+   "correct": "x = −2 ± (i√6)/2",
+   "distractors": [
+    "x = −2 ± i√6",
+    "x = 2 ± (i√6)/2",
+    "x = −2 ± (i√6)/4"
+   ],
+   "why": "The discriminant is 64 − 88 = −24, so √D = 2i√6 and dividing by 2a = 4 gives −2 ± (i√6)/2. The i√6 option forgets to divide the radical part by 2, and the other flips the sign of −b/(2a).",
    "n": 6,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Factor and solve 25x² − 20x + 4 = 0.",
    "options": [
-    "x = −2/5 (double root)",
-    "x = 2/5 (double root)",
-    "x = 2/5 and x = −2/5",
-    "x = 5/2 (double root)"
+    "x = −2 ± (i√6)/4",
+    "x = −2 ± (i√6)/2",
+    "x = 2 ± (i√6)/2",
+    "x = −2 ± i√6"
    ],
-   "answer": "B",
-   "why": "25x² − 20x + 4 = (5x − 2)² = 0, so 5x − 2 = 0 and the one solution is x = 2/5."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Discriminant inequality",
+   "stem": "For what values of k does 2x² + kx + 8 = 0 have two distinct real solutions?",
+   "correct": "k < −8 or k > 8",
+   "distractors": [
+    "k > 8 only",
+    "k = −8 or k = 8",
+    "−8 < k < 8"
+   ],
+   "why": "Two distinct real solutions require b² − 4ac = k² − 64 > 0, so |k| > 8. Keeping only k > 8 drops the negative half of the solution, while the between-values option reverses the inequality.",
    "n": 7,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "What are the solutions of 4x² + 11x − 3 = 0?",
    "options": [
-    "x = 3 and x = −1/4",
-    "x = −3 and x = −1/4",
-    "x = −3 and x = 1/4",
-    "x = −3 and x = 1"
+    "k > 8 only",
+    "k = −8 or k = 8",
+    "k < −8 or k > 8",
+    "−8 < k < 8"
    ],
-   "answer": "C",
-   "why": "(4x − 1)(x + 3) = 0 since −1 + 12 = 11, so 4x − 1 = 0 gives x = 1/4 and x + 3 = 0 gives x = −3."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Complete square and roots",
+   "stem": "Complete the square on y = x² − 6x + 13, then use the result to decide how many real solutions x² − 6x + 13 = 0 has.",
+   "correct": "y = (x − 3)² + 4; no real solutions",
+   "distractors": [
+    "y = (x − 3)² + 4; two real solutions",
+    "y = (x + 3)² + 4; no real solutions",
+    "y = (x − 3)² − 4; two real solutions"
+   ],
+   "why": "Completing the square gives (x − 3)² + 4, whose minimum value is 4, so it cannot equal 0; equivalently its discriminant is −16. The (x + 3) option flips h, and the −4 option mishandles the constant adjustment.",
    "n": 8,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "Solve x² − 2x − 63 = 0 by factoring.",
    "options": [
-    "x = −9 and x = 7",
-    "x = 9 and x = 7",
-    "x = −9 and x = −7",
-    "x = −7 and x = 9"
+    "y = (x − 3)² + 4; two real solutions",
+    "y = (x − 3)² − 4; two real solutions",
+    "y = (x + 3)² + 4; no real solutions",
+    "y = (x − 3)² + 4; no real solutions"
    ],
-   "answer": "D",
-   "why": "(x − 9)(x + 7) = 0 because 9 and −7 multiply to −63 and add to 2, which is −b for x² − 2x − 63; so x = 9 or x = −7."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Difference of squares",
+   "stem": "Solve 49x² − 121 = 0 by factoring, then compute the discriminant of 49x² − 121 = 0.",
+   "correct": "x = 11/7 and x = −11/7; discriminant = 23,716",
+   "distractors": [
+    "x = 11/7 and x = −11/7; discriminant = −23,716",
+    "x = 11/7 only; discriminant = 0",
+    "x = 7/11 and x = −7/11; discriminant = 23,716"
+   ],
+   "why": "Factoring gives (7x − 11)(7x + 11) = 0, so x = ±11/7; with b = 0, D = −4(49)(−121) = 23,716 > 0. The negative value drops the sign in −4ac, and the single root ignores the second factor.",
    "n": 9,
-   "course": "Math II (Algebra 2)",
-   "unit": "Factoring",
-   "stem": "A rectangular garden has an area of 100 square feet. Its length is 5 feet more than 3 times its width w, so 3w² + 5w − 100 = 0. What is the width?",
    "options": [
-    "5 ft",
-    "20/3 ft",
-    "25/3 ft",
-    "4 ft"
+    "x = 11/7 and x = −11/7; discriminant = 23,716",
+    "x = 11/7 only; discriminant = 0",
+    "x = 11/7 and x = −11/7; discriminant = −23,716",
+    "x = 7/11 and x = −7/11; discriminant = 23,716"
    ],
-   "answer": "A",
-   "why": "(3w + 20)(w − 5) = 0 gives w = 5 or w = −20/3; a width must be positive, so the width is 5 ft."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Completing square with a≠1",
+   "stem": "Solve 2x² − 12x + 5 = 0 by completing the square. Which solution set is correct?",
+   "correct": "x = 3 ± (√26)/2",
+   "distractors": [
+    "x = 3 ± (√13)/2",
+    "x = −3 ± (√26)/2",
+    "x = 3 ± √13"
+   ],
+   "why": "After dividing by 2 and adding 9, (x − 3)² = 13/2, so x = 3 ± √(13/2) = 3 ± (√26)/2. The √13/2 option mishandles the denominator under the radical, and the −3 option flips h.",
    "n": 10,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Complete the square to solve x² + 10x + 5 = 0.",
    "options": [
-    "x = 5 ± 2√5",
-    "x = −5 ± 2√5",
-    "x = −5 ± √30",
-    "x = −10 ± 2√5"
+    "x = 3 ± (√13)/2",
+    "x = 3 ± (√26)/2",
+    "x = −3 ± (√26)/2",
+    "x = 3 ± √13"
    ],
-   "answer": "B",
-   "why": "(x + 5)² = 20 after adding 25 to both sides: x² + 10x = −5 becomes (x + 5)² = 20, so x = −5 ± 2√5."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula reverse",
+   "stem": "A student solving a quadratic equation writes x = (3 ± √17)/4. Which equation has exactly these two solutions?",
+   "correct": "2x² − 3x − 1 = 0",
+   "distractors": [
+    "2x² + 3x − 1 = 0",
+    "4x² − 3x − 1 = 0",
+    "x² − 3x − 1 = 0"
+   ],
+   "why": "The denominator 4 means 2a = 4, so a = 2, and the numerator's 3 means −b = 3, so b = −3; the radicand 17 = b² − 4ac then gives c = −1. The +3x option flips b, and the 4x² option mistakes 2a for a.",
    "n": 11,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "What number must be added to x² − 24x to complete the square?",
    "options": [
-    "576",
-    "12",
-    "144",
-    "24"
+    "4x² − 3x − 1 = 0",
+    "2x² + 3x − 1 = 0",
+    "2x² − 3x − 1 = 0",
+    "x² − 3x − 1 = 0"
    ],
-   "answer": "C",
-   "why": "Take half of −24, which is −12, then square it: (−12)² = 144."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Discriminant and x-intercepts",
+   "stem": "A class tabulates four quadratics, each discriminant b²−4ac, and the number of x-intercepts on its graph: 2x²−3x+5 | −31 | 0; x²−6x+9 | 0 | 1; x²−2x−3 | 16 | 2; 3x²+6x+3 | 0 | 2. Which row records a result inconsistent with its discriminant?",
+   "correct": "3x²+6x+3 = 0, because discriminant 0 allows only one x-intercept, not two.",
+   "distractors": [
+    "2x²−3x+5 = 0, because a negative discriminant should give two x-intercepts.",
+    "x²−6x+9 = 0, because discriminant 0 should give two distinct x-intercepts.",
+    "x²−2x−3 = 0, because a positive discriminant should give no x-intercepts."
+   ],
+   "why": "For 3x²+6x+3=3(x+1)² the discriminant is 0, so the graph touches the x-axis once; counting a repeated root twice does not create two x-intercepts.",
    "n": 12,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Rewrite y = x² − 20x + 55 in vertex form.",
    "options": [
-    "y = (x − 10)² + 55",
-    "y = (x + 10)² − 45",
-    "y = (x − 20)² − 345",
-    "y = (x − 10)² − 45"
+    "x²−6x+9 = 0, because discriminant 0 should give two distinct x-intercepts.",
+    "2x²−3x+5 = 0, because a negative discriminant should give two x-intercepts.",
+    "x²−2x−3 = 0, because a positive discriminant should give no x-intercepts.",
+    "3x²+6x+3 = 0, because discriminant 0 allows only one x-intercept, not two."
    ],
-   "answer": "D",
-   "why": "Half of −20 is −10, and (−10)² = 100; subtract 100 from 55: y = (x − 10)² − 45."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Factoring by grouping",
+   "stem": "To factor 10x² + 9x − 9 by grouping, a student tests splits of the middle term. Table: 15x and −6x, product −90, sum 9; −15x and 6x, product −90, sum −9; 30x and −3x, product −90, sum 27; 18x and −5x, product −90, sum 13. Which split works, and what are the solutions of 10x² + 9x − 9 = 0?",
+   "correct": "15x and −6x; solutions x = −3/2 and x = 3/5.",
+   "distractors": [
+    "−15x and 6x; solutions x = 3/2 and x = −3/5.",
+    "30x and −3x; solutions x = −3 and x = 3/10.",
+    "18x and −5x; solutions x = −9/5 and x = 1/2."
+   ],
+   "why": "Only 15x and −6x have product ac = −90 and sum b = 9, giving (2x+3)(5x−3); the other splits do not reproduce the middle term.",
    "n": 13,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Solve x² − 6x − 4 = 0 by completing the square.",
    "options": [
-    "x = 3 ± √13",
-    "x = −3 ± √13",
-    "x = 3 ± √5",
-    "x = −6 ± √13"
+    "15x and −6x; solutions x = −3/2 and x = 3/5.",
+    "18x and −5x; solutions x = −9/5 and x = 1/2.",
+    "−15x and 6x; solutions x = 3/2 and x = −3/5.",
+    "30x and −3x; solutions x = −3 and x = 3/10."
    ],
-   "answer": "A",
-   "why": "Add 9 to both sides: x² − 6x + 9 = 13, so (x − 3)² = 13 and x = 3 ± √13."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Factoring from a value table",
+   "stem": "Table of values for f(x)=2x²−5x−3: x = −1,0,1,2,3,4; f(x) = 4,−3,−6,−5,0,9. Knowing f is quadratic, which pair of x-intercepts is supported by the table?",
+   "correct": "x = −1/2 and x = 3",
+   "distractors": [
+    "x = −1 and x = 3",
+    "x = 1/2 and x = 3",
+    "x = −1/2 and x = −3"
+   ],
+   "why": "Factoring 2x²−5x−3 gives (2x+1)(x−3), so the zeros are −1/2 and 3; the sign change between −1 and 0 locates the non-integer root.",
    "n": 14,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "What number must be added to x² + 7x to complete the square?",
    "options": [
-    "49",
-    "49/4",
-    "7/2",
-    "49/2"
+    "x = −1 and x = 3",
+    "x = −1/2 and x = 3",
+    "x = 1/2 and x = 3",
+    "x = −1/2 and x = −3"
    ],
-   "answer": "B",
-   "why": "Half of 7 is 7/2, and (7/2)² = 49/4."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Vertex form from experiment data",
+   "stem": "A model rocket's height h (feet) is recorded each second after launch: t = 0,1,2,3,4; h = 5,17,21,17,5. The path is quadratic. Which completed-square model and maximum height are supported by the data?",
+   "correct": "h = −4(t − 2)² + 21; maximum 21 ft.",
+   "distractors": [
+    "h = −4(t + 2)² + 21; maximum 21 ft.",
+    "h = −4(t − 2)² + 5; maximum 5 ft.",
+    "h = −2(t − 2)² + 21; maximum 21 ft."
+   ],
+   "why": "Symmetric readings pair about t = 2, where h = 21, and h(0)=5 forces −4(0−2)² + k = 5, so the leading coefficient is −4 and the vertex is (2,21).",
    "n": 15,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Write y = x² + 12x + 11 in the form y = (x − h)² + k.",
    "options": [
-    "y = (x + 6)² + 11",
-    "y = (x − 6)² − 25",
-    "y = (x + 6)² − 25",
-    "y = (x + 12)² − 133"
+    "h = −4(t − 2)² + 5; maximum 5 ft.",
+    "h = −4(t + 2)² + 21; maximum 21 ft.",
+    "h = −4(t − 2)² + 21; maximum 21 ft.",
+    "h = −2(t − 2)² + 21; maximum 21 ft."
    ],
-   "answer": "C",
-   "why": "Half of 12 is 6, and 6² = 36; subtract 36 from 11: y = (x + 6)² − 25, which is (x − (−6))² + (−25)."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square to solve",
+   "stem": "A student solves 2x² + 8x − 3 = 0 by completing the square. Candidate solution sets: x = −2 ± (√22)/2; x = 2 ± (√22)/2; x = −4 ± (√22)/2; x = −2 ± √11. Which candidate is correct?",
+   "correct": "x = −2 ± (√22)/2",
+   "distractors": [
+    "x = 2 ± (√22)/2",
+    "x = −4 ± (√22)/2",
+    "x = −2 ± √11"
+   ],
+   "why": "Dividing by 2 gives x² + 4x = 3/2; adding 4 yields (x + 2)² = 11/2, so x = −2 ± √(11/2) = −2 ± (√22)/2.",
    "n": 16,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Complete the square to solve x² − 2x − 14 = 0.",
    "options": [
-    "x = −1 ± √15",
-    "x = 2 ± √15",
-    "x = 1 ± √13",
-    "x = 1 ± √15"
+    "x = −4 ± (√22)/2",
+    "x = 2 ± (√22)/2",
+    "x = −2 ± √11",
+    "x = −2 ± (√22)/2"
    ],
-   "answer": "D",
-   "why": "Add 1 to both sides: x² − 2x + 1 = 15, so (x − 1)² = 15 and x = 1 ± √15."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula with complex roots",
+   "stem": "A class tabulates four attempts to solve 2x² − 6x + 5 = 0 with the quadratic formula. Recorded forms: (6 ± 2i)/4, (6 ± i)/4, (6 ± 2i)/2, (−6 ± 2i)/4. Which attempt is correct and equals which simplified pair?",
+   "correct": "x = (6 ± 2i)/4 = 3/2 ± (1/2)i",
+   "distractors": [
+    "x = (6 ± i)/4 = 3/2 ± (1/4)i",
+    "x = (6 ± 2i)/2 = 3 ± i",
+    "x = (−6 ± 2i)/4 = −3/2 ± (1/2)i"
+   ],
+   "why": "The discriminant is 36 − 40 = −4, so x = (6 ± 2i)/4 = 3/2 ± (1/2)i; retaining 2a = 4 is required.",
    "n": 17,
-   "course": "Math II (Algebra 2)",
-   "unit": "Completing the square",
-   "stem": "Rewrite y = 2x² − 8x + 11 in vertex form.",
    "options": [
-    "y = 2(x − 2)² + 3",
-    "y = 2(x − 2)² + 11",
-    "y = 2(x + 2)² + 3",
-    "y = 2(x − 4)² − 21"
+    "x = (6 ± 2i)/4 = 3/2 ± (1/2)i",
+    "x = (6 ± i)/4 = 3/2 ± (1/4)i",
+    "x = (6 ± 2i)/2 = 3 ± i",
+    "x = (−6 ± 2i)/4 = −3/2 ± (1/2)i"
    ],
-   "answer": "A",
-   "why": "Factor 2 from the variable terms: y = 2(x² − 4x) + 11 = 2[(x − 2)² − 4] + 11 = 2(x − 2)² + 3."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic model: roots and interpretation",
+   "stem": "A ball is launched from a platform. Its height h (feet) after t seconds is modeled by h = −5t² + 30t + 35, with recorded heights: t=0,1,2,3,4,5,6,7; h=35,60,75,80,75,60,35,0. Which conclusion about h(t)=0 is supported?",
+   "correct": "The ball lands at t = 7 s; the root t = −1 s is rejected as before launch.",
+   "distractors": [
+    "The ball lands at t = −1 s; the root t = 7 s is rejected as after launch.",
+    "The ball lands at t = 3 s; the root t = 7 s is the vertex time.",
+    "The ball lands at t = 5 s; the root t = −1 s is the other landing time."
+   ],
+   "why": "Solving −5t² + 30t + 35 = 0 gives (t − 7)(t + 1) = 0; only t = 7 is after launch, while −1 is outside the physical time domain.",
    "n": 18,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Use the quadratic formula to solve 2x² + 5x + 1 = 0.",
    "options": [
-    "x = (−5 ± √17)/2",
-    "x = (−5 ± √17)/4",
-    "x = (5 ± √17)/4",
-    "x = (−5 ± √33)/4"
+    "The ball lands at t = −1 s; the root t = 7 s is rejected as after launch.",
+    "The ball lands at t = 7 s; the root t = −1 s is rejected as before launch.",
+    "The ball lands at t = 3 s; the root t = 7 s is the vertex time.",
+    "The ball lands at t = 5 s; the root t = −1 s is the other landing time."
    ],
-   "answer": "B",
-   "why": "a = 2, b = 5, c = 1 gives x = (−5 ± √(25 − 8))/(4) = (−5 ± √17)/4."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Discriminant: sign error in a table",
+   "stem": "A table records discriminants for four equations: 3x² + 2x − 7 | 88; 2x² − 5x + 6 | −23; x² − 4x + 8 | −16; x² + 6x + 10 | 4. One recorded value has a sign error. Which equation is it, and what does the corrected discriminant imply?",
+   "correct": "x² + 6x + 10; corrected discriminant −4, so two complex (nonreal) roots and no x-intercepts.",
+   "distractors": [
+    "x² − 4x + 8; corrected discriminant 16, so two real x-intercepts.",
+    "2x² − 5x + 6; corrected discriminant 23, so two real x-intercepts.",
+    "3x² + 2x − 7; corrected discriminant −88, so no real x-intercepts."
+   ],
+   "why": "For x²+6x+10, b²−4ac = 36−40 = −4; a negative discriminant means two complex roots, so the graph has no x-intercepts.",
    "n": 19,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Apply the quadratic formula to solve x² − 10x + 3 = 0.",
    "options": [
-    "x = −5 ± √22",
-    "x = 5 ± 2√7",
-    "x = 5 ± √22",
-    "x = 5 ± √7"
+    "2x² − 5x + 6; corrected discriminant 23, so two real x-intercepts.",
+    "x² − 4x + 8; corrected discriminant 16, so two real x-intercepts.",
+    "x² + 6x + 10; corrected discriminant −4, so two complex (nonreal) roots and no x-intercepts.",
+    "3x² + 2x − 7; corrected discriminant −88, so no real x-intercepts."
    ],
-   "answer": "C",
-   "why": "The discriminant is 100 − 12 = 88 = 4 · 22, so x = (10 ± 2√22)/2 = 5 ± √22."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula: locating a zero",
+   "stem": "A quadratic model f(x)=5x²+6x−2 is checked against a table: x = −1, 0, 0.5, 1; f(x) = −3, −2, 2.25, 9. Which statement correctly locates the positive zero and gives it exactly?",
+   "correct": "Between 0 and 0.5; x = (−3 + √19)/5.",
+   "distractors": [
+    "Between 0 and 0.5; x = (−3 − √19)/5.",
+    "Between 0.5 and 1; x = (−3 + √19)/5.",
+    "Between 0 and 0.5; x = (−3 + √19)/10."
+   ],
+   "why": "The sign change from f(0)=−2 to f(0.5)=2.25 brackets the positive root; the formula gives x = (−6 + √76)/10 = (−3 + √19)/5 ≈ 0.27.",
    "n": 20,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Use the quadratic formula to solve 3x² + 4x − 2 = 0.",
    "options": [
-    "x = (2 ± √10)/3",
-    "x = (−2 ± √10)/6",
-    "x = (−4 ± 2√10)/3",
-    "x = (−2 ± √10)/3"
+    "Between 0.5 and 1; x = (−3 + √19)/5.",
+    "Between 0 and 0.5; x = (−3 − √19)/5.",
+    "Between 0 and 0.5; x = (−3 + √19)/10.",
+    "Between 0 and 0.5; x = (−3 + √19)/5."
    ],
-   "answer": "D",
-   "why": "The discriminant is 16 + 24 = 40, so x = (−4 ± √40)/6 = (−4 ± 2√10)/6 = (−2 ± √10)/3."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square: vertex form from trials",
+   "stem": "A table lists four attempts to rewrite y = 4x² − 24x + 13 in vertex form and name the vertex: 4(x − 3)² − 23, vertex (3, −23); 4(x + 3)² − 23, vertex (−3, −23); 4(x − 6)² − 23, vertex (6, −23); 4(x − 3)² + 13, vertex (3, 13). Which attempt is correct?",
+   "correct": "4(x − 3)² − 23, vertex (3, −23)",
+   "distractors": [
+    "4(x + 3)² − 23, vertex (−3, −23)",
+    "4(x − 6)² − 23, vertex (6, −23)",
+    "4(x − 3)² + 13, vertex (3, 13)"
+   ],
+   "why": "Factoring 4 from the x-terms gives 4(x² − 6x) + 13 = 4[(x − 3)² − 9] + 13 = 4(x − 3)² − 23, so the vertex is (3, −23).",
    "n": 21,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Solve x² + 9x + 7 = 0 using the quadratic formula.",
    "options": [
-    "x = (−9 ± √53)/2",
-    "x = (9 ± √53)/2",
-    "x = (−9 ± √109)/2",
-    "x = −9 ± √53"
+    "4(x − 3)² − 23, vertex (3, −23)",
+    "4(x − 6)² − 23, vertex (6, −23)",
+    "4(x − 3)² + 13, vertex (3, 13)",
+    "4(x + 3)² − 23, vertex (−3, −23)"
    ],
-   "answer": "A",
-   "why": "a = 1, b = 9, c = 7 gives x = (−9 ± √(81 − 28))/2 = (−9 ± √53)/2."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Discriminant parameter from a table",
+   "stem": "For 3x² + kx + 12 = 0, a table records the number of x-intercepts: k = −15, −12, −9, 9, 12, 15; x-intercepts = 2, 1, 0, 0, 1, 2. Using the discriminant, which conclusion about k = 14 is supported?",
+   "correct": "Two x-intercepts, because D = 14² − 144 = 52 > 0.",
+   "distractors": [
+    "No x-intercepts, because D = 14² − 144 = −52 < 0.",
+    "One x-intercept, because the table's middle k values give exactly one intercept.",
+    "Two x-intercepts, because any positive k makes D positive."
+   ],
+   "why": "The discriminant is k² − 4(3)(12) = k² − 144; at k = 14 it is 196 − 144 = 52, positive, so the graph crosses the x-axis twice.",
    "n": 22,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Use the quadratic formula to solve 4x² − 7x − 1 = 0.",
    "options": [
-    "x = (7 ± √65)/4",
-    "x = (7 ± √65)/8",
-    "x = (−7 ± √65)/8",
-    "x = (7 ± √33)/8"
+    "Two x-intercepts, because any positive k makes D positive.",
+    "Two x-intercepts, because D = 14² − 144 = 52 > 0.",
+    "No x-intercepts, because D = 14² − 144 = −52 < 0.",
+    "One x-intercept, because the table's middle k values give exactly one intercept."
    ],
-   "answer": "B",
-   "why": "a = 4, b = −7, c = −1 gives x = (7 ± √(49 + 16))/8 = (7 ± √65)/8."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Factoring (a ≠ 1)",
+   "stem": "A student must solve 6x² + 5x − 6 = 0 by factoring. The student claims that because the expression factors into two binomials, the equation must have a double root. Factor the expression, apply the zero product property, and decide whether the claim is correct.",
+   "correct": "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; the roots differ, so it is not a double root.",
+   "distractors": [
+    "(2x − 3)(3x + 2) = 0, so x = 3/2 or x = −2/3; the roots differ, so it is not a double root.",
+    "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; because both factors are binomials, it is a double root.",
+    "(3x + 3)(2x − 2) = 0, so x = −1 or x = 1; the roots differ, so it is not a double root."
+   ],
+   "why": "Factoring gives (2x + 3)(3x − 2), so the roots are −3/2 and 2/3. A double root requires two identical factors; the sign-flip distractor comes from reversing both factor signs.",
    "n": 23,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Use the quadratic formula to solve 6x² − 13x + 2 = 0.",
    "options": [
-    "x = −1/6 and x = −2",
-    "x = 1/6 and x = −2",
-    "x = 1/6 and x = 2",
-    "x = 1/12 and x = 2"
+    "(3x + 3)(2x − 2) = 0, so x = −1 or x = 1; the roots differ, so it is not a double root.",
+    "(2x − 3)(3x + 2) = 0, so x = 3/2 or x = −2/3; the roots differ, so it is not a double root.",
+    "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; the roots differ, so it is not a double root.",
+    "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; because both factors are binomials, it is a double root."
    ],
-   "answer": "C",
-   "why": "The discriminant is 169 − 48 = 121, so x = (13 ± 11)/12, which gives x = 2 or x = 1/6."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Factoring (perfect-square trinomial)",
+   "stem": "A square patio has side length (3x − 4) feet and area 49 square feet. The equation 9x² − 24x + 16 = 49 has a perfect-square trinomial on the left. Solve for all real values of x, then give the side length that is physically valid.",
+   "correct": "x = 11/3 or x = −1; the valid side length is 7 ft.",
+   "distractors": [
+    "x = 11/3 only; the valid side length is 7 ft.",
+    "x = 11/3 or x = −1; the valid side length is −7 ft.",
+    "x = 1 or x = −11/3; the valid side length is 7 ft."
+   ],
+   "why": "Taking square roots gives 3x − 4 = ±7, so x = 11/3 or −1; only x = 11/3 makes the side 3x − 4 positive, giving 7 ft. Dropping the negative branch is the common error.",
    "n": 24,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Solve 2x(x − 3) = 5 using the quadratic formula.",
    "options": [
-    "x = (3 ± √19)/4",
-    "x = (−3 ± √19)/2",
-    "x = (3 ± i)/2",
-    "x = (3 ± √19)/2"
+    "x = 11/3 only; the valid side length is 7 ft.",
+    "x = 1 or x = −11/3; the valid side length is 7 ft.",
+    "x = 11/3 or x = −1; the valid side length is −7 ft.",
+    "x = 11/3 or x = −1; the valid side length is 7 ft."
    ],
-   "answer": "D",
-   "why": "Expand and subtract 5: 2x² − 6x − 5 = 0, so x = (6 ± √(36 + 40))/4 = (6 ± 2√19)/4 = (3 ± √19)/2."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Factoring (word problem)",
+   "stem": "The product of two consecutive positive odd integers is 195. Let the smaller integer be n, so n(n + 2) = 195. Write the quadratic in standard form, factor it, and use the zero product property to find the positive smaller integer and the pair.",
+   "correct": "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 15.",
+   "distractors": [
+    "n² + 2n − 195 = 0 = (n − 15)(n + 13), so n = 15 and the pair is 15 and 17.",
+    "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = −15 and the pair is −15 and −13.",
+    "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 17."
+   ],
+   "why": "Expanding gives n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 or −15; positivity forces n = 13 and the pair 13, 15. The sign-flip distractor reverses the factors.",
    "n": 25,
-   "course": "Math II (Algebra 2)",
-   "unit": "Quadratic formula",
-   "stem": "Solve 2x² + 6x + 1 = 0 using the quadratic formula.",
    "options": [
-    "x = (−3 ± √7)/2",
-    "x = (−3 ± √7)/4",
-    "x = (3 ± √7)/2",
-    "x = (−6 ± √7)/2"
+    "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 15.",
+    "n² + 2n − 195 = 0 = (n − 15)(n + 13), so n = 15 and the pair is 15 and 17.",
+    "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = −15 and the pair is −15 and −13.",
+    "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 17."
    ],
-   "answer": "A",
-   "why": "The discriminant is 36 − 8 = 28, so x = (−6 ± 2√7)/4 = (−3 ± √7)/2."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square (vertex form)",
+   "stem": "The quadratic function f(x) = 4x² + 8x + 7 is rewritten in vertex form by completing the square. Use the resulting value of k to decide how many real solutions 4x² + 8x + 7 = 0 has.",
+   "correct": "4(x + 1)² + 3; since k = 3 > 0 and the parabola opens upward, the equation has no real solutions.",
+   "distractors": [
+    "4(x + 1)² + 7; since k = 7 > 0, the equation has no real solutions.",
+    "4(x − 1)² + 3; since k = 3 > 0, the equation has no real solutions.",
+    "4(x + 1)² + 3; since k = 3 > 0, the equation has two real solutions."
+   ],
+   "why": "Completing the square gives 4(x + 1)² + 3, so the vertex is (−1, 3) and the minimum value is 3. Because the parabola is above the x-axis, the equation has no real solutions; the sign-flip distractor uses the wrong vertex sign.",
    "n": 26,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "What is the discriminant of 2x² − 9x + 4 = 0?",
    "options": [
-    "113",
-    "49",
-    "41",
-    "17"
+    "4(x − 1)² + 3; since k = 3 > 0, the equation has no real solutions.",
+    "4(x + 1)² + 3; since k = 3 > 0 and the parabola opens upward, the equation has no real solutions.",
+    "4(x + 1)² + 3; since k = 3 > 0, the equation has two real solutions.",
+    "4(x + 1)² + 7; since k = 7 > 0, the equation has no real solutions."
    ],
-   "answer": "B",
-   "why": "b² − 4ac = (−9)² − 4(2)(4) = 81 − 32 = 49."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square (solve)",
+   "stem": "To solve 2x² − 8x − 5 = 0 by completing the square, a student divides by 2 and writes x² − 4x = 5/2. Which value must be added to both sides, and what are the exact solutions?",
+   "correct": "Add 4; x = 2 ± √26/2.",
+   "distractors": [
+    "Add 2; x = 2 ± 3√2/2.",
+    "Add 4; x = −2 ± √26/2.",
+    "Add 16; x = 4 ± √(37/2)."
+   ],
+   "why": "Half of −4 is −2, and squaring gives 4, so add 4: (x − 2)² = 13/2 and x = 2 ± √26/2. Adding b² instead of (b/2)² produces the 16 distractor.",
    "n": 27,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "What does the discriminant of x² + 10x + 25 = 0 tell you about the solutions?",
    "options": [
-    "Two distinct real solutions because the discriminant is positive.",
-    "Two non-real complex solutions because the discriminant is negative.",
-    "One repeated real solution because the discriminant is 0.",
-    "No real solutions because the discriminant is negative."
+    "Add 16; x = 4 ± √(37/2).",
+    "Add 4; x = −2 ± √26/2.",
+    "Add 4; x = 2 ± √26/2.",
+    "Add 2; x = 2 ± 3√2/2."
    ],
-   "answer": "C",
-   "why": "b² − 4ac = 100 − 100 = 0, and a zero discriminant means one repeated real root (x = −5 twice)."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Completing the square (perfect-square constant)",
+   "stem": "For 4x² − 20x + c to be a perfect-square trinomial, determine c and the double root of 4x² − 20x + c = 0.",
+   "correct": "c = 25; double root x = 5/2.",
+   "distractors": [
+    "c = 25; double root x = 5.",
+    "c = 25; double root x = −5/2.",
+    "c = 100; double root x = 5."
+   ],
+   "why": "A perfect-square trinomial here is (2x − 5)² = 4x² − 20x + 25, so c = 25 and the double root solves 2x − 5 = 0, giving x = 5/2. The distractor x = 5 forgets to divide by the coefficient 2.",
    "n": 28,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "Compute b² − 4ac for 4x² + 3x + 2 = 0.",
    "options": [
-    "23",
-    "41",
-    "−41",
-    "−23"
+    "c = 100; double root x = 5.",
+    "c = 25; double root x = −5/2.",
+    "c = 25; double root x = 5.",
+    "c = 25; double root x = 5/2."
    ],
-   "answer": "D",
-   "why": "b² − 4ac = 3² − 4(4)(2) = 9 − 32 = −23."
+   "answer": "D"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula (irrational conjugates)",
+   "stem": "A student uses the quadratic formula on 3x² − 12x + 5 = 0 and reaches x = (12 ± √84)/6. The student then writes x = (12 ± √21)/6. Identify the simplification error and give the exact simplified solutions with the correct root type.",
+   "correct": "√84 = 2√21, so x = (6 ± √21)/3; the roots are irrational conjugates.",
+   "distractors": [
+    "√84 = 2√21, so x = (6 ± √21)/6; the roots are irrational conjugates.",
+    "√84 = 4√21, so x = (3 ± √21)/3; the roots are irrational conjugates.",
+    "√84 = 2√21, so x = (6 ± √21)/3; the roots are rational."
+   ],
+   "why": "Since √84 = 2√21, the numerator is 12 ± 2√21 and division by 6 gives (6 ± √21)/3. Because √21 is irrational, the two roots are irrational conjugates; dropping the factor 2 in √84 is the simplification error.",
    "n": 29,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "The discriminant of 3x² − 5x + 7 = 0 fixes the kind of solution. Which description is correct?",
    "options": [
-    "Two non-real complex solutions because b² − 4ac = −59.",
-    "Two distinct real solutions because b² − 4ac = −59.",
-    "Two distinct real solutions because b² − 4ac = 59.",
-    "One repeated real solution because b² − 4ac = 0."
+    "√84 = 2√21, so x = (6 ± √21)/3; the roots are irrational conjugates.",
+    "√84 = 4√21, so x = (3 ± √21)/3; the roots are irrational conjugates.",
+    "√84 = 2√21, so x = (6 ± √21)/6; the roots are irrational conjugates.",
+    "√84 = 2√21, so x = (6 ± √21)/3; the roots are rational."
    ],
-   "answer": "A",
-   "why": "b² − 4ac = 25 − 84 = −59; a negative discriminant means the two solutions are non-real complex conjugates."
+   "answer": "A"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula (complex conjugates)",
+   "stem": "The quadratic formula is applied to 4x² + 4x + 5 = 0. Simplify the solutions and state the vocabulary term that describes their relationship.",
+   "correct": "x = −1/2 ± i; they are complex conjugates.",
+   "distractors": [
+    "x = −1 ± 2i; they are complex conjugates.",
+    "x = 1/2 ± i; they are complex conjugates.",
+    "x = −1/2 ± i; they are two real roots."
+   ],
+   "why": "The discriminant is 16 − 80 = −64, so x = (−4 ± 8i)/8 = −1/2 ± i. Nonreal roots of a real-coefficient quadratic occur as complex conjugates; dividing by a instead of 2a gives −1 ± 2i.",
    "n": 30,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "What is the discriminant of 7x² + 2x − 1 = 0?",
    "options": [
-    "−24",
-    "32",
-    "24",
-    "−32"
+    "x = 1/2 ± i; they are complex conjugates.",
+    "x = −1/2 ± i; they are complex conjugates.",
+    "x = −1/2 ± i; they are two real roots.",
+    "x = −1 ± 2i; they are complex conjugates."
    ],
-   "answer": "B",
-   "why": "b² − 4ac = 2² − 4(7)(−1) = 4 + 28 = 32."
+   "answer": "B"
   },
   {
+   "course": "Math II",
+   "unit": "Quadratic formula (geometry)",
+   "stem": "A right triangle has legs of length x and x + 3, and hypotenuse 2x − 1. Use the Pythagorean theorem to form a quadratic equation, then solve it with the quadratic formula to find the valid value of x.",
+   "correct": "x = (5 + √41)/2; the other root is negative and must be rejected.",
+   "distractors": [
+    "x = (5 − √41)/2; the other root is positive and must be rejected.",
+    "x = (5 ± √41)/4; both roots are positive and valid.",
+    "x = (−5 + √41)/2; the other root is negative and must be rejected."
+   ],
+   "why": "Pythagoras gives x² + (x + 3)² = (2x − 1)², which simplifies to x² − 5x − 4 = 0 and x = (5 ± √41)/2. Only (5 + √41)/2 is positive, so the negative root is rejected.",
    "n": 31,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "What does the discriminant of 2x² − 6x + 9 = 0 tell you about the solutions?",
    "options": [
-    "Two real solutions because the discriminant is 36.",
-    "One repeated real solution because the discriminant is 0.",
-    "No real solutions because the discriminant is −36.",
-    "Two real solutions because the discriminant is −36."
+    "x = (5 − √41)/2; the other root is positive and must be rejected.",
+    "x = (−5 + √41)/2; the other root is negative and must be rejected.",
+    "x = (5 + √41)/2; the other root is negative and must be rejected.",
+    "x = (5 ± √41)/4; both roots are positive and valid."
    ],
-   "answer": "C",
-   "why": "b² − 4ac = 36 − 72 = −36; a negative discriminant means there are no real solutions (two complex ones)."
+   "answer": "C"
   },
   {
+   "course": "Math II",
+   "unit": "Discriminant (root type)",
+   "stem": "A student computes b² − 4ac = 45 for a quadratic equation with integer coefficients and claims the roots must be rational because 45 is positive. Which statement about the roots is correct?",
+   "correct": "The equation has two distinct real irrational roots, since 45 > 0 but is not a perfect square.",
+   "distractors": [
+    "The equation has two distinct rational roots, since 45 > 0.",
+    "The equation has one repeated real root, since 45 is square-free.",
+    "The equation has two nonreal complex roots, since 45 is not a perfect square."
+   ],
+   "why": "A positive discriminant gives two distinct real roots, but a non-perfect-square discriminant like 45 makes √45 irrational, so the roots are irrational. Positive discriminant does not by itself imply rational roots.",
    "n": 32,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "For what value(s) of k will 4x² + kx + 9 = 0 have exactly one real solution?",
    "options": [
-    "k = 12 only",
-    "k = 144 or k = −144",
-    "k = 6 or k = −6",
-    "k = 12 or k = −12"
+    "The equation has one repeated real root, since 45 is square-free.",
+    "The equation has two nonreal complex roots, since 45 is not a perfect square.",
+    "The equation has two distinct rational roots, since 45 > 0.",
+    "The equation has two distinct real irrational roots, since 45 > 0 but is not a perfect square."
    ],
-   "answer": "D",
-   "why": "Exactly one real solution requires b² − 4ac = k² − 4(4)(9) = k² − 144 = 0, so k = ±12."
+   "answer": "D"
   },
   {
-   "n": 33,
-   "course": "Math II (Algebra 2)",
-   "unit": "Discriminant",
-   "stem": "A quadratic equation has discriminant −16. Which statement about its graph is true?",
-   "options": [
-    "The parabola never crosses the x-axis and has two complex roots.",
-    "The parabola crosses the x-axis twice at real roots.",
-    "The parabola touches the x-axis once at a double root.",
-    "The parabola crosses the x-axis at x = ±4."
+   "course": "Math II",
+   "unit": "Discriminant (tangent line)",
+   "stem": "The line y = 2x + c is tangent to the parabola y = x² − 4x + 7. Substituting gives x² − 6x + (7 − c) = 0. Use the discriminant to find c, then find the x-coordinate where the line touches the parabola.",
+   "correct": "c = −2; the line touches the parabola at x = 3.",
+   "distractors": [
+    "c = 2; the line touches the parabola at x = 3.",
+    "c = −2; the line touches the parabola at x = 6.",
+    "c = −2; the line touches the parabola at x = −3."
    ],
-   "answer": "A",
-   "why": "A negative discriminant means no real solutions, so the parabola has no x-intercepts and the roots are complex."
+   "why": "Tangency means the discriminant is zero: 36 − 4(7 − c) = 8 + 4c = 0, so c = −2. The equation becomes (x − 3)² = 0, giving x = 3; using −b instead of −b/(2a) gives the x = 6 distractor.",
+   "n": 33,
+   "options": [
+    "c = −2; the line touches the parabola at x = 3.",
+    "c = −2; the line touches the parabola at x = −3.",
+    "c = 2; the line touches the parabola at x = 3.",
+    "c = −2; the line touches the parabola at x = 6."
+   ],
+   "answer": "A"
   }
  ],
  "sets": [
-  {
-   "set": 1,
-   "generated": "2026-12-10",
-   "questions": [
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Solve 2x² − 5x − 12 = 0 by factoring.",
-     "options": [
-      "x = 4 and x = −3/2",
-      "x = 4 and x = −4",
-      "x = 3/2 and x = −4",
-      "x = 16 and x = −6"
-     ],
-     "answer": "A",
-     "why": "ac = −24; the pair 3 and −8 multiplies to −24 and adds to −5, so (x−4)(2x+3) = 0 and x = 4 and x = −3/2.",
-     "n": 1
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Factor and solve x² − 7x + 12 = 0.",
-     "options": [
-      "x = −3 and x = −4",
-      "x = 4 and x = 3",
-      "x = 8 and x = 6",
-      "x = 4 and x = −4"
-     ],
-     "answer": "B",
-     "why": "ac = 12; the pair −3 and −4 multiplies to 12 and adds to −7, so (x−4)(x−3) = 0 and x = 4 and x = 3.",
-     "n": 2
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "What are the solutions of 3x² + 10x + 8 = 0?",
-     "options": [
-      "x = 4/3 and x = −4/3",
-      "x = −8 and x = −12",
-      "x = −4/3 and x = −2",
-      "x = 2 and x = 4/3"
-     ],
-     "answer": "C",
-     "why": "ac = 24; the pair 6 and 4 multiplies to 24 and adds to 10, so (x+2)(3x+4) = 0 and x = −4/3 and x = −2.",
-     "n": 3
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Solve x² − x − 30 = 0 by factoring.",
-     "options": [
-      "x = 5 and x = −6",
-      "x = 12 and x = −10",
-      "x = 6 and x = −6",
-      "x = 6 and x = −5"
-     ],
-     "answer": "D",
-     "why": "ac = −30; the pair 5 and −6 multiplies to −30 and adds to −1, so (x−6)(x+5) = 0 and x = 6 and x = −5.",
-     "n": 4
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Factor and solve 6x² − x − 2 = 0.",
-     "options": [
-      "x = 2/3 and x = −1/2",
-      "x = 2/3 and x = −2/3",
-      "x = 8 and x = −6",
-      "x = 1/2 and x = −2/3"
-     ],
-     "answer": "A",
-     "why": "ac = −12; the pair 3 and −4 multiplies to −12 and adds to −1, so (2x+1)(3x−2) = 0 and x = 2/3 and x = −1/2.",
-     "n": 5
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "What are the solutions of 2x² + 3x − 20 = 0?",
-     "options": [
-      "x = 5/2 and x = −5/2",
-      "x = 5/2 and x = −4",
-      "x = 4 and x = −5/2",
-      "x = 10 and x = −16"
-     ],
-     "answer": "B",
-     "why": "ac = −40; the pair 8 and −5 multiplies to −40 and adds to 3, so (x+4)(2x−5) = 0 and x = 5/2 and x = −4.",
-     "n": 6
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Solve x² − 5x + 4 = 0 by factoring.",
-     "options": [
-      "x = 4 and x = −4",
-      "x = −1 and x = −4",
-      "x = 4 and x = 1",
-      "x = 8 and x = 2"
-     ],
-     "answer": "C",
-     "why": "ac = 4; the pair −1 and −4 multiplies to 4 and adds to −5, so (x−4)(x−1) = 0 and x = 4 and x = 1.",
-     "n": 7
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "Factor and solve 4x² − 4x − 15 = 0.",
-     "options": [
-      "x = 3/2 and x = −5/2",
-      "x = 5/2 and x = −5/2",
-      "x = 20 and x = −12",
-      "x = 5/2 and x = −3/2"
-     ],
-     "answer": "D",
-     "why": "ac = −60; the pair 6 and −10 multiplies to −60 and adds to −4, so (2x−5)(2x+3) = 0 and x = 5/2 and x = −3/2.",
-     "n": 8
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Factoring",
-     "stem": "What are the solutions of x² + 2x − 15 = 0?",
-     "options": [
-      "x = 3 and x = −5",
-      "x = 5 and x = −3",
-      "x = 6 and x = −10",
-      "x = 3 and x = −3"
-     ],
-     "answer": "A",
-     "why": "ac = −15; the pair 5 and −3 multiplies to −15 and adds to 2, so (x−3)(x+5) = 0 and x = 3 and x = −5.",
-     "n": 9
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Complete the square to solve x² − 6x − 27 = 0.",
-     "options": [
-      "x = 18 and x = −6",
-      "x = 9 and x = −3",
-      "x = 3 and x = −9",
-      "x = 9 and x = −9"
-     ],
-     "answer": "B",
-     "why": "Half of −6 is −3 and −3² = 9. Adding 9 to both sides gives (x + 3)² = −36, so x = 9 and x = −3.",
-     "n": 10
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Solve x² + 8x + 7 = 0 by completing the square.",
-     "options": [
-      "x = −2 and x = −14",
-      "x = 7 and x = 1",
-      "x = −1 and x = −7",
-      "x = 1 and x = −1"
-     ],
-     "answer": "C",
-     "why": "Half of 8 is 4 and 4² = 16. Adding 16 to both sides gives (x − 4)² = −9, so x = −1 and x = −7.",
-     "n": 11
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "What number must be added to x² − 14x to complete the square?",
-     "options": [
-      "196",
-      "−7",
-      "98",
-      "49"
-     ],
-     "answer": "D",
-     "why": "Half of −14 is −7, and −7² = 49, so 49 is the number that makes a perfect square trinomial.",
-     "n": 12
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Rewrite y = x² − 12x + 7 in vertex form.",
-     "options": [
-      "y = (x + 6)² − 29",
-      "y = (x − 6)² − 29",
-      "y = (x + 6)² + 29",
-      "y = (x + 12)² + 7"
-     ],
-     "answer": "A",
-     "why": "Half of −12 is −6 and −6² = 36; subtracting 36 from the constant 7 leaves k = −29, so the vertex is (−6, −29).",
-     "n": 13
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Complete the square to solve x² − 10x + 21 = 0.",
-     "options": [
-      "x = 7 and x = −7",
-      "x = 7 and x = 3",
-      "x = −3 and x = −7",
-      "x = 14 and x = 6"
-     ],
-     "answer": "B",
-     "why": "Half of −10 is −5 and −5² = 25. Adding 25 to both sides gives (x + 5)² = −4, so x = 7 and x = 3.",
-     "n": 14
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "What number must be added to x² + 6x to complete the square?",
-     "options": [
-      "3",
-      "18",
-      "9",
-      "36"
-     ],
-     "answer": "C",
-     "why": "Half of 6 is 3, and 3² = 9, so 9 is the number that makes a perfect square trinomial.",
-     "n": 15
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Write y = x² + 4x − 9 in the form y = (x − h)² + k.",
-     "options": [
-      "y = (x − 2)² + 13",
-      "y = (x − 4)² − 9",
-      "y = (x + 2)² − 13",
-      "y = (x − 2)² − 13"
-     ],
-     "answer": "D",
-     "why": "Half of 4 is 2 and 2² = 4; subtracting 4 from the constant −9 leaves k = −13, so the vertex is (2, −13).",
-     "n": 16
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Completing the square",
-     "stem": "Solve x² + 6x − 7 = 0 by completing the square.",
-     "options": [
-      "x = 1 and x = −7",
-      "x = 2 and x = −14",
-      "x = 7 and x = −1",
-      "x = 1 and x = −1"
-     ],
-     "answer": "A",
-     "why": "Half of 6 is 3 and 3² = 9. Adding 9 to both sides gives (x − 3)² = −16, so x = 1 and x = −7.",
-     "n": 17
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Use the quadratic formula to solve 3x² − 7x − 16 = 0.",
-     "options": [
-      "x = (7 + √241)/6 and x = (−7 − √241)/6",
-      "x = (7 ± √241)/6",
-      "x = (−7 ± √241)/6",
-      "x = 7 ± √241"
-     ],
-     "answer": "B",
-     "why": "a = 3, b = -7, c = -16, so b² − 4ac = 241 and √(b² − 4ac) = √241. Substituting into the formula gives x = (7 ± √241)/6.",
-     "n": 18
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Solve x² − 5x + 3 = 0 using the quadratic formula.",
-     "options": [
-      "x = 5 ± √13",
-      "x = (5 + √13)/2 and x = (−5 − √13)/2",
-      "x = (5 ± √13)/2",
-      "x = (−5 ± √13)/2"
-     ],
-     "answer": "C",
-     "why": "a = 1, b = -5, c = 3, so b² − 4ac = 13 and √(b² − 4ac) = √13. Substituting into the formula gives x = (5 ± √13)/2.",
-     "n": 19
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Use the quadratic formula to solve 2x² + 4x − 1 = 0.",
-     "options": [
-      "x = (2 ± √6)/2",
-      "x = (2 − √6)/2 and x = (−2 + √6)/2",
-      "x = −4 ± 2√6",
-      "x = (−2 ± √6)/2"
-     ],
-     "answer": "D",
-     "why": "a = 2, b = 4, c = -1, so b² − 4ac = 24 and √(b² − 4ac) = 2√6. Substituting into the formula gives x = (−2 ± √6)/2.",
-     "n": 20
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Solve x² + 3x − 1 = 0 using the quadratic formula.",
-     "options": [
-      "x = (−3 ± √13)/2",
-      "x = −3 ± √13",
-      "x = (3 ± √13)/2",
-      "x = (3 − √13)/2 and x = (−3 + √13)/2"
-     ],
-     "answer": "A",
-     "why": "a = 1, b = 3, c = -1, so b² − 4ac = 13 and √(b² − 4ac) = √13. Substituting into the formula gives x = (−3 ± √13)/2.",
-     "n": 21
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Use the quadratic formula to solve 4x² − 12x + 9 = 0.",
-     "options": [
-      "x = 12 (a double root)",
-      "x = 3/2 (a double root)",
-      "x = −3/2 (a double root)",
-      "x = 3/2 and x = −3/2"
-     ],
-     "answer": "B",
-     "why": "a = 4, b = -12, c = 9, so b² − 4ac = 0 and √(b² − 4ac) = 0. Substituting into the formula gives x = 3/2 (a double root).",
-     "n": 22
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Solve x² − 2x − 4 = 0 using the quadratic formula.",
-     "options": [
-      "x = −1 ± √5",
-      "x = 1 + √5 and x = −1 − √5",
-      "x = 1 ± √5",
-      "x = 2 ± 2√5"
-     ],
-     "answer": "C",
-     "why": "a = 1, b = -2, c = -4, so b² − 4ac = 20 and √(b² − 4ac) = 2√5. Substituting into the formula gives x = 1 ± √5.",
-     "n": 23
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Use the quadratic formula to solve 5x² + x − 2 = 0.",
-     "options": [
-      "x = (1 − √41)/10 and x = (−1 + √41)/10",
-      "x = −1 ± √41",
-      "x = (1 ± √41)/10",
-      "x = (−1 ± √41)/10"
-     ],
-     "answer": "D",
-     "why": "a = 5, b = 1, c = -2, so b² − 4ac = 41 and √(b² − 4ac) = √41. Substituting into the formula gives x = (−1 ± √41)/10.",
-     "n": 24
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Quadratic formula",
-     "stem": "Solve x² + 4x + 1 = 0 using the quadratic formula.",
-     "options": [
-      "x = −2 ± √3",
-      "x = −4 ± 2√3",
-      "x = 2 ± √3",
-      "x = 2 − √3 and x = −2 + √3"
-     ],
-     "answer": "A",
-     "why": "a = 1, b = 4, c = 1, so b² − 4ac = 12 and √(b² − 4ac) = 2√3. Substituting into the formula gives x = −2 ± √3.",
-     "n": 25
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "What is the discriminant of 3x² − 7x − 16 = 0?",
-     "options": [
-      "−241",
-      "241",
-      "143",
-      "−143"
-     ],
-     "answer": "B",
-     "why": "b² − 4ac = 49 − 4(3)(−16) = 241.",
-     "n": 26
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "What does the discriminant of x² − 4x + 4 = 0 tell you about the solutions?",
-     "options": [
-      "Two distinct real rational solutions",
-      "Two non-real complex conjugate solutions",
-      "Exactly one real repeated solution",
-      "Two distinct real irrational solutions"
-     ],
-     "answer": "C",
-     "why": "b² − 4ac = 0, which is zero, so exactly one real repeated solution.",
-     "n": 27
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "The discriminant of x² + 2x + 5 = 0 fixes the kind of solution. Which description is correct?",
-     "options": [
-      "Two distinct real irrational solutions",
-      "Exactly one real repeated solution",
-      "Two distinct real rational solutions",
-      "Two non-real complex conjugate solutions"
-     ],
-     "answer": "D",
-     "why": "b² − 4ac = −16, which is negative, so two non-real complex conjugate solutions.",
-     "n": 28
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "Compute b² − 4ac for 2x² − 3x + 4 = 0.",
-     "options": [
-      "−23",
-      "41",
-      "−41",
-      "23"
-     ],
-     "answer": "A",
-     "why": "b² − 4ac = 9 − 4(2)(4) = −23.",
-     "n": 29
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "What is the discriminant of 9x² − 12x + 4 = 0?",
-     "options": [
-      "144",
-      "0",
-      "−144",
-      "48"
-     ],
-     "answer": "B",
-     "why": "b² − 4ac = 144 − 4(9)(4) = 0.",
-     "n": 30
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "What does the discriminant of x² − 6x + 5 = 0 tell you about the solutions?",
-     "options": [
-      "Two distinct real irrational solutions",
-      "Exactly one real repeated solution",
-      "Two distinct real rational solutions",
-      "Two non-real complex conjugate solutions"
-     ],
-     "answer": "C",
-     "why": "b² − 4ac = 16, which is a perfect square, so two distinct real rational solutions.",
-     "n": 31
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "Compute b² − 4ac for 4x² + 12x + 7 = 0.",
-     "options": [
-      "−32",
-      "88",
-      "256",
-      "32"
-     ],
-     "answer": "D",
-     "why": "b² − 4ac = 144 − 4(4)(7) = 32.",
-     "n": 32
-    },
-    {
-     "course": "Math II (Algebra 2)",
-     "unit": "Discriminant",
-     "stem": "What does the discriminant of x² + x + 1 = 0 tell you about the solutions?",
-     "options": [
-      "Two non-real complex conjugate solutions",
-      "Two distinct real irrational solutions",
-      "Two distinct real rational solutions",
-      "Exactly one real repeated solution"
-     ],
-     "answer": "A",
-     "why": "b² − 4ac = −3, which is negative, so two non-real complex conjugate solutions.",
-     "n": 33
-    }
-   ]
-  },
   {
    "set": 2,
    "generated": "2026-12-10",
@@ -2340,6 +2070,672 @@
      ],
      "answer": "A",
      "why": "A negative discriminant means no real solutions, so the parabola has no x-intercepts and the roots are complex."
+    }
+   ]
+  },
+  {
+   "set": 5,
+   "generated": "2026-12-24",
+   "questions": [
+    {
+     "course": "Math II",
+     "unit": "Factor by grouping",
+     "stem": "To solve 6x² + x − 15 = 0 by grouping, which pair of numbers must split the middle term, and which roots follow?",
+     "correct": "10 and −9; x = 3/2 and x = −5/3",
+     "distractors": [
+      "5 and −3; x = 3/2 and x = −5/3",
+      "−10 and 9; x = −3/2 and x = 5/3",
+      "10 and −9; x = −3/2 and x = −5/3"
+     ],
+     "why": "The product must be ac = −90 with sum b = 1, giving 10 and −9; grouping gives (2x − 3)(3x + 5), so x = 3/2 or −5/3. Using 5 and −3 uses c instead of ac.",
+     "n": 1,
+     "options": [
+      "10 and −9; x = 3/2 and x = −5/3",
+      "5 and −3; x = 3/2 and x = −5/3",
+      "−10 and 9; x = −3/2 and x = 5/3",
+      "10 and −9; x = −3/2 and x = −5/3"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Perfect-square factoring",
+     "stem": "The equation 16x² + 24x + 9 = 0 can be written as (4x + 3)² = 0. What is its solution, and how many x-intercepts does y = 16x² + 24x + 9 have?",
+     "correct": "x = −3/4; exactly one x-intercept",
+     "distractors": [
+      "x = 3/4; exactly one x-intercept",
+      "x = −3/4 and x = 3/4; two x-intercepts",
+      "x = −3/4; no x-intercepts"
+     ],
+     "why": "A perfect-square equation has a repeated root because the squared expression equals zero only when 4x + 3 = 0, so x = −3/4 and the parabola touches the x-axis once. Splitting ± gives a false second root.",
+     "n": 2,
+     "options": [
+      "x = −3/4; no x-intercepts",
+      "x = −3/4; exactly one x-intercept",
+      "x = 3/4; exactly one x-intercept",
+      "x = −3/4 and x = 3/4; two x-intercepts"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square",
+     "stem": "A student solves x² + 12x − 5 = 0 by completing the square. Which sequence of equivalent statements is correct?",
+     "correct": "x² + 12x = 5, then (x + 6)² = 41, so x = −6 ± √41",
+     "distractors": [
+      "x² + 12x = 5, then (x + 6)² = 5, so x = −6 ± √5",
+      "x² + 12x = 5, then (x + 12)² = 41, so x = −12 ± √41",
+      "x² + 12x = −5, then (x + 6)² = 31, so x = −6 ± √31"
+     ],
+     "why": "Move the constant first, add (12/2)² = 36 to both sides, giving (x + 6)² = 41. The option with (x + 12)² never halves b, and the one with 31 adds 36 only to the left.",
+     "n": 3,
+     "options": [
+      "x² + 12x = −5, then (x + 6)² = 31, so x = −6 ± √31",
+      "x² + 12x = 5, then (x + 6)² = 5, so x = −6 ± √5",
+      "x² + 12x = 5, then (x + 6)² = 41, so x = −6 ± √41",
+      "x² + 12x = 5, then (x + 12)² = 41, so x = −12 ± √41"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Vertex form",
+     "stem": "Rewrite y = 3x² − 12x + 7 in vertex form by completing the square, and identify the vertex.",
+     "correct": "y = 3(x − 2)² − 5; vertex (2, −5)",
+     "distractors": [
+      "y = 3(x − 2)² + 7; vertex (2, 7)",
+      "y = 3(x + 2)² − 5; vertex (−2, −5)",
+      "y = 3(x − 4)² − 5; vertex (4, −5)"
+     ],
+     "why": "Factor out 3 first, complete x² − 4x with 4 inside, then subtract 3·4 = 12 from the constant; this gives 3(x − 2)² − 5. The +7 option forgets that subtraction, and the (x + 2) option flips the sign of h.",
+     "n": 4,
+     "options": [
+      "y = 3(x + 2)² − 5; vertex (−2, −5)",
+      "y = 3(x − 4)² − 5; vertex (4, −5)",
+      "y = 3(x − 2)² + 7; vertex (2, 7)",
+      "y = 3(x − 2)² − 5; vertex (2, −5)"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula",
+     "stem": "For 5x² − 2x − 1 = 0, a student writes x = (2 ± √(4 + 20))/10. Which next step and final roots are correct?",
+     "correct": "√24 = 2√6, then divide by 2: x = (1 ± √6)/5",
+     "distractors": [
+      "√24 = 2√6, then divide only 2 by 2: x = (1 ± 2√6)/5",
+      "√24 = 4√6, then divide by 2: x = (1 ± 2√6)/5",
+      "√24 = 2√6, then change the sign: x = (−1 ± √6)/5"
+     ],
+     "why": "The radical simplifies to 2√6, and both terms in the numerator share factor 2 with the denominator 10, leaving (1 ± √6)/5. Dividing only the constant term is an uneven-division error, and √24 is not 4√6.",
+     "n": 5,
+     "options": [
+      "√24 = 2√6, then divide by 2: x = (1 ± √6)/5",
+      "√24 = 2√6, then change the sign: x = (−1 ± √6)/5",
+      "√24 = 2√6, then divide only 2 by 2: x = (1 ± 2√6)/5",
+      "√24 = 4√6, then divide by 2: x = (1 ± 2√6)/5"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Complex roots",
+     "stem": "Solve 2x² + 8x + 11 = 0 using the quadratic formula. Which pair of solutions is correct?",
+     "correct": "x = −2 ± (i√6)/2",
+     "distractors": [
+      "x = −2 ± i√6",
+      "x = 2 ± (i√6)/2",
+      "x = −2 ± (i√6)/4"
+     ],
+     "why": "The discriminant is 64 − 88 = −24, so √D = 2i√6 and dividing by 2a = 4 gives −2 ± (i√6)/2. The i√6 option forgets to divide the radical part by 2, and the other flips the sign of −b/(2a).",
+     "n": 6,
+     "options": [
+      "x = −2 ± (i√6)/4",
+      "x = −2 ± (i√6)/2",
+      "x = 2 ± (i√6)/2",
+      "x = −2 ± i√6"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant inequality",
+     "stem": "For what values of k does 2x² + kx + 8 = 0 have two distinct real solutions?",
+     "correct": "k < −8 or k > 8",
+     "distractors": [
+      "k > 8 only",
+      "k = −8 or k = 8",
+      "−8 < k < 8"
+     ],
+     "why": "Two distinct real solutions require b² − 4ac = k² − 64 > 0, so |k| > 8. Keeping only k > 8 drops the negative half of the solution, while the between-values option reverses the inequality.",
+     "n": 7,
+     "options": [
+      "k > 8 only",
+      "k = −8 or k = 8",
+      "k < −8 or k > 8",
+      "−8 < k < 8"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Complete square and roots",
+     "stem": "Complete the square on y = x² − 6x + 13, then use the result to decide how many real solutions x² − 6x + 13 = 0 has.",
+     "correct": "y = (x − 3)² + 4; no real solutions",
+     "distractors": [
+      "y = (x − 3)² + 4; two real solutions",
+      "y = (x + 3)² + 4; no real solutions",
+      "y = (x − 3)² − 4; two real solutions"
+     ],
+     "why": "Completing the square gives (x − 3)² + 4, whose minimum value is 4, so it cannot equal 0; equivalently its discriminant is −16. The (x + 3) option flips h, and the −4 option mishandles the constant adjustment.",
+     "n": 8,
+     "options": [
+      "y = (x − 3)² + 4; two real solutions",
+      "y = (x − 3)² − 4; two real solutions",
+      "y = (x + 3)² + 4; no real solutions",
+      "y = (x − 3)² + 4; no real solutions"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Difference of squares",
+     "stem": "Solve 49x² − 121 = 0 by factoring, then compute the discriminant of 49x² − 121 = 0.",
+     "correct": "x = 11/7 and x = −11/7; discriminant = 23,716",
+     "distractors": [
+      "x = 11/7 and x = −11/7; discriminant = −23,716",
+      "x = 11/7 only; discriminant = 0",
+      "x = 7/11 and x = −7/11; discriminant = 23,716"
+     ],
+     "why": "Factoring gives (7x − 11)(7x + 11) = 0, so x = ±11/7; with b = 0, D = −4(49)(−121) = 23,716 > 0. The negative value drops the sign in −4ac, and the single root ignores the second factor.",
+     "n": 9,
+     "options": [
+      "x = 11/7 and x = −11/7; discriminant = 23,716",
+      "x = 11/7 only; discriminant = 0",
+      "x = 11/7 and x = −11/7; discriminant = −23,716",
+      "x = 7/11 and x = −7/11; discriminant = 23,716"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing square with a≠1",
+     "stem": "Solve 2x² − 12x + 5 = 0 by completing the square. Which solution set is correct?",
+     "correct": "x = 3 ± (√26)/2",
+     "distractors": [
+      "x = 3 ± (√13)/2",
+      "x = −3 ± (√26)/2",
+      "x = 3 ± √13"
+     ],
+     "why": "After dividing by 2 and adding 9, (x − 3)² = 13/2, so x = 3 ± √(13/2) = 3 ± (√26)/2. The √13/2 option mishandles the denominator under the radical, and the −3 option flips h.",
+     "n": 10,
+     "options": [
+      "x = 3 ± (√13)/2",
+      "x = 3 ± (√26)/2",
+      "x = −3 ± (√26)/2",
+      "x = 3 ± √13"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula reverse",
+     "stem": "A student solving a quadratic equation writes x = (3 ± √17)/4. Which equation has exactly these two solutions?",
+     "correct": "2x² − 3x − 1 = 0",
+     "distractors": [
+      "2x² + 3x − 1 = 0",
+      "4x² − 3x − 1 = 0",
+      "x² − 3x − 1 = 0"
+     ],
+     "why": "The denominator 4 means 2a = 4, so a = 2, and the numerator's 3 means −b = 3, so b = −3; the radicand 17 = b² − 4ac then gives c = −1. The +3x option flips b, and the 4x² option mistakes 2a for a.",
+     "n": 11,
+     "options": [
+      "4x² − 3x − 1 = 0",
+      "2x² + 3x − 1 = 0",
+      "2x² − 3x − 1 = 0",
+      "x² − 3x − 1 = 0"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant and x-intercepts",
+     "stem": "A class tabulates four quadratics, each discriminant b²−4ac, and the number of x-intercepts on its graph: 2x²−3x+5 | −31 | 0; x²−6x+9 | 0 | 1; x²−2x−3 | 16 | 2; 3x²+6x+3 | 0 | 2. Which row records a result inconsistent with its discriminant?",
+     "correct": "3x²+6x+3 = 0, because discriminant 0 allows only one x-intercept, not two.",
+     "distractors": [
+      "2x²−3x+5 = 0, because a negative discriminant should give two x-intercepts.",
+      "x²−6x+9 = 0, because discriminant 0 should give two distinct x-intercepts.",
+      "x²−2x−3 = 0, because a positive discriminant should give no x-intercepts."
+     ],
+     "why": "For 3x²+6x+3=3(x+1)² the discriminant is 0, so the graph touches the x-axis once; counting a repeated root twice does not create two x-intercepts.",
+     "n": 12,
+     "options": [
+      "x²−6x+9 = 0, because discriminant 0 should give two distinct x-intercepts.",
+      "2x²−3x+5 = 0, because a negative discriminant should give two x-intercepts.",
+      "x²−2x−3 = 0, because a positive discriminant should give no x-intercepts.",
+      "3x²+6x+3 = 0, because discriminant 0 allows only one x-intercept, not two."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Factoring by grouping",
+     "stem": "To factor 10x² + 9x − 9 by grouping, a student tests splits of the middle term. Table: 15x and −6x, product −90, sum 9; −15x and 6x, product −90, sum −9; 30x and −3x, product −90, sum 27; 18x and −5x, product −90, sum 13. Which split works, and what are the solutions of 10x² + 9x − 9 = 0?",
+     "correct": "15x and −6x; solutions x = −3/2 and x = 3/5.",
+     "distractors": [
+      "−15x and 6x; solutions x = 3/2 and x = −3/5.",
+      "30x and −3x; solutions x = −3 and x = 3/10.",
+      "18x and −5x; solutions x = −9/5 and x = 1/2."
+     ],
+     "why": "Only 15x and −6x have product ac = −90 and sum b = 9, giving (2x+3)(5x−3); the other splits do not reproduce the middle term.",
+     "n": 13,
+     "options": [
+      "15x and −6x; solutions x = −3/2 and x = 3/5.",
+      "18x and −5x; solutions x = −9/5 and x = 1/2.",
+      "−15x and 6x; solutions x = 3/2 and x = −3/5.",
+      "30x and −3x; solutions x = −3 and x = 3/10."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Factoring from a value table",
+     "stem": "Table of values for f(x)=2x²−5x−3: x = −1,0,1,2,3,4; f(x) = 4,−3,−6,−5,0,9. Knowing f is quadratic, which pair of x-intercepts is supported by the table?",
+     "correct": "x = −1/2 and x = 3",
+     "distractors": [
+      "x = −1 and x = 3",
+      "x = 1/2 and x = 3",
+      "x = −1/2 and x = −3"
+     ],
+     "why": "Factoring 2x²−5x−3 gives (2x+1)(x−3), so the zeros are −1/2 and 3; the sign change between −1 and 0 locates the non-integer root.",
+     "n": 14,
+     "options": [
+      "x = −1 and x = 3",
+      "x = −1/2 and x = 3",
+      "x = 1/2 and x = 3",
+      "x = −1/2 and x = −3"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Vertex form from experiment data",
+     "stem": "A model rocket's height h (feet) is recorded each second after launch: t = 0,1,2,3,4; h = 5,17,21,17,5. The path is quadratic. Which completed-square model and maximum height are supported by the data?",
+     "correct": "h = −4(t − 2)² + 21; maximum 21 ft.",
+     "distractors": [
+      "h = −4(t + 2)² + 21; maximum 21 ft.",
+      "h = −4(t − 2)² + 5; maximum 5 ft.",
+      "h = −2(t − 2)² + 21; maximum 21 ft."
+     ],
+     "why": "Symmetric readings pair about t = 2, where h = 21, and h(0)=5 forces −4(0−2)² + k = 5, so the leading coefficient is −4 and the vertex is (2,21).",
+     "n": 15,
+     "options": [
+      "h = −4(t − 2)² + 5; maximum 5 ft.",
+      "h = −4(t + 2)² + 21; maximum 21 ft.",
+      "h = −4(t − 2)² + 21; maximum 21 ft.",
+      "h = −2(t − 2)² + 21; maximum 21 ft."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square to solve",
+     "stem": "A student solves 2x² + 8x − 3 = 0 by completing the square. Candidate solution sets: x = −2 ± (√22)/2; x = 2 ± (√22)/2; x = −4 ± (√22)/2; x = −2 ± √11. Which candidate is correct?",
+     "correct": "x = −2 ± (√22)/2",
+     "distractors": [
+      "x = 2 ± (√22)/2",
+      "x = −4 ± (√22)/2",
+      "x = −2 ± √11"
+     ],
+     "why": "Dividing by 2 gives x² + 4x = 3/2; adding 4 yields (x + 2)² = 11/2, so x = −2 ± √(11/2) = −2 ± (√22)/2.",
+     "n": 16,
+     "options": [
+      "x = −4 ± (√22)/2",
+      "x = 2 ± (√22)/2",
+      "x = −2 ± √11",
+      "x = −2 ± (√22)/2"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula with complex roots",
+     "stem": "A class tabulates four attempts to solve 2x² − 6x + 5 = 0 with the quadratic formula. Recorded forms: (6 ± 2i)/4, (6 ± i)/4, (6 ± 2i)/2, (−6 ± 2i)/4. Which attempt is correct and equals which simplified pair?",
+     "correct": "x = (6 ± 2i)/4 = 3/2 ± (1/2)i",
+     "distractors": [
+      "x = (6 ± i)/4 = 3/2 ± (1/4)i",
+      "x = (6 ± 2i)/2 = 3 ± i",
+      "x = (−6 ± 2i)/4 = −3/2 ± (1/2)i"
+     ],
+     "why": "The discriminant is 36 − 40 = −4, so x = (6 ± 2i)/4 = 3/2 ± (1/2)i; retaining 2a = 4 is required.",
+     "n": 17,
+     "options": [
+      "x = (6 ± 2i)/4 = 3/2 ± (1/2)i",
+      "x = (6 ± i)/4 = 3/2 ± (1/4)i",
+      "x = (6 ± 2i)/2 = 3 ± i",
+      "x = (−6 ± 2i)/4 = −3/2 ± (1/2)i"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic model: roots and interpretation",
+     "stem": "A ball is launched from a platform. Its height h (feet) after t seconds is modeled by h = −5t² + 30t + 35, with recorded heights: t=0,1,2,3,4,5,6,7; h=35,60,75,80,75,60,35,0. Which conclusion about h(t)=0 is supported?",
+     "correct": "The ball lands at t = 7 s; the root t = −1 s is rejected as before launch.",
+     "distractors": [
+      "The ball lands at t = −1 s; the root t = 7 s is rejected as after launch.",
+      "The ball lands at t = 3 s; the root t = 7 s is the vertex time.",
+      "The ball lands at t = 5 s; the root t = −1 s is the other landing time."
+     ],
+     "why": "Solving −5t² + 30t + 35 = 0 gives (t − 7)(t + 1) = 0; only t = 7 is after launch, while −1 is outside the physical time domain.",
+     "n": 18,
+     "options": [
+      "The ball lands at t = −1 s; the root t = 7 s is rejected as after launch.",
+      "The ball lands at t = 7 s; the root t = −1 s is rejected as before launch.",
+      "The ball lands at t = 3 s; the root t = 7 s is the vertex time.",
+      "The ball lands at t = 5 s; the root t = −1 s is the other landing time."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant: sign error in a table",
+     "stem": "A table records discriminants for four equations: 3x² + 2x − 7 | 88; 2x² − 5x + 6 | −23; x² − 4x + 8 | −16; x² + 6x + 10 | 4. One recorded value has a sign error. Which equation is it, and what does the corrected discriminant imply?",
+     "correct": "x² + 6x + 10; corrected discriminant −4, so two complex (nonreal) roots and no x-intercepts.",
+     "distractors": [
+      "x² − 4x + 8; corrected discriminant 16, so two real x-intercepts.",
+      "2x² − 5x + 6; corrected discriminant 23, so two real x-intercepts.",
+      "3x² + 2x − 7; corrected discriminant −88, so no real x-intercepts."
+     ],
+     "why": "For x²+6x+10, b²−4ac = 36−40 = −4; a negative discriminant means two complex roots, so the graph has no x-intercepts.",
+     "n": 19,
+     "options": [
+      "2x² − 5x + 6; corrected discriminant 23, so two real x-intercepts.",
+      "x² − 4x + 8; corrected discriminant 16, so two real x-intercepts.",
+      "x² + 6x + 10; corrected discriminant −4, so two complex (nonreal) roots and no x-intercepts.",
+      "3x² + 2x − 7; corrected discriminant −88, so no real x-intercepts."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula: locating a zero",
+     "stem": "A quadratic model f(x)=5x²+6x−2 is checked against a table: x = −1, 0, 0.5, 1; f(x) = −3, −2, 2.25, 9. Which statement correctly locates the positive zero and gives it exactly?",
+     "correct": "Between 0 and 0.5; x = (−3 + √19)/5.",
+     "distractors": [
+      "Between 0 and 0.5; x = (−3 − √19)/5.",
+      "Between 0.5 and 1; x = (−3 + √19)/5.",
+      "Between 0 and 0.5; x = (−3 + √19)/10."
+     ],
+     "why": "The sign change from f(0)=−2 to f(0.5)=2.25 brackets the positive root; the formula gives x = (−6 + √76)/10 = (−3 + √19)/5 ≈ 0.27.",
+     "n": 20,
+     "options": [
+      "Between 0.5 and 1; x = (−3 + √19)/5.",
+      "Between 0 and 0.5; x = (−3 − √19)/5.",
+      "Between 0 and 0.5; x = (−3 + √19)/10.",
+      "Between 0 and 0.5; x = (−3 + √19)/5."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square: vertex form from trials",
+     "stem": "A table lists four attempts to rewrite y = 4x² − 24x + 13 in vertex form and name the vertex: 4(x − 3)² − 23, vertex (3, −23); 4(x + 3)² − 23, vertex (−3, −23); 4(x − 6)² − 23, vertex (6, −23); 4(x − 3)² + 13, vertex (3, 13). Which attempt is correct?",
+     "correct": "4(x − 3)² − 23, vertex (3, −23)",
+     "distractors": [
+      "4(x + 3)² − 23, vertex (−3, −23)",
+      "4(x − 6)² − 23, vertex (6, −23)",
+      "4(x − 3)² + 13, vertex (3, 13)"
+     ],
+     "why": "Factoring 4 from the x-terms gives 4(x² − 6x) + 13 = 4[(x − 3)² − 9] + 13 = 4(x − 3)² − 23, so the vertex is (3, −23).",
+     "n": 21,
+     "options": [
+      "4(x − 3)² − 23, vertex (3, −23)",
+      "4(x − 6)² − 23, vertex (6, −23)",
+      "4(x − 3)² + 13, vertex (3, 13)",
+      "4(x + 3)² − 23, vertex (−3, −23)"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant parameter from a table",
+     "stem": "For 3x² + kx + 12 = 0, a table records the number of x-intercepts: k = −15, −12, −9, 9, 12, 15; x-intercepts = 2, 1, 0, 0, 1, 2. Using the discriminant, which conclusion about k = 14 is supported?",
+     "correct": "Two x-intercepts, because D = 14² − 144 = 52 > 0.",
+     "distractors": [
+      "No x-intercepts, because D = 14² − 144 = −52 < 0.",
+      "One x-intercept, because the table's middle k values give exactly one intercept.",
+      "Two x-intercepts, because any positive k makes D positive."
+     ],
+     "why": "The discriminant is k² − 4(3)(12) = k² − 144; at k = 14 it is 196 − 144 = 52, positive, so the graph crosses the x-axis twice.",
+     "n": 22,
+     "options": [
+      "Two x-intercepts, because any positive k makes D positive.",
+      "Two x-intercepts, because D = 14² − 144 = 52 > 0.",
+      "No x-intercepts, because D = 14² − 144 = −52 < 0.",
+      "One x-intercept, because the table's middle k values give exactly one intercept."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Factoring (a ≠ 1)",
+     "stem": "A student must solve 6x² + 5x − 6 = 0 by factoring. The student claims that because the expression factors into two binomials, the equation must have a double root. Factor the expression, apply the zero product property, and decide whether the claim is correct.",
+     "correct": "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; the roots differ, so it is not a double root.",
+     "distractors": [
+      "(2x − 3)(3x + 2) = 0, so x = 3/2 or x = −2/3; the roots differ, so it is not a double root.",
+      "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; because both factors are binomials, it is a double root.",
+      "(3x + 3)(2x − 2) = 0, so x = −1 or x = 1; the roots differ, so it is not a double root."
+     ],
+     "why": "Factoring gives (2x + 3)(3x − 2), so the roots are −3/2 and 2/3. A double root requires two identical factors; the sign-flip distractor comes from reversing both factor signs.",
+     "n": 23,
+     "options": [
+      "(3x + 3)(2x − 2) = 0, so x = −1 or x = 1; the roots differ, so it is not a double root.",
+      "(2x − 3)(3x + 2) = 0, so x = 3/2 or x = −2/3; the roots differ, so it is not a double root.",
+      "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; the roots differ, so it is not a double root.",
+      "(2x + 3)(3x − 2) = 0, so x = −3/2 or x = 2/3; because both factors are binomials, it is a double root."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Factoring (perfect-square trinomial)",
+     "stem": "A square patio has side length (3x − 4) feet and area 49 square feet. The equation 9x² − 24x + 16 = 49 has a perfect-square trinomial on the left. Solve for all real values of x, then give the side length that is physically valid.",
+     "correct": "x = 11/3 or x = −1; the valid side length is 7 ft.",
+     "distractors": [
+      "x = 11/3 only; the valid side length is 7 ft.",
+      "x = 11/3 or x = −1; the valid side length is −7 ft.",
+      "x = 1 or x = −11/3; the valid side length is 7 ft."
+     ],
+     "why": "Taking square roots gives 3x − 4 = ±7, so x = 11/3 or −1; only x = 11/3 makes the side 3x − 4 positive, giving 7 ft. Dropping the negative branch is the common error.",
+     "n": 24,
+     "options": [
+      "x = 11/3 only; the valid side length is 7 ft.",
+      "x = 1 or x = −11/3; the valid side length is 7 ft.",
+      "x = 11/3 or x = −1; the valid side length is −7 ft.",
+      "x = 11/3 or x = −1; the valid side length is 7 ft."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Factoring (word problem)",
+     "stem": "The product of two consecutive positive odd integers is 195. Let the smaller integer be n, so n(n + 2) = 195. Write the quadratic in standard form, factor it, and use the zero product property to find the positive smaller integer and the pair.",
+     "correct": "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 15.",
+     "distractors": [
+      "n² + 2n − 195 = 0 = (n − 15)(n + 13), so n = 15 and the pair is 15 and 17.",
+      "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = −15 and the pair is −15 and −13.",
+      "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 17."
+     ],
+     "why": "Expanding gives n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 or −15; positivity forces n = 13 and the pair 13, 15. The sign-flip distractor reverses the factors.",
+     "n": 25,
+     "options": [
+      "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 15.",
+      "n² + 2n − 195 = 0 = (n − 15)(n + 13), so n = 15 and the pair is 15 and 17.",
+      "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = −15 and the pair is −15 and −13.",
+      "n² + 2n − 195 = 0 = (n + 15)(n − 13), so n = 13 and the pair is 13 and 17."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square (vertex form)",
+     "stem": "The quadratic function f(x) = 4x² + 8x + 7 is rewritten in vertex form by completing the square. Use the resulting value of k to decide how many real solutions 4x² + 8x + 7 = 0 has.",
+     "correct": "4(x + 1)² + 3; since k = 3 > 0 and the parabola opens upward, the equation has no real solutions.",
+     "distractors": [
+      "4(x + 1)² + 7; since k = 7 > 0, the equation has no real solutions.",
+      "4(x − 1)² + 3; since k = 3 > 0, the equation has no real solutions.",
+      "4(x + 1)² + 3; since k = 3 > 0, the equation has two real solutions."
+     ],
+     "why": "Completing the square gives 4(x + 1)² + 3, so the vertex is (−1, 3) and the minimum value is 3. Because the parabola is above the x-axis, the equation has no real solutions; the sign-flip distractor uses the wrong vertex sign.",
+     "n": 26,
+     "options": [
+      "4(x − 1)² + 3; since k = 3 > 0, the equation has no real solutions.",
+      "4(x + 1)² + 3; since k = 3 > 0 and the parabola opens upward, the equation has no real solutions.",
+      "4(x + 1)² + 3; since k = 3 > 0, the equation has two real solutions.",
+      "4(x + 1)² + 7; since k = 7 > 0, the equation has no real solutions."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square (solve)",
+     "stem": "To solve 2x² − 8x − 5 = 0 by completing the square, a student divides by 2 and writes x² − 4x = 5/2. Which value must be added to both sides, and what are the exact solutions?",
+     "correct": "Add 4; x = 2 ± √26/2.",
+     "distractors": [
+      "Add 2; x = 2 ± 3√2/2.",
+      "Add 4; x = −2 ± √26/2.",
+      "Add 16; x = 4 ± √(37/2)."
+     ],
+     "why": "Half of −4 is −2, and squaring gives 4, so add 4: (x − 2)² = 13/2 and x = 2 ± √26/2. Adding b² instead of (b/2)² produces the 16 distractor.",
+     "n": 27,
+     "options": [
+      "Add 16; x = 4 ± √(37/2).",
+      "Add 4; x = −2 ± √26/2.",
+      "Add 4; x = 2 ± √26/2.",
+      "Add 2; x = 2 ± 3√2/2."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Completing the square (perfect-square constant)",
+     "stem": "For 4x² − 20x + c to be a perfect-square trinomial, determine c and the double root of 4x² − 20x + c = 0.",
+     "correct": "c = 25; double root x = 5/2.",
+     "distractors": [
+      "c = 25; double root x = 5.",
+      "c = 25; double root x = −5/2.",
+      "c = 100; double root x = 5."
+     ],
+     "why": "A perfect-square trinomial here is (2x − 5)² = 4x² − 20x + 25, so c = 25 and the double root solves 2x − 5 = 0, giving x = 5/2. The distractor x = 5 forgets to divide by the coefficient 2.",
+     "n": 28,
+     "options": [
+      "c = 100; double root x = 5.",
+      "c = 25; double root x = −5/2.",
+      "c = 25; double root x = 5.",
+      "c = 25; double root x = 5/2."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula (irrational conjugates)",
+     "stem": "A student uses the quadratic formula on 3x² − 12x + 5 = 0 and reaches x = (12 ± √84)/6. The student then writes x = (12 ± √21)/6. Identify the simplification error and give the exact simplified solutions with the correct root type.",
+     "correct": "√84 = 2√21, so x = (6 ± √21)/3; the roots are irrational conjugates.",
+     "distractors": [
+      "√84 = 2√21, so x = (6 ± √21)/6; the roots are irrational conjugates.",
+      "√84 = 4√21, so x = (3 ± √21)/3; the roots are irrational conjugates.",
+      "√84 = 2√21, so x = (6 ± √21)/3; the roots are rational."
+     ],
+     "why": "Since √84 = 2√21, the numerator is 12 ± 2√21 and division by 6 gives (6 ± √21)/3. Because √21 is irrational, the two roots are irrational conjugates; dropping the factor 2 in √84 is the simplification error.",
+     "n": 29,
+     "options": [
+      "√84 = 2√21, so x = (6 ± √21)/3; the roots are irrational conjugates.",
+      "√84 = 4√21, so x = (3 ± √21)/3; the roots are irrational conjugates.",
+      "√84 = 2√21, so x = (6 ± √21)/6; the roots are irrational conjugates.",
+      "√84 = 2√21, so x = (6 ± √21)/3; the roots are rational."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula (complex conjugates)",
+     "stem": "The quadratic formula is applied to 4x² + 4x + 5 = 0. Simplify the solutions and state the vocabulary term that describes their relationship.",
+     "correct": "x = −1/2 ± i; they are complex conjugates.",
+     "distractors": [
+      "x = −1 ± 2i; they are complex conjugates.",
+      "x = 1/2 ± i; they are complex conjugates.",
+      "x = −1/2 ± i; they are two real roots."
+     ],
+     "why": "The discriminant is 16 − 80 = −64, so x = (−4 ± 8i)/8 = −1/2 ± i. Nonreal roots of a real-coefficient quadratic occur as complex conjugates; dividing by a instead of 2a gives −1 ± 2i.",
+     "n": 30,
+     "options": [
+      "x = 1/2 ± i; they are complex conjugates.",
+      "x = −1/2 ± i; they are complex conjugates.",
+      "x = −1/2 ± i; they are two real roots.",
+      "x = −1 ± 2i; they are complex conjugates."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Math II",
+     "unit": "Quadratic formula (geometry)",
+     "stem": "A right triangle has legs of length x and x + 3, and hypotenuse 2x − 1. Use the Pythagorean theorem to form a quadratic equation, then solve it with the quadratic formula to find the valid value of x.",
+     "correct": "x = (5 + √41)/2; the other root is negative and must be rejected.",
+     "distractors": [
+      "x = (5 − √41)/2; the other root is positive and must be rejected.",
+      "x = (5 ± √41)/4; both roots are positive and valid.",
+      "x = (−5 + √41)/2; the other root is negative and must be rejected."
+     ],
+     "why": "Pythagoras gives x² + (x + 3)² = (2x − 1)², which simplifies to x² − 5x − 4 = 0 and x = (5 ± √41)/2. Only (5 + √41)/2 is positive, so the negative root is rejected.",
+     "n": 31,
+     "options": [
+      "x = (5 − √41)/2; the other root is positive and must be rejected.",
+      "x = (−5 + √41)/2; the other root is negative and must be rejected.",
+      "x = (5 + √41)/2; the other root is negative and must be rejected.",
+      "x = (5 ± √41)/4; both roots are positive and valid."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant (root type)",
+     "stem": "A student computes b² − 4ac = 45 for a quadratic equation with integer coefficients and claims the roots must be rational because 45 is positive. Which statement about the roots is correct?",
+     "correct": "The equation has two distinct real irrational roots, since 45 > 0 but is not a perfect square.",
+     "distractors": [
+      "The equation has two distinct rational roots, since 45 > 0.",
+      "The equation has one repeated real root, since 45 is square-free.",
+      "The equation has two nonreal complex roots, since 45 is not a perfect square."
+     ],
+     "why": "A positive discriminant gives two distinct real roots, but a non-perfect-square discriminant like 45 makes √45 irrational, so the roots are irrational. Positive discriminant does not by itself imply rational roots.",
+     "n": 32,
+     "options": [
+      "The equation has one repeated real root, since 45 is square-free.",
+      "The equation has two nonreal complex roots, since 45 is not a perfect square.",
+      "The equation has two distinct rational roots, since 45 > 0.",
+      "The equation has two distinct real irrational roots, since 45 > 0 but is not a perfect square."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Math II",
+     "unit": "Discriminant (tangent line)",
+     "stem": "The line y = 2x + c is tangent to the parabola y = x² − 4x + 7. Substituting gives x² − 6x + (7 − c) = 0. Use the discriminant to find c, then find the x-coordinate where the line touches the parabola.",
+     "correct": "c = −2; the line touches the parabola at x = 3.",
+     "distractors": [
+      "c = 2; the line touches the parabola at x = 3.",
+      "c = −2; the line touches the parabola at x = 6.",
+      "c = −2; the line touches the parabola at x = −3."
+     ],
+     "why": "Tangency means the discriminant is zero: 36 − 4(7 − c) = 8 + 4c = 0, so c = −2. The equation becomes (x − 3)² = 0, giving x = 3; using −b instead of −b/(2a) gives the x = 6 distractor.",
+     "n": 33,
+     "options": [
+      "c = −2; the line touches the parabola at x = 3.",
+      "c = −2; the line touches the parabola at x = −3.",
+      "c = 2; the line touches the parabola at x = 3.",
+      "c = −2; the line touches the parabola at x = 6."
+     ],
+     "answer": "A"
     }
    ]
   }
