@@ -1,1142 +1,674 @@
 {
  "id": "physics",
  "title": "Physics",
- "generated": "2026-12-21",
+ "generated": "2026-12-24",
  "source": "generated",
  "courses": [
   "Physics"
  ],
  "questions": [
   {
+   "course": "Physics",
+   "unit": "Vertical mass capture",
+   "stem": "A 10 kg cart rolls east at 2.0 m/s on a frictionless track. A 5.0 kg bag of sand is dropped vertically into it and comes to rest relative to the cart. Which statement correctly explains the horizontal motion after capture?",
+   "correct": "The horizontal momentum stays 20 kg·m/s, so the 15 kg cart-bag system continues east at about 1.3 m/s.",
+   "distractors": [
+    "The sand adds no horizontal momentum, so the cart keeps moving east at 2.0 m/s regardless of the added mass.",
+    "The sand increases the total mass to 15 kg while the speed stays 2.0 m/s, so the horizontal momentum rises to 30 kg·m/s.",
+    "The sand's vertical weight is an external force, so horizontal momentum is not conserved and the cart stops."
+   ],
+   "why": "The falling sand has zero horizontal momentum, and vertical forces cannot change horizontal momentum; capture is inelastic horizontally, so (10)(2.0) = (15)v gives v ≈ 1.3 m/s. Adding mass does not create horizontal momentum, and a vertical force cannot cancel horizontal motion.",
    "n": 1,
-   "course": "Physics",
-   "unit": "Momentum: multi-step",
-   "stem": "A 1,200 kg car accelerates from rest to 25 m/s in 20 s. What is its final momentum?",
    "options": [
-    "30,000 kg·m/s forward",
-    "60,000 kg·m/s forward",
-    "1,500 kg·m/s forward",
-    "48,000 kg·m/s forward"
+    "The horizontal momentum stays 20 kg·m/s, so the 15 kg cart-bag system continues east at about 1.3 m/s.",
+    "The sand's vertical weight is an external force, so horizontal momentum is not conserved and the cart stops.",
+    "The sand increases the total mass to 15 kg while the speed stays 2.0 m/s, so the horizontal momentum rises to 30 kg·m/s.",
+    "The sand adds no horizontal momentum, so the cart keeps moving east at 2.0 m/s regardless of the added mass."
    ],
-   "answer": "A",
-   "why": "Momentum is p = mv = 1,200 kg × 25 m/s = 30,000 kg·m/s, in the direction of motion."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Spring-bumper compression",
+   "stem": "A 2 kg cart moving east at 4 m/s hits a stationary 2 kg cart fitted with a spring bumper on a frictionless track. At the instant the spring is compressed the most, which statement is correct?",
+   "correct": "Both carts move east together at 2 m/s, and some kinetic energy is stored in the compressed spring.",
+   "distractors": [
+    "The moving cart has stopped and the spring stores all 16 J of the initial kinetic energy.",
+    "Both carts are momentarily at rest because the compressed spring has absorbed all of the system's momentum and kinetic energy.",
+    "Both carts move east together at 4 m/s, and the spring is neither compressed nor stretched."
+   ],
+   "why": "Maximum compression occurs at the instant of common velocity; momentum conservation gives (2)(4) = (2+2)v, so v = 2 m/s east, while the lost kinetic energy is temporarily stored elastically. The spring is internal, so it cannot absorb momentum.",
    "n": 2,
-   "course": "Physics",
-   "unit": "Impulse: force-time graph",
-   "stem": "A force-time graph shows a constant 40 N acting on a cart for 0.5 s. What impulse does the cart receive?",
    "options": [
-    "80 N·s",
-    "20 N·s",
-    "2.0 N·s",
-    "8.0 N·s"
+    "Both carts are momentarily at rest because the compressed spring has absorbed all of the system's momentum and kinetic energy.",
+    "Both carts move east together at 2 m/s, and some kinetic energy is stored in the compressed spring.",
+    "Both carts move east together at 4 m/s, and the spring is neither compressed nor stretched.",
+    "The moving cart has stopped and the spring stores all 16 J of the initial kinetic energy."
    ],
-   "answer": "B",
-   "why": "Impulse is the area under a force-time graph: J = FΔt = 40 N × 0.5 s = 20 N·s."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Two-stage inelastic collision",
+   "stem": "A 2 kg cart moving east at 6 m/s hits a stationary 1 kg cart and locks with it. The combined carts then hit a stationary 3 kg cart and lock with it. Which ordered pair gives the speed just after the first collision and the final speed after the second?",
+   "correct": "4 m/s east, then 2 m/s east",
+   "distractors": [
+    "2 m/s east, then 4 m/s east",
+    "6 m/s east, then 2 m/s east",
+    "4 m/s east, then 1 m/s east"
+   ],
+   "why": "First collision: (2)(6) = (3)v gives 4 m/s east. Second collision: (3)(4) = (6)v gives 2 m/s east. Treating the events as simultaneous misses the required intermediate 4 m/s state.",
    "n": 3,
-   "course": "Physics",
-   "unit": "Rebound: sign change",
-   "stem": "A 0.2 kg ball hits a wall at 6 m/s and rebounds at 4 m/s. Taking toward the wall as positive, what is its change in momentum?",
    "options": [
-    "−0.4 kg·m/s",
-    "+2.0 kg·m/s",
-    "−2.0 kg·m/s",
-    "−1.6 kg·m/s"
+    "4 m/s east, then 1 m/s east",
+    "2 m/s east, then 4 m/s east",
+    "4 m/s east, then 2 m/s east",
+    "6 m/s east, then 2 m/s east"
    ],
-   "answer": "C",
-   "why": "p_i = 0.2 × 6 = +1.2 and p_f = 0.2 × (−4) = −0.8, so Δp = −0.8 − 1.2 = −2.0 kg·m/s."
+   "answer": "C"
   },
   {
+   "course": "Physics",
+   "unit": "Two-phase force-time impulse",
+   "stem": "A 2 kg cart initially at rest on a frictionless track receives two impulses in sequence: a constant 10 N force east for 0.2 s, then a constant 4 N force west for 0.5 s. What is the cart's final velocity?",
+   "correct": "0 m/s (it comes to rest)",
+   "distractors": [
+    "1 m/s east",
+    "2 m/s east",
+    "2 m/s west"
+   ],
+   "why": "The first impulse is (10)(0.2) = +2 N·s; the second is (4)(0.5) = −2 N·s west, so total impulse is zero and Δp = 0. Treating both impulses as eastward would give the tempting 2 m/s east.",
    "n": 4,
-   "course": "Physics",
-   "unit": "Impulse: average force",
-   "stem": "A 65 kg passenger at 14 m/s stops in 0.10 s during a crash. What average force acts on the passenger?",
    "options": [
-    "910 N",
-    "6,500 N",
-    "12,000 N",
-    "9,100 N"
+    "2 m/s west",
+    "1 m/s east",
+    "2 m/s east",
+    "0 m/s (it comes to rest)"
    ],
-   "answer": "D",
-   "why": "F = mΔv/Δt = 65 × 14 / 0.10 = 9,100 N."
+   "answer": "D"
   },
   {
+   "course": "Physics",
+   "unit": "Choosing laws by stage",
+   "stem": "A dart embeds in a hanging wooden block, and the block with the dart then swings upward. Which procedure correctly finds the maximum height reached?",
+   "correct": "Use momentum conservation for the embedding, then mechanical-energy conservation for the upward swing.",
+   "distractors": [
+    "Use energy conservation for the embedding, then momentum conservation for the upward swing.",
+    "Use momentum conservation for both stages because the block and dart remain together.",
+    "Use energy conservation for both stages because the collision is inelastic."
+   ],
+   "why": "Embedding is a brief inelastic collision: momentum is conserved but kinetic energy is not. Afterward the slow swing has gravity as the only doing-work force, so mechanical energy is conserved; switching the laws reverses the physics.",
    "n": 5,
-   "course": "Physics",
-   "unit": "Conservation: two moving carts",
-   "stem": "A 3 kg cart at 4 m/s east hits a 5 kg cart at 1 m/s west. What is their combined momentum before the collision, taking east as positive?",
    "options": [
-    "7 kg·m/s east",
-    "17 kg·m/s east",
-    "5 kg·m/s east",
-    "1 kg·m/s east"
+    "Use momentum conservation for the embedding, then mechanical-energy conservation for the upward swing.",
+    "Use energy conservation for the embedding, then momentum conservation for the upward swing.",
+    "Use momentum conservation for both stages because the block and dart remain together.",
+    "Use energy conservation for both stages because the collision is inelastic."
    ],
-   "answer": "A",
-   "why": "p = 3(4) + 5(−1) = 12 − 5 = 7 kg·m/s, still positive, so east."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Momentum transfer in a collision chain",
+   "stem": "Three identical steel balls hang in a row, just touching. The first ball is pulled back and released. Which sequence best explains why the far ball swings out while the middle ball barely moves?",
+   "correct": "The first ball stops as it transfers momentum through the middle ball in a rapid chain of nearly elastic collisions, and the last ball leaves with the first ball's speed.",
+   "distractors": [
+    "The first ball keeps moving and pushes both the middle and far balls forward together at half its speed.",
+    "The first ball's momentum is shared equally among all three balls, so each leaves with one-third of its original speed.",
+    "Kinetic energy passes through the middle ball while momentum stays with the first ball and is then released at the far end."
+   ],
+   "why": "For equal masses in a nearly elastic one-dimensional collision, the incoming ball stops and the target leaves with the incoming velocity; the impulse propagates through the line. Energy transfer without momentum transfer is impossible here, and the balls do not move off as a clump.",
    "n": 6,
-   "course": "Physics",
-   "unit": "Conservation: two moving carts",
-   "stem": "The 3 kg cart at 4 m/s east and 5 kg cart at 1 m/s west lock together after colliding. What is their shared velocity, east positive?",
    "options": [
-    "0.5 m/s east",
-    "0.875 m/s east",
-    "1.25 m/s east",
-    "2.5 m/s west"
+    "Kinetic energy passes through the middle ball while momentum stays with the first ball and is then released at the far end.",
+    "The first ball stops as it transfers momentum through the middle ball in a rapid chain of nearly elastic collisions, and the last ball leaves with the first ball's speed.",
+    "The first ball's momentum is shared equally among all three balls, so each leaves with one-third of its original speed.",
+    "The first ball keeps moving and pushes both the middle and far balls forward together at half its speed."
    ],
-   "answer": "B",
-   "why": "Total p = 7 kg·m/s east and total mass is 8 kg, so v = 7/8 = 0.875 m/s east."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Impulse from a rebound",
+   "stem": "A 0.50 kg ball is dropped from rest from a height of 1.25 m and rebounds vertically to a height of 0.45 m. Using g = 10 m/s², and treating the contact time as short enough that gravity's impulse during contact is negligible, what upward impulse does the floor deliver?",
+   "correct": "4.0 N·s upward",
+   "distractors": [
+    "1.0 N·s upward",
+    "2.5 N·s upward",
+    "4.0 N·s downward"
+   ],
+   "why": "Just before impact v = √(2gh) = 5 m/s downward; just after, v = √(2gh') = 3 m/s upward. Taking upward as positive, Δp = (0.50)[3 − (−5)] = 4.0 kg·m/s upward; subtracting speeds without sign-checking gives the tempting 1.0 N·s.",
    "n": 7,
-   "course": "Physics",
-   "unit": "Impulse: two-stage",
-   "stem": "A 2 kg object starts from rest and a constant 10 N force acts on it for 3 s. What is its final speed?",
    "options": [
-    "30 m/s",
-    "6.7 m/s",
-    "15 m/s",
-    "60 m/s"
+    "2.5 N·s upward",
+    "1.0 N·s upward",
+    "4.0 N·s upward",
+    "4.0 N·s downward"
    ],
-   "answer": "C",
-   "why": "J = FΔt = 10 × 3 = 30 N·s, so Δv = J/m = 30/2 = 15 m/s."
+   "answer": "C"
   },
   {
+   "course": "Physics",
+   "unit": "Average force during a throw",
+   "stem": "A 0.40 kg ball is thrown from rest to 12 m/s during a 0.20 s hand contact. Using g = 10 m/s², how does the average net force on the ball during the throw compare with the ball's weight?",
+   "correct": "About 6 times the ball's weight (24 N versus 4 N).",
+   "distractors": [
+    "About 3 times the ball's weight (12 N versus 4 N).",
+    "About 24 times the ball's weight (96 N versus 4 N).",
+    "About 1.2 times the ball's weight (4.8 N versus 4 N)."
+   ],
+   "why": "The momentum change is (0.40)(12) = 4.8 kg·m/s, so average net force = 4.8/0.20 = 24 N; weight is 4 N, giving a factor of 6. Dividing by mass instead of time, or omitting the comparison, produces a wrong ratio.",
    "n": 8,
-   "course": "Physics",
-   "unit": "Momentum: kinetic energy link",
-   "stem": "Two identical balls move at 3 m/s and 6 m/s. How many times larger is the faster ball's momentum?",
    "options": [
-    "Four times larger",
-    "Six times larger",
-    "Fifty percent larger",
-    "Two times larger"
+    "About 3 times the ball's weight (12 N versus 4 N).",
+    "About 1.2 times the ball's weight (4.8 N versus 4 N).",
+    "About 24 times the ball's weight (96 N versus 4 N).",
+    "About 6 times the ball's weight (24 N versus 4 N)."
    ],
-   "answer": "D",
-   "why": "Momentum is linear in speed (p = mv), so doubling speed doubles p; kinetic energy would quadruple."
+   "answer": "D"
   },
   {
+   "course": "Physics",
+   "unit": "Momentum then kinetic-energy check",
+   "stem": "A 4 kg block moving east at 6 m/s strikes a stationary 2 kg block on a frictionless surface. Afterward the 4 kg block moves east at 2 m/s. What is the 2 kg block's velocity, and is the collision elastic?",
+   "correct": "8 m/s east; the collision is elastic because kinetic energy is unchanged.",
+   "distractors": [
+    "8 m/s east; the collision is inelastic because the 4 kg block lost kinetic energy when it slowed.",
+    "4 m/s east; the collision is inelastic because momentum is not conserved.",
+    "2 m/s east; the collision is elastic because both blocks continue east at the same speed."
+   ],
+   "why": "Momentum gives (4)(6) = (4)(2) + (2)v, so v = 8 m/s east. Kinetic energy before is 72 J and after is 8 J + 64 J = 72 J, so the collision is elastic; unequal masses alone do not make a collision inelastic.",
    "n": 9,
-   "course": "Physics",
-   "unit": "Impulse: crumple zone",
-   "stem": "A car's crumple zone extends the crash contact time from 0.02 s to 0.10 s. For the same momentum change, the average force becomes:",
    "options": [
-    "One fifth as large",
-    "Five times as large",
-    "Twice as large",
-    "The same size"
+    "8 m/s east; the collision is elastic because kinetic energy is unchanged.",
+    "2 m/s east; the collision is elastic because both blocks continue east at the same speed.",
+    "8 m/s east; the collision is inelastic because the 4 kg block lost kinetic energy when it slowed.",
+    "4 m/s east; the collision is inelastic because momentum is not conserved."
    ],
-   "answer": "A",
-   "why": "F = Δp/Δt: the momentum change is fixed, so multiplying time by 5 divides force by 5."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Choosing the momentum system",
+   "stem": "A moving cart collides with a stationary cart on a nearly frictionless track, and the two stick together. The pair then rolls into a fixed wall and stops. Which statement correctly applies momentum conservation to these two stages?",
+   "correct": "For the cart-cart collision, the two carts' total momentum is conserved; when the pair stops at the wall, the wall exerts an external impulse, so the carts' momentum is not conserved unless the wall/Earth is included.",
+   "distractors": [
+    "For both stages the two carts' total momentum is conserved, because sticking together and stopping are both internal interactions.",
+    "For the cart-cart collision, momentum is not conserved because the collision is inelastic; for the wall stop it is conserved because the wall is fixed.",
+    "For the wall stop, the carts' momentum is conserved because the wall does not move and so has zero momentum."
+   ],
+   "why": "During the brief cart-cart contact, internal forces cancel and external horizontal impulse is negligible. The wall is outside the chosen two-cart system and delivers a large external impulse, so including the wall/Earth is required to conserve total momentum.",
    "n": 10,
-   "course": "Physics",
-   "unit": "Newton's second law: data",
-   "stem": "A net force of 18 N acts on a 6 kg box from rest for 2 s. What is the box's speed after the 2 s?",
    "options": [
-    "3 m/s",
-    "6 m/s",
-    "12 m/s",
-    "36 m/s"
+    "For the cart-cart collision, momentum is not conserved because the collision is inelastic; for the wall stop it is conserved because the wall is fixed.",
+    "For the cart-cart collision, the two carts' total momentum is conserved; when the pair stops at the wall, the wall exerts an external impulse, so the carts' momentum is not conserved unless the wall/Earth is included.",
+    "For both stages the two carts' total momentum is conserved, because sticking together and stopping are both internal interactions.",
+    "For the wall stop, the carts' momentum is conserved because the wall does not move and so has zero momentum."
    ],
-   "answer": "B",
-   "why": "a = F/m = 18/6 = 3 m/s², then v = at = 3 × 2 = 6 m/s."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Inertia during vertical launch",
+   "stem": "A cart rolls east at constant velocity on a level track. A ball resting in the cart is launched straight upward relative to the cart while the cart keeps moving at constant velocity. Ignoring air resistance, where does the ball land?",
+   "correct": "Back in the cart, because the ball keeps the cart's eastward velocity throughout the flight while gravity acts only vertically.",
+   "distractors": [
+    "Behind the cart to the west, because the cart keeps moving east while the ball is in the air.",
+    "At the launch point on the ground, because the upward launch removes the ball's horizontal momentum.",
+    "In front of the cart to the east, because the cart's eastward force pushes the ball forward during the flight."
+   ],
+   "why": "With no horizontal force after launch, the ball's horizontal velocity stays equal to the cart's, so both cover the same horizontal distance in the same time. The cart does not push the ball during flight, and launching vertically does not remove horizontal momentum.",
    "n": 11,
-   "course": "Physics",
-   "unit": "Elastic: kinetic energy",
-   "stem": "A 2 kg cart at 3 m/s hits a stationary 2 kg cart and bounces straight back at 3 m/s while the other moves off at 3 m/s. Which statement is true?",
    "options": [
-    "Momentum conserved, kinetic energy lost",
-    "Kinetic energy conserved, momentum lost",
-    "Both momentum and kinetic energy are conserved",
-    "Neither momentum nor kinetic energy conserved"
+    "Behind the cart to the west, because the cart keeps moving east while the ball is in the air.",
+    "In front of the cart to the east, because the cart's eastward force pushes the ball forward during the flight.",
+    "Back in the cart, because the ball keeps the cart's eastward velocity throughout the flight while gravity acts only vertically.",
+    "At the launch point on the ground, because the upward launch removes the ball's horizontal momentum."
    ],
-   "answer": "C",
-   "why": "Equal masses swapping velocities keeps total p = 6 kg·m/s and total KE = 9 J, so the collision is elastic."
+   "answer": "C"
   },
   {
-   "n": 12,
    "course": "Physics",
-   "unit": "Impulse: minimum time",
-   "stem": "A 0.25 kg ball travels at 12 m/s and must be stopped with a force no larger than 60 N. What is the minimum stopping time?",
-   "options": [
-    "0.005 s",
-    "0.10 s",
-    "0.50 s",
-    "0.050 s"
-   ],
-   "answer": "D",
-   "why": "Δp = 0.25 × 12 = 3.0 kg·m/s; t = Δp/F = 3.0/60 = 0.050 s."
-  },
-  {
-   "n": 13,
-   "course": "Physics",
-   "unit": "Conservation: recoil",
-   "stem": "A 5 kg rifle fires a 0.025 kg bullet at 400 m/s. What is the rifle's recoil speed?",
-   "options": [
+   "unit": "Impulse from force-time data",
+   "stem": "A 2 kg cart starts at rest. A net force acts over time: 0-0.10 s, 10 N; 0.10-0.30 s, 20 N; 0.30-0.40 s, 0 N. What is the cart's final speed?",
+   "correct": "2.5 m/s",
+   "distractors": [
+    "5.0 m/s",
     "2.0 m/s",
-    "0.2 m/s",
-    "4.0 m/s",
     "10 m/s"
    ],
-   "answer": "A",
-   "why": "m_b v_b = m_r v_r gives 0.025 × 400 = 10 kg·m/s, so v_r = 10/5 = 2.0 m/s backward."
-  },
-  {
-   "n": 14,
-   "course": "Physics",
-   "unit": "Impulse: graph reading",
-   "stem": "A force-time graph for a kick is a triangle rising from 0 N to a peak of 200 N over 0.02 s and falling back to 0 N. What impulse is delivered?",
+   "why": "Impulse is the area under the force-time record: 10(0.10) + 20(0.20) = 5.0 N·s; dividing by 2 kg gives 2.5 m/s. The 5.0 m/s option treats impulse as speed without dividing by mass.",
+   "n": 12,
    "options": [
-    "4.0 N·s",
-    "2.0 N·s",
-    "1.0 N·s",
-    "0.50 N·s"
-   ],
-   "answer": "B",
-   "why": "Area of a triangle = ½ × base × height = ½ × 0.02 s × 200 N = 2.0 N·s."
-  },
-  {
-   "n": 15,
-   "course": "Physics",
-   "unit": "Impulse: rebound vs stop",
-   "stem": "A 0.5 kg ball arrives at a wall at 8 m/s. Compared with catching it dead, how much extra impulse does rebounding at 8 m/s require?",
-   "options": [
-    "2.0 N·s more",
-    "8.0 N·s more",
-    "4.0 N·s more",
-    "No extra impulse"
-   ],
-   "answer": "C",
-   "why": "Stopping needs 0.5 × 8 = 4.0 N·s; rebounding needs 0.5 × 16 = 8.0 N·s, so the rebound adds 4.0 N·s."
-  },
-  {
-   "n": 16,
-   "course": "Physics",
-   "unit": "Newton's third law: pair",
-   "stem": "A book rests on a table. Which pair is the Newton's third-law action-reaction pair?",
-   "options": [
-    "Earth pulls book down; table pushes book up",
-    "Book pushes down on table; Earth pulls book down",
-    "Table pushes up on book; table pushes down on floor",
-    "Book pushes down on table; table pushes up on book"
-   ],
-   "answer": "D",
-   "why": "Third-law pairs are the same interaction on two different objects, so it is the book-table contact pair."
-  },
-  {
-   "n": 17,
-   "course": "Physics",
-   "unit": "Conservation: data table",
-   "stem": "Before a collision the system's momentum is +12 kg·m/s; after it is +12 kg·m/s. Which conclusion is best supported?",
-   "options": [
-    "Total momentum is conserved in the collision",
-    "Kinetic energy is also conserved",
-    "The collision is perfectly inelastic",
-    "The system's total mass must have decreased"
-   ],
-   "answer": "A",
-   "why": "Equal total momentum before and after supports conservation of momentum; it says nothing about kinetic energy."
-  },
-  {
-   "n": 18,
-   "course": "Physics",
-   "unit": "Impulse: stiffer padding",
-   "stem": "A pad is replaced by a stiffer material that shortens the stopping time from 0.08 s to 0.04 s. For the same impact, the average force:",
-   "options": [
-    "Halves",
-    "Doubles",
-    "Stays the same",
-    "Quadruples"
-   ],
-   "answer": "B",
-   "why": "F = Δp/Δt, so cutting the time in half doubles the average force."
-  },
-  {
-   "n": 19,
-   "course": "Physics",
-   "unit": "Momentum: unit analysis",
-   "stem": "A calculation gives an impulse of 25 N·s. Which quantity is that equivalent to?",
-   "options": [
-    "25 kg·m/s²",
-    "25 J",
-    "25 kg·m/s",
-    "25 N/m"
-   ],
-   "answer": "C",
-   "why": "1 N·s = 1 kg·m/s² × s = 1 kg·m/s, so an impulse in N·s equals a change in momentum."
-  },
-  {
-   "n": 20,
-   "course": "Physics",
-   "unit": "Conservation: stick together",
-   "stem": "A 1 kg cart at 3 m/s hits a 2 kg cart at rest and they stick together. What is their final speed?",
-   "options": [
-    "1.5 m/s",
     "2.0 m/s",
-    "0.5 m/s",
-    "1.0 m/s"
+    "5.0 m/s",
+    "10 m/s",
+    "2.5 m/s"
    ],
-   "answer": "D",
-   "why": "p = 1 × 3 = 3 kg·m/s; total mass 3 kg; v = 3/3 = 1.0 m/s."
+   "answer": "D"
   },
   {
+   "course": "Physics",
+   "unit": "Momentum unit conversion",
+   "stem": "Three balls are listed by mass and speed: Ball X: 50 g at 4 m/s; Ball Y: 100 g at 2 m/s; Ball Z: 200 g at 1 m/s. Which conclusion about their momenta is correct?",
+   "correct": "All three balls have the same momentum, 0.20 kg·m/s.",
+   "distractors": [
+    "Ball Z has the greatest momentum because it has the largest mass.",
+    "Ball X has the greatest momentum because it has the largest speed.",
+    "Ball Y has the greatest momentum because its mass and speed are both moderate."
+   ],
+   "why": "Converting grams to kilograms gives 0.050×4, 0.100×2, and 0.200×1, all equal to 0.20 kg·m/s. Choosing the largest mass or speed ignores that the other factor compensates.",
+   "n": 13,
+   "options": [
+    "All three balls have the same momentum, 0.20 kg·m/s.",
+    "Ball Y has the greatest momentum because its mass and speed are both moderate.",
+    "Ball X has the greatest momentum because it has the largest speed.",
+    "Ball Z has the greatest momentum because it has the largest mass."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "Physics",
+   "unit": "Stopping force data",
+   "stem": "A 900 kg test sled moving at 20 m/s is stopped in three runs: P, 0.10 s; Q, 0.25 s; R, 0.50 s. Which run has the smallest average stopping force, and what is it?",
+   "correct": "Run R, 36,000 N",
+   "distractors": [
+    "Run P, 180,000 N",
+    "Run Q, 72,000 N",
+    "Run R, 72,000 N"
+   ],
+   "why": "The momentum change is 900×20 = 18,000 kg·m/s; the longest stopping time gives the smallest force, 18,000/0.50 = 36,000 N. The other options assume a shorter time lowers force or divide incorrectly.",
+   "n": 14,
+   "options": [
+    "Run P, 180,000 N",
+    "Run R, 36,000 N",
+    "Run Q, 72,000 N",
+    "Run R, 72,000 N"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "Physics",
+   "unit": "Recoil comparison",
+   "stem": "A 5 kg launcher at rest fires three test projectiles: Trial 1, 0.05 kg at 20 m/s; Trial 2, 0.10 kg at 15 m/s; Trial 3, 0.20 kg at 10 m/s. Which trial gives the greatest launcher recoil speed, and what is it?",
+   "correct": "Trial 3, 0.40 m/s",
+   "distractors": [
+    "Trial 1, 0.20 m/s",
+    "Trial 2, 0.30 m/s",
+    "All three trials, 0.30 m/s"
+   ],
+   "why": "Recoil momentum equals projectile momentum: 1.0, 1.5, and 2.0 kg·m/s, so the 5 kg launcher gets 0.20, 0.30, and 0.40 m/s. Assuming equal recoil from equal projectile speeds ignores momentum.",
+   "n": 15,
+   "options": [
+    "Trial 1, 0.20 m/s",
+    "All three trials, 0.30 m/s",
+    "Trial 3, 0.40 m/s",
+    "Trial 2, 0.30 m/s"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "Physics",
+   "unit": "Impulse comparison",
+   "stem": "A 0.10 kg ball hits a wall in three trials: Trial 1: +10 to 0 m/s in 0.02 s; Trial 2: +10 to -5 m/s in 0.03 s; Trial 3: +10 to -10 m/s in 0.04 s. Which trial has the largest average force?",
+   "correct": "All three trials, 50 N",
+   "distractors": [
+    "Trial 1, 50 N",
+    "Trial 2, 75 N",
+    "Trial 3, 100 N"
+   ],
+   "why": "The impulses are 1.0, 1.5, and 2.0 N·s, and dividing by 0.02, 0.03, and 0.04 s gives 50 N each. Choosing Trial 3 uses the largest rebound speed but ignores its longer contact time.",
+   "n": 16,
+   "options": [
+    "Trial 1, 50 N",
+    "Trial 2, 75 N",
+    "Trial 3, 100 N",
+    "All three trials, 50 N"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "Physics",
+   "unit": "Collision data and energy",
+   "stem": "A 2.0 kg cart at +3.0 m/s hits a 1.0 kg cart at rest. After velocities (2 kg, 1 kg) are: Row 1 (1.5, +3.0) m/s; Row 2 (+1.0, +4.0) m/s; Row 3 (0, +6.0) m/s. Which row is impossible because kinetic energy increased?",
+   "correct": "Row 3",
+   "distractors": [
+    "Row 1, because kinetic energy decreased.",
+    "Row 2, because kinetic energy stayed the same.",
+    "None, because momentum conservation guarantees kinetic energy is conserved."
+   ],
+   "why": "Before, p = +6 kg·m/s and KE = 9 J. Row 3 keeps p = +6 but gives KE = 18 J, which cannot happen; Row 1 is a possible inelastic loss and Row 2 is elastic.",
+   "n": 17,
+   "options": [
+    "Row 3",
+    "Row 1, because kinetic energy decreased.",
+    "Row 2, because kinetic energy stayed the same.",
+    "None, because momentum conservation guarantees kinetic energy is conserved."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "Physics",
+   "unit": "Impulse from velocity data",
+   "stem": "Three carts' velocities are measured: A (2 kg, +4 to +1 m/s); B (3 kg, -2 to +1 m/s); C (1 kg, +5 to -1 m/s). Which experienced the greatest magnitude of impulse?",
+   "correct": "Cart B, 9 N·s",
+   "distractors": [
+    "Cart A, 6 N·s",
+    "Cart C, 6 N·s",
+    "All three, 6 N·s"
+   ],
+   "why": "Impulse magnitude is |mΔv|: A gives 6, B gives 9, and C gives 6 N·s. Cart B changes direction as well as speed, so ignoring the sign change undercounts its impulse.",
+   "n": 18,
+   "options": [
+    "Cart A, 6 N·s",
+    "Cart B, 9 N·s",
+    "Cart C, 6 N·s",
+    "All three, 6 N·s"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "Physics",
+   "unit": "Momentum-time slope",
+   "stem": "A cart's momentum is +12 kg·m/s at t = 0, +12 at t = 1 s, +4 at t = 2 s, and +4 at t = 3 s. During which 1-s interval is the magnitude of net force largest, and what is it?",
+   "correct": "Between 1 and 2 s, 8 N",
+   "distractors": [
+    "Between 0 and 1 s, 12 N",
+    "Between 2 and 3 s, 4 N",
+    "Between 1 and 2 s, 4 N"
+   ],
+   "why": "Net force is the slope of momentum against time. The only nonzero slope is between 1 and 2 s: (4 - 12)/1 = -8 N, magnitude 8 N; the flat intervals have zero net force.",
+   "n": 19,
+   "options": [
+    "Between 1 and 2 s, 4 N",
+    "Between 2 and 3 s, 4 N",
+    "Between 1 and 2 s, 8 N",
+    "Between 0 and 1 s, 12 N"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "Physics",
+   "unit": "Impulse consistency",
+   "stem": "For the same impact, three pads are tested with average force and contact time: X: 0.02 s, 600 N; Y: 0.04 s, 300 N; Z: 0.06 s, 150 N. Which pad's data is inconsistent with the same impulse?",
+   "correct": "Pad Z, because 150 N × 0.06 s gives 9 N·s, not 12 N·s.",
+   "distractors": [
+    "Pad X, because the shortest contact time gives the greatest force.",
+    "Pad Y, because its force and time are both intermediate.",
+    "All three are consistent because force decreases as contact time increases."
+   ],
+   "why": "For the same impact, FΔt should equal the same impulse: X and Y both give 12 N·s, but Z gives 150×0.06 = 9 N·s. Assuming shorter time automatically means inconsistent ignores the constant impulse.",
+   "n": 20,
+   "options": [
+    "Pad Y, because its force and time are both intermediate.",
+    "Pad X, because the shortest contact time gives the greatest force.",
+    "All three are consistent because force decreases as contact time increases.",
+    "Pad Z, because 150 N × 0.06 s gives 9 N·s, not 12 N·s."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "Physics",
+   "unit": "Momentum conservation data",
+   "stem": "In a level-track collision, Cart A's momentum changes by -4.0 kg·m/s (taking A's initial direction as positive). Cart B has mass 2.0 kg and starts at rest. What is Cart B's final velocity?",
+   "correct": "+2.0 m/s",
+   "distractors": [
+    "-2.0 m/s",
+    "+4.0 m/s",
+    "+8.0 m/s"
+   ],
+   "why": "Conservation gives Cart B momentum change +4.0 kg·m/s; dividing by 2.0 kg gives +2.0 m/s. Choosing the negative answer reverses B's direction and violates the sign of its gained momentum.",
    "n": 21,
-   "course": "Physics",
-   "unit": "Momentum: zero net force",
-   "stem": "A moving cart feels a net external force of zero for 5 s. What happens to its momentum and velocity?",
    "options": [
-    "Both stay constant",
-    "Momentum stays constant",
-    "Both increase steadily",
-    "Both decrease steadily"
+    "+2.0 m/s",
+    "+8.0 m/s",
+    "+4.0 m/s",
+    "-2.0 m/s"
    ],
-   "answer": "A",
-   "why": "Zero net external force means no impulse, so p = mv and v stay constant."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Equal momentum comparison",
+   "stem": "Two carts are measured to have equal momentum. Cart A (2.0 kg) moves at 3.0 m/s; Cart B has mass 4.0 kg. Which statement is correct?",
+   "correct": "B moves at 1.5 m/s and has half A's kinetic energy.",
+   "distractors": [
+    "B moves at 6.0 m/s and has twice A's kinetic energy.",
+    "B moves at 1.5 m/s and has twice A's kinetic energy.",
+    "B moves at 6.0 m/s and has half A's kinetic energy."
+   ],
+   "why": "Equal momentum gives B speed 6/4 = 1.5 m/s. A's kinetic energy is 9 J and B's is 4.5 J, so B has half. Assuming equal momentum means equal kinetic energy is the trap.",
    "n": 22,
-   "course": "Physics",
-   "unit": "Impulse: airbag force",
-   "stem": "A 1,000 kg car at 20 m/s crashes and its airbag stops the driver in 0.40 s. What average force does the driver experience?",
    "options": [
-    "5,000 N",
-    "50,000 N",
-    "20,000 N",
-    "200,000 N"
+    "B moves at 6.0 m/s and has twice A's kinetic energy.",
+    "B moves at 1.5 m/s and has half A's kinetic energy.",
+    "B moves at 1.5 m/s and has twice A's kinetic energy.",
+    "B moves at 6.0 m/s and has half A's kinetic energy."
    ],
-   "answer": "B",
-   "why": "F = mΔv/Δt = 1,000 × 20 / 0.40 = 50,000 N."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Impulse vectors",
+   "stem": "A 0.50 kg ball moving east at 6.0 m/s is struck and afterward moves north at 8.0 m/s. What impulse, as a vector quantity, acted on the ball during the strike?",
+   "correct": "5.0 kg·m/s directed northwest",
+   "distractors": [
+    "1.0 kg·m/s directed southeast",
+    "7.0 kg·m/s directed northwest",
+    "5.0 kg·m/s directed southeast"
+   ],
+   "why": "Impulse is final momentum minus initial momentum: 4.0 kg·m/s north minus 3.0 kg·m/s east gives components 3 west and 4 north, magnitude 5.0 northwest. Adding the momentum magnitudes mistakes impulse for a scalar change.",
    "n": 23,
-   "course": "Physics",
-   "unit": "Newton's second law: combined change",
-   "stem": "The net force on a cart is tripled while its mass is also tripled. What happens to its acceleration?",
    "options": [
-    "It triples",
-    "It becomes one third",
-    "It stays the same",
-    "It becomes nine times larger"
+    "1.0 kg·m/s directed southeast",
+    "5.0 kg·m/s directed southeast",
+    "5.0 kg·m/s directed northwest",
+    "7.0 kg·m/s directed northwest"
    ],
-   "answer": "C",
-   "why": "a = F/m; multiplying both numerator and denominator by 3 leaves a unchanged."
+   "answer": "C"
   },
   {
+   "course": "Physics",
+   "unit": "Impulse sign",
+   "stem": "A 3.0 kg cart is moving west at 2.0 m/s when an impulse of 12 N·s directed east acts on it. What is the cart's velocity after the impulse?",
+   "correct": "2.0 m/s east",
+   "distractors": [
+    "6.0 m/s east",
+    "2.0 m/s west",
+    "6.0 m/s west"
+   ],
+   "why": "Taking east as positive, initial momentum is −6.0 kg·m/s; adding +12 N·s gives +6.0 kg·m/s, so v = +2.0 m/s east. Treating impulse as a speed addition misses that it reverses the motion.",
    "n": 24,
-   "course": "Physics",
-   "unit": "Kinetic energy: speed doubling",
-   "stem": "A car doubles its speed. What happens to its momentum and kinetic energy?",
    "options": [
-    "Momentum quadruples, kinetic energy doubles",
-    "Both double",
-    "Both quadruple",
-    "Momentum doubles, kinetic energy quadruples"
+    "6.0 m/s east",
+    "2.0 m/s west",
+    "6.0 m/s west",
+    "2.0 m/s east"
    ],
-   "answer": "D",
-   "why": "p = mv is linear in v; KE = ½mv² is quadratic, so doubling v gives 2p and 4KE."
+   "answer": "D"
   },
   {
+   "course": "Physics",
+   "unit": "Unit conversion and average force",
+   "stem": "A 200 g ball moving at 36 km/h is caught and brought to rest in 0.10 s. Taking g = 10 m/s², what average force stops the ball, and how many times the ball's weight is that force?",
+   "correct": "20 N, which is 10 times the ball's weight",
+   "distractors": [
+    "20 N, which is 2 times the ball's weight",
+    "2 N, which is 10 times the ball's weight",
+    "200 N, which is 100 times the ball's weight"
+   ],
+   "why": "Convert to 0.20 kg and 10 m/s; momentum is 2.0 kg·m/s, so average force is 2.0/0.10 = 20 N, ten times the 2.0 N weight. Using grams or km/h without conversion gives an off-by-factor error.",
    "n": 25,
-   "course": "Physics",
-   "unit": "Impulse: walker stop",
-   "stem": "A 70 kg walker at 1.4 m/s is stopped by a wall in 0.35 s. What average force does the wall exert?",
    "options": [
-    "280 N",
-    "28 N",
-    "98 N",
-    "980 N"
+    "20 N, which is 10 times the ball's weight",
+    "200 N, which is 100 times the ball's weight",
+    "20 N, which is 2 times the ball's weight",
+    "2 N, which is 10 times the ball's weight"
    ],
-   "answer": "A",
-   "why": "Δp = 70 × 1.4 = 98 kg·m/s; F = 98/0.35 = 280 N."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Elastic collisions",
+   "stem": "Two identical 2.0 kg gliders on a frictionless air track collide elastically. Glider P approaches at 3.0 m/s east while glider Q is at rest. What are the gliders' velocities just after the collision?",
+   "correct": "P stops; Q moves east at 3.0 m/s",
+   "distractors": [
+    "P and Q both move east at 1.5 m/s",
+    "P rebounds west at 3.0 m/s; Q stays at rest",
+    "P moves west at 1.0 m/s; Q moves east at 4.0 m/s"
+   ],
+   "why": "For a one-dimensional elastic collision between equal masses, the velocities exchange, so P stops and Q leaves at 3.0 m/s east. Equal final speeds like 1.5 m/s describe a sticking collision, not an elastic one.",
    "n": 26,
-   "course": "Physics",
-   "unit": "Conservation: explosion",
-   "stem": "A 3 kg block at rest explodes into a 1 kg piece moving east at 6 m/s and a 2 kg piece. What is the 2 kg piece's velocity?",
    "options": [
-    "3 m/s east",
-    "3 m/s west",
-    "6 m/s west",
-    "12 m/s west"
+    "P moves west at 1.0 m/s; Q moves east at 4.0 m/s",
+    "P stops; Q moves east at 3.0 m/s",
+    "P and Q both move east at 1.5 m/s",
+    "P rebounds west at 3.0 m/s; Q stays at rest"
    ],
-   "answer": "B",
-   "why": "Initial p = 0, so 1(6) + 2(v) = 0 gives v = −3 m/s, i.e. 3 m/s west."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Perfectly inelastic collisions",
+   "stem": "A 4.0 kg clay lump moving east at 5.0 m/s strikes a stationary 1.0 kg clay lump and they stick together. Which pair correctly names the collision type and the kinetic energy converted to other forms?",
+   "correct": "Perfectly inelastic; 10 J is converted",
+   "distractors": [
+    "Perfectly inelastic; 40 J is converted",
+    "Elastic; 10 J is converted",
+    "Elastic; no kinetic energy is converted"
+   ],
+   "why": "Momentum gives v = (4.0 × 5.0)/5.0 = 4.0 m/s, so initial KE 50 J becomes 40 J final; the 10 J loss and sticking identify a perfectly inelastic collision. Reporting 40 J confuses final KE with energy lost.",
    "n": 27,
-   "course": "Physics",
-   "unit": "Impulse: opposing force",
-   "stem": "A 4 kg object moving at 5 m/s east is struck by a 20 N force pointing west for 2 s. What is its final velocity?",
    "options": [
-    "+5 m/s",
-    "0 m/s",
-    "−5 m/s",
-    "−10 m/s"
+    "Elastic; 10 J is converted",
+    "Elastic; no kinetic energy is converted",
+    "Perfectly inelastic; 10 J is converted",
+    "Perfectly inelastic; 40 J is converted"
    ],
-   "answer": "C",
-   "why": "J = −20 × 2 = −40 N·s, so Δv = −10 m/s and v_f = 5 − 10 = −5 m/s."
+   "answer": "C"
   },
   {
+   "course": "Physics",
+   "unit": "Force-time graphs",
+   "stem": "A force sensor on a 0.60 kg cart initially at rest records a force that rises linearly from 0 to 12 N in 0.10 s, stays at 12 N for 0.20 s, then falls linearly to 0 in 0.10 s. What impulse does the cart receive, and what is its final speed?",
+   "correct": "3.6 N·s; 6.0 m/s",
+   "distractors": [
+    "3.6 N·s; 2.16 m/s",
+    "2.4 N·s; 4.0 m/s",
+    "4.8 N·s; 8.0 m/s"
+   ],
+   "why": "Impulse is the area under the force-time graph: two triangular ends add 1.2 N·s and the rectangular middle adds 2.4 N·s, totaling 3.6 N·s; dividing by 0.60 kg gives 6.0 m/s. Using only the rectangle omits the ramps.",
    "n": 28,
-   "course": "Physics",
-   "unit": "Momentum: solve for mass",
-   "stem": "An object with 45 kg·m/s of momentum is moving at 9 m/s. What is its mass?",
    "options": [
-    "0.2 kg",
-    "405 kg",
-    "4.0 kg",
-    "5.0 kg"
+    "4.8 N·s; 8.0 m/s",
+    "2.4 N·s; 4.0 m/s",
+    "3.6 N·s; 2.16 m/s",
+    "3.6 N·s; 6.0 m/s"
    ],
-   "answer": "D",
-   "why": "m = p/v = 45 / 9 = 5.0 kg."
+   "answer": "D"
   },
   {
+   "course": "Physics",
+   "unit": "Inelastic collisions",
+   "stem": "A 3.0 kg cart moving east at 4.0 m/s hits a stationary 2.0 kg cart. Afterward the 3.0 kg cart moves east at 2.0 m/s. What is the 2.0 kg cart's velocity, and what type of collision is it?",
+   "correct": "3.0 m/s east; inelastic, 9 J lost",
+   "distractors": [
+    "3.0 m/s east; elastic, no energy lost",
+    "3.0 m/s east; perfectly inelastic, 9 J lost",
+    "6.0 m/s east; inelastic, 9 J lost"
+   ],
+   "why": "Momentum gives 12 = 3.0×2.0 + 2.0v, so v = 3.0 m/s east; KE falls from 24 J to 15 J. The carts separate, so it is inelastic but not perfectly inelastic, and 9 J is lost.",
    "n": 29,
-   "course": "Physics",
-   "unit": "Impulse: compare cases",
-   "stem": "Two identical balls hit a wall at the same speed. Ball 1 sticks; ball 2 rebounds at the same speed. Which ball receives the larger impulse, and by what factor?",
    "options": [
-    "Ball 2, by a factor of two",
-    "Ball 1, by a factor of two",
-    "Both receive the same impulse",
-    "Ball 2, by a factor of four"
+    "3.0 m/s east; inelastic, 9 J lost",
+    "3.0 m/s east; perfectly inelastic, 9 J lost",
+    "3.0 m/s east; elastic, no energy lost",
+    "6.0 m/s east; inelastic, 9 J lost"
    ],
-   "answer": "A",
-   "why": "Sticking changes momentum by mv; rebounding changes it by 2mv, so ball 2 gets twice the impulse."
+   "answer": "A"
   },
   {
+   "course": "Physics",
+   "unit": "Momentum conservation",
+   "stem": "A 2.0 kg cart moving east at 3.0 m/s collides with an unknown stationary cart and locks with it. The combined carts move east at 1.2 m/s. What is the unknown cart's mass, and what was the total momentum before the collision?",
+   "correct": "3.0 kg; 6.0 kg·m/s east",
+   "distractors": [
+    "2.5 kg; 6.0 kg·m/s east",
+    "3.0 kg; 2.4 kg·m/s east",
+    "5.0 kg; 6.0 kg·m/s east"
+   ],
+   "why": "Initial momentum is 2.0×3.0 = 6.0 kg·m/s east; after locking, (2.0 + m)(1.2) = 6.0, so m = 3.0 kg. Reporting 5.0 kg gives the total mass rather than the unknown cart's mass.",
    "n": 30,
-   "course": "Physics",
-   "unit": "Newton's first law: constant velocity",
-   "stem": "A package slides at constant velocity across a frictionless floor. Which statement describes the forces on it?",
    "options": [
-    "A forward force keeps it moving at constant speed",
-    "Net force is zero because velocity is constant",
-    "Net force is forward and constant",
-    "The normal force on the package is zero"
+    "5.0 kg; 6.0 kg·m/s east",
+    "3.0 kg; 6.0 kg·m/s east",
+    "2.5 kg; 6.0 kg·m/s east",
+    "3.0 kg; 2.4 kg·m/s east"
    ],
-   "answer": "B",
-   "why": "Constant velocity means zero acceleration, so Newton's first law requires zero net force."
+   "answer": "B"
   },
   {
+   "course": "Physics",
+   "unit": "Scaling momentum and energy",
+   "stem": "An object's mass is tripled while its speed is halved. How do its momentum and kinetic energy compare with their original values?",
+   "correct": "Momentum becomes 1.5 times larger; kinetic energy becomes 0.75 times the original",
+   "distractors": [
+    "Momentum becomes 1.5 times larger; kinetic energy becomes 1.5 times the original",
+    "Momentum becomes 0.75 times the original; kinetic energy becomes 1.5 times the original",
+    "Momentum becomes 3 times larger; kinetic energy becomes 0.75 times the original"
+   ],
+   "why": "Momentum scales with mv, so 3 × 1/2 = 1.5; kinetic energy scales with mv², so 3 × (1/2)² = 0.75. Treating kinetic energy as changing like momentum ignores the squared speed factor.",
    "n": 31,
-   "course": "Physics",
-   "unit": "Conservation: sign convention",
-   "stem": "Two carts collide. Afterward, the combined velocity is −1.5 m/s when east is positive. What does the negative sign mean?",
    "options": [
-    "They move 1.5 m/s east",
-    "The collision lost momentum",
-    "They move 1.5 m/s west",
-    "The total momentum is negative and decreasing"
+    "Momentum becomes 0.75 times the original; kinetic energy becomes 1.5 times the original",
+    "Momentum becomes 3 times larger; kinetic energy becomes 0.75 times the original",
+    "Momentum becomes 1.5 times larger; kinetic energy becomes 0.75 times the original",
+    "Momentum becomes 1.5 times larger; kinetic energy becomes 1.5 times the original"
    ],
-   "answer": "C",
-   "why": "With east positive, a negative velocity points west; the sign encodes direction, not loss."
+   "answer": "C"
   },
   {
+   "course": "Physics",
+   "unit": "Recoil",
+   "stem": "A 0.60 kg rocket floats at rest in deep space. It ejects a 0.10 kg packet of gas at 24 m/s directly downward. What is the recoil speed of the remaining 0.50 kg rocket?",
+   "correct": "4.8 m/s upward",
+   "distractors": [
+    "4.0 m/s upward",
+    "24 m/s upward",
+    "2.4 m/s upward"
+   ],
+   "why": "The gas carries 2.4 kg·m/s downward, so the remaining 0.50 kg rocket must carry 2.4 kg·m/s upward; v = 2.4/0.50 = 4.8 m/s. Dividing by the original 0.60 kg gives the wrong 4.0 m/s.",
    "n": 32,
-   "course": "Physics",
-   "unit": "Impulse: arrow launch",
-   "stem": "A 0.10 kg arrow reaches 30 m/s from a bow in 0.015 s. What average force does the bow apply?",
    "options": [
-    "20 N",
-    "45 N",
-    "450 N",
-    "200 N"
+    "4.0 m/s upward",
+    "2.4 m/s upward",
+    "24 m/s upward",
+    "4.8 m/s upward"
    ],
-   "answer": "D",
-   "why": "Δp = 0.10 × 30 = 3.0 kg·m/s; F = 3.0/0.015 = 200 N."
+   "answer": "D"
   },
   {
-   "n": 33,
    "course": "Physics",
-   "unit": "Conservation: equal opposite",
-   "stem": "A 2 kg cart at 3 m/s east collides with a 4 kg cart at 1.5 m/s west and they stick together. What is the final velocity?",
-   "options": [
-    "0 m/s",
-    "0.5 m/s east",
-    "1.5 m/s east",
-    "0.75 m/s west"
+   "unit": "Total momentum and energy",
+   "stem": "A 2.0 kg cart moves east at 6.0 m/s while a 3.0 kg cart moves west at 4.0 m/s. What are the magnitude of the system's total momentum and the total kinetic energy of the system?",
+   "correct": "0 kg·m/s and 60 J",
+   "distractors": [
+    "24 kg·m/s and 60 J",
+    "0 kg·m/s and 12 J",
+    "24 kg·m/s and 12 J"
    ],
-   "answer": "A",
-   "why": "p = 2(3) + 4(−1.5) = 6 − 6 = 0 kg·m/s, so the stuck pair is at rest."
+   "why": "The momenta are equal and opposite, so they cancel to zero, but kinetic energy is a scalar and adds: 36 J + 24 J = 60 J. Adding momentum magnitudes or subtracting energies confuses vector cancellation with scalar addition.",
+   "n": 33,
+   "options": [
+    "0 kg·m/s and 60 J",
+    "24 kg·m/s and 60 J",
+    "0 kg·m/s and 12 J",
+    "24 kg·m/s and 12 J"
+   ],
+   "answer": "A"
   }
  ],
  "sets": [
-  {
-   "set": 1,
-   "generated": "2026-12-14",
-   "questions": [
-    {
-     "n": 1,
-     "course": "Physics",
-     "unit": "Shuttle problem",
-     "stem": "The shuttle gains 325,000 kg·m/s in 2 s. What force does the fuel exert?",
-     "options": [
-      "162,500 N",
-      "650,000 N",
-      "325,000 N",
-      "81,250 N"
-     ],
-     "answer": "A",
-     "why": "F = Δp/Δt = 325,000 ÷ 2 = 162,500 N, in the direction the shuttle moves.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 2,
-     "course": "Physics",
-     "unit": "Shuttle acceleration",
-     "stem": "The same example: 162,500 N on 13,000 kg/s of fuel. What acceleration?",
-     "options": [
-      "1.25 m/s²",
-      "12.5 m/s²",
-      "162,500 m/s²",
-      "0.08 m/s²"
-     ],
-     "answer": "B",
-     "why": "a = F/m = 162,500 ÷ 13,000 = 12.5 m/s², which is the extra information the rate allows.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 3,
-     "course": "Physics",
-     "unit": "Fuel rate form",
-     "stem": "Fuel leaves a rocket at 2,000 kg/s with an exhaust speed of 1,500 m/s. What force?",
-     "options": [
-      "1,333 N",
-      "4,500 N",
-      "3,000,000 N",
-      "750,000 N"
-     ],
-     "answer": "C",
-     "why": "Momentum per second is 2,000 × 1,500 = 3,000,000 kg·m/s each second, which is the same as 3,000,000 N.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 4,
-     "course": "Physics",
-     "unit": "Elastic equation",
-     "stem": "Two objects bounce apart and each keeps its own final velocity. Which equation?",
-     "options": [
-      "both initial momenta sum to total mass times time",
-      "the first initial momentum equals the second final one",
-      "both momenta stay unchanged after the impact occurs",
-      "both initial momenta sum to both final momenta"
-     ],
-     "answer": "D",
-     "why": "Elastic keeps separate final velocities, so the momentum sum is written twice with i and f labels.",
-     "option_words": [
-      9,
-      9,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 5,
-     "course": "Physics",
-     "unit": "Inelastic equation",
-     "stem": "Which equation describes a collision where the objects stick together?",
-     "options": [
-      "the initial momenta equal mass times final velocity",
-      "the initial momenta equal both final momenta separately",
-      "the initial momenta equal a mass difference times v",
-      "the initial momenta equal the final velocity alone"
-     ],
-     "answer": "A",
-     "why": "Sticking means one combined mass, so the right side is (m₁ + m₂) times the single final velocity.",
-     "option_words": [
-      8,
-      8,
-      9,
-      8
-     ]
-    },
-    {
-     "n": 6,
-     "course": "Physics",
-     "unit": "Which collision",
-     "stem": "Two carts lock together after impact. Which type is this?",
-     "options": [
-      "Elastic, because the objects move off as one body",
-      "Inelastic, because the objects move off as one body",
-      "Inelastic, because each cart keeps its own speed",
-      "Elastic, because each cart keeps its own speed"
-     ],
-     "answer": "B",
-     "why": "Locking together is the signature of an inelastic collision, and kinetic energy is lost in the deformation.",
-     "option_words": [
-      9,
-      9,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 7,
-     "course": "Physics",
-     "unit": "Which collision",
-     "stem": "Two billiard balls strike and separate, each with its own final velocity. Which type?",
-     "options": [
-      "Inelastic, because they separate with separate final velocities",
-      "Elastic, because they move off as one combined mass",
-      "Elastic, because they separate with separate final velocities",
-      "Inelastic, because they move off as one combined mass"
-     ],
-     "answer": "C",
-     "why": "Separating with two distinct final velocities is the elastic setup, where kinetic energy is largely kept.",
-     "option_words": [
-      8,
-      9,
-      8,
-      9
-     ]
-    },
-    {
-     "n": 8,
-     "course": "Physics",
-     "unit": "Keyword clue",
-     "stem": "A problem says a bullet embeds itself in a block. Which equation applies?",
-     "options": [
-      "Initial momenta equal two separate final momenta",
-      "Initial velocity equals the final bullet velocity",
-      "The block mass equals the bullet momentum",
-      "Initial momenta equal combined mass times final velocity"
-     ],
-     "answer": "D",
-     "why": "Embedded means sticking, so the bullet and block share a single final velocity after impact.",
-     "option_words": [
-      7,
-      7,
-      7,
-      8
-     ]
-    },
-    {
-     "n": 9,
-     "course": "Physics",
-     "unit": "Inelastic calculation",
-     "stem": "A 3 kg cart at 4 m/s hits a 1 kg cart at rest and they stick. Final velocity?",
-     "options": [
-      "3 m/s",
-      "4 m/s",
-      "1 m/s",
-      "12 m/s"
-     ],
-     "answer": "A",
-     "why": "Initial momentum is 12 kg·m/s and the combined mass is 4 kg, so v = 12 ÷ 4 = 3 m/s.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 10,
-     "course": "Physics",
-     "unit": "Elastic calculation",
-     "stem": "A 2 kg object at +3 m/s and a 4 kg object at −1 m/s collide. Total momentum?",
-     "options": [
-      "6 kg·m/s",
-      "2 kg·m/s",
-      "−4 kg·m/s",
-      "10 kg·m/s"
-     ],
-     "answer": "B",
-     "why": "2 × 3 = +6 and 4 × (−1) = −4, so the total before and after is +2 kg·m/s.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 11,
-     "course": "Physics",
-     "unit": "Elastic calculation",
-     "stem": "Those objects bounce, and the 2 kg ends at −1 m/s. What is the 4 kg's velocity?",
-     "options": [
-      "−1 m/s",
-      "+0.5 m/s",
-      "+1 m/s",
-      "+3 m/s"
-     ],
-     "answer": "C",
-     "why": "2(−1) + 4v = 2, so 4v = 4 and v = +1 m/s, which matches the momentum sum of 2.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 12,
-     "course": "Physics",
-     "unit": "Sticking calculation",
-     "stem": "A 900 kg car at 10 m/s hits a stationary 1,100 kg car and they stick. Final velocity?",
-     "options": [
-      "10 m/s",
-      "5.5 m/s",
-      "2.2 m/s",
-      "4.5 m/s"
-     ],
-     "answer": "D",
-     "why": "9,000 ÷ 2,000 = 4.5 m/s, which is the shared velocity of the combined 2,000 kg.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 13,
-     "course": "Physics",
-     "unit": "Reverse sticking",
-     "stem": "A 900 kg car hits a stationary 1,100 kg car and both move off at 4 m/s. The car's speed?",
-     "options": [
-      "About 8.9 m/s",
-      "About 4.9 m/s",
-      "About 10 m/s",
-      "About 2.5 m/s"
-     ],
-     "answer": "A",
-     "why": "The combined momentum is 2,000 × 4 = 8,000, so the car's speed was 8,000 ÷ 900 ≈ 8.9 m/s.",
-     "option_words": [
-      3,
-      3,
-      3,
-      3
-     ]
-    },
-    {
-     "n": 14,
-     "course": "Physics",
-     "unit": "Momentum transfer",
-     "stem": "A ball hits a cup and stops, so the cup system gains momentum. What follows?",
-     "options": [
-      "The ball's momentum loss is twice the cup's gain",
-      "The ball's momentum loss equals the cup's gain",
-      "The cup gains momentum without the ball losing any",
-      "Both objects lose momentum to the surroundings"
-     ],
-     "answer": "B",
-     "why": "In a closed system the gains and losses balance, so the ball's loss equals the cup's gain.",
-     "option_words": [
-      9,
-      8,
-      9,
-      7
-     ]
-    },
-    {
-     "n": 15,
-     "course": "Physics",
-     "unit": "Lab velocity",
-     "stem": "In the cup lab, a ball travels 0.8 m in 0.2 s. What speed does that give?",
-     "options": [
-      "0.16 m/s",
-      "0.25 m/s",
-      "4 m/s",
-      "16 m/s"
-     ],
-     "answer": "C",
-     "why": "Speed is distance over time, so 0.8 ÷ 0.2 = 4 m/s, which is the velocity entering the momentum calculation.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 16,
-     "course": "Physics",
-     "unit": "Lab momentum",
-     "stem": "A 0.05 kg ball moves at 4 m/s before hitting the cup. What is its momentum?",
-     "options": [
-      "4.05 kg·m/s",
-      "20 kg·m/s",
-      "0.8 kg·m/s",
-      "0.2 kg·m/s"
-     ],
-     "answer": "D",
-     "why": "p = mv = 0.05 × 4 = 0.2 kg·m/s, carried into the cup when the ball stops.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 17,
-     "course": "Physics",
-     "unit": "Lab force",
-     "stem": "That ball's 0.2 kg·m/s is lost over 0.02 s of contact. What average force on the cup?",
-     "options": [
-      "10 N",
-      "0.004 N",
-      "4 N",
-      "100 N"
-     ],
-     "answer": "A",
-     "why": "F = Δp/Δt = 0.2 ÷ 0.02 = 10 N, the same shuttle-problem arithmetic with lab numbers.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 18,
-     "course": "Physics",
-     "unit": "Lab discrepancy",
-     "stem": "Repeat trials give slightly different momentum totals. What explains it?",
-     "options": [
-      "Momentum not being conserved in collisions",
-      "Friction, timing error and the cup sliding",
-      "The ball changing mass during the trial",
-      "The ramp producing extra momentum from nowhere"
-     ],
-     "answer": "B",
-     "why": "External forces and measurement error account for small mismatches; momentum still balances in principle.",
-     "option_words": [
-      6,
-      7,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 19,
-     "course": "Physics",
-     "unit": "Four steps",
-     "stem": "What is the correct order of steps for a momentum word problem?",
-     "options": [
-      "Solve the equation, label variables, list variables, find the equation",
-      "Find the equation, solve it, list variables, label variables",
-      "List variables, find the equation, label variables, solve and simplify",
-      "Label variables, solve the equation, find the equation, list variables"
-     ],
-     "answer": "C",
-     "why": "Her method is list, find, label, solve, and the labels are what stop the point-losing mistakes.",
-     "option_words": [
-      10,
-      9,
-      10,
-      10
-     ]
-    },
-    {
-     "n": 20,
-     "course": "Physics",
-     "unit": "Conservation condition",
-     "stem": "When is total momentum conserved in a collision?",
-     "options": [
-      "When the collision is inelastic rather than elastic",
-      "When the objects have equal mass before impact",
-      "When kinetic energy is also conserved in the collision",
-      "When the net external force on the system is zero"
-     ],
-     "answer": "D",
-     "why": "Momentum balancing follows from Newton's laws only when nothing outside pushes on the system.",
-     "option_words": [
-      8,
-      8,
-      9,
-      10
-     ]
-    },
-    {
-     "n": 21,
-     "course": "Physics",
-     "unit": "Impulse equals",
-     "stem": "What does impulse equal?",
-     "options": [
-      "The change in momentum of the object",
-      "The momentum of the object before the collision",
-      "The kinetic energy that the collision destroys",
-      "The mass of the object times the impact time"
-     ],
-     "answer": "A",
-     "why": "J = FΔt = Δp, so impulse is the change in momentum rather than momentum itself.",
-     "option_words": [
-      7,
-      8,
-      7,
-      9
-     ]
-    },
-    {
-     "n": 22,
-     "course": "Physics",
-     "unit": "Impulse force",
-     "stem": "A 0.6 kg ball at 15 m/s stops in 0.05 s. What average force?",
-     "options": [
-      "9 N opposite the motion",
-      "180 N opposite the motion",
-      "1,800 N opposite the motion",
-      "0.9 N opposite the motion"
-     ],
-     "answer": "B",
-     "why": "Δp = 0.6 × 15 = 9 kg·m/s and 9 ÷ 0.05 = 180 N, directed against the ball's motion.",
-     "option_words": [
-      5,
-      5,
-      5,
-      5
-     ]
-    },
-    {
-     "n": 23,
-     "course": "Physics",
-     "unit": "Impulse time",
-     "stem": "For a fixed momentum change, what happens when the impact time triples?",
-     "options": [
-      "The average force becomes three times as large",
-      "The average force stays exactly the same",
-      "The average force becomes one third as large",
-      "The momentum change becomes three times as large"
-     ],
-     "answer": "C",
-     "why": "F = Δp/Δt fixes the product, so tripling the time divides the force by three.",
-     "option_words": [
-      8,
-      7,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 24,
-     "course": "Physics",
-     "unit": "Airbag compare",
-     "stem": "A 60 kg passenger at 12 m/s stops in 0.15 s. What average force?",
-     "options": [
-      "48,000 N",
-      "720 N",
-      "480 N",
-      "4,800 N"
-     ],
-     "answer": "D",
-     "why": "Δp = 720 kg·m/s and 720 ÷ 0.15 = 4,800 N, far gentler than a 0.015 s stop at 48,000 N.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 25,
-     "course": "Physics",
-     "unit": "Energy in collisions",
-     "stem": "Which statement about a perfectly inelastic collision is correct?",
-     "options": [
-      "Momentum is conserved and kinetic energy is lost",
-      "Momentum is lost and kinetic energy is conserved",
-      "Both momentum and kinetic energy are conserved",
-      "Neither momentum nor kinetic energy is conserved"
-     ],
-     "answer": "A",
-     "why": "Sticking together maximises deformation, so more kinetic energy goes to heat and sound while momentum balances.",
-     "option_words": [
-      8,
-      8,
-      7,
-      7
-     ]
-    },
-    {
-     "n": 26,
-     "course": "Physics",
-     "unit": "Collision direction",
-     "stem": "Two equal carts, one at +2 m/s and one at −2 m/s, collide and stick. Final velocity?",
-     "options": [
-      "2 m/s",
-      "0 m/s",
-      "4 m/s",
-      "−4 m/s"
-     ],
-     "answer": "B",
-     "why": "The momenta cancel to zero, so the stuck pair stays put with zero total momentum.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 27,
-     "course": "Physics",
-     "unit": "Reverse collision",
-     "stem": "An 0.02 kg bullet at 400 m/s embeds in a 2 kg block at rest. Block's speed after?",
-     "options": [
-      "About 8 m/s",
-      "About 0.02 m/s",
-      "About 4 m/s",
-      "About 400 m/s"
-     ],
-     "answer": "C",
-     "why": "Momentum is 8 kg·m/s into 2.02 kg, so v ≈ 3.96 m/s, close to 4 m/s.",
-     "option_words": [
-      3,
-      3,
-      3,
-      3
-     ]
-    },
-    {
-     "n": 28,
-     "course": "Physics",
-     "unit": "Mass ratio",
-     "stem": "A 6 kg cart at 2 m/s hits a 2 kg cart at rest; they stick. Final velocity?",
-     "options": [
-      "1 m/s",
-      "0.5 m/s",
-      "8 m/s",
-      "1.5 m/s"
-     ],
-     "answer": "D",
-     "why": "Momentum is 12 kg·m/s spread over 8 kg, so v = 1.5 m/s in the original direction.",
-     "option_words": [
-      2,
-      2,
-      2,
-      2
-     ]
-    },
-    {
-     "n": 29,
-     "course": "Physics",
-     "unit": "Sign check",
-     "stem": "A result for a sticking collision comes out negative. What does that mean?",
-     "options": [
-      "The combined pair moves opposite your chosen positive direction",
-      "The calculation must be wrong because mass cannot be negative",
-      "The objects did not actually collide at all",
-      "The momentum was not conserved during the collision"
-     ],
-     "answer": "A",
-     "why": "The sign is direction: a negative value means the pair moves opposite the axis you picked.",
-     "option_words": [
-      9,
-      10,
-      8,
-      8
-     ]
-    },
-    {
-     "n": 30,
-     "course": "Physics",
-     "unit": "Which equation",
-     "stem": "A problem gives two final velocities and asks for one of them. Which equation?",
-     "options": [
-      "The inelastic sum with the combined mass",
-      "The elastic sum with both final velocities",
-      "The impulse equation with force and time",
-      "The acceleration equation with the speeds"
-     ],
-     "answer": "B",
-     "why": "Two final velocities means the objects separate, so the two-term elastic equation applies.",
-     "option_words": [
-      7,
-      7,
-      7,
-      6
-     ]
-    },
-    {
-     "n": 31,
-     "course": "Physics",
-     "unit": "Unit pairing",
-     "stem": "Which unit is equivalent to one newton second?",
-     "options": [
-      "one kg per meter per second",
-      "one kg meter per second squared",
-      "one kg meter per second",
-      "one kg meter squared per second squared"
-     ],
-     "answer": "C",
-     "why": "Newton second reduces to kilogram metre per second, which is why impulse and momentum share a unit.",
-     "option_words": [
-      6,
-      6,
-      5,
-      7
-     ]
-    },
-    {
-     "n": 32,
-     "course": "Physics",
-     "unit": "Force-time area",
-     "stem": "What does the area under a force-time graph give for an object?",
-     "options": [
-      "The acceleration the object gains during the push",
-      "The final velocity the object reaches after the push",
-      "The mass the object appears to gain while pushed",
-      "Impulse, which equals the change in momentum"
-     ],
-     "answer": "D",
-     "why": "Force multiplied by time is impulse, and by the impulse relationship that is the momentum change.",
-     "option_words": [
-      8,
-      9,
-      9,
-      7
-     ]
-    },
-    {
-     "n": 33,
-     "course": "Physics",
-     "unit": "Kinetic energy wording",
-     "stem": "Which wording in a problem tells you kinetic energy is also conserved?",
-     "options": [
-      "A perfectly elastic collision on a frictionless track",
-      "A perfectly inelastic collision on a frictionless track",
-      "A collision where the two objects stick and deform",
-      "A collision where heat and sound are produced"
-     ],
-     "answer": "A",
-     "why": "Elastic is the only case where kinetic energy is kept alongside momentum, so that wording points to elastic.",
-     "option_words": [
-      8,
-      8,
-      9,
-      8
-     ]
-    }
-   ]
-  },
   {
    "set": 2,
    "generated": "2026-12-14",
@@ -2934,6 +2466,672 @@
      ],
      "answer": "A",
      "why": "p = 2(3) + 4(−1.5) = 6 − 6 = 0 kg·m/s, so the stuck pair is at rest."
+    }
+   ]
+  },
+  {
+   "set": 5,
+   "generated": "2026-12-24",
+   "questions": [
+    {
+     "course": "Physics",
+     "unit": "Vertical mass capture",
+     "stem": "A 10 kg cart rolls east at 2.0 m/s on a frictionless track. A 5.0 kg bag of sand is dropped vertically into it and comes to rest relative to the cart. Which statement correctly explains the horizontal motion after capture?",
+     "correct": "The horizontal momentum stays 20 kg·m/s, so the 15 kg cart-bag system continues east at about 1.3 m/s.",
+     "distractors": [
+      "The sand adds no horizontal momentum, so the cart keeps moving east at 2.0 m/s regardless of the added mass.",
+      "The sand increases the total mass to 15 kg while the speed stays 2.0 m/s, so the horizontal momentum rises to 30 kg·m/s.",
+      "The sand's vertical weight is an external force, so horizontal momentum is not conserved and the cart stops."
+     ],
+     "why": "The falling sand has zero horizontal momentum, and vertical forces cannot change horizontal momentum; capture is inelastic horizontally, so (10)(2.0) = (15)v gives v ≈ 1.3 m/s. Adding mass does not create horizontal momentum, and a vertical force cannot cancel horizontal motion.",
+     "n": 1,
+     "options": [
+      "The horizontal momentum stays 20 kg·m/s, so the 15 kg cart-bag system continues east at about 1.3 m/s.",
+      "The sand's vertical weight is an external force, so horizontal momentum is not conserved and the cart stops.",
+      "The sand increases the total mass to 15 kg while the speed stays 2.0 m/s, so the horizontal momentum rises to 30 kg·m/s.",
+      "The sand adds no horizontal momentum, so the cart keeps moving east at 2.0 m/s regardless of the added mass."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Spring-bumper compression",
+     "stem": "A 2 kg cart moving east at 4 m/s hits a stationary 2 kg cart fitted with a spring bumper on a frictionless track. At the instant the spring is compressed the most, which statement is correct?",
+     "correct": "Both carts move east together at 2 m/s, and some kinetic energy is stored in the compressed spring.",
+     "distractors": [
+      "The moving cart has stopped and the spring stores all 16 J of the initial kinetic energy.",
+      "Both carts are momentarily at rest because the compressed spring has absorbed all of the system's momentum and kinetic energy.",
+      "Both carts move east together at 4 m/s, and the spring is neither compressed nor stretched."
+     ],
+     "why": "Maximum compression occurs at the instant of common velocity; momentum conservation gives (2)(4) = (2+2)v, so v = 2 m/s east, while the lost kinetic energy is temporarily stored elastically. The spring is internal, so it cannot absorb momentum.",
+     "n": 2,
+     "options": [
+      "Both carts are momentarily at rest because the compressed spring has absorbed all of the system's momentum and kinetic energy.",
+      "Both carts move east together at 2 m/s, and some kinetic energy is stored in the compressed spring.",
+      "Both carts move east together at 4 m/s, and the spring is neither compressed nor stretched.",
+      "The moving cart has stopped and the spring stores all 16 J of the initial kinetic energy."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Two-stage inelastic collision",
+     "stem": "A 2 kg cart moving east at 6 m/s hits a stationary 1 kg cart and locks with it. The combined carts then hit a stationary 3 kg cart and lock with it. Which ordered pair gives the speed just after the first collision and the final speed after the second?",
+     "correct": "4 m/s east, then 2 m/s east",
+     "distractors": [
+      "2 m/s east, then 4 m/s east",
+      "6 m/s east, then 2 m/s east",
+      "4 m/s east, then 1 m/s east"
+     ],
+     "why": "First collision: (2)(6) = (3)v gives 4 m/s east. Second collision: (3)(4) = (6)v gives 2 m/s east. Treating the events as simultaneous misses the required intermediate 4 m/s state.",
+     "n": 3,
+     "options": [
+      "4 m/s east, then 1 m/s east",
+      "2 m/s east, then 4 m/s east",
+      "4 m/s east, then 2 m/s east",
+      "6 m/s east, then 2 m/s east"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Two-phase force-time impulse",
+     "stem": "A 2 kg cart initially at rest on a frictionless track receives two impulses in sequence: a constant 10 N force east for 0.2 s, then a constant 4 N force west for 0.5 s. What is the cart's final velocity?",
+     "correct": "0 m/s (it comes to rest)",
+     "distractors": [
+      "1 m/s east",
+      "2 m/s east",
+      "2 m/s west"
+     ],
+     "why": "The first impulse is (10)(0.2) = +2 N·s; the second is (4)(0.5) = −2 N·s west, so total impulse is zero and Δp = 0. Treating both impulses as eastward would give the tempting 2 m/s east.",
+     "n": 4,
+     "options": [
+      "2 m/s west",
+      "1 m/s east",
+      "2 m/s east",
+      "0 m/s (it comes to rest)"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Choosing laws by stage",
+     "stem": "A dart embeds in a hanging wooden block, and the block with the dart then swings upward. Which procedure correctly finds the maximum height reached?",
+     "correct": "Use momentum conservation for the embedding, then mechanical-energy conservation for the upward swing.",
+     "distractors": [
+      "Use energy conservation for the embedding, then momentum conservation for the upward swing.",
+      "Use momentum conservation for both stages because the block and dart remain together.",
+      "Use energy conservation for both stages because the collision is inelastic."
+     ],
+     "why": "Embedding is a brief inelastic collision: momentum is conserved but kinetic energy is not. Afterward the slow swing has gravity as the only doing-work force, so mechanical energy is conserved; switching the laws reverses the physics.",
+     "n": 5,
+     "options": [
+      "Use momentum conservation for the embedding, then mechanical-energy conservation for the upward swing.",
+      "Use energy conservation for the embedding, then momentum conservation for the upward swing.",
+      "Use momentum conservation for both stages because the block and dart remain together.",
+      "Use energy conservation for both stages because the collision is inelastic."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum transfer in a collision chain",
+     "stem": "Three identical steel balls hang in a row, just touching. The first ball is pulled back and released. Which sequence best explains why the far ball swings out while the middle ball barely moves?",
+     "correct": "The first ball stops as it transfers momentum through the middle ball in a rapid chain of nearly elastic collisions, and the last ball leaves with the first ball's speed.",
+     "distractors": [
+      "The first ball keeps moving and pushes both the middle and far balls forward together at half its speed.",
+      "The first ball's momentum is shared equally among all three balls, so each leaves with one-third of its original speed.",
+      "Kinetic energy passes through the middle ball while momentum stays with the first ball and is then released at the far end."
+     ],
+     "why": "For equal masses in a nearly elastic one-dimensional collision, the incoming ball stops and the target leaves with the incoming velocity; the impulse propagates through the line. Energy transfer without momentum transfer is impossible here, and the balls do not move off as a clump.",
+     "n": 6,
+     "options": [
+      "Kinetic energy passes through the middle ball while momentum stays with the first ball and is then released at the far end.",
+      "The first ball stops as it transfers momentum through the middle ball in a rapid chain of nearly elastic collisions, and the last ball leaves with the first ball's speed.",
+      "The first ball's momentum is shared equally among all three balls, so each leaves with one-third of its original speed.",
+      "The first ball keeps moving and pushes both the middle and far balls forward together at half its speed."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse from a rebound",
+     "stem": "A 0.50 kg ball is dropped from rest from a height of 1.25 m and rebounds vertically to a height of 0.45 m. Using g = 10 m/s², and treating the contact time as short enough that gravity's impulse during contact is negligible, what upward impulse does the floor deliver?",
+     "correct": "4.0 N·s upward",
+     "distractors": [
+      "1.0 N·s upward",
+      "2.5 N·s upward",
+      "4.0 N·s downward"
+     ],
+     "why": "Just before impact v = √(2gh) = 5 m/s downward; just after, v = √(2gh') = 3 m/s upward. Taking upward as positive, Δp = (0.50)[3 − (−5)] = 4.0 kg·m/s upward; subtracting speeds without sign-checking gives the tempting 1.0 N·s.",
+     "n": 7,
+     "options": [
+      "2.5 N·s upward",
+      "1.0 N·s upward",
+      "4.0 N·s upward",
+      "4.0 N·s downward"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Average force during a throw",
+     "stem": "A 0.40 kg ball is thrown from rest to 12 m/s during a 0.20 s hand contact. Using g = 10 m/s², how does the average net force on the ball during the throw compare with the ball's weight?",
+     "correct": "About 6 times the ball's weight (24 N versus 4 N).",
+     "distractors": [
+      "About 3 times the ball's weight (12 N versus 4 N).",
+      "About 24 times the ball's weight (96 N versus 4 N).",
+      "About 1.2 times the ball's weight (4.8 N versus 4 N)."
+     ],
+     "why": "The momentum change is (0.40)(12) = 4.8 kg·m/s, so average net force = 4.8/0.20 = 24 N; weight is 4 N, giving a factor of 6. Dividing by mass instead of time, or omitting the comparison, produces a wrong ratio.",
+     "n": 8,
+     "options": [
+      "About 3 times the ball's weight (12 N versus 4 N).",
+      "About 1.2 times the ball's weight (4.8 N versus 4 N).",
+      "About 24 times the ball's weight (96 N versus 4 N).",
+      "About 6 times the ball's weight (24 N versus 4 N)."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum then kinetic-energy check",
+     "stem": "A 4 kg block moving east at 6 m/s strikes a stationary 2 kg block on a frictionless surface. Afterward the 4 kg block moves east at 2 m/s. What is the 2 kg block's velocity, and is the collision elastic?",
+     "correct": "8 m/s east; the collision is elastic because kinetic energy is unchanged.",
+     "distractors": [
+      "8 m/s east; the collision is inelastic because the 4 kg block lost kinetic energy when it slowed.",
+      "4 m/s east; the collision is inelastic because momentum is not conserved.",
+      "2 m/s east; the collision is elastic because both blocks continue east at the same speed."
+     ],
+     "why": "Momentum gives (4)(6) = (4)(2) + (2)v, so v = 8 m/s east. Kinetic energy before is 72 J and after is 8 J + 64 J = 72 J, so the collision is elastic; unequal masses alone do not make a collision inelastic.",
+     "n": 9,
+     "options": [
+      "8 m/s east; the collision is elastic because kinetic energy is unchanged.",
+      "2 m/s east; the collision is elastic because both blocks continue east at the same speed.",
+      "8 m/s east; the collision is inelastic because the 4 kg block lost kinetic energy when it slowed.",
+      "4 m/s east; the collision is inelastic because momentum is not conserved."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Choosing the momentum system",
+     "stem": "A moving cart collides with a stationary cart on a nearly frictionless track, and the two stick together. The pair then rolls into a fixed wall and stops. Which statement correctly applies momentum conservation to these two stages?",
+     "correct": "For the cart-cart collision, the two carts' total momentum is conserved; when the pair stops at the wall, the wall exerts an external impulse, so the carts' momentum is not conserved unless the wall/Earth is included.",
+     "distractors": [
+      "For both stages the two carts' total momentum is conserved, because sticking together and stopping are both internal interactions.",
+      "For the cart-cart collision, momentum is not conserved because the collision is inelastic; for the wall stop it is conserved because the wall is fixed.",
+      "For the wall stop, the carts' momentum is conserved because the wall does not move and so has zero momentum."
+     ],
+     "why": "During the brief cart-cart contact, internal forces cancel and external horizontal impulse is negligible. The wall is outside the chosen two-cart system and delivers a large external impulse, so including the wall/Earth is required to conserve total momentum.",
+     "n": 10,
+     "options": [
+      "For the cart-cart collision, momentum is not conserved because the collision is inelastic; for the wall stop it is conserved because the wall is fixed.",
+      "For the cart-cart collision, the two carts' total momentum is conserved; when the pair stops at the wall, the wall exerts an external impulse, so the carts' momentum is not conserved unless the wall/Earth is included.",
+      "For both stages the two carts' total momentum is conserved, because sticking together and stopping are both internal interactions.",
+      "For the wall stop, the carts' momentum is conserved because the wall does not move and so has zero momentum."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Inertia during vertical launch",
+     "stem": "A cart rolls east at constant velocity on a level track. A ball resting in the cart is launched straight upward relative to the cart while the cart keeps moving at constant velocity. Ignoring air resistance, where does the ball land?",
+     "correct": "Back in the cart, because the ball keeps the cart's eastward velocity throughout the flight while gravity acts only vertically.",
+     "distractors": [
+      "Behind the cart to the west, because the cart keeps moving east while the ball is in the air.",
+      "At the launch point on the ground, because the upward launch removes the ball's horizontal momentum.",
+      "In front of the cart to the east, because the cart's eastward force pushes the ball forward during the flight."
+     ],
+     "why": "With no horizontal force after launch, the ball's horizontal velocity stays equal to the cart's, so both cover the same horizontal distance in the same time. The cart does not push the ball during flight, and launching vertically does not remove horizontal momentum.",
+     "n": 11,
+     "options": [
+      "Behind the cart to the west, because the cart keeps moving east while the ball is in the air.",
+      "In front of the cart to the east, because the cart's eastward force pushes the ball forward during the flight.",
+      "Back in the cart, because the ball keeps the cart's eastward velocity throughout the flight while gravity acts only vertically.",
+      "At the launch point on the ground, because the upward launch removes the ball's horizontal momentum."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse from force-time data",
+     "stem": "A 2 kg cart starts at rest. A net force acts over time: 0-0.10 s, 10 N; 0.10-0.30 s, 20 N; 0.30-0.40 s, 0 N. What is the cart's final speed?",
+     "correct": "2.5 m/s",
+     "distractors": [
+      "5.0 m/s",
+      "2.0 m/s",
+      "10 m/s"
+     ],
+     "why": "Impulse is the area under the force-time record: 10(0.10) + 20(0.20) = 5.0 N·s; dividing by 2 kg gives 2.5 m/s. The 5.0 m/s option treats impulse as speed without dividing by mass.",
+     "n": 12,
+     "options": [
+      "2.0 m/s",
+      "5.0 m/s",
+      "10 m/s",
+      "2.5 m/s"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum unit conversion",
+     "stem": "Three balls are listed by mass and speed: Ball X: 50 g at 4 m/s; Ball Y: 100 g at 2 m/s; Ball Z: 200 g at 1 m/s. Which conclusion about their momenta is correct?",
+     "correct": "All three balls have the same momentum, 0.20 kg·m/s.",
+     "distractors": [
+      "Ball Z has the greatest momentum because it has the largest mass.",
+      "Ball X has the greatest momentum because it has the largest speed.",
+      "Ball Y has the greatest momentum because its mass and speed are both moderate."
+     ],
+     "why": "Converting grams to kilograms gives 0.050×4, 0.100×2, and 0.200×1, all equal to 0.20 kg·m/s. Choosing the largest mass or speed ignores that the other factor compensates.",
+     "n": 13,
+     "options": [
+      "All three balls have the same momentum, 0.20 kg·m/s.",
+      "Ball Y has the greatest momentum because its mass and speed are both moderate.",
+      "Ball X has the greatest momentum because it has the largest speed.",
+      "Ball Z has the greatest momentum because it has the largest mass."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Stopping force data",
+     "stem": "A 900 kg test sled moving at 20 m/s is stopped in three runs: P, 0.10 s; Q, 0.25 s; R, 0.50 s. Which run has the smallest average stopping force, and what is it?",
+     "correct": "Run R, 36,000 N",
+     "distractors": [
+      "Run P, 180,000 N",
+      "Run Q, 72,000 N",
+      "Run R, 72,000 N"
+     ],
+     "why": "The momentum change is 900×20 = 18,000 kg·m/s; the longest stopping time gives the smallest force, 18,000/0.50 = 36,000 N. The other options assume a shorter time lowers force or divide incorrectly.",
+     "n": 14,
+     "options": [
+      "Run P, 180,000 N",
+      "Run R, 36,000 N",
+      "Run Q, 72,000 N",
+      "Run R, 72,000 N"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Recoil comparison",
+     "stem": "A 5 kg launcher at rest fires three test projectiles: Trial 1, 0.05 kg at 20 m/s; Trial 2, 0.10 kg at 15 m/s; Trial 3, 0.20 kg at 10 m/s. Which trial gives the greatest launcher recoil speed, and what is it?",
+     "correct": "Trial 3, 0.40 m/s",
+     "distractors": [
+      "Trial 1, 0.20 m/s",
+      "Trial 2, 0.30 m/s",
+      "All three trials, 0.30 m/s"
+     ],
+     "why": "Recoil momentum equals projectile momentum: 1.0, 1.5, and 2.0 kg·m/s, so the 5 kg launcher gets 0.20, 0.30, and 0.40 m/s. Assuming equal recoil from equal projectile speeds ignores momentum.",
+     "n": 15,
+     "options": [
+      "Trial 1, 0.20 m/s",
+      "All three trials, 0.30 m/s",
+      "Trial 3, 0.40 m/s",
+      "Trial 2, 0.30 m/s"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse comparison",
+     "stem": "A 0.10 kg ball hits a wall in three trials: Trial 1: +10 to 0 m/s in 0.02 s; Trial 2: +10 to -5 m/s in 0.03 s; Trial 3: +10 to -10 m/s in 0.04 s. Which trial has the largest average force?",
+     "correct": "All three trials, 50 N",
+     "distractors": [
+      "Trial 1, 50 N",
+      "Trial 2, 75 N",
+      "Trial 3, 100 N"
+     ],
+     "why": "The impulses are 1.0, 1.5, and 2.0 N·s, and dividing by 0.02, 0.03, and 0.04 s gives 50 N each. Choosing Trial 3 uses the largest rebound speed but ignores its longer contact time.",
+     "n": 16,
+     "options": [
+      "Trial 1, 50 N",
+      "Trial 2, 75 N",
+      "Trial 3, 100 N",
+      "All three trials, 50 N"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Collision data and energy",
+     "stem": "A 2.0 kg cart at +3.0 m/s hits a 1.0 kg cart at rest. After velocities (2 kg, 1 kg) are: Row 1 (1.5, +3.0) m/s; Row 2 (+1.0, +4.0) m/s; Row 3 (0, +6.0) m/s. Which row is impossible because kinetic energy increased?",
+     "correct": "Row 3",
+     "distractors": [
+      "Row 1, because kinetic energy decreased.",
+      "Row 2, because kinetic energy stayed the same.",
+      "None, because momentum conservation guarantees kinetic energy is conserved."
+     ],
+     "why": "Before, p = +6 kg·m/s and KE = 9 J. Row 3 keeps p = +6 but gives KE = 18 J, which cannot happen; Row 1 is a possible inelastic loss and Row 2 is elastic.",
+     "n": 17,
+     "options": [
+      "Row 3",
+      "Row 1, because kinetic energy decreased.",
+      "Row 2, because kinetic energy stayed the same.",
+      "None, because momentum conservation guarantees kinetic energy is conserved."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse from velocity data",
+     "stem": "Three carts' velocities are measured: A (2 kg, +4 to +1 m/s); B (3 kg, -2 to +1 m/s); C (1 kg, +5 to -1 m/s). Which experienced the greatest magnitude of impulse?",
+     "correct": "Cart B, 9 N·s",
+     "distractors": [
+      "Cart A, 6 N·s",
+      "Cart C, 6 N·s",
+      "All three, 6 N·s"
+     ],
+     "why": "Impulse magnitude is |mΔv|: A gives 6, B gives 9, and C gives 6 N·s. Cart B changes direction as well as speed, so ignoring the sign change undercounts its impulse.",
+     "n": 18,
+     "options": [
+      "Cart A, 6 N·s",
+      "Cart B, 9 N·s",
+      "Cart C, 6 N·s",
+      "All three, 6 N·s"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum-time slope",
+     "stem": "A cart's momentum is +12 kg·m/s at t = 0, +12 at t = 1 s, +4 at t = 2 s, and +4 at t = 3 s. During which 1-s interval is the magnitude of net force largest, and what is it?",
+     "correct": "Between 1 and 2 s, 8 N",
+     "distractors": [
+      "Between 0 and 1 s, 12 N",
+      "Between 2 and 3 s, 4 N",
+      "Between 1 and 2 s, 4 N"
+     ],
+     "why": "Net force is the slope of momentum against time. The only nonzero slope is between 1 and 2 s: (4 - 12)/1 = -8 N, magnitude 8 N; the flat intervals have zero net force.",
+     "n": 19,
+     "options": [
+      "Between 1 and 2 s, 4 N",
+      "Between 2 and 3 s, 4 N",
+      "Between 1 and 2 s, 8 N",
+      "Between 0 and 1 s, 12 N"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse consistency",
+     "stem": "For the same impact, three pads are tested with average force and contact time: X: 0.02 s, 600 N; Y: 0.04 s, 300 N; Z: 0.06 s, 150 N. Which pad's data is inconsistent with the same impulse?",
+     "correct": "Pad Z, because 150 N × 0.06 s gives 9 N·s, not 12 N·s.",
+     "distractors": [
+      "Pad X, because the shortest contact time gives the greatest force.",
+      "Pad Y, because its force and time are both intermediate.",
+      "All three are consistent because force decreases as contact time increases."
+     ],
+     "why": "For the same impact, FΔt should equal the same impulse: X and Y both give 12 N·s, but Z gives 150×0.06 = 9 N·s. Assuming shorter time automatically means inconsistent ignores the constant impulse.",
+     "n": 20,
+     "options": [
+      "Pad Y, because its force and time are both intermediate.",
+      "Pad X, because the shortest contact time gives the greatest force.",
+      "All three are consistent because force decreases as contact time increases.",
+      "Pad Z, because 150 N × 0.06 s gives 9 N·s, not 12 N·s."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum conservation data",
+     "stem": "In a level-track collision, Cart A's momentum changes by -4.0 kg·m/s (taking A's initial direction as positive). Cart B has mass 2.0 kg and starts at rest. What is Cart B's final velocity?",
+     "correct": "+2.0 m/s",
+     "distractors": [
+      "-2.0 m/s",
+      "+4.0 m/s",
+      "+8.0 m/s"
+     ],
+     "why": "Conservation gives Cart B momentum change +4.0 kg·m/s; dividing by 2.0 kg gives +2.0 m/s. Choosing the negative answer reverses B's direction and violates the sign of its gained momentum.",
+     "n": 21,
+     "options": [
+      "+2.0 m/s",
+      "+8.0 m/s",
+      "+4.0 m/s",
+      "-2.0 m/s"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Equal momentum comparison",
+     "stem": "Two carts are measured to have equal momentum. Cart A (2.0 kg) moves at 3.0 m/s; Cart B has mass 4.0 kg. Which statement is correct?",
+     "correct": "B moves at 1.5 m/s and has half A's kinetic energy.",
+     "distractors": [
+      "B moves at 6.0 m/s and has twice A's kinetic energy.",
+      "B moves at 1.5 m/s and has twice A's kinetic energy.",
+      "B moves at 6.0 m/s and has half A's kinetic energy."
+     ],
+     "why": "Equal momentum gives B speed 6/4 = 1.5 m/s. A's kinetic energy is 9 J and B's is 4.5 J, so B has half. Assuming equal momentum means equal kinetic energy is the trap.",
+     "n": 22,
+     "options": [
+      "B moves at 6.0 m/s and has twice A's kinetic energy.",
+      "B moves at 1.5 m/s and has half A's kinetic energy.",
+      "B moves at 1.5 m/s and has twice A's kinetic energy.",
+      "B moves at 6.0 m/s and has half A's kinetic energy."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse vectors",
+     "stem": "A 0.50 kg ball moving east at 6.0 m/s is struck and afterward moves north at 8.0 m/s. What impulse, as a vector quantity, acted on the ball during the strike?",
+     "correct": "5.0 kg·m/s directed northwest",
+     "distractors": [
+      "1.0 kg·m/s directed southeast",
+      "7.0 kg·m/s directed northwest",
+      "5.0 kg·m/s directed southeast"
+     ],
+     "why": "Impulse is final momentum minus initial momentum: 4.0 kg·m/s north minus 3.0 kg·m/s east gives components 3 west and 4 north, magnitude 5.0 northwest. Adding the momentum magnitudes mistakes impulse for a scalar change.",
+     "n": 23,
+     "options": [
+      "1.0 kg·m/s directed southeast",
+      "5.0 kg·m/s directed southeast",
+      "5.0 kg·m/s directed northwest",
+      "7.0 kg·m/s directed northwest"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Impulse sign",
+     "stem": "A 3.0 kg cart is moving west at 2.0 m/s when an impulse of 12 N·s directed east acts on it. What is the cart's velocity after the impulse?",
+     "correct": "2.0 m/s east",
+     "distractors": [
+      "6.0 m/s east",
+      "2.0 m/s west",
+      "6.0 m/s west"
+     ],
+     "why": "Taking east as positive, initial momentum is −6.0 kg·m/s; adding +12 N·s gives +6.0 kg·m/s, so v = +2.0 m/s east. Treating impulse as a speed addition misses that it reverses the motion.",
+     "n": 24,
+     "options": [
+      "6.0 m/s east",
+      "2.0 m/s west",
+      "6.0 m/s west",
+      "2.0 m/s east"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Unit conversion and average force",
+     "stem": "A 200 g ball moving at 36 km/h is caught and brought to rest in 0.10 s. Taking g = 10 m/s², what average force stops the ball, and how many times the ball's weight is that force?",
+     "correct": "20 N, which is 10 times the ball's weight",
+     "distractors": [
+      "20 N, which is 2 times the ball's weight",
+      "2 N, which is 10 times the ball's weight",
+      "200 N, which is 100 times the ball's weight"
+     ],
+     "why": "Convert to 0.20 kg and 10 m/s; momentum is 2.0 kg·m/s, so average force is 2.0/0.10 = 20 N, ten times the 2.0 N weight. Using grams or km/h without conversion gives an off-by-factor error.",
+     "n": 25,
+     "options": [
+      "20 N, which is 10 times the ball's weight",
+      "200 N, which is 100 times the ball's weight",
+      "20 N, which is 2 times the ball's weight",
+      "2 N, which is 10 times the ball's weight"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Elastic collisions",
+     "stem": "Two identical 2.0 kg gliders on a frictionless air track collide elastically. Glider P approaches at 3.0 m/s east while glider Q is at rest. What are the gliders' velocities just after the collision?",
+     "correct": "P stops; Q moves east at 3.0 m/s",
+     "distractors": [
+      "P and Q both move east at 1.5 m/s",
+      "P rebounds west at 3.0 m/s; Q stays at rest",
+      "P moves west at 1.0 m/s; Q moves east at 4.0 m/s"
+     ],
+     "why": "For a one-dimensional elastic collision between equal masses, the velocities exchange, so P stops and Q leaves at 3.0 m/s east. Equal final speeds like 1.5 m/s describe a sticking collision, not an elastic one.",
+     "n": 26,
+     "options": [
+      "P moves west at 1.0 m/s; Q moves east at 4.0 m/s",
+      "P stops; Q moves east at 3.0 m/s",
+      "P and Q both move east at 1.5 m/s",
+      "P rebounds west at 3.0 m/s; Q stays at rest"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Perfectly inelastic collisions",
+     "stem": "A 4.0 kg clay lump moving east at 5.0 m/s strikes a stationary 1.0 kg clay lump and they stick together. Which pair correctly names the collision type and the kinetic energy converted to other forms?",
+     "correct": "Perfectly inelastic; 10 J is converted",
+     "distractors": [
+      "Perfectly inelastic; 40 J is converted",
+      "Elastic; 10 J is converted",
+      "Elastic; no kinetic energy is converted"
+     ],
+     "why": "Momentum gives v = (4.0 × 5.0)/5.0 = 4.0 m/s, so initial KE 50 J becomes 40 J final; the 10 J loss and sticking identify a perfectly inelastic collision. Reporting 40 J confuses final KE with energy lost.",
+     "n": 27,
+     "options": [
+      "Elastic; 10 J is converted",
+      "Elastic; no kinetic energy is converted",
+      "Perfectly inelastic; 10 J is converted",
+      "Perfectly inelastic; 40 J is converted"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Force-time graphs",
+     "stem": "A force sensor on a 0.60 kg cart initially at rest records a force that rises linearly from 0 to 12 N in 0.10 s, stays at 12 N for 0.20 s, then falls linearly to 0 in 0.10 s. What impulse does the cart receive, and what is its final speed?",
+     "correct": "3.6 N·s; 6.0 m/s",
+     "distractors": [
+      "3.6 N·s; 2.16 m/s",
+      "2.4 N·s; 4.0 m/s",
+      "4.8 N·s; 8.0 m/s"
+     ],
+     "why": "Impulse is the area under the force-time graph: two triangular ends add 1.2 N·s and the rectangular middle adds 2.4 N·s, totaling 3.6 N·s; dividing by 0.60 kg gives 6.0 m/s. Using only the rectangle omits the ramps.",
+     "n": 28,
+     "options": [
+      "4.8 N·s; 8.0 m/s",
+      "2.4 N·s; 4.0 m/s",
+      "3.6 N·s; 2.16 m/s",
+      "3.6 N·s; 6.0 m/s"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Inelastic collisions",
+     "stem": "A 3.0 kg cart moving east at 4.0 m/s hits a stationary 2.0 kg cart. Afterward the 3.0 kg cart moves east at 2.0 m/s. What is the 2.0 kg cart's velocity, and what type of collision is it?",
+     "correct": "3.0 m/s east; inelastic, 9 J lost",
+     "distractors": [
+      "3.0 m/s east; elastic, no energy lost",
+      "3.0 m/s east; perfectly inelastic, 9 J lost",
+      "6.0 m/s east; inelastic, 9 J lost"
+     ],
+     "why": "Momentum gives 12 = 3.0×2.0 + 2.0v, so v = 3.0 m/s east; KE falls from 24 J to 15 J. The carts separate, so it is inelastic but not perfectly inelastic, and 9 J is lost.",
+     "n": 29,
+     "options": [
+      "3.0 m/s east; inelastic, 9 J lost",
+      "3.0 m/s east; perfectly inelastic, 9 J lost",
+      "3.0 m/s east; elastic, no energy lost",
+      "6.0 m/s east; inelastic, 9 J lost"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "Physics",
+     "unit": "Momentum conservation",
+     "stem": "A 2.0 kg cart moving east at 3.0 m/s collides with an unknown stationary cart and locks with it. The combined carts move east at 1.2 m/s. What is the unknown cart's mass, and what was the total momentum before the collision?",
+     "correct": "3.0 kg; 6.0 kg·m/s east",
+     "distractors": [
+      "2.5 kg; 6.0 kg·m/s east",
+      "3.0 kg; 2.4 kg·m/s east",
+      "5.0 kg; 6.0 kg·m/s east"
+     ],
+     "why": "Initial momentum is 2.0×3.0 = 6.0 kg·m/s east; after locking, (2.0 + m)(1.2) = 6.0, so m = 3.0 kg. Reporting 5.0 kg gives the total mass rather than the unknown cart's mass.",
+     "n": 30,
+     "options": [
+      "5.0 kg; 6.0 kg·m/s east",
+      "3.0 kg; 6.0 kg·m/s east",
+      "2.5 kg; 6.0 kg·m/s east",
+      "3.0 kg; 2.4 kg·m/s east"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "Physics",
+     "unit": "Scaling momentum and energy",
+     "stem": "An object's mass is tripled while its speed is halved. How do its momentum and kinetic energy compare with their original values?",
+     "correct": "Momentum becomes 1.5 times larger; kinetic energy becomes 0.75 times the original",
+     "distractors": [
+      "Momentum becomes 1.5 times larger; kinetic energy becomes 1.5 times the original",
+      "Momentum becomes 0.75 times the original; kinetic energy becomes 1.5 times the original",
+      "Momentum becomes 3 times larger; kinetic energy becomes 0.75 times the original"
+     ],
+     "why": "Momentum scales with mv, so 3 × 1/2 = 1.5; kinetic energy scales with mv², so 3 × (1/2)² = 0.75. Treating kinetic energy as changing like momentum ignores the squared speed factor.",
+     "n": 31,
+     "options": [
+      "Momentum becomes 0.75 times the original; kinetic energy becomes 1.5 times the original",
+      "Momentum becomes 3 times larger; kinetic energy becomes 0.75 times the original",
+      "Momentum becomes 1.5 times larger; kinetic energy becomes 0.75 times the original",
+      "Momentum becomes 1.5 times larger; kinetic energy becomes 1.5 times the original"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "Physics",
+     "unit": "Recoil",
+     "stem": "A 0.60 kg rocket floats at rest in deep space. It ejects a 0.10 kg packet of gas at 24 m/s directly downward. What is the recoil speed of the remaining 0.50 kg rocket?",
+     "correct": "4.8 m/s upward",
+     "distractors": [
+      "4.0 m/s upward",
+      "24 m/s upward",
+      "2.4 m/s upward"
+     ],
+     "why": "The gas carries 2.4 kg·m/s downward, so the remaining 0.50 kg rocket must carry 2.4 kg·m/s upward; v = 2.4/0.50 = 4.8 m/s. Dividing by the original 0.60 kg gives the wrong 4.0 m/s.",
+     "n": 32,
+     "options": [
+      "4.0 m/s upward",
+      "2.4 m/s upward",
+      "24 m/s upward",
+      "4.8 m/s upward"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "Physics",
+     "unit": "Total momentum and energy",
+     "stem": "A 2.0 kg cart moves east at 6.0 m/s while a 3.0 kg cart moves west at 4.0 m/s. What are the magnitude of the system's total momentum and the total kinetic energy of the system?",
+     "correct": "0 kg·m/s and 60 J",
+     "distractors": [
+      "24 kg·m/s and 60 J",
+      "0 kg·m/s and 12 J",
+      "24 kg·m/s and 12 J"
+     ],
+     "why": "The momenta are equal and opposite, so they cancel to zero, but kinetic energy is a scalar and adds: 36 J + 24 J = 60 J. Adding momentum magnitudes or subtracting energies confuses vector cancellation with scalar addition.",
+     "n": 33,
+     "options": [
+      "0 kg·m/s and 60 J",
+      "24 kg·m/s and 60 J",
+      "0 kg·m/s and 12 J",
+      "24 kg·m/s and 12 J"
+     ],
+     "answer": "A"
     }
    ]
   }
