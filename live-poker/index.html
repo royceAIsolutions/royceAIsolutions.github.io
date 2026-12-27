@@ -376,7 +376,7 @@ nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:1001;backgro
     spect.removeAttribute('aria-disabled');
     // the markup ships with the DARK label as its default, so a seated agent has to flip it back
     // or the page reads "No table live" while the seat table below shows us holding cards.
-    spect.textContent = '\u25b6 Watch live';
+    spect.textContent = '▶ Watch live';
   // kz-270: OpenPoker's arena tab renders a blank table until its first event arrives - a reader
     // clicking that reads it as a broken link. Say what will happen, and give the URL in plain text.
     var note = document.getElementById('watchNote');
