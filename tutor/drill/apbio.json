@@ -1,678 +1,12 @@
 {
  "id": "apbio",
  "title": "AP Biology — Unit 6 Gene Expression and Regulation",
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "source": "Teacher's Ch 16 deck slides 1-34 (Griffith, Avery, Hershey-Chase, Chargaff, Watson-Crick, Meselson-Stahl) plus Carter's own priority list 2026-12-16.",
  "courses": [
   "AP Biology"
  ],
  "sets": [
-  {
-   "set": 5,
-   "generated": "2026-12-22",
-   "questions": [
-    {
-     "course": "AP Biology",
-     "unit": "Population genetics",
-     "stem": "In a population at Hardy–Weinberg equilibrium, 1 in 10,000 newborns has an autosomal recessive disorder. What percentage of the population is expected to be a carrier?",
-     "correct": "About 1.98%",
-     "distractors": [
-      "0.01%",
-      "0.99%",
-      "3.96%"
-     ],
-     "why": "q² = 0.0001, so q = 0.01 and p = 0.99; carriers are 2pq ≈ 0.0198, or 1.98%. Choosing 0.99% mistakes q itself for the carrier frequency.",
-     "n": 1,
-     "options": [
-      "About 1.98%",
-      "0.99%",
-      "3.96%",
-      "0.01%"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A diploid plant cell has 2n = 12. During prophase I of meiosis, how many tetrads (bivalents) are present in the cell?",
-     "correct": "6",
-     "distractors": [
-      "12",
-      "24",
-      "3"
-     ],
-     "why": "Tetrads form one per homologous chromosome pair; 12 chromosomes make 6 pairs. Choosing 12 or 24 counts individual chromosomes or chromatids rather than pairs.",
-     "n": 2,
-     "options": [
-      "12",
-      "6",
-      "24",
-      "3"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Linkage and recombination",
-     "stem": "In a series of meioses, a crossover occurs between genes A and B in 30% of the cells. Assuming each crossover involves two nonsister chromatids and no multiple crossovers occur, what is the recombination frequency between A and B?",
-     "correct": "15%",
-     "distractors": [
-      "30%",
-      "60%",
-      "7.5%"
-     ],
-     "why": "Each crossover produces two recombinant and two nonrecombinant chromatids, so only half the gametes from crossing-over cells are recombinant: 0.30 × 1/2 = 15%. Choosing 30% treats the cell crossover frequency as the gamete recombination frequency.",
-     "n": 3,
-     "options": [
-      "7.5%",
-      "60%",
-      "15%",
-      "30%"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Independent assortment",
-     "stem": "Two pea plants heterozygous for two unlinked genes (AaBb × AaBb) are crossed. Among the offspring that show the dominant phenotype for both traits, what fraction is expected to be homozygous dominant at both loci (AABB)?",
-     "correct": "1/9",
-     "distractors": [
-      "1/16",
-      "1/4",
-      "9/16"
-     ],
-     "why": "A_B_ offspring make up 9/16 of the total, and AABB makes up 1/16; the conditional fraction is (1/16)/(9/16) = 1/9. Choosing 1/16 ignores that the question is restricted to dominant-phenotype offspring.",
-     "n": 4,
-     "options": [
-      "9/16",
-      "1/16",
-      "1/4",
-      "1/9"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Independent assortment",
-     "stem": "A pea plant heterozygous for four unlinked genes (AaBbCcDd) self-fertilizes. What fraction of the offspring is expected to be homozygous recessive at exactly two of the four loci?",
-     "correct": "27/128",
-     "distractors": [
-      "1/16",
-      "27/64",
-      "9/128"
-     ],
-     "why": "Each specified locus is homozygous recessive with probability 1/4 and not homozygous recessive with probability 3/4; C(4,2)(1/4)^2(3/4)^2 = 27/128. Choosing 1/16 omits the other two loci and the choice of which two loci are recessive.",
-     "n": 5,
-     "options": [
-      "27/128",
-      "1/16",
-      "9/128",
-      "27/64"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetic risk",
-     "stem": "A woman with no family history of an autosomal recessive condition has a population carrier risk of 1/25. Her partner is a known carrier of the same condition. What is the probability that their child will be affected?",
-     "correct": "1/100",
-     "distractors": [
-      "1/25",
-      "1/50",
-      "1/200"
-     ],
-     "why": "The child is affected only if the woman is a carrier (1/25) and both parents transmit the recessive allele (1/4): 1/25 × 1/4 = 1/100. Choosing 1/25 ignores the required transmission from both carrier parents.",
-     "n": 6,
-     "options": [
-      "1/25",
-      "1/100",
-      "1/50",
-      "1/200"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Pedigree probability",
-     "stem": "A couple has a child with an autosomal recessive disorder. They have a second child who does not have the disorder. What is the probability that this unaffected second child is a carrier?",
-     "correct": "2/3",
-     "distractors": [
-      "1/2",
-      "1/4",
-      "3/4"
-     ],
-     "why": "Both parents must be carriers, so unaffected children are 1/4 AA and 1/2 Aa; among unaffected children the carrier fraction is (1/2)/(3/4) = 2/3. Choosing 1/2 is the unconditional carrier probability before excluding aa.",
-     "n": 7,
-     "options": [
-      "3/4",
-      "1/2",
-      "2/3",
-      "1/4"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A diploid cell with 2n = 8 undergoes meiosis. Nondisjunction of one chromosome pair occurs during meiosis II in one of the two cells, while all other divisions are normal. How many of the four resulting gametes are expected to be aneuploid?",
-     "correct": "2",
-     "distractors": [
-      "4",
-      "1",
-      "3"
-     ],
-     "why": "Only the meiosis II cell with nondisjunction produces an n + 1 and an n − 1 gamete; the other meiosis II cell produces two normal gametes. Choosing 4 incorrectly applies a meiosis I nondisjunction, which makes all four gametes abnormal.",
-     "n": 8,
-     "options": [
-      "1",
-      "3",
-      "4",
-      "2"
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Sex-linked inheritance",
-     "stem": "A woman is a carrier of an X-linked recessive condition and her partner is unaffected. They have four sons. What is the probability that exactly two of the four sons are affected?",
-     "correct": "3/8",
-     "distractors": [
-      "1/2",
-      "1/4",
-      "1/16"
-     ],
-     "why": "Each son independently has probability 1/2 of inheriting the recessive X; exactly two of four is C(4,2)(1/2)^4 = 6/16 = 3/8. Choosing 1/4 gives the probability for one specified pair of sons rather than any two.",
-     "n": 9,
-     "options": [
-      "3/8",
-      "1/16",
-      "1/2",
-      "1/4"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Combined inheritance",
-     "stem": "Both parents are carriers of an autosomal recessive condition. The mother is also a carrier of an X-linked recessive condition. What is the probability that their first child is a son affected by both conditions?",
-     "correct": "1/16",
-     "distractors": [
-      "1/8",
-      "1/32",
-      "1/4"
-     ],
-     "why": "The child must be a son (1/2), inherit both autosomal recessive alleles (1/4), and inherit the mother's recessive X (1/2): 1/2 × 1/4 × 1/2 = 1/16. Choosing 1/8 forgets the requirement that the child be male.",
-     "n": 10,
-     "options": [
-      "1/4",
-      "1/16",
-      "1/8",
-      "1/32"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A human primary spermatocyte has 46 chromosomes. After meiosis I is complete, how many chromosomes are present in each secondary spermatocyte?",
-     "correct": "23",
-     "distractors": [
-      "46",
-      "92",
-      "12"
-     ],
-     "why": "Homologous chromosomes separate during meiosis I, reducing the chromosome number from 46 to 23 in each daughter cell; sister chromatids remain attached. Choosing 46 ignores the reductional division of meiosis I.",
-     "n": 11,
-     "options": [
-      "12",
-      "92",
-      "23",
-      "46"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: gene mapping",
-     "stem": "Three genes on one chromosome give these recombination frequencies in a testcross: A–B 8%, B–C 12%, A–C 20%. Which statement about their linear order is most consistent with the data?",
-     "correct": "B is between A and C.",
-     "distractors": [
-      "A is between B and C.",
-      "C is between A and B.",
-      "The three genes are on different chromosomes, so no order can be assigned."
-     ],
-     "why": "The A–C frequency equals A–B plus B–C (8 + 12 = 20), so B lies between A and C. Treating the largest frequency as the outer pair without checking additivity leads to the wrong middle gene.",
-     "n": 12,
-     "options": [
-      "A is between B and C.",
-      "The three genes are on different chromosomes, so no order can be assigned.",
-      "C is between A and B.",
-      "B is between A and C."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: epistasis",
-     "stem": "In squash, allele W blocks pigment production (white), while ww allows color. At a second gene, Y gives yellow and yy gives green. Two WwYy plants are crossed. Among the colored offspring, what fraction is expected to be yellow?",
-     "correct": "3/4",
-     "distractors": [
-      "1/4",
-      "3/16",
-      "1/3"
-     ],
-     "why": "Colored offspring must be ww, so the colored classes are wwY_ (yellow, 3/16) and wwyy (green, 1/16); yellow is therefore 3/4 of the colored group. The 3/16 distractor gives the fraction of all offspring that are yellow, ignoring the condition on colored offspring.",
-     "n": 13,
-     "options": [
-      "3/4",
-      "3/16",
-      "1/3",
-      "1/4"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis: cohesin regulation",
-     "stem": "During meiosis, cohesin along chromosome arms is removed at anaphase I, but centromeric cohesin is protected until anaphase II. In a mutant that cannot protect centromeric cohesin, what is the most likely result?",
-     "correct": "Sister chromatids separate prematurely at anaphase I, producing aneuploid gametes.",
-     "distractors": [
-      "Homologous chromosomes fail to separate at anaphase I, producing diploid gametes.",
-      "Crossing over is blocked in prophase I, so homologs do not recombine.",
-      "Sister chromatids remain attached at anaphase II, producing tetraploid gametes."
-     ],
-     "why": "Centromeric cohesin must hold sister chromatids together through meiosis I; losing that protection lets them separate early and causes unbalanced chromosome sets. The homolog nondisjunction distractor reverses the role of arm versus centromeric cohesin.",
-     "n": 14,
-     "options": [
-      "Sister chromatids remain attached at anaphase II, producing tetraploid gametes.",
-      "Sister chromatids separate prematurely at anaphase I, producing aneuploid gametes.",
-      "Crossing over is blocked in prophase I, so homologs do not recombine.",
-      "Homologous chromosomes fail to separate at anaphase I, producing diploid gametes."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis: nondisjunction",
-     "stem": "A child with trisomy 21 has two copies of maternal chromosome 21. A marker located very near the centromere is homozygous in those two maternal copies. Which meiotic event most likely produced the extra chromosome?",
-     "correct": "Nondisjunction in maternal meiosis II",
-     "distractors": [
-      "Nondisjunction in maternal meiosis I",
-      "Nondisjunction in paternal meiosis I",
-      "Normal segregation followed by a mitotic crossover"
-     ],
-     "why": "A marker very near the centromere stays with the centromere; two identical maternal centromeres indicate that sister chromatids failed to separate in meiosis II. Meiosis I nondisjunction would usually give two different maternal homologs and a heterozygous marker.",
-     "n": 15,
-     "options": [
-      "Nondisjunction in paternal meiosis I",
-      "Normal segregation followed by a mitotic crossover",
-      "Nondisjunction in maternal meiosis II",
-      "Nondisjunction in maternal meiosis I"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis: inversion heterozygote",
-     "stem": "A female is heterozygous for a paracentric inversion on one homolog. Crossovers within the inversion loop occur, but recombinant offspring carrying those crossovers are rarely recovered. Which explanation best accounts for this?",
-     "correct": "Crossing over within the inversion produces chromatids with duplications and deletions or a dicentric bridge, so those gametes are usually inviable.",
-     "distractors": [
-      "The inversion prevents homologs from synapsing, so no crossovers can occur anywhere on the chromosome.",
-      "Crossing over within the inversion produces only parental combinations because the inverted segment cannot pair.",
-      "The inversion causes sister chromatids to separate in meiosis I instead of meiosis II."
-     ],
-     "why": "In an inversion heterozygote, a crossover inside the inversion loop yields unbalanced recombinant chromatids, which are usually eliminated, making recombination appear suppressed. The first distractor overstates the effect by claiming synapsis and crossing over fail chromosome-wide.",
-     "n": 16,
-     "options": [
-      "Crossing over within the inversion produces only parental combinations because the inverted segment cannot pair.",
-      "The inversion prevents homologs from synapsing, so no crossovers can occur anywhere on the chromosome.",
-      "The inversion causes sister chromatids to separate in meiosis I instead of meiosis II.",
-      "Crossing over within the inversion produces chromatids with duplications and deletions or a dicentric bridge, so those gametes are usually inviable."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: deletion mapping",
-     "stem": "A recessive mutant allele fails to complement a deletion that removes chromosome region 2; the heterozygote shows the mutant phenotype. The same allele complements deletions of regions 1 and 3. What is the best conclusion?",
-     "correct": "The mutation lies in a gene within region 2.",
-     "distractors": [
-      "The mutation is dominant and masks the deletion.",
-      "The mutation lies in a gene within region 1 or region 3.",
-      "The deletion creates a new dominant allele at the mutant locus."
-     ],
-     "why": "Failure to complement a deletion means both chromosomes lack function for the same gene, mapping the mutation to region 2; complementation with regions 1 and 3 excludes those regions. The dominance distractor ignores that the heterozygote shows the recessive mutant phenotype.",
-     "n": 17,
-     "options": [
-      "The mutation lies in a gene within region 2.",
-      "The mutation is dominant and masks the deletion.",
-      "The mutation lies in a gene within region 1 or region 3.",
-      "The deletion creates a new dominant allele at the mutant locus."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: multiple alleles",
-     "stem": "In a plant, one locus has three alleles with this dominance series: R (red) > P (pink) > W (white). A red plant of genotype RP is crossed with a pink plant of genotype PW. What phenotypes and proportions are expected?",
-     "correct": "1/2 red and 1/2 pink",
-     "distractors": [
-      "1/4 red, 1/2 pink, 1/4 white",
-      "1/2 red, 1/4 pink, 1/4 white",
-      "3/4 red and 1/4 white"
-     ],
-     "why": "Gametes R and P from the red parent combine with P and W from the pink parent to give RP and RW (both red) and PP and PW (both pink), so half are red and half pink. White requires WW, which cannot be produced in this cross.",
-     "n": 18,
-     "options": [
-      "3/4 red and 1/4 white",
-      "1/2 red and 1/2 pink",
-      "1/4 red, 1/2 pink, 1/4 white",
-      "1/2 red, 1/4 pink, 1/4 white"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: Z-linked inheritance",
-     "stem": "In chickens, a recessive allele on the Z chromosome causes barred feathers. A heterozygous normal male (Z^B Z^b) is crossed with an affected female (Z^b W). What fraction of their sons is expected to be affected?",
-     "correct": "1/2",
-     "distractors": [
-      "0",
-      "1/4",
-      "3/4"
-     ],
-     "why": "Sons receive a Z from each parent: the mother always gives Z^b, and the father gives Z^B or Z^b with equal probability, so half the sons are Z^b Z^b and affected. The 0 distractor incorrectly applies XY-style inheritance, where sons get no X-linked allele from the father.",
-     "n": 19,
-     "options": [
-      "0",
-      "1/4",
-      "1/2",
-      "3/4"
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis: synaptonemal complex",
-     "stem": "In a mutant yeast strain, the synaptonemal complex cannot form during prophase I, but DNA replication and chromosome condensation occur normally. Which meiotic defect is most likely?",
-     "correct": "Homologs fail to pair stably and crossovers decrease, increasing nondisjunction.",
-     "distractors": [
-      "Sister chromatids separate prematurely during meiosis I, producing haploid gametes.",
-      "Crossing over occurs between sister chromatids only, producing identical gametes.",
-      "Homologs separate in meiosis II instead of meiosis I, doubling chromosome number."
-     ],
-     "why": "The synaptonemal complex stabilizes homolog pairing and supports crossing over, so its failure reduces recombination and raises segregation errors. Premature sister separation is a cohesin defect, not a synaptonemal-complex defect.",
-     "n": 20,
-     "options": [
-      "Crossing over occurs between sister chromatids only, producing identical gametes.",
-      "Homologs separate in meiosis II instead of meiosis I, doubling chromosome number.",
-      "Sister chromatids separate prematurely during meiosis I, producing haploid gametes.",
-      "Homologs fail to pair stably and crossovers decrease, increasing nondisjunction."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis: division control",
-     "stem": "A mutant diploid germ cell (2n = 46) replicates its DNA but skips meiosis I and completes a single equational division in which sister chromatids separate. What chromosome number is expected in each resulting gamete?",
-     "correct": "46",
-     "distractors": [
-      "23",
-      "92",
-      "69"
-     ],
-     "why": "Without meiosis I, homologous chromosomes never separate; the equational division separates sister chromatids, leaving one chromatid of each replicated chromosome and therefore 2n = 46 per cell. The 23 distractor assumes the reductional division occurred normally.",
-     "n": 21,
-     "options": [
-      "46",
-      "23",
-      "92",
-      "69"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Genetics: sex-influenced inheritance",
-     "stem": "In a sheep breed, the horn allele H is dominant in males but recessive in females. A horned heterozygous male (Hh) is mated to a hornless heterozygous female (Hh). What fraction of the male offspring is expected to be horned?",
-     "correct": "3/4",
-     "distractors": [
-      "1/4",
-      "1/2",
-      "0"
-     ],
-     "why": "Male offspring from Hh × Hh are 1/4 HH, 1/2 Hh, and 1/4 hh; because H is dominant in males, both HH and Hh are horned, giving 3/4. The 1/4 distractor applies the female rule, in which only HH is horned.",
-     "n": 22,
-     "options": [
-      "1/4",
-      "3/4",
-      "0",
-      "1/2"
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "DNA replication",
-     "stem": "In a dividing human somatic cell, the RNA primer at the 5' end of the lagging strand is removed after replication. DNA polymerase can add nucleotides only to a free 3'-OH. What happens at that chromosome end, and why?",
-     "correct": "The newly synthesized strand is shorter at its 5' end, so the chromosome shortens because no upstream 3'-OH is available to replace the primer.",
-     "distractors": [
-      "The leading strand is shortened because its terminal RNA primer cannot be replaced by DNA polymerase.",
-      "The gap is filled by DNA ligase because ligase can add nucleotides without a template.",
-      "The chromosome end is extended by telomerase in all somatic cells, so no sequence is lost."
-     ],
-     "why": "Removing the terminal RNA primer leaves no free 3'-OH for DNA polymerase; ligase joins nicks but cannot add nucleotides. Telomerase is active in germ and stem cells, not most somatic cells.",
-     "n": 23,
-     "options": [
-      "The chromosome end is extended by telomerase in all somatic cells, so no sequence is lost.",
-      "The gap is filled by DNA ligase because ligase can add nucleotides without a template.",
-      "The newly synthesized strand is shorter at its 5' end, so the chromosome shortens because no upstream 3'-OH is available to replace the primer.",
-      "The leading strand is shortened because its terminal RNA primer cannot be replaced by DNA polymerase."
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "DNA replication",
-     "stem": "During DNA replication, helicase unwinds the parental double helix at the replication fork. If topoisomerase is inhibited, what happens first, and why?",
-     "correct": "Positive supercoils accumulate ahead of the fork and block further unwinding.",
-     "distractors": [
-      "RNA primers are not synthesized because primase cannot bind single-stranded DNA.",
-      "Okazaki fragments remain unjoined because ligase cannot reach the lagging strand.",
-      "The parental strands separate too far apart because hydrogen bonds cannot re-form."
-     ],
-     "why": "Helicase unwinding overwinds DNA ahead of the fork; topoisomerase relieves that tension by cutting and rejoining strands. Without it, supercoiling stalls the fork.",
-     "n": 24,
-     "options": [
-      "The parental strands separate too far apart because hydrogen bonds cannot re-form.",
-      "RNA primers are not synthesized because primase cannot bind single-stranded DNA.",
-      "Okazaki fragments remain unjoined because ligase cannot reach the lagging strand.",
-      "Positive supercoils accumulate ahead of the fork and block further unwinding."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "DNA repair",
-     "stem": "A UV-induced thymine dimer distorts one strand of a skin cell's DNA. Which ordered sequence correctly describes nucleotide excision repair of this damage?",
-     "correct": "Distortion recognized → damaged segment excised → DNA polymerase fills the gap using the intact strand as template → DNA ligase seals the nick.",
-     "distractors": [
-      "DNA ligase seals the nick → distortion recognized → damaged segment excised → DNA polymerase fills the gap.",
-      "DNA polymerase fills the gap → distortion recognized → DNA ligase seals the nick → damaged segment excised.",
-      "Damaged segment excised → DNA ligase seals the nick → distortion recognized → DNA polymerase fills the gap."
-     ],
-     "why": "Repair must recognize the distortion and remove the damaged segment before polymerase can synthesize a replacement using the complementary strand; ligase seals the final nick. Swapping ligase and polymerase ignores that ligase cannot fill a gap.",
-     "n": 25,
-     "options": [
-      "Distortion recognized → damaged segment excised → DNA polymerase fills the gap using the intact strand as template → DNA ligase seals the nick.",
-      "Damaged segment excised → DNA ligase seals the nick → distortion recognized → DNA polymerase fills the gap.",
-      "DNA polymerase fills the gap → distortion recognized → DNA ligase seals the nick → damaged segment excised.",
-      "DNA ligase seals the nick → distortion recognized → damaged segment excised → DNA polymerase fills the gap."
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Mutation",
-     "stem": "If uncorrected, a single nucleotide is inserted near the start of a protein-coding sequence. Which immediate consequence is expected, and why?",
-     "correct": "The reading frame shifts, so every codon downstream may specify a different amino acid.",
-     "distractors": [
-      "Only one amino acid changes because the insertion affects just one codon.",
-      "The mRNA is not transcribed because an insertion is a silent mutation.",
-      "The protein length is unchanged because DNA proofreading removes the inserted nucleotide."
-     ],
-     "why": "Inserting one base shifts all downstream codon boundaries, changing the amino acid sequence from that point onward. A one-codon effect would require a substitution, not a one-base insertion.",
-     "n": 26,
-     "options": [
-      "The mRNA is not transcribed because an insertion is a silent mutation.",
-      "The reading frame shifts, so every codon downstream may specify a different amino acid.",
-      "The protein length is unchanged because DNA proofreading removes the inserted nucleotide.",
-      "Only one amino acid changes because the insertion affects just one codon."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Meiosis",
-     "stem": "A human secondary oocyte is released from the ovary and fertilized by a sperm. Which sequence of events completes the meiotic process?",
-     "correct": "Sperm entry triggers completion of meiosis II; sister chromatids separate to form an ovum and a second polar body.",
-     "distractors": [
-      "Sperm entry triggers completion of meiosis I; homologous chromosomes separate to form an ovum and first polar body.",
-      "The secondary oocyte undergoes mitosis; sister chromatids separate to form two equal diploid cells.",
-      "Fertilization triggers DNA replication; the oocyte then completes meiosis I and meiosis II in sequence."
-     ],
-     "why": "The secondary oocyte is arrested at metaphase II; sperm entry triggers anaphase II, separating sister chromatids and producing one ovum and a second polar body. Meiosis I was already completed at ovulation.",
-     "n": 27,
-     "options": [
-      "The secondary oocyte undergoes mitosis; sister chromatids separate to form two equal diploid cells.",
-      "Sperm entry triggers completion of meiosis I; homologous chromosomes separate to form an ovum and first polar body.",
-      "Sperm entry triggers completion of meiosis II; sister chromatids separate to form an ovum and a second polar body.",
-      "Fertilization triggers DNA replication; the oocyte then completes meiosis I and meiosis II in sequence."
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Chromosomal inheritance",
-     "stem": "A child with Down syndrome has 46 chromosomes, including one chromosome 21q fused to chromosome 14q. A parent carries the same fusion chromosome and has 45 chromosomes but no symptoms. Which sequence best explains the child's condition?",
-     "correct": "The carrier parent's meiosis produced a gamete with the 14/21 fusion and a normal chromosome 21; fertilization by a normal gamete produced trisomy 21.",
-     "distractors": [
-      "The carrier parent's meiosis produced a gamete with no chromosome 21; fertilization by a normal gamete produced a 45-chromosome carrier.",
-      "Nondisjunction during the carrier parent's meiosis II produced a gamete with two normal chromosome 21s; fertilization produced 47 chromosomes.",
-      "The fusion chromosome broke during fertilization, releasing a normal chromosome 21 and restoring a 47-chromosome karyotype."
-     ],
-     "why": "The carrier's balanced fusion retains both long arms, so no symptoms. Adjacent segregation can send the fusion plus a normal 21 into one gamete; after fertilization the zygote has three copies of 21q and 46 chromosomes. Nondisjunction would give 47.",
-     "n": 28,
-     "options": [
-      "The fusion chromosome broke during fertilization, releasing a normal chromosome 21 and restoring a 47-chromosome karyotype.",
-      "Nondisjunction during the carrier parent's meiosis II produced a gamete with two normal chromosome 21s; fertilization produced 47 chromosomes.",
-      "The carrier parent's meiosis produced a gamete with no chromosome 21; fertilization by a normal gamete produced a 45-chromosome carrier.",
-      "The carrier parent's meiosis produced a gamete with the 14/21 fusion and a normal chromosome 21; fertilization by a normal gamete produced trisomy 21."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Inheritance probability",
-     "stem": "A dominant allele D causes a neurological condition in 80% of people who carry it, whether DD or Dd. Two heterozygous (Dd) parents have a child. What is the probability the child will be affected?",
-     "correct": "60%",
-     "distractors": [
-      "80%",
-      "75%",
-      "20%"
-     ],
-     "why": "The child has a 3/4 chance of inheriting at least one D; multiplying by 0.80 penetrance gives 0.60. A 75% answer assumes complete penetrance, while 80% ignores genotype probability.",
-     "n": 29,
-     "options": [
-      "60%",
-      "20%",
-      "80%",
-      "75%"
-     ],
-     "answer": "A"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Sex determination",
-     "stem": "A 46,XX individual develops testes and male external genitalia. Karyotyping shows a small piece of the Y chromosome attached to one X chromosome. Which sequence best explains the phenotype?",
-     "correct": "The SRY gene was moved onto the X chromosome, so its product initiated testis development.",
-     "distractors": [
-      "The X chromosome was inactivated, allowing the Y chromosome to direct testis development.",
-      "A mutation in the androgen receptor gene made the gonads develop as testes.",
-      "The individual has only one active X chromosome, which causes testis development by default."
-     ],
-     "why": "SRY is the testis-determining gene normally on the Y; translocation onto an X can trigger testis development in a 46,XX individual. X inactivation or androgen-receptor loss does not create testicular tissue.",
-     "n": 30,
-     "options": [
-      "The X chromosome was inactivated, allowing the Y chromosome to direct testis development.",
-      "The SRY gene was moved onto the X chromosome, so its product initiated testis development.",
-      "A mutation in the androgen receptor gene made the gonads develop as testes.",
-      "The individual has only one active X chromosome, which causes testis development by default."
-     ],
-     "answer": "B"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Maternal effect",
-     "stem": "In a snail, shell coiling direction is determined by the mother's genotype, not the offspring's: D (dextral) is dominant to d (sinistral). A dd female is mated with a DD male. What will the offspring's shells look like, and why?",
-     "correct": "All sinistral, because the mother's dd genotype sets the offspring's coiling direction.",
-     "distractors": [
-      "All dextral, because every offspring inherits a dominant D allele from the father.",
-      "Half sinistral and half dextral, because the offspring are heterozygous Dd.",
-      "All dextral, because the mother's genotype is masked by the father's dominant allele."
-     ],
-     "why": "In maternal-effect genes, the mother's genotype, not the zygote's, determines the early developmental phenotype. The offspring are genetically Dd but receive a dd maternal environment, so they coil sinistrally.",
-     "n": 31,
-     "options": [
-      "Half sinistral and half dextral, because the offspring are heterozygous Dd.",
-      "All dextral, because the mother's genotype is masked by the father's dominant allele.",
-      "All sinistral, because the mother's dd genotype sets the offspring's coiling direction.",
-      "All dextral, because every offspring inherits a dominant D allele from the father."
-     ],
-     "answer": "C"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Haplodiploidy",
-     "stem": "In honeybees, unfertilized eggs develop into haploid males, while fertilized eggs develop into diploid females. A queen is heterozygous (Aa) at one locus and mates with a male carrying allele a. What fraction of her sons are expected to carry allele A?",
-     "correct": "One-half, because sons develop from unfertilized eggs that carry either maternal allele.",
-     "distractors": [
-      "All, because every son receives the queen's dominant A allele.",
-      "None, because sons receive their father's allele through fertilization.",
-      "One-quarter, because the queen's A allele must pair with the father's a allele."
-     ],
-     "why": "Sons are haploid and arise from unfertilized eggs, so each son receives one of the queen's two alleles at meiosis. With queen Aa, half the unfertilized eggs carry A. Fertilization and the father's allele are irrelevant for sons.",
-     "n": 32,
-     "options": [
-      "One-quarter, because the queen's A allele must pair with the father's a allele.",
-      "None, because sons receive their father's allele through fertilization.",
-      "All, because every son receives the queen's dominant A allele.",
-      "One-half, because sons develop from unfertilized eggs that carry either maternal allele."
-     ],
-     "answer": "D"
-    },
-    {
-     "course": "AP Biology",
-     "unit": "Plant reproduction",
-     "stem": "In a flowering plant, a pollen tube delivers two sperm nuclei to the embryo sac. Which sequence correctly describes double fertilization?",
-     "correct": "One sperm fertilizes the egg to form a diploid zygote; the other fuses with two polar nuclei to form triploid endosperm.",
-     "distractors": [
-      "Both sperm fertilize the egg, forming a tetraploid zygote that later divides into embryo and endosperm.",
-      "One sperm fertilizes the egg to form triploid endosperm; the other fuses with polar nuclei to form a diploid zygote.",
-      "One sperm fertilizes a synergid to form the zygote; the other fertilizes the egg to form endosperm."
-     ],
-     "why": "Double fertilization produces a diploid zygote from egg plus sperm and triploid endosperm from sperm plus two polar nuclei. Swapping the products ignores that the egg is haploid and the central cell has two haploid polar nuclei.",
-     "n": 33,
-     "options": [
-      "One sperm fertilizes the egg to form a diploid zygote; the other fuses with two polar nuclei to form triploid endosperm.",
-      "Both sperm fertilize the egg, forming a tetraploid zygote that later divides into embryo and endosperm.",
-      "One sperm fertilizes a synergid to form the zygote; the other fertilizes the egg to form endosperm.",
-      "One sperm fertilizes the egg to form triploid endosperm; the other fuses with polar nuclei to form a diploid zygote."
-     ],
-     "answer": "A"
-    }
-   ]
-  },
   {
    "set": 6,
    "generated": "2026-12-22",
@@ -2670,484 +2004,1070 @@
      "answer": "A"
     }
    ]
+  },
+  {
+   "set": 9,
+   "generated": "2026-12-30",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Polyploid crosses",
+     "stem": "A tetraploid plant has 4n = 48. It is crossed with a diploid relative whose somatic cells have 2n = 24. Assuming normal meiosis and fertilization, how many chromosomes will each offspring have?",
+     "correct": "36 chromosomes",
+     "distractors": [
+      "24 chromosomes",
+      "48 chromosomes",
+      "72 chromosomes"
+     ],
+     "why": "Tetraploid gametes carry 24 chromosomes and diploid gametes carry 12, so fertilization gives 36. The 48 distractor forgets to halve one parent's contribution, and 72 adds the somatic chromosome numbers instead of the gamete numbers.",
+     "n": 1,
+     "options": [
+      "36 chromosomes",
+      "48 chromosomes",
+      "72 chromosomes",
+      "24 chromosomes"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked inheritance",
+     "stem": "A woman with an X-linked recessive disorder has genotype X^cX^c. Her partner is unaffected and has genotype X^CY. They plan to have children. What fraction of all their children are expected to be affected by the disorder?",
+     "correct": "1/2: all sons are affected and no daughters are affected.",
+     "distractors": [
+      "1/4: only sons can be affected, and half of sons are expected to inherit the allele.",
+      "All children: the mother passes an affected X chromosome to every child.",
+      "No children: the father's normal X chromosome protects every child."
+     ],
+     "why": "The mother gives only X^c; sons get Y from the father and are affected, while daughters get X^C from the father and are carriers. The 1/4 distractor treats the mother as heterozygous, and the all-children distractor ignores the father's X chromosome going to daughters.",
+     "n": 2,
+     "options": [
+      "No children: the father's normal X chromosome protects every child.",
+      "1/2: all sons are affected and no daughters are affected.",
+      "All children: the mother passes an affected X chromosome to every child.",
+      "1/4: only sons can be affected, and half of sons are expected to inherit the allele."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Semiconservative replication",
+     "stem": "E. coli cells grown for many generations in medium with 15N are transferred to medium with 14N and allowed to complete exactly two rounds of DNA replication. DNA is then analyzed by density-gradient centrifugation. What fraction of the DNA molecules is expected to be hybrid, containing both 15N and 14N?",
+     "correct": "One-half of the DNA molecules",
+     "distractors": [
+      "One-quarter of the DNA molecules",
+      "Three-quarters of the DNA molecules",
+      "Every DNA molecule"
+     ],
+     "why": "Semiconservative replication makes all molecules hybrid after one round; after the second round, half remain hybrid and half are light. The one-quarter distractor assumes hybrid density is diluted every round, and every-molecule describes only the first round.",
+     "n": 3,
+     "options": [
+      "Every DNA molecule",
+      "Three-quarters of the DNA molecules",
+      "One-half of the DNA molecules",
+      "One-quarter of the DNA molecules"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Base composition",
+     "stem": "A double-stranded DNA segment has 22% adenine. Assuming standard complementary base pairing, what percentage of the bases in this segment is guanine?",
+     "correct": "28%",
+     "distractors": [
+      "22%",
+      "44%",
+      "56%"
+     ],
+     "why": "A pairs with T, so A + T = 44%, leaving 56% for G + C; because G and C are equal, G = 28%. The 44% distractor stops after calculating the A + T share, and 22% assumes G equals A.",
+     "n": 4,
+     "options": [
+      "22%",
+      "44%",
+      "56%",
+      "28%"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Frameshift mutations",
+     "stem": "A mutation deletes exactly three consecutive nucleotides from the middle of a coding exon in a eukaryotic gene. The rest of the coding sequence and all splice sites are normal. What is the most likely effect on the encoded protein?",
+     "correct": "One amino acid is missing, and the reading frame of the rest of the protein is unchanged.",
+     "distractors": [
+      "A frameshift begins at the deletion, changing every amino acid after that point.",
+      "A premature stop codon is created immediately, producing only a short polypeptide.",
+      "The protein is unchanged because the deleted bases are in an exon and are spliced out."
+     ],
+     "why": "Codons are read in triplets, so deleting three bases removes one codon and preserves the downstream reading frame. The frameshift distractor treats every deletion as a frameshift, while the splicing distractor confuses exons with introns.",
+     "n": 5,
+     "options": [
+      "One amino acid is missing, and the reading frame of the rest of the protein is unchanged.",
+      "A premature stop codon is created immediately, producing only a short polypeptide.",
+      "The protein is unchanged because the deleted bases are in an exon and are spliced out.",
+      "A frameshift begins at the deletion, changing every amino acid after that point."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Translation",
+     "stem": "A laboratory drug binds to the large ribosomal subunit and blocks peptidyl transferase activity. Aminoacyl-tRNAs can still enter the A site and mRNA remains intact. Which step of translation is directly prevented?",
+     "correct": "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
+     "distractors": [
+      "Recognition of the start codon by the small ribosomal subunit.",
+      "Movement of the ribosome along the mRNA by one codon.",
+      "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase."
+     ],
+     "why": "Peptidyl transferase catalyzes peptide bond formation between the A-site amino acid and the polypeptide in the P site. The translocation distractor confuses peptide bond formation with the next step, and the synthetase distractor occurs before the ribosome.",
+     "n": 6,
+     "options": [
+      "Recognition of the start codon by the small ribosomal subunit.",
+      "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
+      "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase.",
+      "Movement of the ribosome along the mRNA by one codon."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Water potential",
+     "stem": "A plant cell has a solute potential of -0.6 MPa and a pressure potential of +0.2 MPa. It is placed in a solution with a water potential of -0.3 MPa. Assuming the cell wall and membrane are intact, which direction will water move initially?",
+     "correct": "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+     "distractors": [
+      "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+      "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa.",
+      "No net movement, because the pressure potential and solute potential cancel each other."
+     ],
+     "why": "Cell water potential is -0.6 + 0.2 = -0.4 MPa; the solution is -0.3 MPa, so water moves down its potential gradient into the cell. The out-of-cell distractor reverses the gradient, and the -0.8 distractor subtracts pressure instead of adding it.",
+     "n": 7,
+     "options": [
+      "No net movement, because the pressure potential and solute potential cancel each other.",
+      "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa.",
+      "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+      "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Oxidative phosphorylation",
+     "stem": "A cell is treated with oligomycin, which blocks the ATP synthase in the inner mitochondrial membrane. Electron transport continues, and oxygen is still present. What is the most direct short-term effect on the mitochondrion?",
+     "correct": "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops.",
+     "distractors": [
+      "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
+      "Glycolysis stops because ATP synthase is also required in the cytosol.",
+      "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons."
+     ],
+     "why": "Electron transport keeps pumping protons, but without ATP synthase protons cannot return through it, so the gradient builds and ATP synthesis stops. The collapse distractor reverses the coupling, and the NADH distractor incorrectly makes electron flow depend directly on ATP synthase.",
+     "n": 8,
+     "options": [
+      "Glycolysis stops because ATP synthase is also required in the cytosol.",
+      "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
+      "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons.",
+      "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Genetic drift",
+     "stem": "A small laboratory population of 40 beetles has no mutation, migration, or selection at one locus. The frequency of allele A fluctuates from 0.50 to 0.30 and then to 0.70 over several generations. Which evolutionary process best explains these changes?",
+     "correct": "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
+     "distractors": [
+      "Natural selection, because allele A rises and falls with the environment.",
+      "Gene flow, because alleles move between populations.",
+      "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
+     ],
+     "why": "With no mutation, migration, or selection, random changes in a small population are due to genetic drift. The selection distractor ignores the stated absence of selection, and the Hardy-Weinberg distractor confuses the null expectation with the observed fluctuation.",
+     "n": 9,
+     "options": [
+      "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
+      "Natural selection, because allele A rises and falls with the environment.",
+      "Gene flow, because alleles move between populations.",
+      "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Signal transduction",
+     "stem": "In a cell, a growth factor binds a receptor tyrosine kinase and activates Ras. A mutant Ras protein binds GTP but cannot hydrolyze it to GDP. What is the most likely consequence for the cell's signaling?",
+     "correct": "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
+     "distractors": [
+      "Ras remains inactive because it cannot release GTP after receptor activation.",
+      "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
+      "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
+     ],
+     "why": "Ras is active when GTP-bound and turns itself off by hydrolyzing GTP; a mutant that cannot hydrolyze GTP stays active. The blocked-pathway distractor confuses the GTP-bound active state with the GDP-bound inactive state.",
+     "n": 10,
+     "options": [
+      "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
+      "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
+      "Ras remains inactive because it cannot release GTP after receptor activation.",
+      "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis: crossover and allele segregation",
+     "stem": "A germ cell is heterozygous at locus A (Aa). During prophase I, one crossover occurs between the A locus and the centromere, involving one chromatid from each homolog; no other crossovers occur. When meiosis I finishes, which statement best describes the two daughter cells?",
+     "correct": "Both daughter cells contain one A chromatid and one a chromatid.",
+     "distractors": [
+      "One daughter cell contains two A chromatids and the other contains two a chromatids.",
+      "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids.",
+      "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A."
+     ],
+     "why": "The crossover leaves each homolog carrying one A and one a chromatid; homolog separation in meiosis I therefore puts one mixed dyad in each daughter. The first distractor wrongly assumes meiosis I always yields daughters carrying a single allele.",
+     "n": 11,
+     "options": [
+      "One daughter cell contains two A chromatids and the other contains two a chromatids.",
+      "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A.",
+      "Both daughter cells contain one A chromatid and one a chromatid.",
+      "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Y-linked inheritance",
+     "stem": "A man with a rare Y-linked condition has a daughter and a son. The daughter later has a son with an unaffected man. What is the probability that the daughter's son has the condition?",
+     "correct": "0",
+     "distractors": [
+      "1/2",
+      "1/4",
+      "1"
+     ],
+     "why": "The allele is on the Y chromosome, so the daughter has no copy to transmit. The misconception is that a grandfather's Y-linked allele can pass through a daughter or behave like an autosomal allele.",
+     "n": 12,
+     "options": [
+      "1/4",
+      "1/2",
+      "1",
+      "0"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Incomplete dominance",
+     "stem": "In snapdragons, flower color shows incomplete dominance: RR is red, rr is white, and Rr is pink. Two pink plants are crossed, and 200 offspring are produced. How many of the offspring are expected to be pink?",
+     "correct": "100 offspring",
+     "distractors": [
+      "50 offspring",
+      "150 offspring",
+      "200 offspring"
+     ],
+     "why": "Rr × Rr gives 1 RR : 2 Rr : 1 rr, so half are pink. The misconception is either blending inheritance (all pink) or treating pink as dominant (three-fourths pink).",
+     "n": 13,
+     "options": [
+      "100 offspring",
+      "50 offspring",
+      "150 offspring",
+      "200 offspring"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Allopolyploidy",
+     "stem": "Species A has 2n = 14 and species B has 2n = 18. A hybrid formed from one gamete of each species is sterile. After chromosome doubling, a fertile allopolyploid is produced. How many chromosomes are in each somatic cell of the allopolyploid?",
+     "correct": "32 chromosomes",
+     "distractors": [
+      "16 chromosomes",
+      "28 chromosomes",
+      "36 chromosomes"
+     ],
+     "why": "The gametes contribute 7 and 9 chromosomes, making a 16-chromosome hybrid; doubling gives 32. The misconception is to forget that gametes are haploid or to double only one parent's set.",
+     "n": 14,
+     "options": [
+      "16 chromosomes",
+      "32 chromosomes",
+      "36 chromosomes",
+      "28 chromosomes"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Plant alternation of generations",
+     "stem": "A fern sporophyte has 2n = 32 chromosomes. It produces spores by meiosis. Each spore grows into a gametophyte that produces gametes by mitosis. Which chromosome numbers are correct for a spore, a gamete, and the zygote formed after fertilization?",
+     "correct": "Spore 16, gamete 16, zygote 32",
+     "distractors": [
+      "Spore 16, gamete 8, zygote 16",
+      "Spore 32, gamete 16, zygote 32",
+      "Spore 8, gamete 8, zygote 16"
+     ],
+     "why": "Meiosis makes haploid spores (16), and gametes are made by mitosis so they are also 16; fertilization restores 32. The misconception is that plant gametes are made directly by meiosis.",
+     "n": 15,
+     "options": [
+      "Spore 16, gamete 8, zygote 16",
+      "Spore 32, gamete 16, zygote 32",
+      "Spore 16, gamete 16, zygote 32",
+      "Spore 8, gamete 8, zygote 16"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gene flow",
+     "stem": "A lake population of 900 fish has allele A frequency 0.30. A nearby stream population has allele A frequency 0.70. Exactly 100 stream fish migrate into the lake and join the breeding population. Assuming equal reproductive success and no other changes, what is the allele A frequency in the lake population after migration?",
+     "correct": "0.34",
+     "distractors": [
+      "0.50",
+      "0.30",
+      "0.38"
+     ],
+     "why": "The new frequency is (900 × 0.30 + 100 × 0.70)/1000 = 0.34. The misconception is to average the two frequencies equally or to ignore the added population size.",
+     "n": 16,
+     "options": [
+      "0.38",
+      "0.50",
+      "0.30",
+      "0.34"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked Hardy–Weinberg",
+     "stem": "In a population at Hardy–Weinberg equilibrium, an X-linked recessive condition affects 1 in 50 males. What percentage of females in the population is expected to be carriers?",
+     "correct": "About 3.9%",
+     "distractors": [
+      "About 2.0%",
+      "About 0.04%",
+      "About 1.0%"
+     ],
+     "why": "Male incidence gives q = 0.02, so female carrier frequency is 2pq = 2(0.98)(0.02) ≈ 0.039. The misconception is to set carrier frequency equal to q or to q².",
+     "n": 17,
+     "options": [
+      "About 3.9%",
+      "About 2.0%",
+      "About 1.0%",
+      "About 0.04%"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Linked genes",
+     "stem": "In a plant, genes A and B are 20 map units apart on the same chromosome. A plant with genotype AB/ab (alleles A and B in coupling) self-fertilizes. What fraction of the offspring is expected to be aabb?",
+     "correct": "0.16",
+     "distractors": [
+      "0.25",
+      "0.40",
+      "0.01"
+     ],
+     "why": "The ab gamete frequency is (1 − 0.20)/2 = 0.40, so aabb requires two ab gametes: 0.40² = 0.16. The misconception is to treat linked genes as independent (1/4) or to forget to square the gamete frequency.",
+     "n": 18,
+     "options": [
+      "0.25",
+      "0.16",
+      "0.40",
+      "0.01"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Bacterial transformation",
+     "stem": "Heat-killed virulent pneumococci are mixed with live nonvirulent pneumococci. Some live cells become virulent. When DNase is added to the mixture before incubation, no virulent live cells appear. Which conclusion is best supported?",
+     "correct": "DNA from the killed cells transformed the live cells.",
+     "distractors": [
+      "Protein from the killed cells transformed the live cells.",
+      "The live cells became virulent through heat-induced mutation.",
+      "The live cells became virulent by conjugation with killed cells."
+     ],
+     "why": "DNase destroys DNA and prevents the change, so DNA is the transforming material. The misconception is that protein carries the information or that heat itself causes the new virulence.",
+     "n": 19,
+     "options": [
+      "The live cells became virulent by conjugation with killed cells.",
+      "The live cells became virulent through heat-induced mutation.",
+      "DNA from the killed cells transformed the live cells.",
+      "Protein from the killed cells transformed the live cells."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked carrier probability",
+     "stem": "A woman has a brother with an X-linked recessive disorder. Their parents both have normal phenotypes. What is the probability that the woman is a carrier of the disorder?",
+     "correct": "1/2",
+     "distractors": [
+      "2/3",
+      "1/4",
+      "1"
+     ],
+     "why": "The affected brother inherited the mutant X from their carrier mother; the father is normal, so the daughter has a 1/2 chance of inheriting that X. The misconception is to apply the autosomal recessive sibling rule of 2/3.",
+     "n": 20,
+     "options": [
+      "1",
+      "2/3",
+      "1/4",
+      "1/2"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Oogenesis",
+     "stem": "A human primary oocyte from a woman heterozygous for an autosomal gene (Aa) completes meiosis and produces a functional ovum. How many functional ova result from this one primary oocyte, and what is the probability that the ovum carries allele A?",
+     "correct": "One ovum; probability 1/2",
+     "distractors": [
+      "Four ova; probability 1/2",
+      "One ovum; probability 1/4",
+      "Two ova; probability 1/2"
+     ],
+     "why": "Oogenesis produces one functional ovum plus polar bodies, and segregation of Aa gives a 1/2 chance for A. The misconception is that meiosis always yields four functional gametes, as in spermatogenesis.",
+     "n": 21,
+     "options": [
+      "One ovum; probability 1/2",
+      "Two ova; probability 1/2",
+      "Four ova; probability 1/2",
+      "One ovum; probability 1/4"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Oncogene activation",
+     "stem": "A leukemia cell carries a reciprocal translocation that fuses the BCR gene to the ABL gene, producing a fusion protein with constant kinase activity. Which outcome best explains why this cell divides more than normal cells?",
+     "correct": "A proto-oncogene has become an oncogene that signals cell division without normal controls.",
+     "distractors": [
+      "A tumor-suppressor gene has been lost, so cell division is unchecked.",
+      "The translocation removes the promoter, so the gene is not expressed.",
+      "The fusion protein increases DNA repair and prevents cell death."
+     ],
+     "why": "ABL is a proto-oncogene; the BCR-ABL fusion is constitutively active and drives division. The misconception is that cancer-causing translocations always remove a tumor-suppressor function.",
+     "n": 22,
+     "options": [
+      "The translocation removes the promoter, so the gene is not expressed.",
+      "A proto-oncogene has become an oncogene that signals cell division without normal controls.",
+      "A tumor-suppressor gene has been lost, so cell division is unchecked.",
+      "The fusion protein increases DNA repair and prevents cell death."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Mendelian probability",
+     "stem": "A person with an autosomal dominant condition is heterozygous (Aa) and has complete penetrance. Their partner is unaffected (aa). They plan to have two children. What is the probability that both children are unaffected?",
+     "correct": "1/4",
+     "distractors": [
+      "1/2",
+      "3/4",
+      "1/16"
+     ],
+     "why": "Each child has a 1/2 chance of inheriting aa from Aa × aa, so two unaffected children give (1/2)(1/2) = 1/4. The 1/2 distractor uses only one child's probability.",
+     "n": 23,
+     "options": [
+      "3/4",
+      "1/16",
+      "1/4",
+      "1/2"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Codominance",
+     "stem": "In humans, the MN blood group has two codominant alleles, M and N; genotypes MM, MN, and NN give M, MN, and N phenotypes. Two MN parents have three children. Assuming independent births, what is the probability that all three children have the MN phenotype?",
+     "correct": "1/8",
+     "distractors": [
+      "1/2",
+      "1/4",
+      "3/8"
+     ],
+     "why": "Each child of MN × MN has a 1/2 chance of being MN, so three in a row give (1/2)^3 = 1/8. The 3/8 distractor is the probability of exactly one MN child, not all three.",
+     "n": 24,
+     "options": [
+      "1/2",
+      "3/8",
+      "1/4",
+      "1/8"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Dihybrid testcross",
+     "stem": "In pea plants, round (R) is dominant to wrinkled (r), and yellow (Y) is dominant to green (y). The two genes assort independently. A plant with genotype RrYy is crossed with a plant with genotype rryy. What fraction of the offspring is expected to be round and yellow?",
+     "correct": "1/4",
+     "distractors": [
+      "9/16",
+      "1/2",
+      "3/4"
+     ],
+     "why": "RrYy makes four gamete types equally; only RY combined with ry gives RrYy, or round yellow, so the fraction is 1/4. The 9/16 distractor comes from RrYy × RrYy, not a testcross.",
+     "n": 25,
+     "options": [
+      "1/4",
+      "3/4",
+      "1/2",
+      "9/16"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "X-linked inheritance",
+     "stem": "A woman is a carrier of an X-linked recessive condition (X^C X^c). Her partner has the condition (X^c Y). What fraction of their daughters is expected to be affected?",
+     "correct": "1/2",
+     "distractors": [
+      "0",
+      "1/4",
+      "3/4"
+     ],
+     "why": "Every daughter gets X^c from her affected father, and half get X^c from the mother, producing X^c X^c in half of daughters. The 0 distractor incorrectly assumes daughters cannot be affected by an X-linked recessive allele.",
+     "n": 26,
+     "options": [
+      "0",
+      "1/2",
+      "3/4",
+      "1/4"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "PCR",
+     "stem": "A PCR reaction begins with one double-stranded DNA molecule. The program runs three complete cycles of denaturation, annealing, and extension, and every product is amplified in each later cycle. How many double-stranded DNA molecules are present after the third cycle?",
+     "correct": "8",
+     "distractors": [
+      "4",
+      "6",
+      "16"
+     ],
+     "why": "Each PCR cycle doubles the number of double-stranded molecules, so three cycles give 2^3 = 8. The 6 distractor treats amplification as linear addition rather than exponential doubling.",
+     "n": 27,
+     "options": [
+      "6",
+      "16",
+      "8",
+      "4"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Translation",
+     "stem": "An mRNA has a 5′ cap and a coding region with 90 nucleotides between the start codon and the stop codon, including the start codon but excluding the stop codon. How many amino acids are specified by this coding region?",
+     "correct": "30",
+     "distractors": [
+      "29",
+      "31",
+      "90"
+     ],
+     "why": "Ninety nucleotides form 90/3 = 30 codons, and the start codon does code for methionine, so 30 amino acids are specified. The 29 distractor subtracts the start codon even though it is translated.",
+     "n": 28,
+     "options": [
+      "31",
+      "29",
+      "90",
+      "30"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "DNA structure",
+     "stem": "A double-stranded DNA molecule contains 1000 base pairs. Exactly 30% of the bases are adenine. Assuming standard complementary base pairing, how many hydrogen bonds hold the two strands together?",
+     "correct": "2400",
+     "distractors": [
+      "3000",
+      "2000",
+      "1200"
+     ],
+     "why": "Of 2000 bases, 600 are A and 600 are T, leaving 400 G and 400 C; thus 600 AT pairs (2 H bonds each) and 400 GC pairs (3 each) give 1200 + 1200 = 2400. The 3000 distractor wrongly treats every pair as GC.",
+     "n": 29,
+     "options": [
+      "2400",
+      "2000",
+      "1200",
+      "3000"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gel electrophoresis",
+     "stem": "A DNA sample is cut with a restriction enzyme, producing fragments of 4.0 kb, 2.5 kb, and 1.5 kb. The fragments are loaded into one lane and separated by gel electrophoresis. Assuming normal gel behavior, which fragment will migrate farthest from the well?",
+     "correct": "1.5 kb fragment",
+     "distractors": [
+      "4.0 kb fragment",
+      "2.5 kb fragment",
+      "All three will remain in one band"
+     ],
+     "why": "Smaller DNA fragments move more easily through the gel matrix, so the 1.5 kb fragment travels farthest. The 4.0 kb distractor reverses the size–migration relationship.",
+     "n": 30,
+     "options": [
+      "4.0 kb fragment",
+      "1.5 kb fragment",
+      "All three will remain in one band",
+      "2.5 kb fragment"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chi-square genetics",
+     "stem": "A monohybrid cross is expected to produce a 3:1 phenotypic ratio. In a sample of 400 offspring, 280 show the dominant phenotype and 120 show the recessive phenotype. Using expected numbers of 300 dominant and 100 recessive, what is the chi-square value for these data?",
+     "correct": "5.33",
+     "distractors": [
+      "1.33",
+      "4.00",
+      "2.67"
+     ],
+     "why": "Chi-square is (280−300)^2/300 + (120−100)^2/100 = 1.33 + 4.00 = 5.33. The 1.33 distractor includes only the dominant-phenotype term and omits the recessive term.",
+     "n": 31,
+     "options": [
+      "2.67",
+      "4.00",
+      "5.33",
+      "1.33"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Meiosis",
+     "stem": "A human oogonium has 46 chromosomes. After DNA replication and before meiosis I begins, how many sister chromatids are present in the primary oocyte?",
+     "correct": "92",
+     "distractors": [
+      "46",
+      "23",
+      "184"
+     ],
+     "why": "Replication converts each of the 46 chromosomes into two sister chromatids, giving 92 chromatids while the chromosome count stays 46. The 46 distractor confuses chromosome number with chromatid number.",
+     "n": 32,
+     "options": [
+      "23",
+      "46",
+      "184",
+      "92"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pedigree probability",
+     "stem": "A healthy woman has two parents who are both carriers of an autosomal recessive condition. Her partner is a known carrier of the same condition. What is the probability that their first child is affected?",
+     "correct": "1/6",
+     "distractors": [
+      "1/4",
+      "1/8",
+      "2/3"
+     ],
+     "why": "Among healthy children of two carriers, the woman has a 2/3 chance of being a carrier; if she is, carrier × carrier gives a 1/4 chance of an affected child, so (2/3)(1/4) = 1/6. The 1/4 distractor ignores her 2/3 carrier probability.",
+     "n": 33,
+     "options": [
+      "1/6",
+      "2/3",
+      "1/4",
+      "1/8"
+     ],
+     "answer": "A"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Meiosis — centromere mapping",
-   "stem": "In a Sordaria cross, 200 asci were scored: 140 showed a 4:4 spore pattern, and 60 showed 2:2:2:2 or 2:4:2 patterns. What map distance separates this gene from its centromere?",
-   "correct": "15 map units",
+   "unit": "Polyploid crosses",
+   "stem": "A tetraploid plant has 4n = 48. It is crossed with a diploid relative whose somatic cells have 2n = 24. Assuming normal meiosis and fertilization, how many chromosomes will each offspring have?",
+   "correct": "36 chromosomes",
    "distractors": [
-    "30 map units",
-    "7.5 map units",
-    "60 map units"
+    "24 chromosomes",
+    "48 chromosomes",
+    "72 chromosomes"
    ],
-   "why": "The 60 recombinant asci are 30% of the total; centromere distance is half the recombinant-ascus percentage, giving 15 map units. The 30-map-unit choice forgets the halving step.",
+   "why": "Tetraploid gametes carry 24 chromosomes and diploid gametes carry 12, so fertilization gives 36. The 48 distractor forgets to halve one parent's contribution, and 72 adds the somatic chromosome numbers instead of the gamete numbers.",
    "n": 1,
    "options": [
-    "15 map units",
-    "30 map units",
-    "60 map units",
-    "7.5 map units"
+    "36 chromosomes",
+    "48 chromosomes",
+    "72 chromosomes",
+    "24 chromosomes"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Maternal inheritance",
-   "stem": "A rare disorder is traced in a family: an affected mother has 4 children, all affected; two affected fathers have 7 children, none affected. Both sexes can be affected. If an affected woman in this family has children, what proportion is expected to be affected?",
-   "correct": "All of her children",
+   "unit": "X-linked inheritance",
+   "stem": "A woman with an X-linked recessive disorder has genotype X^cX^c. Her partner is unaffected and has genotype X^CY. They plan to have children. What fraction of all their children are expected to be affected by the disorder?",
+   "correct": "1/2: all sons are affected and no daughters are affected.",
    "distractors": [
-    "None of her children",
-    "About half of her children",
-    "About one-quarter of her children"
+    "1/4: only sons can be affected, and half of sons are expected to inherit the allele.",
+    "All children: the mother passes an affected X chromosome to every child.",
+    "No children: the father's normal X chromosome protects every child."
    ],
-   "why": "The pattern follows the egg cytoplasm: affected mothers transmit the condition and affected fathers do not, as with mitochondrial DNA. The one-half and one-quarter options assume nuclear X-linked or autosomal recessive inheritance.",
+   "why": "The mother gives only X^c; sons get Y from the father and are affected, while daughters get X^C from the father and are carriers. The 1/4 distractor treats the mother as heterozygous, and the all-children distractor ignores the father's X chromosome going to daughters.",
    "n": 2,
    "options": [
-    "None of her children",
-    "All of her children",
-    "About one-quarter of her children",
-    "About half of her children"
+    "No children: the father's normal X chromosome protects every child.",
+    "1/2: all sons are affected and no daughters are affected.",
+    "All children: the mother passes an affected X chromosome to every child.",
+    "1/4: only sons can be affected, and half of sons are expected to inherit the allele."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Sex-specific recombination",
-   "stem": "Two genes were tested in Drosophila. An AB/ab female testcrossed to ab/ab gave 450 AB, 450 ab, 50 Ab, and 50 aB offspring out of 1000. An AB/ab male testcrossed to ab/ab gave 500 AB and 500 ab out of 1000. What do these results show?",
-   "correct": "The genes are linked, and crossing over occurred in the female but not the male.",
+   "unit": "Semiconservative replication",
+   "stem": "E. coli cells grown for many generations in medium with 15N are transferred to medium with 14N and allowed to complete exactly two rounds of DNA replication. DNA is then analyzed by density-gradient centrifugation. What fraction of the DNA molecules is expected to be hybrid, containing both 15N and 14N?",
+   "correct": "One-half of the DNA molecules",
    "distractors": [
-    "The genes assort independently in both sexes.",
-    "The genes are on the X chromosome.",
-    "The male had the higher recombination frequency."
+    "One-quarter of the DNA molecules",
+    "Three-quarters of the DNA molecules",
+    "Every DNA molecule"
    ],
-   "why": "The female's 100 recombinant offspring give a 10% recombination frequency, while the male's zero recombinants show no crossing over; independent assortment would give 25% recombinants in both. The X-linked option is unsupported because both sexes were testcrossed and the male showed no recombination.",
+   "why": "Semiconservative replication makes all molecules hybrid after one round; after the second round, half remain hybrid and half are light. The one-quarter distractor assumes hybrid density is diluted every round, and every-molecule describes only the first round.",
    "n": 3,
    "options": [
-    "The male had the higher recombination frequency.",
-    "The genes assort independently in both sexes.",
-    "The genes are linked, and crossing over occurred in the female but not the male.",
-    "The genes are on the X chromosome."
+    "Every DNA molecule",
+    "Three-quarters of the DNA molecules",
+    "One-half of the DNA molecules",
+    "One-quarter of the DNA molecules"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Complementary gene action",
-   "stem": "Two true-breeding white-flowered plants were crossed. All F1 plants had purple flowers. In the F2, 270 plants were purple and 210 were white. Which conclusion best explains these results?",
-   "correct": "Two different loci are required for purple pigment, and each white parent supplies a dominant allele at a different locus.",
+   "unit": "Base composition",
+   "stem": "A double-stranded DNA segment has 22% adenine. Assuming standard complementary base pairing, what percentage of the bases in this segment is guanine?",
+   "correct": "28%",
    "distractors": [
-    "One locus shows incomplete dominance, with heterozygotes intermediate in color.",
-    "Either of two dominant alleles alone is enough to make purple pigment.",
-    "A recessive allele at one locus blocks purple pigment made by another locus."
+    "22%",
+    "44%",
+    "56%"
    ],
-   "why": "The 270:210 ratio is 9:7, the hallmark of complementary genes: both dominant alleles are needed, so only double-dominant F2 plants are purple. The 15:1 idea would give mostly purple, and incomplete dominance would give an intermediate phenotype.",
+   "why": "A pairs with T, so A + T = 44%, leaving 56% for G + C; because G and C are equal, G = 28%. The 44% distractor stops after calculating the A + T share, and 22% assumes G equals A.",
    "n": 4,
    "options": [
-    "A recessive allele at one locus blocks purple pigment made by another locus.",
-    "Either of two dominant alleles alone is enough to make purple pigment.",
-    "One locus shows incomplete dominance, with heterozygotes intermediate in color.",
-    "Two different loci are required for purple pigment, and each white parent supplies a dominant allele at a different locus."
+    "22%",
+    "44%",
+    "56%",
+    "28%"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Balancing selection",
-   "stem": "In a malaria-endemic region, survival to adulthood was measured: HbAA 20%, HbAS 85%, and HbSS 5%. After many generations, the HbS allele remains common rather than disappearing. Which explanation best fits these data?",
-   "correct": "Heterozygotes have the highest fitness, so balancing selection maintains both alleles.",
+   "unit": "Frameshift mutations",
+   "stem": "A mutation deletes exactly three consecutive nucleotides from the middle of a coding exon in a eukaryotic gene. The rest of the coding sequence and all splice sites are normal. What is the most likely effect on the encoded protein?",
+   "correct": "One amino acid is missing, and the reading frame of the rest of the protein is unchanged.",
    "distractors": [
-    "The HbS allele is dominant and gives malaria resistance to all carriers.",
-    "The HbS allele is neutral, so its frequency changes only by chance.",
-    "New HbS mutations arise each generation fast enough to replace the lost allele."
+    "A frameshift begins at the deletion, changing every amino acid after that point.",
+    "A premature stop codon is created immediately, producing only a short polypeptide.",
+    "The protein is unchanged because the deleted bases are in an exon and are spliced out."
    ],
-   "why": "HbAS has the highest survival (85%), while both homozygotes do poorly, so selection favors heterozygotes and keeps HbS at a stable frequency. The neutral and recurrent-mutation choices cannot explain the high survival advantage of HbAS.",
+   "why": "Codons are read in triplets, so deleting three bases removes one codon and preserves the downstream reading frame. The frameshift distractor treats every deletion as a frameshift, while the splicing distractor confuses exons with introns.",
    "n": 5,
    "options": [
-    "Heterozygotes have the highest fitness, so balancing selection maintains both alleles.",
-    "New HbS mutations arise each generation fast enough to replace the lost allele.",
-    "The HbS allele is neutral, so its frequency changes only by chance.",
-    "The HbS allele is dominant and gives malaria resistance to all carriers."
+    "One amino acid is missing, and the reading frame of the rest of the protein is unchanged.",
+    "A premature stop codon is created immediately, producing only a short polypeptide.",
+    "The protein is unchanged because the deleted bases are in an exon and are spliced out.",
+    "A frameshift begins at the deletion, changing every amino acid after that point."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Somatic-cell mapping",
-   "stem": "Human–mouse hybrid cell lines were tested for human enzyme H and for retained human chromosomes: line 1, H present, chromosomes 2 and 11; line 2, H present, chromosomes 5 and 11; line 3, H absent, chromosomes 2 and 5; line 4, H absent, chromosomes 2, 5, and 12. Which chromosome most likely carries the gene for enzyme H?",
-   "correct": "Chromosome 11",
+   "unit": "Translation",
+   "stem": "A laboratory drug binds to the large ribosomal subunit and blocks peptidyl transferase activity. Aminoacyl-tRNAs can still enter the A site and mRNA remains intact. Which step of translation is directly prevented?",
+   "correct": "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
    "distractors": [
-    "Chromosome 2",
-    "Chromosome 5",
-    "Chromosome 12"
+    "Recognition of the start codon by the small ribosomal subunit.",
+    "Movement of the ribosome along the mRNA by one codon.",
+    "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase."
    ],
-   "why": "Only chromosome 11 is present in both enzyme-positive lines and absent from both enzyme-negative lines. Chromosomes 2 and 5 appear in negative lines, and chromosome 12 appears in only one negative line.",
+   "why": "Peptidyl transferase catalyzes peptide bond formation between the A-site amino acid and the polypeptide in the P site. The translocation distractor confuses peptide bond formation with the next step, and the synthetase distractor occurs before the ribosome.",
    "n": 6,
    "options": [
-    "Chromosome 2",
-    "Chromosome 11",
-    "Chromosome 5",
-    "Chromosome 12"
+    "Recognition of the start codon by the small ribosomal subunit.",
+    "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
+    "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase.",
+    "Movement of the ribosome along the mRNA by one codon."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis I nondisjunction",
-   "stem": "A man is heterozygous for a chromosome marker, with allele M on one homolog and allele m on the other. One of his sperm contains both M and m. Which meiotic event most likely produced this sperm?",
-   "correct": "Nondisjunction of homologous chromosomes during meiosis I",
+   "unit": "Water potential",
+   "stem": "A plant cell has a solute potential of -0.6 MPa and a pressure potential of +0.2 MPa. It is placed in a solution with a water potential of -0.3 MPa. Assuming the cell wall and membrane are intact, which direction will water move initially?",
+   "correct": "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
    "distractors": [
-    "Nondisjunction of sister chromatids during meiosis II",
-    "Crossing over between nonsister chromatids during prophase I",
-    "Normal segregation followed by failure of cytokinesis after meiosis II"
+    "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+    "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa.",
+    "No net movement, because the pressure potential and solute potential cancel each other."
    ],
-   "why": "A sperm carrying both homolog alleles must have received two homologous chromosomes, which results from meiosis I nondisjunction. Meiosis II nondisjunction would yield two copies of the same allele (MM or mm), and crossing over alone does not make a sperm disomic.",
+   "why": "Cell water potential is -0.6 + 0.2 = -0.4 MPa; the solution is -0.3 MPa, so water moves down its potential gradient into the cell. The out-of-cell distractor reverses the gradient, and the -0.8 distractor subtracts pressure instead of adding it.",
    "n": 7,
    "options": [
-    "Normal segregation followed by failure of cytokinesis after meiosis II",
-    "Crossing over between nonsister chromatids during prophase I",
-    "Nondisjunction of homologous chromosomes during meiosis I",
-    "Nondisjunction of sister chromatids during meiosis II"
+    "No net movement, because the pressure potential and solute potential cancel each other.",
+    "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa.",
+    "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+    "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "X inactivation",
-   "stem": "A woman with a 46,XX karyotype is heterozygous for an X-linked recessive disorder. Tests show that in 82% of her cells the mutant X is the active one, and she has mild symptoms. Which explanation best fits this observation?",
-   "correct": "Skewed X-chromosome inactivation leaves most of her cells expressing the mutant allele.",
+   "unit": "Oxidative phosphorylation",
+   "stem": "A cell is treated with oligomycin, which blocks the ATP synthase in the inner mitochondrial membrane. Electron transport continues, and oxygen is still present. What is the most direct short-term effect on the mitochondrion?",
+   "correct": "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops.",
    "distractors": [
-    "She is actually homozygous for the mutant allele because of uniparental disomy.",
-    "The mutant allele is dominant in females and is expressed in every cell.",
-    "Nondisjunction has deleted the normal X chromosome from most of her cells."
+    "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
+    "Glycolysis stops because ATP synthase is also required in the cytosol.",
+    "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons."
    ],
-   "why": "In each XX cell one X is inactivated; if inactivation is skewed toward the normal X in most cells, the recessive allele is expressed and can cause symptoms in a heterozygote. The uniparental-disomy and deletion choices would change her genotype or karyotype, which the data do not show.",
+   "why": "Electron transport keeps pumping protons, but without ATP synthase protons cannot return through it, so the gradient builds and ATP synthesis stops. The collapse distractor reverses the coupling, and the NADH distractor incorrectly makes electron flow depend directly on ATP synthase.",
    "n": 8,
    "options": [
-    "She is actually homozygous for the mutant allele because of uniparental disomy.",
-    "The mutant allele is dominant in females and is expressed in every cell.",
-    "Nondisjunction has deleted the normal X chromosome from most of her cells.",
-    "Skewed X-chromosome inactivation leaves most of her cells expressing the mutant allele."
+    "Glycolysis stops because ATP synthase is also required in the cytosol.",
+    "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
+    "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons.",
+    "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked lethal allele",
-   "stem": "In Drosophila, a recessive allele on the X chromosome is lethal during development. Heterozygous females were crossed with normal males. Among 300 adult offspring, 200 were female and 100 were male, and no lethal-allele males appeared. Which explanation best fits these data?",
-   "correct": "Hemizygous males carrying the recessive lethal allele die before adulthood, leaving a 2:1 female-to-male ratio.",
+   "unit": "Genetic drift",
+   "stem": "A small laboratory population of 40 beetles has no mutation, migration, or selection at one locus. The frequency of allele A fluctuates from 0.50 to 0.30 and then to 0.70 over several generations. Which evolutionary process best explains these changes?",
+   "correct": "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
    "distractors": [
-    "A dominant autosomal lethal allele kills both male and female embryos.",
-    "The lethal allele is on the Y chromosome and kills only females.",
-    "Nondisjunction of the X chromosome explains the excess of females."
+    "Natural selection, because allele A rises and falls with the environment.",
+    "Gene flow, because alleles move between populations.",
+    "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
    ],
-   "why": "Half the male zygotes inherit the X-linked recessive lethal allele and die, while all females survive; survivors are therefore two females for every one male. An autosomal lethal would reduce both sexes, and a Y-linked allele could not be carried by females.",
+   "why": "With no mutation, migration, or selection, random changes in a small population are due to genetic drift. The selection distractor ignores the stated absence of selection, and the Hardy-Weinberg distractor confuses the null expectation with the observed fluctuation.",
    "n": 9,
    "options": [
-    "Hemizygous males carrying the recessive lethal allele die before adulthood, leaving a 2:1 female-to-male ratio.",
-    "A dominant autosomal lethal allele kills both male and female embryos.",
-    "The lethal allele is on the Y chromosome and kills only females.",
-    "Nondisjunction of the X chromosome explains the excess of females."
+    "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
+    "Natural selection, because allele A rises and falls with the environment.",
+    "Gene flow, because alleles move between populations.",
+    "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Additive polygenic inheritance",
-   "stem": "In a plant, kernel shade is controlled by additive alleles at independently assorting loci, with each dominant allele adding one shade. Among 640 offspring, the five shade classes occurred as 40, 160, 240, 160, and 40. How many loci control this trait?",
-   "correct": "Two loci",
+   "unit": "Signal transduction",
+   "stem": "In a cell, a growth factor binds a receptor tyrosine kinase and activates Ras. A mutant Ras protein binds GTP but cannot hydrolyze it to GDP. What is the most likely consequence for the cell's signaling?",
+   "correct": "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
    "distractors": [
-    "One locus",
-    "Three loci",
-    "Four loci"
+    "Ras remains inactive because it cannot release GTP after receptor activation.",
+    "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
+    "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
    ],
-   "why": "The 40:160:240:160:40 counts simplify to 1:4:6:4:1, the binomial coefficients expected for two additive loci. One locus would give only three classes, and three or four loci would give more than five classes.",
+   "why": "Ras is active when GTP-bound and turns itself off by hydrolyzing GTP; a mutant that cannot hydrolyze GTP stays active. The blocked-pathway distractor confuses the GTP-bound active state with the GDP-bound inactive state.",
    "n": 10,
    "options": [
-    "One locus",
-    "Two loci",
-    "Four loci",
-    "Three loci"
+    "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
+    "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
+    "Ras remains inactive because it cannot release GTP after receptor activation.",
+    "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked dominant inheritance",
-   "stem": "A man with an X-linked dominant condition (X^R Y) and an unaffected woman (X^r X^r) plan to have children. Assuming sons and daughters are equally likely, what fraction of their children are expected to be affected?",
-   "correct": "1/2",
+   "unit": "Meiosis: crossover and allele segregation",
+   "stem": "A germ cell is heterozygous at locus A (Aa). During prophase I, one crossover occurs between the A locus and the centromere, involving one chromatid from each homolog; no other crossovers occur. When meiosis I finishes, which statement best describes the two daughter cells?",
+   "correct": "Both daughter cells contain one A chromatid and one a chromatid.",
    "distractors": [
-    "1",
-    "0",
-    "1/4"
+    "One daughter cell contains two A chromatids and the other contains two a chromatids.",
+    "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids.",
+    "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A."
    ],
-   "why": "Daughters receive the father's X^R and are affected, while sons receive his Y and are unaffected, so all daughters—half of the children—are affected. The value 1/4 confuses this with a recessive carrier cross, and 0 assumes only mothers transmit X-linked alleles.",
+   "why": "The crossover leaves each homolog carrying one A and one a chromatid; homolog separation in meiosis I therefore puts one mixed dyad in each daughter. The first distractor wrongly assumes meiosis I always yields daughters carrying a single allele.",
    "n": 11,
    "options": [
-    "0",
-    "1",
-    "1/2",
-    "1/4"
+    "One daughter cell contains two A chromatids and the other contains two a chromatids.",
+    "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A.",
+    "Both daughter cells contain one A chromatid and one a chromatid.",
+    "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Extranuclear inheritance",
-   "stem": "A woman with a mitochondrial myopathy and an unaffected man have eight children, all affected. Her affected brother and an unaffected woman have five daughters and two sons, none affected. Which inheritance pattern best explains both families?",
-   "correct": "Mitochondrial inheritance, because affected mothers pass the condition to all children while affected fathers pass it to none.",
+   "unit": "Y-linked inheritance",
+   "stem": "A man with a rare Y-linked condition has a daughter and a son. The daughter later has a son with an unaffected man. What is the probability that the daughter's son has the condition?",
+   "correct": "0",
    "distractors": [
-    "X-linked dominant inheritance, because an affected mother can transmit the allele to children of either sex.",
-    "X-linked recessive inheritance, because the condition appears in males but not in children of affected fathers.",
-    "Autosomal dominant inheritance, because an affected mother appears in every generation and an affected father need not transmit."
+    "1/2",
+    "1/4",
+    "1"
    ],
-   "why": "Mitochondrial DNA is inherited through the egg, so affected mothers transmit it to all offspring and affected fathers to none. The X-linked dominant option fails because affected fathers would transmit to daughters, and autosomal dominant would not give all-or-none transmission by parent sex.",
+   "why": "The allele is on the Y chromosome, so the daughter has no copy to transmit. The misconception is that a grandfather's Y-linked allele can pass through a daughter or behave like an autosomal allele.",
    "n": 12,
    "options": [
-    "X-linked recessive inheritance, because the condition appears in males but not in children of affected fathers.",
-    "X-linked dominant inheritance, because an affected mother can transmit the allele to children of either sex.",
-    "Autosomal dominant inheritance, because an affected mother appears in every generation and an affected father need not transmit.",
-    "Mitochondrial inheritance, because affected mothers pass the condition to all children while affected fathers pass it to none."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Double fertilization",
-   "stem": "A diploid angiosperm has 2n = 18. In its embryo sac, the two polar nuclei fuse with one sperm nucleus to form the endosperm. How many chromosomes are present in each endosperm cell?",
-   "correct": "27 chromosomes, because each polar nucleus has 9 and the sperm has 9.",
-   "distractors": [
-    "18 chromosomes, because the two polar nuclei fuse without adding the sperm nucleus.",
-    "9 chromosomes, because the endosperm develops from a single haploid nucleus.",
-    "36 chromosomes, because the endosperm is produced by fusion of two diploid nuclei and a diploid sperm."
-   ],
-   "why": "The diploid sporophyte (2n = 18) makes haploid nuclei with n = 9; two polar nuclei (9 + 9) plus one sperm (9) give 27. The 18 distractors treat the endosperm as just the fused polar nuclei, forgetting the second fertilization.",
-   "n": 13,
-   "options": [
-    "27 chromosomes, because each polar nucleus has 9 and the sperm has 9.",
-    "9 chromosomes, because the endosperm develops from a single haploid nucleus.",
-    "36 chromosomes, because the endosperm is produced by fusion of two diploid nuclei and a diploid sperm.",
-    "18 chromosomes, because the two polar nuclei fuse without adding the sperm nucleus."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Hardy–Weinberg with multiple alleles",
-   "stem": "In a large population at Hardy–Weinberg equilibrium, the allele frequencies at the ABO locus are I^A = 0.3, I^B = 0.2, and i = 0.5. What fraction of people are expected to have blood type A?",
-   "correct": "0.39, the sum of the I^A I^A and I^A i frequencies.",
-   "distractors": [
-    "0.09, the frequency of I^A I^A homozygotes alone.",
-    "0.30, the frequency of I^A i heterozygotes alone.",
-    "0.12, the frequency of I^A I^B heterozygotes."
-   ],
-   "why": "Type A includes both I^A I^A (0.3^2 = 0.09) and I^A i (2 × 0.3 × 0.5 = 0.30), totaling 0.39. The 0.09 and 0.30 distractors count only one of the two type-A genotypes.",
-   "n": 14,
-   "options": [
-    "0.12, the frequency of I^A I^B heterozygotes.",
-    "0.39, the sum of the I^A I^A and I^A i frequencies.",
-    "0.09, the frequency of I^A I^A homozygotes alone.",
-    "0.30, the frequency of I^A i heterozygotes alone."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Recombinant DNA",
-   "stem": "A 5.0 kb plasmid has a single EcoRI site. A 1.0 kb DNA fragment with EcoRI ends is inserted into that site, and the recombinant plasmid is digested again with EcoRI. What band sizes appear on a gel?",
-   "correct": "5.0 kb and 1.0 kb, because EcoRI cuts the vector and insert apart.",
-   "distractors": [
-    "6.0 kb only, because the recombinant plasmid has lost its EcoRI site.",
-    "1.0 kb and 6.0 kb, because the total plasmid length is cut at the insert ends.",
-    "5.0 kb only, because the inserted fragment is not flanked by EcoRI sites."
-   ],
-   "why": "The insert was ligated into the plasmid's EcoRI site, recreating EcoRI sites at both junctions, so digestion releases the 5.0 kb vector and 1.0 kb insert. The 6.0 kb option mistakes the intact recombinant plasmid for a digestion product.",
-   "n": 15,
-   "options": [
-    "5.0 kb only, because the inserted fragment is not flanked by EcoRI sites.",
-    "1.0 kb and 6.0 kb, because the total plasmid length is cut at the insert ends.",
-    "5.0 kb and 1.0 kb, because EcoRI cuts the vector and insert apart.",
-    "6.0 kb only, because the recombinant plasmid has lost its EcoRI site."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "CRISPR gene editing",
-   "stem": "A researcher uses CRISPR-Cas9 with one guide RNA matching exon 1 of a human gene. Repair occurs by nonhomologous end joining, which here adds or removes one or two bases at the cut. What is the most likely result?",
-   "correct": "A frameshift near the start of the coding sequence, usually producing a nonfunctional protein.",
-   "distractors": [
-    "A precise base substitution that leaves the reading frame unchanged.",
-    "The entire coding region is deleted cleanly between two cut sites.",
-    "The gene is silenced by added methyl groups without any change in sequence."
-   ],
-   "why": "Nonhomologous end joining is error-prone; a one- or two-base insertion or deletion in exon 1 shifts the reading frame and usually destroys protein function. The precise-substitution option describes homology-directed repair, which requires a template and is not indicated here.",
-   "n": 16,
-   "options": [
-    "A precise base substitution that leaves the reading frame unchanged.",
-    "The entire coding region is deleted cleanly between two cut sites.",
-    "The gene is silenced by added methyl groups without any change in sequence.",
-    "A frameshift near the start of the coding sequence, usually producing a nonfunctional protein."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Cell signaling",
-   "stem": "In liver cells, epinephrine activates a Gs-coupled receptor. A mutant Gαs subunit binds GTP but cannot hydrolyze it. When epinephrine is removed, which outcome is most likely?",
-   "correct": "cAMP remains elevated and glycogen breakdown stays switched on.",
-   "distractors": [
-    "cAMP falls rapidly because the G protein cannot remain active.",
-    "Signaling switches to the phospholipase C pathway and produces IP3.",
-    "Epinephrine can no longer bind the receptor, so no signal begins."
-   ],
-   "why": "Normally Gαs turns itself off by hydrolyzing GTP; the mutant stays GTP-bound and keeps adenylyl cyclase active, so cAMP and PKA signaling persist. The cAMP-falls option assumes the G protein shuts off normally.",
-   "n": 17,
-   "options": [
-    "cAMP remains elevated and glycogen breakdown stays switched on.",
-    "cAMP falls rapidly because the G protein cannot remain active.",
-    "Epinephrine can no longer bind the receptor, so no signal begins.",
-    "Signaling switches to the phospholipase C pathway and produces IP3."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Cellular respiration",
-   "stem": "A muscle cell is treated with cyanide, which blocks cytochrome c oxidase in the electron transport chain. Oxygen is still present, and glycolysis plus fermentation continue. What happens to oxygen consumption and ATP yield per glucose?",
-   "correct": "Oxygen consumption stops, and ATP yield drops to the 2 ATP from glycolysis.",
-   "distractors": [
-    "Oxygen consumption continues, but ATP yield drops to 2 ATP from glycolysis.",
-    "Oxygen consumption stops, but ATP yield remains about 30 ATP from oxidative phosphorylation.",
-    "Oxygen consumption continues, and ATP yield remains about 30 ATP from oxidative phosphorylation."
-   ],
-   "why": "Cytochrome c oxidase is the terminal oxidase that passes electrons to O2, so blocking it stops O2 consumption and oxidative phosphorylation; fermentation yields only the 2 net ATP of glycolysis. The options keeping oxygen use confuse cyanide with an uncoupler that only reduces ATP synthesis.",
-   "n": 18,
-   "options": [
-    "Oxygen consumption continues, but ATP yield drops to 2 ATP from glycolysis.",
-    "Oxygen consumption stops, and ATP yield drops to the 2 ATP from glycolysis.",
-    "Oxygen consumption stops, but ATP yield remains about 30 ATP from oxidative phosphorylation.",
-    "Oxygen consumption continues, and ATP yield remains about 30 ATP from oxidative phosphorylation."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Enzyme inhibition",
-   "stem": "An enzyme was assayed at 2 mM substrate and at saturating substrate. Without inhibitor, rates were 20 and 100 units; with 5 mM inhibitor, rates were 5 and 100 units. Which description of the inhibitor is best supported?",
-   "correct": "Competitive: it raises the substrate concentration needed for half-maximal rate but does not change Vmax.",
-   "distractors": [
-    "Noncompetitive: it lowers Vmax without changing the substrate concentration needed for half-maximal rate.",
-    "Uncompetitive: it binds only the enzyme–substrate complex and lowers both Km and Vmax.",
-    "Irreversible: it permanently removes enzyme, so adding more substrate cannot restore the rate."
-   ],
-   "why": "The inhibitor depresses rate at low substrate but has no effect at saturating substrate, so high substrate outcompetes it and Vmax is unchanged—the signature of competitive inhibition. The noncompetitive option predicts a lower Vmax even at saturating substrate.",
-   "n": 19,
-   "options": [
-    "Noncompetitive: it lowers Vmax without changing the substrate concentration needed for half-maximal rate.",
-    "Irreversible: it permanently removes enzyme, so adding more substrate cannot restore the rate.",
-    "Competitive: it raises the substrate concentration needed for half-maximal rate but does not change Vmax.",
-    "Uncompetitive: it binds only the enzyme–substrate complex and lowers both Km and Vmax."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Membrane transport",
-   "stem": "Ouabain blocks the Na+/K+ ATPase in a resting animal cell. Assuming the membrane remains intact and other transporters continue, what is the most direct short-term change in ion distribution?",
-   "correct": "Na+ accumulates inside and K+ decreases inside, because the pump normally exports three Na+ and imports two K+.",
-   "distractors": [
-    "Na+ decreases inside and K+ accumulates inside, because the blocked pump runs in reverse.",
-    "Na+ and K+ both accumulate inside because all active transport stops.",
-    "Na+ and K+ become equal on both sides at once because diffusion stops."
-   ],
-   "why": "With the pump blocked, Na+ that leaks in is no longer exported and K+ that leaks out is no longer imported, so intracellular Na+ rises and K+ falls. The both-accumulate option ignores continued K+ leak and the pump's normal direction.",
-   "n": 20,
-   "options": [
-    "Na+ and K+ become equal on both sides at once because diffusion stops.",
-    "Na+ decreases inside and K+ accumulates inside, because the blocked pump runs in reverse.",
-    "Na+ and K+ both accumulate inside because all active transport stops.",
-    "Na+ accumulates inside and K+ decreases inside, because the pump normally exports three Na+ and imports two K+."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Protein targeting",
-   "stem": "A mutation deletes the N-terminal signal sequence from a protein that normally functions inside lysosomes. The rest of the coding sequence is normal. Where is the protein most likely to end up?",
-   "correct": "In the cytosol, because it cannot be recognized by the signal-recognition particle and enter the rough ER.",
-   "distractors": [
-    "Inside the lysosome, because lysosomal proteins are sorted by their folded shape.",
-    "In the mitochondrial matrix, because N-terminal sequences target mitochondria.",
-    "Outside the cell, because loss of the signal sequence sends proteins through the secretory pathway."
-   ],
-   "why": "A signal sequence is needed for cotranslational entry into the rough ER, the first step in reaching lysosomes; without it the protein remains in the cytosol. The inside-the-lysosome option assumes sorting can occur without ER entry.",
-   "n": 21,
-   "options": [
-    "In the cytosol, because it cannot be recognized by the signal-recognition particle and enter the rough ER.",
-    "Inside the lysosome, because lysosomal proteins are sorted by their folded shape.",
-    "In the mitochondrial matrix, because N-terminal sequences target mitochondria.",
-    "Outside the cell, because loss of the signal sequence sends proteins through the secretory pathway."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Cell cycle checkpoints",
-   "stem": "A cell line has a mutation that eliminates p53 function. The cells are exposed to radiation that breaks DNA. What is the most likely consequence?",
-   "correct": "Cells continue through G1 into S phase and replicate damaged DNA, increasing mutations in daughter cells.",
-   "distractors": [
-    "Cells arrest indefinitely in G1 until the DNA breaks are repaired.",
-    "Cells repair all breaks before S phase because other checkpoints take over.",
-    "Cells skip S phase and enter mitosis with unreplicated DNA."
-   ],
-   "why": "p53 normally arrests the cycle at G1/S after DNA damage; without it, cells replicate damaged DNA and pass mutations to daughter cells. The arrest option assumes the checkpoint still works.",
-   "n": 22,
-   "options": [
-    "Cells repair all breaks before S phase because other checkpoints take over.",
-    "Cells continue through G1 into S phase and replicate damaged DNA, increasing mutations in daughter cells.",
-    "Cells skip S phase and enter mitosis with unreplicated DNA.",
-    "Cells arrest indefinitely in G1 until the DNA breaks are repaired."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis — Crossing Over",
-   "stem": "In a germ cell, one homolog carries alleles A and B and the other carries a and b. A single crossover occurs between the A and B loci, involving one chromatid from each homolog. After meiosis, how many of the four chromatids carry a recombinant allele combination (Ab or aB)?",
-   "correct": "Exactly two of the four chromatids",
-   "distractors": [
-    "Exactly one of the four chromatids",
-    "All four of the chromatids",
-    "None of the four chromatids"
-   ],
-   "why": "A crossover exchanges segments between one nonsister chromatid pair, so only those two of the four chromatids become recombinant; the other two remain parental. Thinking all four participate ignores that a crossover involves only one chromatid per homolog.",
-   "n": 23,
-   "options": [
-    "All four of the chromatids",
-    "Exactly one of the four chromatids",
-    "Exactly two of the four chromatids",
-    "None of the four chromatids"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Mendelian Probability — Autosomal Recessive",
-   "stem": "A woman with an autosomal recessive condition has the genotype aa. Her partner has no symptoms but is a known carrier, Aa. Assuming normal Mendelian inheritance and no new mutations, what is the probability that their next child will have the condition?",
-   "correct": "1/2",
-   "distractors": [
     "1/4",
-    "3/4",
+    "1/2",
+    "1",
     "0"
    ],
-   "why": "The affected parent always contributes a, and the carrier parent contributes a half the time, so aa occurs in 1/2 of conceptions. The 1/4 answer wrongly treats this as a carrier-by-carrier cross.",
-   "n": 24,
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Incomplete dominance",
+   "stem": "In snapdragons, flower color shows incomplete dominance: RR is red, rr is white, and Rr is pink. Two pink plants are crossed, and 200 offspring are produced. How many of the offspring are expected to be pink?",
+   "correct": "100 offspring",
+   "distractors": [
+    "50 offspring",
+    "150 offspring",
+    "200 offspring"
+   ],
+   "why": "Rr × Rr gives 1 RR : 2 Rr : 1 rr, so half are pink. The misconception is either blending inheritance (all pink) or treating pink as dominant (three-fourths pink).",
+   "n": 13,
    "options": [
-    "0",
-    "3/4",
+    "100 offspring",
+    "50 offspring",
+    "150 offspring",
+    "200 offspring"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Allopolyploidy",
+   "stem": "Species A has 2n = 14 and species B has 2n = 18. A hybrid formed from one gamete of each species is sterile. After chromosome doubling, a fertile allopolyploid is produced. How many chromosomes are in each somatic cell of the allopolyploid?",
+   "correct": "32 chromosomes",
+   "distractors": [
+    "16 chromosomes",
+    "28 chromosomes",
+    "36 chromosomes"
+   ],
+   "why": "The gametes contribute 7 and 9 chromosomes, making a 16-chromosome hybrid; doubling gives 32. The misconception is to forget that gametes are haploid or to double only one parent's set.",
+   "n": 14,
+   "options": [
+    "16 chromosomes",
+    "32 chromosomes",
+    "36 chromosomes",
+    "28 chromosomes"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Plant alternation of generations",
+   "stem": "A fern sporophyte has 2n = 32 chromosomes. It produces spores by meiosis. Each spore grows into a gametophyte that produces gametes by mitosis. Which chromosome numbers are correct for a spore, a gamete, and the zygote formed after fertilization?",
+   "correct": "Spore 16, gamete 16, zygote 32",
+   "distractors": [
+    "Spore 16, gamete 8, zygote 16",
+    "Spore 32, gamete 16, zygote 32",
+    "Spore 8, gamete 8, zygote 16"
+   ],
+   "why": "Meiosis makes haploid spores (16), and gametes are made by mitosis so they are also 16; fertilization restores 32. The misconception is that plant gametes are made directly by meiosis.",
+   "n": 15,
+   "options": [
+    "Spore 16, gamete 8, zygote 16",
+    "Spore 32, gamete 16, zygote 32",
+    "Spore 16, gamete 16, zygote 32",
+    "Spore 8, gamete 8, zygote 16"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Gene flow",
+   "stem": "A lake population of 900 fish has allele A frequency 0.30. A nearby stream population has allele A frequency 0.70. Exactly 100 stream fish migrate into the lake and join the breeding population. Assuming equal reproductive success and no other changes, what is the allele A frequency in the lake population after migration?",
+   "correct": "0.34",
+   "distractors": [
+    "0.50",
+    "0.30",
+    "0.38"
+   ],
+   "why": "The new frequency is (900 × 0.30 + 100 × 0.70)/1000 = 0.34. The misconception is to average the two frequencies equally or to ignore the added population size.",
+   "n": 16,
+   "options": [
+    "0.38",
+    "0.50",
+    "0.30",
+    "0.34"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-linked Hardy–Weinberg",
+   "stem": "In a population at Hardy–Weinberg equilibrium, an X-linked recessive condition affects 1 in 50 males. What percentage of females in the population is expected to be carriers?",
+   "correct": "About 3.9%",
+   "distractors": [
+    "About 2.0%",
+    "About 0.04%",
+    "About 1.0%"
+   ],
+   "why": "Male incidence gives q = 0.02, so female carrier frequency is 2pq = 2(0.98)(0.02) ≈ 0.039. The misconception is to set carrier frequency equal to q or to q².",
+   "n": 17,
+   "options": [
+    "About 3.9%",
+    "About 2.0%",
+    "About 1.0%",
+    "About 0.04%"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Linked genes",
+   "stem": "In a plant, genes A and B are 20 map units apart on the same chromosome. A plant with genotype AB/ab (alleles A and B in coupling) self-fertilizes. What fraction of the offspring is expected to be aabb?",
+   "correct": "0.16",
+   "distractors": [
+    "0.25",
+    "0.40",
+    "0.01"
+   ],
+   "why": "The ab gamete frequency is (1 − 0.20)/2 = 0.40, so aabb requires two ab gametes: 0.40² = 0.16. The misconception is to treat linked genes as independent (1/4) or to forget to square the gamete frequency.",
+   "n": 18,
+   "options": [
+    "0.25",
+    "0.16",
+    "0.40",
+    "0.01"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Bacterial transformation",
+   "stem": "Heat-killed virulent pneumococci are mixed with live nonvirulent pneumococci. Some live cells become virulent. When DNase is added to the mixture before incubation, no virulent live cells appear. Which conclusion is best supported?",
+   "correct": "DNA from the killed cells transformed the live cells.",
+   "distractors": [
+    "Protein from the killed cells transformed the live cells.",
+    "The live cells became virulent through heat-induced mutation.",
+    "The live cells became virulent by conjugation with killed cells."
+   ],
+   "why": "DNase destroys DNA and prevents the change, so DNA is the transforming material. The misconception is that protein carries the information or that heat itself causes the new virulence.",
+   "n": 19,
+   "options": [
+    "The live cells became virulent by conjugation with killed cells.",
+    "The live cells became virulent through heat-induced mutation.",
+    "DNA from the killed cells transformed the live cells.",
+    "Protein from the killed cells transformed the live cells."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "X-linked carrier probability",
+   "stem": "A woman has a brother with an X-linked recessive disorder. Their parents both have normal phenotypes. What is the probability that the woman is a carrier of the disorder?",
+   "correct": "1/2",
+   "distractors": [
+    "2/3",
+    "1/4",
+    "1"
+   ],
+   "why": "The affected brother inherited the mutant X from their carrier mother; the father is normal, so the daughter has a 1/2 chance of inheriting that X. The misconception is to apply the autosomal recessive sibling rule of 2/3.",
+   "n": 20,
+   "options": [
+    "1",
+    "2/3",
     "1/4",
     "1/2"
    ],
@@ -3155,181 +3075,261 @@
   },
   {
    "course": "AP Biology",
-   "unit": "Linkage — Complete Linkage",
-   "stem": "In a plant, genes A and B are so close on the same chromosome that no crossing over occurs between them. A plant with genotype AB/ab is crossed with an ab/ab plant. What fraction of offspring are expected to be aabb?",
-   "correct": "1/2",
+   "unit": "Oogenesis",
+   "stem": "A human primary oocyte from a woman heterozygous for an autosomal gene (Aa) completes meiosis and produces a functional ovum. How many functional ova result from this one primary oocyte, and what is the probability that the ovum carries allele A?",
+   "correct": "One ovum; probability 1/2",
    "distractors": [
-    "1/4",
-    "0",
+    "Four ova; probability 1/2",
+    "One ovum; probability 1/4",
+    "Two ova; probability 1/2"
+   ],
+   "why": "Oogenesis produces one functional ovum plus polar bodies, and segregation of Aa gives a 1/2 chance for A. The misconception is that meiosis always yields four functional gametes, as in spermatogenesis.",
+   "n": 21,
+   "options": [
+    "One ovum; probability 1/2",
+    "Two ova; probability 1/2",
+    "Four ova; probability 1/2",
+    "One ovum; probability 1/4"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Oncogene activation",
+   "stem": "A leukemia cell carries a reciprocal translocation that fuses the BCR gene to the ABL gene, producing a fusion protein with constant kinase activity. Which outcome best explains why this cell divides more than normal cells?",
+   "correct": "A proto-oncogene has become an oncogene that signals cell division without normal controls.",
+   "distractors": [
+    "A tumor-suppressor gene has been lost, so cell division is unchecked.",
+    "The translocation removes the promoter, so the gene is not expressed.",
+    "The fusion protein increases DNA repair and prevents cell death."
+   ],
+   "why": "ABL is a proto-oncogene; the BCR-ABL fusion is constitutively active and drives division. The misconception is that cancer-causing translocations always remove a tumor-suppressor function.",
+   "n": 22,
+   "options": [
+    "The translocation removes the promoter, so the gene is not expressed.",
+    "A proto-oncogene has become an oncogene that signals cell division without normal controls.",
+    "A tumor-suppressor gene has been lost, so cell division is unchecked.",
+    "The fusion protein increases DNA repair and prevents cell death."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Mendelian probability",
+   "stem": "A person with an autosomal dominant condition is heterozygous (Aa) and has complete penetrance. Their partner is unaffected (aa). They plan to have two children. What is the probability that both children are unaffected?",
+   "correct": "1/4",
+   "distractors": [
+    "1/2",
+    "3/4",
     "1/16"
    ],
-   "why": "With complete linkage, the AB/ab parent makes only AB and ab gametes, half each, so half the offspring are aabb. Choosing 1/4 assumes the genes assort independently.",
-   "n": 25,
+   "why": "Each child has a 1/2 chance of inheriting aa from Aa × aa, so two unaffected children give (1/2)(1/2) = 1/4. The 1/2 distractor uses only one child's probability.",
+   "n": 23,
    "options": [
+    "3/4",
+    "1/16",
+    "1/4",
+    "1/2"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Codominance",
+   "stem": "In humans, the MN blood group has two codominant alleles, M and N; genotypes MM, MN, and NN give M, MN, and N phenotypes. Two MN parents have three children. Assuming independent births, what is the probability that all three children have the MN phenotype?",
+   "correct": "1/8",
+   "distractors": [
     "1/2",
     "1/4",
-    "0",
-    "1/16"
+    "3/8"
+   ],
+   "why": "Each child of MN × MN has a 1/2 chance of being MN, so three in a row give (1/2)^3 = 1/8. The 3/8 distractor is the probability of exactly one MN child, not all three.",
+   "n": 24,
+   "options": [
+    "1/2",
+    "3/8",
+    "1/4",
+    "1/8"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Dihybrid testcross",
+   "stem": "In pea plants, round (R) is dominant to wrinkled (r), and yellow (Y) is dominant to green (y). The two genes assort independently. A plant with genotype RrYy is crossed with a plant with genotype rryy. What fraction of the offspring is expected to be round and yellow?",
+   "correct": "1/4",
+   "distractors": [
+    "9/16",
+    "1/2",
+    "3/4"
+   ],
+   "why": "RrYy makes four gamete types equally; only RY combined with ry gives RrYy, or round yellow, so the fraction is 1/4. The 9/16 distractor comes from RrYy × RrYy, not a testcross.",
+   "n": 25,
+   "options": [
+    "1/4",
+    "3/4",
+    "1/2",
+    "9/16"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Gene Duplication",
-   "stem": "Two genes in the same plant species have very similar DNA sequences and encode similar enzymes, but one is expressed only in roots and the other only in leaves. Which explanation best accounts for these observations?",
-   "correct": "An ancestral gene was duplicated, and the copies accumulated changes in regulatory regions.",
+   "unit": "X-linked inheritance",
+   "stem": "A woman is a carrier of an X-linked recessive condition (X^C X^c). Her partner has the condition (X^c Y). What fraction of their daughters is expected to be affected?",
+   "correct": "1/2",
    "distractors": [
-    "The two genes are alleles of one locus produced by a single base substitution.",
-    "The two genes are the same gene read in two different reading frames.",
-    "The two genes were created by joining an intron to an exon."
+    "0",
+    "1/4",
+    "3/4"
    ],
-   "why": "Similar coding sequences with distinct expression patterns are best explained by gene duplication followed by divergence in regulatory DNA. Calling them alleles of one locus ignores that they are separate genes with different expression patterns.",
+   "why": "Every daughter gets X^c from her affected father, and half get X^c from the mother, producing X^c X^c in half of daughters. The 0 distractor incorrectly assumes daughters cannot be affected by an X-linked recessive allele.",
    "n": 26,
    "options": [
-    "The two genes are the same gene read in two different reading frames.",
-    "An ancestral gene was duplicated, and the copies accumulated changes in regulatory regions.",
-    "The two genes are alleles of one locus produced by a single base substitution.",
-    "The two genes were created by joining an intron to an exon."
+    "0",
+    "1/2",
+    "3/4",
+    "1/4"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "RNA Processing — 5′ Cap",
-   "stem": "A eukaryotic gene has a normal promoter and coding sequence, and its mRNA is transcribed normally, but a mutation prevents addition of the 5′ cap. Which outcome is most likely?",
-   "correct": "The mRNA is unstable and is translated poorly.",
+   "unit": "PCR",
+   "stem": "A PCR reaction begins with one double-stranded DNA molecule. The program runs three complete cycles of denaturation, annealing, and extension, and every product is amplified in each later cycle. How many double-stranded DNA molecules are present after the third cycle?",
+   "correct": "8",
    "distractors": [
-    "Transcription fails to initiate at the promoter.",
-    "Introns are not removed from the pre-mRNA.",
-    "RNA polymerase fails to terminate transcription."
+    "4",
+    "6",
+    "16"
    ],
-   "why": "The 5′ cap protects mRNA from degradation and helps ribosomes initiate translation; without it, the transcript is unstable and inefficiently translated. The initiation distractor confuses a post-transcriptional modification with promoter function.",
+   "why": "Each PCR cycle doubles the number of double-stranded molecules, so three cycles give 2^3 = 8. The 6 distractor treats amplification as linear addition rather than exponential doubling.",
    "n": 27,
    "options": [
-    "Introns are not removed from the pre-mRNA.",
-    "Transcription fails to initiate at the promoter.",
-    "The mRNA is unstable and is translated poorly.",
-    "RNA polymerase fails to terminate transcription."
+    "6",
+    "16",
+    "8",
+    "4"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Cell Cycle — Cyclin Degradation",
-   "stem": "A cultured cell expresses a mutant cyclin B that cannot be tagged with ubiquitin and therefore is not degraded. Cyclin B–CDK1 activity stays high after the cell enters mitosis. What is the most likely consequence?",
-   "correct": "The cell arrests in mitosis and cannot exit to G1.",
+   "unit": "Translation",
+   "stem": "An mRNA has a 5′ cap and a coding region with 90 nucleotides between the start codon and the stop codon, including the start codon but excluding the stop codon. How many amino acids are specified by this coding region?",
+   "correct": "30",
    "distractors": [
-    "The cell arrests in G1 before DNA replication.",
-    "The cell completes cytokinesis without separating chromosomes.",
-    "The cell repeats S phase and becomes tetraploid."
+    "29",
+    "31",
+    "90"
    ],
-   "why": "Degradation of cyclin B is required for CDK1 inactivation and mitotic exit; a nondegradable cyclin keeps the cell in mitosis. The G1 arrest option wrongly places cyclin B control at the restriction point.",
+   "why": "Ninety nucleotides form 90/3 = 30 codons, and the start codon does code for methionine, so 30 amino acids are specified. The 29 distractor subtracts the start codon even though it is translated.",
    "n": 28,
    "options": [
-    "The cell arrests in G1 before DNA replication.",
-    "The cell completes cytokinesis without separating chromosomes.",
-    "The cell repeats S phase and becomes tetraploid.",
-    "The cell arrests in mitosis and cannot exit to G1."
+    "31",
+    "29",
+    "90",
+    "30"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Translation Initiation — Shine–Dalgarno Sequence",
-   "stem": "In E. coli, a mutation changes the Shine–Dalgarno sequence upstream of a gene's AUG start codon, while the coding sequence and promoter remain normal. What is the most likely effect?",
-   "correct": "Ribosomes bind the mRNA less efficiently, so translation decreases.",
+   "unit": "DNA structure",
+   "stem": "A double-stranded DNA molecule contains 1000 base pairs. Exactly 30% of the bases are adenine. Assuming standard complementary base pairing, how many hydrogen bonds hold the two strands together?",
+   "correct": "2400",
    "distractors": [
-    "RNA polymerase transcribes the gene less efficiently.",
-    "The mRNA is spliced incorrectly at the start codon.",
-    "The AUG is translated as a different amino acid."
+    "3000",
+    "2000",
+    "1200"
    ],
-   "why": "The Shine–Dalgarno sequence pairs with the ribosome's small subunit to position it at the start codon; disrupting it lowers translation initiation. The transcription distractor wrongly treats a ribosome-binding site as a promoter element.",
+   "why": "Of 2000 bases, 600 are A and 600 are T, leaving 400 G and 400 C; thus 600 AT pairs (2 H bonds each) and 400 GC pairs (3 each) give 1200 + 1200 = 2400. The 3000 distractor wrongly treats every pair as GC.",
    "n": 29,
    "options": [
-    "Ribosomes bind the mRNA less efficiently, so translation decreases.",
-    "RNA polymerase transcribes the gene less efficiently.",
-    "The mRNA is spliced incorrectly at the start codon.",
-    "The AUG is translated as a different amino acid."
+    "2400",
+    "2000",
+    "1200",
+    "3000"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Transcription — Template Strand",
-   "stem": "A template strand of DNA reads 3′-GCTA-5′. During transcription, RNA polymerase moves along this template and synthesizes mRNA in the 5′→3′ direction. Which mRNA sequence is produced, written 5′→3′?",
-   "correct": "5′-CGAU-3′",
+   "unit": "Gel electrophoresis",
+   "stem": "A DNA sample is cut with a restriction enzyme, producing fragments of 4.0 kb, 2.5 kb, and 1.5 kb. The fragments are loaded into one lane and separated by gel electrophoresis. Assuming normal gel behavior, which fragment will migrate farthest from the well?",
+   "correct": "1.5 kb fragment",
    "distractors": [
-    "5′-GCUA-3′",
-    "5′-UAGC-3′",
-    "5′-CGAT-3′"
+    "4.0 kb fragment",
+    "2.5 kb fragment",
+    "All three will remain in one band"
    ],
-   "why": "RNA polymerase adds RNA nucleotides complementary to the template and antiparallel to it, producing 5′-CGAU-3′. Choosing 5′-GCUA-3′ copies the template instead of complementing it, and CGAT keeps DNA’s thymine in RNA.",
+   "why": "Smaller DNA fragments move more easily through the gel matrix, so the 1.5 kb fragment travels farthest. The 4.0 kb distractor reverses the size–migration relationship.",
    "n": 30,
    "options": [
-    "5′-UAGC-3′",
-    "5′-CGAU-3′",
-    "5′-GCUA-3′",
-    "5′-CGAT-3′"
+    "4.0 kb fragment",
+    "1.5 kb fragment",
+    "All three will remain in one band",
+    "2.5 kb fragment"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Protein Folding — Chaperones",
-   "stem": "A cell makes a normal polypeptide with the correct amino acid sequence, but a mutation eliminates a chaperone protein that normally assists its folding. Which outcome is most likely?",
-   "correct": "The polypeptide fails to reach its proper shape and may be nonfunctional.",
+   "unit": "Chi-square genetics",
+   "stem": "A monohybrid cross is expected to produce a 3:1 phenotypic ratio. In a sample of 400 offspring, 280 show the dominant phenotype and 120 show the recessive phenotype. Using expected numbers of 300 dominant and 100 recessive, what is the chi-square value for these data?",
+   "correct": "5.33",
    "distractors": [
-    "The mRNA is translated into the wrong amino acid sequence.",
-    "Transcription of the gene stops before the coding region.",
-    "The polypeptide is synthesized without peptide bonds."
+    "1.33",
+    "4.00",
+    "2.67"
    ],
-   "why": "Chaperones help polypeptides fold correctly without changing their amino acid sequence; without them, the protein may misfold and lose function. The wrong-sequence option confuses folding with translation.",
+   "why": "Chi-square is (280−300)^2/300 + (120−100)^2/100 = 1.33 + 4.00 = 5.33. The 1.33 distractor includes only the dominant-phenotype term and omits the recessive term.",
    "n": 31,
    "options": [
-    "The mRNA is translated into the wrong amino acid sequence.",
-    "Transcription of the gene stops before the coding region.",
-    "The polypeptide fails to reach its proper shape and may be nonfunctional.",
-    "The polypeptide is synthesized without peptide bonds."
+    "2.67",
+    "4.00",
+    "5.33",
+    "1.33"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Translation — Polyribosomes",
-   "stem": "An mRNA molecule is being translated by five ribosomes at once. Which statement about the resulting polypeptides is correct?",
-   "correct": "Each ribosome produces a separate polypeptide with the same amino acid sequence.",
+   "unit": "Meiosis",
+   "stem": "A human oogonium has 46 chromosomes. After DNA replication and before meiosis I begins, how many sister chromatids are present in the primary oocyte?",
+   "correct": "92",
    "distractors": [
-    "The ribosomes join their polypeptides into one long protein.",
-    "Each ribosome translates the mRNA in a different reading frame.",
-    "Only the ribosome nearest the 5′ end completes a polypeptide."
+    "46",
+    "23",
+    "184"
    ],
-   "why": "Ribosomes on one mRNA translate independently in the same reading frame, so each makes a separate copy of the same polypeptide. The joining option wrongly treats a polysome as producing one composite protein.",
+   "why": "Replication converts each of the 46 chromosomes into two sister chromatids, giving 92 chromatids while the chromosome count stays 46. The 46 distractor confuses chromosome number with chromatid number.",
    "n": 32,
    "options": [
-    "Each ribosome translates the mRNA in a different reading frame.",
-    "Only the ribosome nearest the 5′ end completes a polypeptide.",
-    "The ribosomes join their polypeptides into one long protein.",
-    "Each ribosome produces a separate polypeptide with the same amino acid sequence."
+    "23",
+    "46",
+    "184",
+    "92"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Reverse Transcription",
-   "stem": "A retrovirus enters a host cell and uses reverse transcriptase to copy its RNA genome. Which molecule is synthesized first?",
-   "correct": "A DNA strand complementary to the viral RNA",
+   "unit": "Pedigree probability",
+   "stem": "A healthy woman has two parents who are both carriers of an autosomal recessive condition. Her partner is a known carrier of the same condition. What is the probability that their first child is affected?",
+   "correct": "1/6",
    "distractors": [
-    "A new RNA strand complementary to the viral RNA",
-    "A protein using the viral RNA as a template",
-    "A DNA strand identical in sequence to the viral RNA"
+    "1/4",
+    "1/8",
+    "2/3"
    ],
-   "why": "Reverse transcriptase copies RNA into complementary DNA, so the first nucleic acid product is DNA complementary to the viral genome. The RNA-copy option describes RNA replication rather than reverse transcription.",
+   "why": "Among healthy children of two carriers, the woman has a 2/3 chance of being a carrier; if she is, carrier × carrier gives a 1/4 chance of an affected child, so (2/3)(1/4) = 1/6. The 1/4 distractor ignores her 2/3 carrier probability.",
    "n": 33,
    "options": [
-    "A DNA strand complementary to the viral RNA",
-    "A DNA strand identical in sequence to the viral RNA",
-    "A new RNA strand complementary to the viral RNA",
-    "A protein using the viral RNA as a template"
+    "1/6",
+    "2/3",
+    "1/4",
+    "1/8"
    ],
    "answer": "A"
   }
