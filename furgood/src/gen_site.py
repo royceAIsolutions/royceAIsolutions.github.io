@@ -21,6 +21,8 @@ models_js = {
         "mean": {c: ad["scaler_mean"][c] for c in keep},
         "scale": {c: ad["scaler_scale"][c] for c in keep},
         "intercept": ad["intercept"], "pos_rate": ad["pos_rate"], "cv_auc": ad["cv_auc"],
+        "text_model": ad.get("text_model", {}),
+        "cv_auc_keywords": ad.get("cv_auc_keywords"),
     },
     "funding": {
         "columns": fu["columns"], "coef": fu["coef"], "mean": fu["scaler_mean"],
@@ -176,7 +178,7 @@ select.on{background:var(--elev)}
   <section id="how" class="card" style="margin-top:22px">
     <h2>How it works</h2>
     <p class="muted" style="line-height:1.7">
-      <b>Adoption lift</b> &mdash; logistic regression on 14,993 real PetFinder.my adoption profiles predicts how likely a listing is to end in a fast adoption given the fields a rescuer fills in. 5-fold CV AUC <b id="mAuc"></b> vs 0.50 majority-class and 0.573 age-only baselines. The tool turns the coefficients into a fix list: flip one field, see the odds move.<br>
+      <b>Adoption lift</b> &mdash; logistic regression on 14,993 real PetFinder.my adoption profiles: the profile fields <i>plus</i> a TF-IDF keyword layer over the description text, both evaluated in your browser (a 400-term (idf, coefficient) table — no vocabulary server). 5-fold CV AUC <b id="mAuc2"></b> with text vs 0.644 fields-only, 0.573 age-only, 0.500 majority. The tool turns the coefficients into a fix list: flip one field, see the odds move.<br>
       <b>Goal sizing</b> &mdash; a logistic model trained on <b>870,700 real DonorsChoose classroom-funding projects</b> (CC0 public domain): cost, teacher's project count, title/essay length, category, grade level, resource type, school metro type, school free-lunch share, state. <b>Out-of-fold CV AUC <b id="mFund2"></b></b> (gradient-boosting ceiling 0.731, Brier 0.155); calibration within 2 points across deciles. <b>How often a project was fully funded: 95% of asks under $218, 79% at $445&ndash;$513, 53% above $1,440</b>.<br>
       <br>
       <b>Photo flags</b> &mdash; a ridge model on 9,912 real Pawpularity photo records found the 12 composition flags explain essentially nothing (CV RMSE <b id="mRmse"></b> vs <b id="mBase"></b> mean-baseline). So the tool does not fake a photo score.<br>
@@ -209,7 +211,19 @@ function lin(sec, x){
   }
   return z;
 }
-function adoptionP(x){ return sig(lin(M.adoption, x)); }
+function textZ(s){
+  const T = M.adoption.text_model || {}; const idf = T.idf || {}, co = T.coef || {};
+  const toks = (s || '').toLowerCase().match(/\b\w{2,}\b/g) || [];
+  const tf = {}; let any = false;
+  for (const t of toks){ if (idf[t] !== undefined){ tf[t] = (tf[t] || 0) + 1; any = true; } }
+  if (!any) return 0;
+  const w = {}; let norm = 0;
+  for (const t in tf){ const v = (1 + Math.log(tf[t])) * idf[t]; w[t] = v; norm += v * v; }
+  norm = Math.sqrt(norm); if (!norm) return 0;
+  let z = 0; for (const t in w) z += co[t] * (w[t] / norm);
+  return z;
+}
+function adoptionP(x, tz){ return sig(lin(M.adoption, x) + (tz || 0)); }
 function fundingP(goal){
   const x = {log_cost: Math.log(Math.max(50, goal))};
   return sig(lin(M.funding, x));
@@ -241,7 +255,7 @@ function features(){
     'FurLength=1': 0, 'FurLength=2': 1, 'FurLength=3': 0,
     'Health=1': health === '1' ? 1 : 0, 'Health=2': health === '2' ? 1 : 0, 'Health=3': health === '3' ? 1 : 0
   };
-  return {x, story, ageM, fee, species, sex, health, words, city: v('city'), name: (v('name') || 'This pet').trim()};
+  return {x, story, ageM, fee, species, sex, health, words, tz: textZ(story), city: v('city'), name: (v('name') || 'This pet').trim()};
 }
 
 /* ---------- copy (template; the local LLM polish is optional in the CLI) ---------- */
@@ -276,11 +290,11 @@ function draft(f){
 }
 
 /* ---------- fixes: flip one field, re-score ---------- */
-function fixesFor(x, base){
+function fixesFor(x, base, tz){
   const out = [];
   const tryFix = (label, mut) => {
     const y = Object.assign({}, x); mut(y);
-    const p = adoptionP(y);
+    const p = adoptionP(y, tz);
     if (p > base + 0.0005) out.push({label, d: p - base, odds: p / Math.max(base, 1e-6)});
   };
   if (!x.Sterilized_yes) tryFix('Mark <b>sterilised: yes</b>', y => {y.Sterilized_yes = 1; y.Sterilized_unsure = 0;});
@@ -300,7 +314,7 @@ function render(f){
     document.getElementById('warn').textContent = '⚠️ Same story as the last campaign — duplicate detected. Share the existing page instead of posting a second one.';
   } else { document.getElementById('warn').textContent = ''; }
 
-  const pA = adoptionP(x);
+  const pA = adoptionP(x, f.tz);
   const goal = Math.max(25, +document.getElementById('goal').value);
   const days = Math.min(90, Math.max(1, +document.getElementById('days').value || 21));
   const photos = +document.getElementById('photos').value || 4;
@@ -310,7 +324,7 @@ function render(f){
   // recommended ceiling: the largest goal that still keeps P(reaching it) >= 40%
   let cap = 100, capP = 1;
   for (let g = 100; g <= 5000; g += 50){ const p = pf(g); if (p >= 0.40) { cap = g; capP = p; } }
-  const fixes = fixesFor(x, pA);
+  const fixes = fixesFor(x, pA, f.tz);
   const c = draft(f);
   STATE = Object.assign(STATE || {}, {f, c, pA, pG, goal, cap, dup: STATE && STATE.dup && STATE.dup === simpleHash(f.story) ? STATE.dup : simpleHash(f.story)});
   STATE.raised = 0; STATE.ledger = []; STATE.clicks = [];
@@ -430,10 +444,14 @@ document.getElementById('f').addEventListener('submit', ev => {
 (function(){
   const box = document.getElementById('flags');
   box.innerHTML = FLAGS.map(f => `<label><input type="checkbox" data-flag="${f}" ${DEFAULT_FLAGS[f]?'checked':''}> ${f}</label>`).join('');
-  for (const id of ['bAuc','bFund']) {} // badges
-  document.getElementById('bAuc').textContent = M.adoption.cv_auc.toFixed(2);
-    document.getElementById('mAuc').textContent = M.adoption.cv_auc.toFixed(3);
-  var mfEl=document.getElementById('mFund'); if(mfEl) mfEl.textContent = M.funding.cv_auc.toFixed(3);
+  function setTxt(id, v){ const e = document.getElementById(id); if (e) e.textContent = v; }
+  setTxt('bAuc', M.adoption.cv_auc.toFixed(2));
+  setTxt('mAuc', M.adoption.cv_auc.toFixed(3));
+  setTxt('mAuc2', (M.adoption.cv_auc_keywords || M.adoption.cv_auc).toFixed(3));
+  setTxt('mFund', M.funding.cv_auc.toFixed(3));
+  setTxt('mFund2', M.funding.cv_auc.toFixed(3));
+  setTxt('mRmse', M.appeal.cv_rmse.toFixed(2));
+  setTxt('mBase', M.appeal.baseline_rmse.toFixed(2));
   (function(){
    try{
     const R = (M.metrics && M.metrics.rigor) || null;
@@ -457,9 +475,6 @@ document.getElementById('f').addEventListener('submit', ev => {
       `(cross-domain check only, CV AUC 0.690); everything else our code. No paid APIs, no non-commercial data.`;
    }catch(e){ document.getElementById('cardbody').textContent = 'CARD ERROR: ' + e.message; }
   })();
-  var mf2=document.getElementById('mFund2'); if(mf2) mf2.textContent = M.funding.cv_auc.toFixed(3);
-  document.getElementById('mRmse').textContent = M.appeal.cv_rmse.toFixed(2);
-  document.getElementById('mBase').textContent = M.appeal.baseline_rmse.toFixed(2);
 })();
 </script></body></html>
 """
