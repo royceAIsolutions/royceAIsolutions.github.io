@@ -30,7 +30,7 @@ Three real questions, three models, all shipped inside the demo (client-side, $0
 |---|---|---|---|---|
 | 1 | Which profile fields predict a **fast adoption**? | PetFinder.my Adoption Prediction, **14,993** profiles | logistic regression, 5-fold CV | CV **AUC 0.644** (age-only baseline 0.573) |
 | 2 | Do the 12 **photo flags** predict appeal? | PetFinder.my Pawpularity, **9,912** photos | ridge on 12 flags, 5-fold CV | **negative result**: RMSE 20.59 vs 20.59 mean-baseline |
-| 3 | How does the **goal size** change the odds of being funded? | Kickstarter `ulrikthygepedersen/kickstarter-projects` (CC BY 4.0) — **331,459** finished campaigns | logistic + gradient boosting, 5-fold CV | CV **AUC 0.690** (boosting ceiling 0.727); 56% funded under $670 vs 16% above $40k |
+| 3 | How does the **goal cost** change the odds of being funded? | DonorsChoose `hanselhansel/donorschoose` (CC0) — **870,700** finished projects | logistic + gradient boosting, 5-fold CV | CV **AUC 0.721** (boosting ceiling 0.731); 95% funded under $218 vs 53% above $1,443 |
 
 The demo uses model 1 for the *profile strength* score and per-field fix list, and model 3 for the
 *goal-size forecast* ("set $600, not $1,500"). Model 2 is reported honestly as a negative result —
@@ -39,7 +39,8 @@ A separately documented synthetic donation log (see the last section) drives the
 only; it is never used for scoring.
 
 **Reproduce:** run all cells. PetFinder data comes from the competition dataset on Kaggle; the
-funding section uses `ulrikthygepedersen/kickstarter-projects` (CC BY 4.0) attached as a dataset.
+funding section uses `hanselhansel/donorschoose` (CC0) attached as a dataset (the Kickstarter
+CC BY 4.0 set is only the cross-domain check).
 """)
 
 code(r"""
@@ -305,142 +306,199 @@ shipped.
 """)
 
 md(r"""
-## 3 · Funding — goal size, trained on real crowdfunding outcomes (CC BY 4.0)
+## 3 · Goal sizing — trained on real DONATION outcomes (DonorsChoose, CC0)
 
 The PetFinder starter data contains no donation outcomes, so goal sizing needs an external source.
-The first candidate — Kickstarter 2017 — had to be **rejected**: its licence is CC BY-NC-SA 4.0
-(non-commercial) and the competition FAQ only allows external data that permits commercial use.
+Two licence checks shaped the choice:
 
-We then found a finished-projects dump under a compliant licence:
-**`ulrikthygepedersen/kickstarter-projects` — CC BY 4.0 (attribution, commercial use allowed)**.
-After filtering: `State` in {Successful, Failed}, duration 1–120 days, launch year 2009–2023 →
-**331,459 finished campaigns** (133,851 successful, 197,611 failed; 40.4% funded).
+* **Kickstarter 2017** (`kemical/kickstarter-projects`) — CC BY-NC-SA 4.0 → **rejected** (the FAQ only
+  allows commercial-use data).
+* **Kickstarter projects** (`ulrikthygepedersen/kickstarter-projects`) — CC BY 4.0 → usable, and a
+  cross-domain check: 331,459 finished campaigns, logistic CV AUC **0.690** (GBM 0.727).
+* **DonorsChoose** (`hanselhansel/donorschoose`) — **CC0 public domain** → the model we ship. It is a
+  donation outcome (a project is Fully Funded or Expired), not a reward pre-order.
 
-*Features* — only what exists **before** launch: goal size (log), campaign length in days, title
-word count, top-12 category, top-8 country, launch month.
-*Deliberately excluded* — `Pledged` and `Backers`: those are the outcome; including them would be
-leakage.
+After filtering to finished projects (Fully Funded / Expired) with a cost of $50–$20,000:
+**870,700 projects**, **77.1% fully funded**.
 
-*Why this matters for the product*: this is the model behind the "goal sizing" panel. Same 3-feature
-logistic the browser ships (goal, days, title length; category/country/month fixed at a reference
-profile), plus a gradient-boosting ceiling on the full feature set.
+*Features* — only what exists at posting time: **cost (log), teacher's project count, title words,
+essay length (log), category, grade level, resource type, school metro type, school free-lunch
+share, state**. *Not used*: the funded date or anything downstream of donations.
 """)
 
 code(r"""
-ks = pd.read_csv(KS_CSV, usecols=["Name", "Category", "Country", "Launched", "Deadline", "Goal", "State"])
-ks = ks[ks["State"].isin(["Successful", "Failed"])].copy()
-ks["funded"] = (ks["State"] == "Successful").astype(int)
-ln = pd.to_datetime(ks["Launched"], errors="coerce"); dl = pd.to_datetime(ks["Deadline"], errors="coerce")
-ks["days"] = (dl - ln).dt.total_seconds() / 86400.0
-ks["month"] = ln.dt.month; ks["year"] = ln.dt.year
-ks["name_words"] = ks["Name"].fillna("").str.split().str.len()
-ks = ks[(ks["days"] > 0) & (ks["days"] <= 120) & (ks["Goal"] > 0) & ks["year"].notna()]
-ks = ks[(ks["year"] >= 2009) & (ks["year"] <= 2023)].copy()
-ks["days"] = ks["days"].clip(1, 90); ks["name_words"] = ks["name_words"].clip(0, 30)
-ks["log_goal"] = np.log(ks["Goal"].clip(1, 1e6))
+DC_SMALL = os.path.join("data", "dc_cc0", "dc_projects_small.csv")
+DC_RAW = find_file(["Projects.csv"]) or "data/dc_cc0/Projects.csv"
 
-top_cat = ks["Category"].value_counts().head(12).index.tolist()
-top_cty = ks["Country"].value_counts().head(8).index.tolist()
-Xk = pd.DataFrame(index=ks.index)
-Xk["log_goal"] = ks["log_goal"].astype(float)
-Xk["days"] = ks["days"].astype(float)
-Xk["name_words"] = ks["name_words"].astype(float)
+if not os.path.exists(DC_SMALL):
+    # stream the 2.1 GB Projects.csv into a compact frame (one row per project)
+    sch = pd.read_csv("data/dc_cc0/Schools.csv",
+                      usecols=["School ID", "School Metro Type", "School Percentage Free Lunch", "School State"])
+    sch = sch.drop_duplicates("School ID")
+    use = ["Project ID", "School ID", "Teacher Project Posted Sequence", "Project Type", "Project Title",
+           "Project Essay", "Project Subject Category Tree", "Project Subject Subcategory Tree",
+           "Project Grade Level Category", "Project Resource Category", "Project Cost",
+           "Project Posted Date", "Project Current Status"]
+    first = True
+    for ch in pd.read_csv(DC_RAW, usecols=use, dtype=str, chunksize=40000):
+        ch["title_words"] = ch["Project Title"].fillna("").str.split().str.len()
+        ch["essay_chars"] = ch["Project Essay"].fillna("").str.len()
+        ch = ch.drop(columns=["Project Title", "Project Essay"]).rename(columns={
+            "Teacher Project Posted Sequence": "teacher_seq", "Project Subject Category Tree": "cat",
+            "Project Grade Level Category": "grade", "Project Resource Category": "res",
+            "Project Cost": "cost_raw", "Project Current Status": "status", "School ID": "sid"})
+        ch["cost"] = pd.to_numeric(ch["cost_raw"].str.replace("[$,]", "", regex=True), errors="coerce")
+        ch = ch.drop(columns=["cost_raw"]).merge(sch, left_on="sid", right_on="School ID", how="left")
+        ch.to_csv(DC_SMALL, mode="a", header=first, index=False); first = False
+print("small frame:", DC_SMALL, os.path.getsize(DC_SMALL) // 1_000_000, "MB")
+""")
+
+code(r"""
+dc = pd.read_csv(DC_SMALL, usecols=["teacher_seq", "cat", "grade", "res", "status", "title_words",
+                                    "essay_chars", "cost", "School Metro Type",
+                                    "School Percentage Free Lunch", "School State"],
+                 dtype={"cat": str, "grade": str, "res": str, "status": str,
+                        "School Metro Type": str}, low_memory=False)
+dc = dc[dc["status"].isin(["Fully Funded", "Expired"])].copy()
+dc["cost"] = pd.to_numeric(dc["cost"], errors="coerce")
+dc = dc[(dc["cost"] >= 50) & (dc["cost"] <= 20000)]
+dc["y"] = (dc["status"] == "Fully Funded").astype(int)
+dc["free_lunch"] = pd.to_numeric(dc["School Percentage Free Lunch"], errors="coerce").clip(0, 100)
+dc["free_lunch"] = dc["free_lunch"].fillna(dc["free_lunch"].median())
+dc["teacher_seq"] = pd.to_numeric(dc["teacher_seq"], errors="coerce").fillna(1).clip(1, 30)
+dc["title_words"] = pd.to_numeric(dc["title_words"], errors="coerce").fillna(0).clip(0, 40)
+dc["essay_chars"] = pd.to_numeric(dc["essay_chars"], errors="coerce").fillna(0).clip(0, 20000)
+dc = dc.dropna(subset=["cat", "grade", "res"])
+print(len(dc), "finished projects | fully funded rate", round(dc.y.mean(), 3))
+
+top_cat = dc["cat"].value_counts().head(12).index.tolist()
+top_grade = dc["grade"].value_counts().head(7).index.tolist()
+top_res = dc["res"].value_counts().head(10).index.tolist()
+top_state = dc["School State"].value_counts().head(10).index.tolist()
+
+Xd = pd.DataFrame(index=dc.index)
+Xd["log_cost"] = np.log(dc["cost"].astype(float))
+Xd["teacher_seq"] = dc["teacher_seq"].astype(float)
+Xd["title_words"] = dc["title_words"].astype(float)
+Xd["log_essay"] = np.log1p(dc["essay_chars"].astype(float))
+Xd["free_lunch"] = dc["free_lunch"].astype(float)
 for c in top_cat:
-    Xk["cat_" + c.replace(" ", "_").replace("&", "and")] = (ks["Category"] == c).astype(float)
-for c in top_cty:
-    Xk["cty_" + c.replace(" ", "_")] = (ks["Country"] == c).astype(float)
-for mth in range(1, 13):
-    if mth != 6:
-        Xk[f"month_{mth}"] = (ks["month"] == mth).astype(float)
-yk = ks["funded"].values
-
-print(len(ks), "finished campaigns | funded rate", round(yk.mean(), 3),
-      "| median goal $", int(ks["Goal"].median()), "| median days", int(ks["days"].median()))
-print("\nby category:")
-print(ks.groupby("Category")["funded"].agg(["mean", "count"]).sort_values("count", ascending=False).head(8).round(3).to_string())
+    Xd["cat_" + c.replace(" ", "_").replace(",", "").replace("&", "and")] = (dc["cat"] == c).astype(float)
+for c in top_grade:
+    Xd["grade_" + c.replace(" ", "_").replace("-", "_")] = (dc["grade"] == c).astype(float)
+for c in top_res:
+    Xd["res_" + c.replace(" ", "_").replace(",", "").replace("&", "and")] = (dc["res"] == c).astype(float)
+for m in ["suburban", "rural"]:
+    Xd["metro_" + m] = (dc["School Metro Type"] == m).astype(float)
+for c in top_state[1:]:
+    Xd["st_" + c.replace(" ", "_")] = (dc["School State"] == c).astype(float)
+yd = dc["y"].values
+print("features:", Xd.shape)
 """)
 
 code(r"""
-ksc = StandardScaler(); Xkz = ksc.fit_transform(Xk.values)
-klog = LogisticRegression(max_iter=2000)
-pk = cross_val_predict(klog, Xkz, yk, cv=SKF, method="predict_proba")[:, 1]
-klog.fit(Xkz, yk)
-kgb = HistGradientBoostingClassifier(max_iter=250, learning_rate=0.08, max_leaf_nodes=31,
-                                     early_stopping=True, validation_fraction=0.1, random_state=7)
-pk_gb = cross_val_predict(kgb, Xk.values, yk, cv=SKF, method="predict_proba")[:, 1]
+dsc = StandardScaler(); Xdz = dsc.fit_transform(Xd.values)
+dlog = LogisticRegression(max_iter=2000)
+pd_lr = cross_val_predict(dlog, Xdz, yd, cv=SKF, method="predict_proba")[:, 1]
+dlog.fit(Xdz, yd)
+print(f"logistic  CV AUC {roc_auc_score(yd, pd_lr):.3f}  Brier {brier_score_loss(yd, pd_lr):.3f}")
 
-print(f"logistic (shipped)    CV AUC {roc_auc_score(yk, pk):.3f}   Brier {brier_score_loss(yk, pk):.3f}")
-print(f"gradient boosting     CV AUC {roc_auc_score(yk, pk_gb):.3f}   Brier {brier_score_loss(yk, pk_gb):.3f}")
-print(f"baseline (funded rate {yk.mean():.2f} for everyone) Brier {brier_score_loss(yk, np.full(len(yk), yk.mean())):.3f}")
-print("\nodds ratios per +1 SD on the continuous fields:")
-w = klog.coef_[0]
-for c in ["log_goal", "days", "name_words"]:
-    print(f"  {c:12s} x{math.exp(w[Xk.columns.get_loc(c)]):.3f}")
+rng = np.random.default_rng(7)
+sub = rng.choice(len(dc), size=min(250000, len(dc)), replace=False)
+dgb = HistGradientBoostingClassifier(max_iter=200, learning_rate=0.08, early_stopping=True,
+                                     validation_fraction=0.1, random_state=7)
+pd_gb = cross_val_predict(dgb, Xd.values[sub], yd[sub], cv=SKF, method="predict_proba")[:, 1]
+print(f"GBM (250k) CV AUC {roc_auc_score(yd[sub], pd_gb):.3f}  Brier {brier_score_loss(yd[sub], pd_gb):.3f}")
+print(f"base rate for everyone: Brier {brier_score_loss(yd, np.full(len(yd), yd.mean())):.3f}")
 
-qb = np.quantile(pk, np.linspace(0, 1, 11)); idx = np.digitize(pk, qb[1:-1])
+wd = dlog.coef_[0]; cols_d = list(Xd.columns)
+print("\nodds ratio per +1 SD:")
+for c in ["log_cost", "teacher_seq", "title_words", "log_essay", "free_lunch"]:
+    print(f"  {c:12s} x{math.exp(wd[cols_d.index(c)]):.3f}")
+
 print("\ncalibration (logistic, 10 bins): predicted vs observed")
-for i in range(10):
-    print(f"  pred {pk[idx==i].mean():.2f}  obs {yk[idx==i].mean():.2f}  n={int((idx==i).sum())}")
+for pr_b, ob_b, n_b in calib_bins(yd, pd_lr):
+    print(f"  pred {pr_b:.2f}  obs {ob_b:.2f}  n={n_b}")
 """)
 
 code(r"""
-gq = pd.qcut(ks["Goal"], 10, duplicates="drop")
-tbl = ks.groupby(gq, observed=True)["funded"].agg(["mean", "count"])
-print("funded rate by goal decile (real outcomes):")
+gq = pd.qcut(dc["cost"], 10, duplicates="drop")
+tbl = dc.groupby(gq, observed=True)["y"].agg(["mean", "count"])
+print("fully funded share by project cost decile (real outcomes):")
 for iv, r in tbl.iterrows():
-    print(f"  ${iv.left:>9,.0f} - ${iv.right:>9,.0f}   funded {r['mean']:.1%}   n={int(r['count']):,}")
+    print(f"  ${iv.left:>7,.0f} - ${iv.right:>8,.0f}   funded {r['mean']:.1%}   n={int(r['count']):,}")
 
-cols = list(Xk.columns)
-mu, sd = ksc.mean_, ksc.scale_
-# reference profile: June, United States, Film & Video, median title length
+print("\nby category:")
+print(dc.groupby("cat")["y"].agg(["mean", "count"]).sort_values("count", ascending=False).head(8).round(3).to_string())
+
+# reference profile (most common category / grade / resource, suburban, median teacher & free lunch)
+ref_cat = dc["cat"].value_counts().idxmax(); ref_grade = dc["grade"].value_counts().idxmax()
+ref_res = dc["res"].value_counts().idxmax(); ref_state = dc["School State"].value_counts().idxmax()
+mu_d, sd_d = dsc.mean_, dsc.scale_
+ref_vals = {"teacher_seq": float(dc["teacher_seq"].median()), "title_words": float(dc["title_words"].median()),
+            "log_essay": float(np.log1p(dc["essay_chars"].median())), "free_lunch": float(dc["free_lunch"].median())}
 fixed = 0.0
-for j, c in enumerate(cols):
-    if c in ("log_goal", "days", "name_words"):
+for j, c in enumerate(cols_d):
+    if c == "log_cost":
         continue
-    xj = 1.0 if c in ("cty_United_States", "cat_Film_and_Video") else 0.0
-    fixed += w[j] * (xj - mu[j]) / sd[j]
-def p_funded(goal, days=30, name_words=None):
-    nw = ks["name_words"].median() if name_words is None else name_words
-    x = np.array([[np.log(goal), days, nw]])
-    z = ((x - mu[:3]) / sd[:3] * w[:3]).sum() + klog.intercept_[0] + fixed
-    return float(1 / (1 + np.exp(-z)))
-for g in [200, 500, 1000, 1500, 3000, 5000, 10000]:
-    print(f"  goal ${g:>7,}  ->  P(funded) {p_funded(g):.0%}")
+    xj = ref_vals.get(c)
+    if xj is None:
+        if c.startswith("cat_"): xj = 1.0 if c == "cat_" + ref_cat.replace(" ", "_").replace(",", "").replace("&", "and") else 0.0
+        elif c.startswith("grade_"): xj = 1.0 if c == "grade_" + ref_grade.replace(" ", "_").replace("-", "_") else 0.0
+        elif c.startswith("res_"): xj = 1.0 if c == "res_" + ref_res.replace(" ", "_").replace(",", "").replace("&", "and") else 0.0
+        elif c.startswith("st_"): xj = 1.0 if c == "st_" + ref_state.replace(" ", "_") else 0.0
+        elif c.startswith("metro_"): xj = 1.0 if c == "metro_suburban" else 0.0
+        else: xj = 0.0
+    fixed += wd[j] * (xj - mu_d[j]) / sd_d[j]
+i_c = cols_d.index("log_cost")
+def p_funded(cost):
+    z = ((math.log(cost) - mu_d[i_c]) / sd_d[i_c]) * wd[i_c] + dlog.intercept_[0] + fixed
+    return float(1 / (1 + math.exp(-z)))
+print(f"\nreference profile: {ref_cat} · {ref_grade} · {ref_res} · {ref_state} · suburban")
+for g in [100, 250, 500, 750, 1000, 1500, 2000, 3000, 5000]:
+    print(f"  cost ${g:>6,}  ->  P(fully funded) {p_funded(g):.0%}")
 """)
 
 code(r"""
 fig, ax = plt.subplots(1, 2, figsize=(11, 4))
 tbl["mean"].plot.bar(ax=ax[0], color="#0d9488")
-ax[0].set_title("Funded rate by goal decile — 331,459 real campaigns")
-ax[0].set_ylabel("share funded"); ax[0].tick_params(axis="x", rotation=45, labelsize=7)
-goals = np.geomspace(100, 30000, 60)
+ax[0].set_title("Fully funded share by cost decile — 870,700 DonorsChoose projects")
+ax[0].set_ylabel("share fully funded"); ax[0].tick_params(axis="x", rotation=45, labelsize=7)
+goals = np.geomspace(100, 8000, 60)
 ax[1].plot(goals, [p_funded(g) for g in goals], color="#0d9488", lw=2)
-ax[1].set_xscale("log"); ax[1].set_xlabel("goal ($)"); ax[1].set_ylabel("P(funded)")
-ax[1].set_title("Model: reference profile (US, Film & Video, 30 days, June)")
+ax[1].set_xscale("log"); ax[1].set_xlabel("project cost ($)"); ax[1].set_ylabel("P(fully funded)")
+ax[1].set_title(f"Model: {ref_cat} · {ref_grade} · suburban")
 plt.tight_layout(); plt.show()
 
-xs = [pk[idx == i].mean() for i in range(10)]; ys = [yk[idx == i].mean() for i in range(10)]
+qb = np.quantile(pd_lr, np.linspace(0, 1, 11)); idxb = np.digitize(pd_lr, qb[1:-1])
+xs = [pd_lr[idxb == i].mean() for i in range(10)]; ys = [yd[idxb == i].mean() for i in range(10)]
 plt.figure(figsize=(4.5, 4.5)); plt.plot([0, 1], [0, 1], "--", color="grey")
 plt.plot(xs, ys, "o-", color="#0d9488")
-plt.xlabel("predicted P(funded)"); plt.ylabel("observed share"); plt.title("Calibration (5-fold OOF, logistic)")
-plt.tight_layout(); plt.show()
+plt.xlabel("predicted P(fully funded)"); plt.ylabel("observed share")
+plt.title("Calibration (5-fold OOF, logistic)"); plt.tight_layout(); plt.show()
 """)
 
 md(r"""
 ### What the funding model says — and its limits
 
-- **Smaller asks fund far more often.** Bottom goal decile (under ~$670): 55.9% funded; $670–$1.5k:
-  51%; above $40k: 15.6%. The shipped curve for the reference profile (US, Film & Video, 30 days,
-  June) reads ~67% at $200, ~58% at $850, ~48% at $3.5k, ~38% at $14k — the copilot turns that into
-  "at 40% odds the ask tops out near $X".
-- **Goal size is the strongest single field** (logistic odds ratio x0.83 per +1 SD of log goal);
-  duration and title length add a little. Category matters: Music 52.6% funded vs Technology 23.8%.
-- **Honest limits.** Kickstarter is reward-crowdfunding, not a shelter appeal: it carries no field
-  for urgency, medical need, or photos, and the audience is US-heavy. We therefore present the curve
-  as a direction (smaller asks clear more often), not a promise, and a shelter with real donation
-  history can recalibrate the same 3 coefficients in a minute.
-- **Licence trail.** `ulrikthygepedersen/kickstarter-projects` (Kaggle) is CC BY 4.0 — attribution
-  in the writeup; no non-commercial data is used anywhere in the submission.
+- **Small asks fund far more often.** Under $218: **95.1%** fully funded; $445–$513: 78.8%;
+  $981–$1,443: 65.8%; above $1,443: **52.9%**. In the shipped curve for the reference profile
+  (Literacy & Language · Grades PreK-2 · Supplies · suburban California) that reads 96% at $50,
+  71% at $600, 43% at $2,000, 18% at $6,800 — which the copilot turns into "at 40% odds the ask
+  tops out near $2,200".
+- **Cost dominates** (odds ×0.50 per +1 SD of log cost); essay length adds a little (×1.11 per SD),
+  teacher experience and school poverty add nothing once cost is controlled.
+- **Cross-domain check.** The same pipeline on Kickstarter (CC BY 4.0, 331,459 campaigns) reaches
+  logistic CV AUC 0.690 — a lower number than DonorsChoose's **0.721** (GBM ceiling 0.731, Brier
+  0.155). Donation outcome data fits the product better than reward-crowdfunding, which is why
+  DonorsChoose is the shipped model and Kickstarter is only the external check.
+- **Honest limits.** Classroom projects are not a shelter appeal: no urgency or medical-need field,
+  US schools only, and cost correlates with year (older, cheaper projects funded more). We present
+  the curve as a direction, not a promise; a shelter with its own donation history can recalibrate
+  the shipped coefficient in a minute.
+- **Licence trail.** `hanselhansel/donorschoose` (Kaggle) is CC0 public domain — no attribution
+  required, commercial use allowed; `ulrikthygepedersen/kickstarter-projects` is CC BY 4.0. No
+  non-commercial data anywhere in the submission.
 """)
 
 md(r"""
@@ -495,10 +553,10 @@ md(r"""
 
 1. **Adoption ≠ donation.** Model 1 predicts adoption speed, used here as an attention proxy for a
    pet's profile. The copilot frames its output as "profile strength", not "will be adopted".
-2. **Model 3 is real but from a different world.** Trained on 331,459 Kickstarter campaigns under a
-   CC BY 4.0 licence (the CC BY-NC-SA 2017 set was rejected). Kickstarter is reward-crowdfunding and
-   US-heavy, and has no urgency or photo field — so the goal curve is presented as a direction, not
-   a promise.
+2. **Model 3 is real donation data but from a different world.** Trained on 870,700 DonorsChoose
+   classroom projects (CC0); the Kickstarter set (CC BY 4.0, 331,459 campaigns, CV AUC 0.690) is
+   only the cross-domain check (the CC BY-NC-SA 2017 set was rejected). DonorsChoose is US schools,
+   has no urgency or medical-need field, so the goal curve is a direction, not a promise.
 3. **Photo flags do not predict appeal** (model 2) — so the product never scores photos from them.
 4. **No live donation data exists** for small rescues in the starter datasets; the synthetic log is
    for sandbox checkout flows only, and the writeup says so.
