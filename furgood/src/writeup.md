@@ -2,7 +2,7 @@
 
 **PetFinder.my · AI Fur Good** · live demo: https://royceai.com/furgood/ · candidate notebook: `furgood_donation_drivers.ipynb` · source: https://github.com/royceAIsolutions/royceAIsolutions.github.io/tree/main/furgood/src
 
-A rescuer with no marketing budget has ten minutes to write a fundraising post. Which parts of that post actually change the outcome, and by how much? Fur Good Copilot answers that with two real-data models, then builds the whole fundraiser — page, gift tiers, donor email, social posts, SMS — in the browser, at **$0 per campaign**.
+A rescuer with no marketing budget has ten minutes to write a fundraising post. Which parts of that post actually change the outcome, and by how much? Fur Good Copilot answers that with two models, then builds the whole fundraiser — page, gift tiers, donor email, social posts, SMS — in the browser, at **$0 per campaign**.
 
 ---
 
@@ -59,17 +59,27 @@ The flags carry essentially no signal (+0.03%). The coefficient directions are s
 
 **Product consequence:** the copilot does **not** score photos. It prints the base rates ("90% of high-view photos show a clear face") and says so. A model that does not work is not shipped.
 
-### 2.3 Goal sizing — how much to ask for
+### 2.3 Goal sizing — how much to ask for (documented synthetic process)
 
-**Data:** Kickstarter 2017 crowdfunding outcomes, **86,502 real campaigns**, 32.0% funded, from a public mirror (external, publicly available — allowed by the rules). Features: log goal, campaign length, description length, keyword count, US, communication flag. **5-fold CV AUC 0.633, Brier 0.208.**
+**Data:** the starter datasets contain no donation outcomes, and the obvious external candidate,
+Kickstarter 2017, was **rejected**: its licence is CC BY-NC-SA 4.0 (non-commercial) and the
+competition FAQ only permits external data that allows commercial use. Model 3 therefore runs on a
+**documented synthetic donor process** — allowed by the rules when the writeup shows how the data is
+used and how results are produced.
 
-Real funded rate by goal band: ~46% for the smallest band down to ~16% for the largest. At a reference profile the fitted model gives $300 → 49%, $1,500 → 37%, $5,000 → 29%, $10,000 → 25%.
+Every assumption is in the notebook: visits rise with urgency (+35%) and photos, conversion falls
+with goal size, gifts are log-normal around a **$52 median**; 8,000 simulated campaigns, 34.7%
+funded. A logistic fit on (goal, days, story length, photos, urgency, verified rescuer, tiers) gets
+**5-fold CV AUC 0.894, Brier 0.125** — which only says the fit recovers the assumptions written
+down. At a reference profile the curve gives $600 → ~85%, $1,500 → ~25%, $5,000 → ~2%.
 
-**Honest limitation:** Kickstarter is not a shelter. The *shape* — smaller goals are more likely to close — is the transferable part, and the UI labels the number a benchmark, not a promise. AUC 0.633 is modest; campaign length and description explain little.
+**Honest framing:** a budgeting calculator, labelled as such in the demo ("at 40% odds the ask tops
+out near $1,150"), not a forecast. A shelter with real donation history can recalibrate the seven
+coefficients from it in a minute.
 
 ### 2.4 The synthetic donation log
 
-The rules allow documented synthetic transaction logs to test checkout and sponsor flows. The sandbox uses a documented generator: gifts ~ log-normal (median $45), 12% flagged as sponsor match, urgency ×1.25. It drives the donate flow only — it is never used for scoring or forecasting.
+The sandbox donate flow uses the same donor generator as model 3, plus a 12% sponsor-match flag and a velocity rule (8 gifts/minute per session = flagged). It is a test harness for checkout and sponsor flows, not evidence about the world.
 
 ---
 
@@ -103,14 +113,14 @@ Against a benchmark expectation: 1,000 active campaign pages × a conservative 3
 | Adoption lift | 14,993 | CV AUC 0.644 | 0.500 majority / 0.573 age |
 | Adoption + text | 14,993 | CV AUC 0.674 | — |
 | Photo flags | 9,912 | CV RMSE 20.58 | 20.59 mean |
-| Goal sizing | 86,502 | CV AUC 0.633, Brier 0.208 | 0.32 base rate |
+| Goal sizing (synthetic) | 8,000 | CV AUC 0.894, Brier 0.125 | 0.35 base rate — recovers stated assumptions |
 
 ---
 
 ## 6. Limitations
 
 1. Adoption ≠ donation: model 1 predicts adoption speed, used as a profile-strength proxy.
-2. Kickstarter ≠ charity: the absolute probability is a benchmark; the goal-size shape is what transfers.
+2. Model 3 is a stated assumption, not evidence: Kickstarter 2017 was rejected for its non-commercial licence, so the goal curve comes from our documented synthetic donor process.
 3. Photo flags do not predict appeal — reported, not shipped.
-4. No real donation outcomes for small rescues exist in the starter data; the synthetic log is for flows only.
+4. No real donation outcomes exist in the starter data; the synthetic donor process is documented line by line in the notebook.
 5. The text ablation stops at +0.03 AUC; a transformer text model would cost more than the $0 budget allows.

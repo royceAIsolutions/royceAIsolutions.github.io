@@ -143,34 +143,70 @@ def fit_appeal():
 
 
 # =============================================================== 3. FUNDING
-KS_FEATS = ["log_goal", "dur_days", "log_desc", "kw_n", "us", "nocomm"]
+# Documented synthetic donor process (allowed by the rules: "synthetic data ...
+# clearly shows how the data is used and how results are produced").
+# NOTE: the Kickstarter 2017 dataset was REJECTED after the FAQ: its licence is
+# CC BY-NC-SA 4.0 (non-commercial) and the rules only allow commercial-use data.
+FUND_FEATS = ["log_goal", "days", "log_story", "photos", "urgent", "verified", "tiers"]
+
+
+def simulate_campaigns(n=8000, seed=20261231):
+    """A donor process we state out loud, calibrated to public giving benchmarks.
+
+    visits    ~ exp(log(180) + 0.018*(appeal-38) + 0.35*urgent - 0.006*(days-20)
+                    + 0.05*log(photos) + 0.15*verified)
+    convert   ~ sigmoid(-4.3 + 0.012*(appeal-38) + 0.55*urgent + 0.45*verified
+                        - 0.00022*goal + 0.06*log(story) + 0.04*tiers)
+    gifts     ~ log-normal(median $52) * (1 + 0.25*urgent)
+    funded    = raised >= goal
+    """
+    rng = np.random.default_rng(seed)
+    appeal = rng.normal(38, 14, n).clip(8, 95)
+    goal = np.exp(rng.normal(np.log(700), 0.6, n)).clip(120, 6000)
+    days = rng.integers(3, 45, n)
+    photos = rng.integers(1, 11, n)
+    story_len = np.exp(rng.normal(np.log(260), 0.7, n)).clip(60, 1800)
+    urgent = rng.binomial(1, 0.35, n)
+    tiers = rng.integers(3, 6, n)
+    verified = rng.binomial(1, 0.55, n)
+    visits = np.exp(np.log(180) + 0.018 * (appeal - 38) + 0.35 * urgent
+                    - 0.006 * (days - 20) + 0.05 * np.log(photos) + 0.15 * verified)
+    logit_p = (-4.3 + 0.012 * (appeal - 38) + 0.55 * urgent + 0.45 * verified
+               - 0.00022 * goal + 0.06 * np.log(story_len) + 0.04 * tiers)
+    conv = 1 / (1 + np.exp(-logit_p))
+    donors = rng.poisson(visits * conv)
+    gifts = np.exp(rng.normal(np.log(52), 0.75, n)) * (1 + 0.25 * urgent)
+    raised = np.array([rng.choice(gifts, size=int(k)).sum() if k else 0.0 for k in donors])
+    funded = (raised >= goal).astype(int)
+    return pd.DataFrame(dict(appeal=appeal, goal=goal, days=days, photos=photos,
+                             story_len=story_len, urgent=urgent, tiers=tiers,
+                             verified=verified, donors=donors, raised=raised, funded=funded))
 
 
 def ks_matrix(d):
     X = pd.DataFrame(index=d.index)
-    X["log_goal"] = np.log1p(d["goal"].clip(0, 1e7))
-    X["dur_days"] = ((d["deadline"] - d["created_at"]) / 86400).clip(1, 90)
-    X["log_desc"] = np.log1p(d["desc"].fillna("").str.len())
-    X["kw_n"] = d["keywords"].fillna("").apply(lambda s: len(str(s).split())).clip(0, 30)
-    X["us"] = (d["country"] == "US").astype(float)
-    X["nocomm"] = d["disable_communication"].astype(float)
+    X["log_goal"] = np.log(d["goal"].clip(50, 20000))
+    X["days"] = d["days"].astype(float)
+    X["log_story"] = np.log(d["story_len"])
+    X["photos"] = d["photos"].astype(float)
+    X["urgent"] = d["urgent"].astype(float)
+    X["verified"] = d["verified"].astype(float)
+    X["tiers"] = d["tiers"].astype(float)
     return X.astype(float)
 
 
 def fit_funding():
-    d = pd.concat([pd.read_parquet(os.path.join(DATA, "ks_train.parquet")),
-                   pd.read_parquet(os.path.join(DATA, "ks_val.parquet"))], ignore_index=True)
-    X = ks_matrix(d); y = d["final_status"].astype(int).values
+    d = simulate_campaigns()
+    X = ks_matrix(d); y = d["funded"].values
     model = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000))
     p = cross_val_predict(model, X, y, cv=SKF, method="predict_proba")[:, 1]
     auc = roc_auc_score(y, p); brier = brier_score_loss(y, p)
     model.fit(X, y)
     sc = model.named_steps["standardscaler"]; lr = model.named_steps["logisticregression"]
-    # goal-decile table (real observed funding rate)
     gq = pd.qcut(d["goal"], 8, duplicates="drop")
-    goal_table = d.groupby(gq)["final_status"].agg(["mean", "count"])
+    gt = d.groupby(gq)["funded"].agg(["mean", "count"])
     goal_table = [{"lo": float(iv.left), "hi": float(iv.right), "funded": float(r["mean"]),
-                   "n": int(r["count"])} for iv, r in goal_table.iterrows()]
+                   "n": int(r["count"])} for iv, r in gt.iterrows()]
     out = {"n": int(len(d)), "funded_rate": float(y.mean()), "cv_auc": float(auc),
            "brier": float(brier), "goal_table": goal_table,
            "coef": {k: float(v) for k, v in zip(X.columns, lr.coef_[0])},
@@ -220,9 +256,9 @@ def figs(ad, ap, fu):
     plt.tight_layout(); plt.savefig(os.path.join(FIG, "appeal_flags.png"), dpi=130); plt.close()
 
     d = fu[0]
-    ax = d.groupby(pd.qcut(d["goal"], 8, duplicates="drop"))["final_status"].mean().plot.bar(
+    ax = d.groupby(pd.qcut(d["goal"], 8, duplicates="drop"))["funded"].mean().plot.bar(
         figsize=(7, 3.5), color=teal)
-    ax.set_title("Real funded rate by goal size (86,502 campaigns, Kickstarter)", fontsize=11)
+    ax.set_title("Simulated funded rate by goal size (8,000 campaigns, documented process)", fontsize=11)
     ax.set_ylabel("share funded"); plt.xticks(rotation=45, ha="right", fontsize=8)
     plt.tight_layout(); plt.savefig(os.path.join(FIG, "funding_goal_table.png"), dpi=130); plt.close()
 
@@ -237,15 +273,15 @@ def figs(ad, ap, fu):
     plt.tight_layout(); plt.savefig(os.path.join(FIG, "funding_calibration.png"), dpi=130); plt.close()
 
 
-def goal_curve(fu_out, appeal_goal=1000, days=21, desc_len=400, kw=5, us=1):
+def goal_curve(fu_out, days=21, story_len=400, photos=4, urgent=1, verified=1, tiers=4):
     """P(funded) vs goal for a fixed campaign profile (model prediction)."""
-    mu = np.array([fu_out["scaler_mean"][k] for k in KS_FEATS])
-    sd = np.array([fu_out["scaler_scale"][k] for k in KS_FEATS])
-    w = np.array([fu_out["coef"][k] for k in KS_FEATS]); b = fu_out["intercept"]
-    goals = np.geomspace(150, 10000, 40)
+    mu = np.array([fu_out["scaler_mean"][k] for k in FUND_FEATS])
+    sd = np.array([fu_out["scaler_scale"][k] for k in FUND_FEATS])
+    w = np.array([fu_out["coef"][k] for k in FUND_FEATS]); b = fu_out["intercept"]
+    goals = np.geomspace(150, 6000, 40)
     out = []
     for g in goals:
-        x = np.array([np.log1p(g), days, np.log1p(desc_len), kw, us, 0.0])
+        x = np.array([np.log(g), days, np.log(story_len), photos, urgent, verified, tiers])
         z = ((x - mu) / sd * w).sum() + b
         out.append((float(g), float(1 / (1 + np.exp(-z)))))
     return out
@@ -260,13 +296,14 @@ def main():
         "meta": {
             "adoption": "PetFinder.my Adoption Prediction — 14,993 real profiles",
             "appeal": "PetFinder.my Pawpularity — 9,912 real photo records (negative result)",
-            "funding": "Kickstarter 2017 outcomes — 86,502 real campaigns (external public dataset)",
-            "donor_sandbox": "documented synthetic donation log for checkout/sponsor flows only",
+            "funding": "documented synthetic donor process — 8,000 campaigns (Kickstarter 2017 rejected: CC BY-NC-SA 4.0, non-commercial)",
+            "donor_sandbox": "same synthetic donor process; never used for scoring",
         },
         "metrics": {
             "adoption_cv_auc": ad[4]["cv_auc"], "adoption_text_auc": ad[4]["ablations"]["text_plus_tabular_auc"],
             "appeal_cv_rmse": ap[4]["cv_rmse"], "appeal_baseline_rmse": ap[4]["mean_baseline_rmse"],
             "funding_cv_auc": fu[4]["cv_auc"], "funding_brier": fu[4]["brier"],
+            "funding_note": "synthetic — recovers the stated assumptions, not evidence about the world",
         },
     }
     with open(os.path.join(HERE, "models.json"), "w") as fh:

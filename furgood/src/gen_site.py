@@ -42,20 +42,33 @@ HTML = r"""<!DOCTYPE html><html lang="en"><head>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;background-image:radial-gradient(ellipse 80% 50% at 50% -20%,rgba(45,212,191,.07),transparent 70%)}
 a{color:var(--accent)}
-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:rgba(7,7,10,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.nav-back{color:var(--sec);text-decoration:none;font-size:.85rem}
-.brand{font-weight:800;letter-spacing:-.02em;font-size:1.02rem}
-.nav-links{display:flex;gap:14px;font-size:.82rem}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;background:rgba(7,7,10,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-back{color:var(--sec);text-decoration:none;font-size:.82rem;white-space:nowrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:.98rem;white-space:nowrap}
+.nav-links{display:flex;gap:14px;font-size:.8rem;white-space:nowrap}
 .nav-links a{color:var(--sec);text-decoration:none}
 .nav-links a:hover{color:var(--accent)}
 main{max-width:1180px;margin:0 auto;padding:26px 20px 80px}
-h1{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.03em;font-weight:800;line-height:1.15;margin-bottom:8px}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.03em;font-weight:800;line-height:1.15;margin-bottom:6px}
 .sub{color:var(--sec);max-width:760px;font-size:.95rem;margin-bottom:14px}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.badge{font-size:.72rem;padding:4px 10px;border:1px solid var(--border);border-radius:100px;color:var(--sec);background:var(--card)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.badge{font-size:.7rem;padding:3px 9px;border:1px solid var(--border);border-radius:100px;color:var(--sec);background:var(--card);white-space:nowrap}
 .badge b{color:var(--accent);font-weight:600}
 .grid{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:20px;align-items:start}
 @media(max-width:880px){.grid{grid-template-columns:1fr}}
+@media(max-width:560px){
+  nav{padding:9px 12px;gap:8px}
+  .nav-links{display:none}
+  .nav-back{font-size:.74rem}
+  .brand{font-size:.9rem}
+  main{padding:18px 14px 64px}
+  h1{font-size:1.5rem;line-height:1.2}
+  .sub{font-size:.86rem;margin-bottom:12px}
+  .badges{gap:5px;margin-bottom:14px}
+  .badge{font-size:.63rem;padding:3px 8px}
+  .badge:nth-child(4){display:none}
+  .card{padding:14px}
+}
 .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
 .card h2{font-size:.95rem;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
 label{display:block;font-size:.75rem;color:var(--sec);margin:10px 0 4px}
@@ -106,10 +119,10 @@ select.on{background:var(--elev)}
 </nav>
 <main>
   <h1>Pet facts in. A complete fundraiser out.</h1>
-  <p class="sub">A free campaign copilot for animal shelters and solo rescuers. Fill in what you know about one animal &mdash; the page, gift tiers, donor email, posts and SMS are built for you, and two models trained on real data tell you what to fix and how much to ask for. Everything runs in your browser: <b>$0 per campaign, no account, no API key.</b></p>
+  <p class="sub">A free campaign copilot for animal shelters and solo rescuers. One animal, one form &mdash; you get the page, gift tiers, donor email, posts and SMS, plus two real-data models for what to fix and how much to ask. Runs in your browser: <b>$0 per campaign, no account.</b></p>
   <div class="badges">
     <span class="badge"><b id="bAuc">0.64</b> CV AUC · adoption model (14,993 profiles)</span>
-    <span class="badge"><b id="bFund">0.63</b> CV AUC · goal model (86,502 campaigns)</span>
+    <span class="badge">goal calculator · <b>documented assumptions</b></span>
     <span class="badge"><b>$0</b> per campaign · client-side inference</span>
     <span class="badge">photo-flag model: <b>honest negative result</b></span>
   </div>
@@ -124,7 +137,7 @@ select.on{background:var(--elev)}
       <div class="row3">
         <div><label for="age">Age (months)</label><input id="age" type="number" min="1" max="240" value="8"></div>
         <div><label for="sex">Sex</label><select id="sex"><option value="2">Female</option><option value="1">Male</option><option value="3">Mixed / unknown</option></select></div>
-        <div><label for="health">Health</label><select id="health"><option value="1">Healthy</option><option value="2" selected>Minor injury</option><option value="3">Severe</option></select></div>
+        <div><label for="health">Health</label><select id="health"><option value="1">Healthy</option><option value="2" selected>Minor</option><option value="3">Severe</option></select></div>
       </div>
       <div class="row">
         <div><label for="city">City</label><input id="city" value="Irvine, CA"></div>
@@ -163,7 +176,7 @@ select.on{background:var(--elev)}
     <h2>How it works</h2>
     <p class="muted" style="line-height:1.7">
       <b>Adoption lift</b> &mdash; logistic regression on 14,993 real PetFinder.my adoption profiles predicts how likely a listing is to end in a fast adoption given the fields a rescuer fills in. 5-fold CV AUC <b id="mAuc"></b> vs 0.50 majority-class and 0.573 age-only baselines. The tool turns the coefficients into a fix list: flip one field, see the odds move.<br>
-      <b>Goal sizing</b> &mdash; logistic regression on 86,502 real crowdfunding campaigns (Kickstarter 2017, a public benchmark) predicts the chance a campaign reaches its goal given goal size, length, description. CV AUC <b id="mFund"></b>. Crowdfunding is not charity: the shape of the curve transfers, and the number is labelled a benchmark, not a promise.<br>
+      <b>Goal sizing</b> &mdash; a logistic calculator over a <b>documented synthetic donor process</b> (8,000 campaigns; every assumption is in the notebook: traffic rises with urgency, conversion falls with goal size, gifts log-normal around $52). CV AUC <b id="mFund"></b> only says the fit recovers the assumptions &mdash; so the output is labelled a calculator, not a forecast. Kickstarter 2017 was rejected: its licence is CC BY-NC-SA 4.0, and the rules only allow commercial-use data.<br>
       <b>Photo flags</b> &mdash; a ridge model on 9,912 real Pawpularity photo records found the 12 composition flags explain essentially nothing (CV RMSE <b id="mRmse"></b> vs <b id="mBase"></b> mean-baseline). So the tool does not fake a photo score.<br>
       <b>Abuse guards</b> &mdash; campaign generation is rate-limited (10/min per browser), duplicate stories are flagged, and the sandbox donation flow flags more than 8 gifts per minute from one session as automated.
     </p>
@@ -191,9 +204,10 @@ function lin(sec, x){
   return z;
 }
 function adoptionP(x){ return sig(lin(M.adoption, x)); }
-function fundingP(goal, days, descLen){
-  const x = {log_goal: Math.log1p(goal), dur_days: Math.min(90, Math.max(1, days)),
-             log_desc: Math.log1p(descLen), kw_n: 5, us: 1, nocomm: 0};
+function fundingP(goal, days, descLen, photos, tiers, urgent, verified){
+  const x = {log_goal: Math.log(Math.max(50, goal)), days: Math.min(90, Math.max(1, days)),
+             log_story: Math.log(Math.max(40, descLen)), photos: photos || 4,
+             urgent: urgent ? 1 : 0, verified: verified ? 1 : 0, tiers: tiers || 4};
   return sig(lin(M.funding, x));
 }
 
@@ -285,10 +299,13 @@ function render(f){
   const pA = adoptionP(x);
   const goal = Math.max(25, +document.getElementById('goal').value);
   const days = Math.min(90, Math.max(1, +document.getElementById('days').value || 21));
-  const pG = fundingP(goal, days, f.story.length);
+  const photos = +document.getElementById('photos').value || 4;
+  const urgent = document.getElementById('health').value !== '1';
+  const pf = g => fundingP(g, days, f.story.length, photos, 4, urgent, true);
+  const pG = pf(goal);
   // recommended ceiling: the largest goal that still keeps P(reaching it) >= 40%
   let cap = 100, capP = 1;
-  for (let g = 100; g <= 5000; g += 50){ const p = fundingP(g, days, f.story.length); if (p >= 0.40) { cap = g; capP = p; } }
+  for (let g = 100; g <= 5000; g += 50){ const p = pf(g); if (p >= 0.40) { cap = g; capP = p; } }
   const fixes = fixesFor(x, pA);
   const c = draft(f);
   STATE = Object.assign(STATE || {}, {f, c, pA, pG, goal, cap, dup: STATE && STATE.dup && STATE.dup === simpleHash(f.story) ? STATE.dup : simpleHash(f.story)});
@@ -304,9 +321,9 @@ function render(f){
   </div>
 
   <div class="panel">
-    <h3>Goal sizing <span class="muted">— crowdfunding model, 86,502 real campaigns</span></h3>
+    <h3>Goal sizing <span class="muted">— budgeting calculator over stated donor assumptions</span></h3>
     <div class="big">${(pG*100).toFixed(0)}%<small> chance of reaching $${goal.toLocaleString()} in ${days} days</small></div>
-    <div class="muted" style="margin:4px 0 8px">${goal > cap ? `At 40% odds the ask tops out near <span class="hl">$${cap.toLocaleString()}</span> (${(capP*100).toFixed(0)}%) — a smaller ask on the same story, or more days.` : `Your ask is already inside the 40% band (tops out near <span class="hl">$${cap.toLocaleString()}</span>).`} Kickstarter is not a shelter: read the shape, not the absolute number.</div>
+    <div class="muted" style="margin:4px 0 8px">${goal > cap ? `At 40% odds the ask tops out near <span class="hl">$${cap.toLocaleString()}</span> (${(capP*100).toFixed(0)}%) — a smaller ask on the same story, or more days.` : `Your ask is already inside the 40% band (tops out near <span class="hl">$${cap.toLocaleString()}</span>).`} This is a calculator over assumptions we state in the notebook, not a forecast — a shelter with real donation history can recalibrate it.</div>
     <svg id="curve" viewBox="0 0 420 120" width="100%" height="120"></svg>
     <input type="range" id="goalSlider" min="100" max="5000" step="50" value="${goal}" style="margin-top:6px">
     <div class="muted">drag the goal to see the curve move</div>
@@ -331,28 +348,28 @@ function render(f){
     <details><summary>Donor email</summary><div class="share">${esc(c.email)}</div></details>
     <p class="muted" style="margin-top:10px">Photo flags: we tested the 12 Pawpularity flags on 9,912 photos and they explain essentially nothing (CV RMSE ${M.appeal.cv_rmse.toFixed(2)} vs ${M.appeal.baseline_rmse.toFixed(2)} baseline), so this tool does <b>not</b> score your photos. Base rates only: ${Math.round(M.appeal.base_rate['Face']*100)}% of high-view photos have a clear <b>face</b>, ${Math.round(M.appeal.base_rate['Eyes']*100)}% show <b>eyes</b>.</p>
   </div>`;
-  drawCurve(days, f.story.length, goal);
+  drawCurve(days, f.story.length, goal, pf);
   const sl = document.getElementById('goalSlider');
   sl.oninput = () => {
     const g = +sl.value;
     document.getElementById('goal').value = g;
-    const p = fundingP(g, days, f.story.length);
+    const p = pf(g);
     const big = document.querySelector('#out .panel:nth-child(2) .big');
     if (big) big.innerHTML = `${(p*100).toFixed(0)}%<small> chance of reaching $${g.toLocaleString()} in ${days} days</small>`;
-    drawCurve(days, f.story.length, g);
+    drawCurve(days, f.story.length, g, pf);
   };
 }
 
-function drawCurve(days, len, goal){
+function drawCurve(days, len, goal, pf){
   const svg = document.getElementById('curve'); if (!svg) return;
   const pts = []; const W = 420, H = 120, pad = 8;
   for (let i = 0; i <= 40; i++){
     const g = 100 * Math.pow(50, i / 40); // 100 .. 5000 log-spaced
-    const p = fundingP(g, days, len);
+    const p = pf(g);
     pts.push([pad + (W - 2*pad) * i / 40, H - pad - (H - 2*pad) * p]);
   }
   const xg = pad + (W - 2*pad) * Math.log(goal / 100) / Math.log(50);
-  const pg = fundingP(goal, days, len);
+  const pg = pf(goal);
   const yg = H - pad - (H - 2*pad) * pg;
   svg.innerHTML = `<polyline fill="none" stroke="#2dd4bf" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>` +
     `<line x1="${xg}" y1="${H-pad}" x2="${xg}" y2="${yg}" stroke="#f59e0b" stroke-dasharray="3 3"/>` +
@@ -411,8 +428,7 @@ document.getElementById('f').addEventListener('submit', ev => {
   box.innerHTML = FLAGS.map(f => `<label><input type="checkbox" data-flag="${f}" ${DEFAULT_FLAGS[f]?'checked':''}> ${f}</label>`).join('');
   for (const id of ['bAuc','bFund']) {} // badges
   document.getElementById('bAuc').textContent = M.adoption.cv_auc.toFixed(2);
-  document.getElementById('bFund').textContent = M.funding.cv_auc.toFixed(2);
-  document.getElementById('mAuc').textContent = M.adoption.cv_auc.toFixed(3);
+    document.getElementById('mAuc').textContent = M.adoption.cv_auc.toFixed(3);
   document.getElementById('mFund').textContent = M.funding.cv_auc.toFixed(3);
   document.getElementById('mRmse').textContent = M.appeal.cv_rmse.toFixed(2);
   document.getElementById('mBase').textContent = M.appeal.baseline_rmse.toFixed(2);

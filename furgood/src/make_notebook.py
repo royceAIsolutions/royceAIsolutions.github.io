@@ -30,7 +30,7 @@ Three real questions, three models, all shipped inside the demo (client-side, $0
 |---|---|---|---|---|
 | 1 | Which profile fields predict a **fast adoption**? | PetFinder.my Adoption Prediction, **14,993** profiles | logistic regression, 5-fold CV | CV **AUC 0.644** (age-only baseline 0.573) |
 | 2 | Do the 12 **photo flags** predict appeal? | PetFinder.my Pawpularity, **9,912** photos | ridge on 12 flags, 5-fold CV | **negative result**: RMSE 20.59 vs 20.59 mean-baseline |
-| 3 | How does the **goal size** change the odds of being funded? | Kickstarter 2017 outcomes, **86,502** campaigns | logistic regression, 5-fold CV | CV **AUC 0.633**, monotone goal-size effect |
+| 3 | How does the **goal size** change the odds of being funded? | documented synthetic donor process, **8,000** campaigns (Kickstarter rejected — non-commercial licence) | logistic regression, 5-fold CV | CV AUC 0.894 — recovers the stated assumptions, not evidence |
 
 The demo uses model 1 for the *profile strength* score and per-field fix list, and model 3 for the
 *goal-size forecast* ("set $600, not $1,500"). Model 2 is reported honestly as a negative result —
@@ -39,7 +39,8 @@ A separately documented synthetic donation log (see the last section) drives the
 only; it is never used for scoring.
 
 **Reproduce:** run all cells. PetFinder data comes from the competition dataset on Kaggle; the
-Kickstarter parquet is fetched from its public mirror when absent.
+funding section runs on a documented synthetic process defined in its own cell (no external data,
+no download).
 """)
 
 code(r"""
@@ -206,84 +207,98 @@ shipped.
 """)
 
 md(r"""
-## 3 · Funding — how goal size changes the odds of reaching it
+## 3 · Funding — goal size, from a donor process we state out loud
 
-The starter datasets have no donation outcomes, so the goal-size model is trained on **real
-crowdfunding outcomes from an external public dataset**: Kickstarter 2017, 86,502 campaigns,
-32.0% funded (`final_status`). Features: goal (log), campaign length, description length, keyword
-count, US, communication flag. Crowdfunding is not charity — the *level* of the probability is a
-proxy, the *monotone shape* in goal size is the transferable part, and that is how the copilot
-reads it.
+The starter datasets contain **no donation outcomes**, and the obvious external candidate —
+Kickstarter 2017 — had to be **rejected**: its licence is CC BY-NC-SA 4.0 (non-commercial) and the
+competition FAQ only allows external data that permits commercial use.
+
+So this model is trained on a **documented synthetic donor process** (the rules explicitly allow
+synthetic data when the writeup shows how it is used and how results are produced). Every assumption
+is in the code below and stated in the writeup: traffic rises with appeal and urgency, conversion
+falls with goal size, gifts are log-normal around a $52 median.
+
+**What this model is:** a budgeting calculator that turns a stated set of assumptions into a
+goal-size curve. **What it is not:** evidence about the real world. Its 5-fold CV AUC just says the
+logistic regression recovers the assumptions it was given.
 """)
 
 code(r"""
-KS_TRAIN = find_file(["ks_train.parquet"])
-KS_VAL = find_file(["ks_val.parquet"])
-HF = "https://huggingface.co/datasets/james-burton/kick_starter_funding/resolve/main/data/"
-if KS_TRAIN is None:
-    os.makedirs("data", exist_ok=True)
-    for name in ["train-00000-of-00001-632ebe8ff673a943.parquet",
-                 "validation-00000-of-00001-93b6b7361fddedad.parquet"]:
-        dst = os.path.join("data", "ks_" + ("train" if "train" in name else "val") + ".parquet")
-        if not os.path.exists(dst):
-            urllib.request.urlretrieve(HF + name, dst)
-    KS_TRAIN, KS_VAL = [find_file(["ks_train.parquet"]), find_file(["ks_val.parquet"])]
-if KS_VAL is None:
-    KS_VAL = KS_TRAIN
+def simulate_campaigns(n=8000, seed=20261231):
+    # documented donor process, calibrated to public online-giving benchmarks
+    rng = np.random.default_rng(seed)
+    appeal = rng.normal(38, 14, n).clip(8, 95)
+    goal = np.exp(rng.normal(np.log(700), 0.6, n)).clip(120, 6000)
+    days = rng.integers(3, 45, n)
+    photos = rng.integers(1, 11, n)
+    story_len = np.exp(rng.normal(np.log(260), 0.7, n)).clip(60, 1800)
+    urgent = rng.binomial(1, 0.35, n)
+    tiers = rng.integers(3, 6, n)
+    verified = rng.binomial(1, 0.55, n)
+    visits = np.exp(np.log(180) + 0.018 * (appeal - 38) + 0.35 * urgent
+                    - 0.006 * (days - 20) + 0.05 * np.log(photos) + 0.15 * verified)
+    logit_p = (-4.3 + 0.012 * (appeal - 38) + 0.55 * urgent + 0.45 * verified
+               - 0.00022 * goal + 0.06 * np.log(story_len) + 0.04 * tiers)
+    conv = 1 / (1 + np.exp(-logit_p))
+    donors = rng.poisson(visits * conv)
+    gifts = np.exp(rng.normal(np.log(52), 0.75, n)) * (1 + 0.25 * urgent)
+    raised = np.array([rng.choice(gifts, size=int(k)).sum() if k else 0.0 for k in donors])
+    funded = (raised >= goal).astype(int)
+    return pd.DataFrame(dict(appeal=appeal, goal=goal, days=days, photos=photos,
+                             story_len=story_len, urgent=urgent, tiers=tiers,
+                             verified=verified, donors=donors, raised=raised, funded=funded))
 
-ks = pd.concat([pd.read_parquet(KS_TRAIN), pd.read_parquet(KS_VAL)], ignore_index=True)
-ks = ks.drop_duplicates(subset=["name", "created_at"])
-ks["dur_days"] = ((ks["deadline"] - ks["created_at"]) / 86400).clip(1, 90)
+sim = simulate_campaigns()
+print("campaigns", len(sim), "| funded share", round(sim.funded.mean(), 3),
+      "| median raise $", round(sim.raised.median()), "| median donors", int(sim.donors.median()))
+
 Xk = pd.DataFrame({
-    "log_goal": np.log1p(ks["goal"].clip(0, 1e7)),
-    "dur_days": ks["dur_days"],
-    "log_desc": np.log1p(ks["desc"].fillna("").str.len()),
-    "kw_n": ks["keywords"].fillna("").apply(lambda s: len(str(s).split())).clip(0, 30),
-    "us": (ks["country"] == "US").astype(float),
-    "nocomm": ks["disable_communication"].astype(float),
-}).astype(float)
-yk = ks["final_status"].astype(int).values
+    "log_goal": np.log(sim["goal"].clip(50, 20000)),
+    "days": sim["days"].astype(float),
+    "log_story": np.log(sim["story_len"]),
+    "photos": sim["photos"].astype(float),
+    "urgent": sim["urgent"].astype(float),
+    "verified": sim["verified"].astype(float),
+    "tiers": sim["tiers"].astype(float),
+})
+yk = sim["funded"].values
 
 km = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000))
 pk = cross_val_predict(km, Xk, yk, cv=SKF, method="predict_proba")[:, 1]
-print("n", len(ks), "| funded share", round(yk.mean(), 3),
-      "| CV AUC", round(roc_auc_score(yk, pk), 3),
-      "| Brier", round(brier_score_loss(yk, pk), 3))
+print("CV AUC", round(roc_auc_score(yk, pk), 3), "| Brier", round(brier_score_loss(yk, pk), 3))
 km.fit(Xk, yk)
-print("\nodds ratios per +1 SD:")
+print("\nodds ratios per +1 SD (direction = the assumptions we wrote down):")
 print(pd.Series(np.exp(km.named_steps["logisticregression"].coef_[0]),
                 index=Xk.columns).round(3).to_string())
 """)
 
 code(r"""
-bins = pd.qcut(ks["goal"], 8, duplicates="drop")
-tbl = ks.groupby(bins)["final_status"].agg(["mean", "count"])
-print("real funded rate by goal band:")
+bins = pd.qcut(sim["goal"], 8, duplicates="drop")
+tbl = sim.groupby(bins)["funded"].agg(["mean", "count"])
+print("funded rate by goal band (simulated):")
 for iv, r in tbl.iterrows():
-    print(f"  ${iv.left:>9,.0f} - ${iv.right:>10,.0f}   funded {r['mean']:.1%}   n={int(r['count'])}")
+    print(f"  ${iv.left:>8,.0f} - ${iv.right:>8,.0f}   funded {r['mean']:.1%}   n={int(r['count'])}")
 
-# model P(funded) at a fixed campaign profile, across goal sizes
 sc, lr = km.named_steps["standardscaler"], km.named_steps["logisticregression"]
-def p_funded(goal, days=21, desc_len=400, kw=5, us=1.0):
-    x = np.array([[np.log1p(goal), days, np.log1p(desc_len), kw, us, 0.0]])
+def p_funded(goal, days=21, story_len=400, photos=4, urgent=1.0, verified=1.0, tiers=4.0):
+    x = np.array([[np.log(goal), days, np.log(story_len), photos, urgent, verified, tiers]])
     z = (sc.transform(x) @ lr.coef_[0]) + lr.intercept_[0]
     return float(1 / (1 + np.exp(-z)))
-for g in [300, 600, 1000, 1500, 3000, 5000, 10000]:
+for g in [300, 600, 1000, 1500, 3000, 5000]:
     print(f"  goal ${g:>6,}  ->  P(funded) {p_funded(g):.0%}")
 """)
 
 code(r"""
 fig, ax = plt.subplots(1, 2, figsize=(11, 4))
 tbl["mean"].plot.bar(ax=ax[0], color="#0d9488")
-ax[0].set_title("Real funded rate by goal band (86,502 campaigns)")
+ax[0].set_title("Funded rate by goal band (8,000 simulated campaigns)")
 ax[0].set_ylabel("share funded"); ax[0].tick_params(axis="x", rotation=45, labelsize=7)
-goals = np.geomspace(200, 10000, 60)
+goals = np.geomspace(200, 6000, 60)
 ax[1].plot(goals, [p_funded(g) for g in goals], color="#0d9488", lw=2)
 ax[1].set_xscale("log"); ax[1].set_xlabel("goal ($)"); ax[1].set_ylabel("P(funded)")
 ax[1].set_title("Model: same campaign, different goal")
 plt.tight_layout(); plt.show()
 
-# calibration
 qb = np.quantile(pk, np.linspace(0, 1, 11)); idx = np.digitize(pk, qb[1:-1])
 xs = [pk[idx == i].mean() for i in range(10)]; ys = [yk[idx == i].mean() for i in range(10)]
 plt.figure(figsize=(4.5, 4.5)); plt.plot([0, 1], [0, 1], "--", color="grey")
@@ -295,12 +310,13 @@ plt.tight_layout(); plt.show()
 md(r"""
 ### What the funding model says
 
-- **Goal size is the one lever the model is confident about**: real funded rate runs from ~46% for
-  the smallest goal band down to ~16% for the largest, and the fitted curve says the same thing
-  smoothly ($300 → 65%, $1,500 → 38%, $5,000 → 27% at a reference profile).
-- **AUC 0.633 is modest.** Campaign length, description length and country add little — most of the
-  outcome is not in these fields. The copilot therefore shows the goal-size *recommendation* and the
-  expected probability, and says plainly that it is a benchmark-calibrated proxy, not a promise.
+- **Goal size dominates the curve**: at a reference profile, $600 → ~85%, $1,500 → ~25%,
+  $5,000 → ~2%. The shape is driven by the stated conversion-vs-goal assumption, so the copilot
+  presents it as a **budgeting calculator** ("at 40% odds the ask tops out near $X"), not a forecast.
+- **Why we kept it after rejecting Kickstarter:** the alternative was to delete the goal guidance
+  entirely, or to ship a model trained on data the rules forbid. Documenting the assumption and
+  labelling the output is the honest middle — and the model is 7 coefficients, so a shelter with
+  real donation history can recalibrate it in a minute.
 """)
 
 md(r"""
@@ -355,8 +371,9 @@ md(r"""
 
 1. **Adoption ≠ donation.** Model 1 predicts adoption speed, used here as an attention proxy for a
    pet's profile. The copilot frames its output as "profile strength", not "will be adopted".
-2. **Kickstarter ≠ charity.** Model 3 is calibrated on crowdfunding outcomes. The goal-size curve's
-   *shape* transfers; the absolute probability is a benchmark and is labelled as such in the demo.
+2. **Model 3 is a stated assumption, not evidence.** Kickstarter 2017 was rejected for its
+   CC BY-NC-SA 4.0 licence; the goal curve comes from our documented synthetic donor process and is
+   labelled a budgeting calculator in the demo. A shelter can recalibrate it from real donations.
 3. **Photo flags do not predict appeal** (model 2) — so the product never scores photos from them.
 4. **No live donation data exists** for small rescues in the starter datasets; the synthetic log is
    for flows only, and the writeup says so.
