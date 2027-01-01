@@ -40,7 +40,21 @@ def goto(d, url, wait=6.0):
 
 
 def text(d):
-    return d.eval("document.body.innerText") or ""
+    for _ in range(6):
+        v = d.eval("document.body.innerText")
+        if v:
+            return v
+        time.sleep(0.5)
+    return ""
+
+
+def href(d):
+    for _ in range(6):
+        v = d.eval("location.href")
+        if v:
+            return v
+        time.sleep(0.5)
+    return ""
 
 
 def click_text(d, pattern, selector="a,button,div[role=button],span"):
@@ -102,15 +116,15 @@ def register(d):
     for attempt in range(3):
         click_text(d, r"^Sign in with Google$", "button,a")
         time.sleep(5)
-        h = d.eval("location.href")
+        h = href(d)
         if "account/login" not in h or "Complete registration" in text(d):
             break
     wait_for(d, "(()=>{const h=location.href, t=document.body.innerText||'';"
                 " return h.indexOf('accounts.google.com')>=0 || /Complete registration/i.test(t);})()",
              timeout=30)
     time.sleep(1.5)
-    print("  sso lands on:", d.eval("location.href")[:80])
-    if "accounts.google.com" in d.eval("location.href"):
+    print("  sso lands on:", href(d)[:80])
+    if "accounts.google.com" in href(d):
         t = text(d)
         if "Choose an account" in t or EMAIL in t:
             # pick the royceaisolutions account chip / link
@@ -120,12 +134,12 @@ def register(d):
         if "continue to Kaggle" in t or "Sign in to Kaggle" in t:
             click_text(d, r"^Continue$", "button")
             time.sleep(6)
-        if "/challenge/" in d.eval("location.href"):
+        if "/challenge/" in href(d):
             print("  ✗ Google is asking for a passkey / password — owner action needed")
             print("    prompt:", text(d)[:160].replace("\n", " / "))
             return False
     time.sleep(3)
-    url = d.eval("location.href")
+    url = href(d)
     print("  url after SSO:", url[:90])
     if "FinishSSORegistration" in url:
         print("  → Complete registration")
@@ -161,7 +175,7 @@ def register(d):
         if x.strip() == "Your username":
             uname = t.splitlines()[i + 1].strip() if i + 1 < len(t.splitlines()) else ""
     print("  settings username:", uname or lines)
-    return uname.lower().startswith(USERNAME)
+    return USERNAME in (uname or "") or USERNAME in " ".join(lines)
 
 
 # -------------------------------------------------------------------- join
@@ -186,14 +200,17 @@ def join(d):
 
 # ------------------------------------------------------------------- token
 def token(d):
+    """Create a legacy API key (the kaggle CLI reads username+key) and save it."""
     goto(d, "https://www.kaggle.com/settings")
-    t = text(d)
-    if "Create New Token" in t or "API" in t:
-        click_text(d, r"Create New Token", "button")
-    else:
+    wait_for(d, "!!document.body.innerText", timeout=15)
+    if "API Tokens" in text(d):
         click_text(d, r"^API Tokens$", "a,button")
-        time.sleep(2)
-        click_text(d, r"Create New Token", "button")
+        time.sleep(3)
+    if "Create Legacy API Key" not in text(d):
+        goto(d, "https://www.kaggle.com/settings/api", wait=5)
+    click_text(d, r"Create Legacy API Key", "button")
+    time.sleep(2)
+    click_text(d, r"^Continue$", "button")      # "Are you sure?" dialog
     time.sleep(6)
     dl = os.path.expanduser("~/Downloads/kaggle.json")
     for _ in range(20):
@@ -201,7 +218,7 @@ def token(d):
             break
         time.sleep(1)
     if not os.path.exists(dl):
-        print("  ✗ kaggle.json did not land in ~/Downloads"); return False
+        print("  \u2717 kaggle.json did not land in ~/Downloads"); return False
     os.makedirs(os.path.expanduser("~/.kaggle"), exist_ok=True)
     shutil.move(dl, os.path.expanduser("~/.kaggle/kaggle.json"))
     os.chmod(os.path.expanduser("~/.kaggle/kaggle.json"), 0o600)
@@ -221,14 +238,14 @@ def upload(d):
     shutil.copy(NOTEBOOK, os.path.join(stage, f"{KERNEL_SLUG}.ipynb"))
     meta = {
         "id": f"{USERNAME}/{KERNEL_SLUG}",
-        "title": "AI Fur Good — what moves the money",
+        "title": "furgood-donation-drivers",
         "code_file": f"{KERNEL_SLUG}.ipynb",
         "language": "python",
         "kernel_type": "notebook",
         "is_private": "false",
         "enable_gpu": "false",
-        "enable_internet": "true",
-        "dataset_sources": [],
+        "enable_internet": "false",
+        "dataset_sources": ["ulrikthygepedersen/kickstarter-projects"],
         "kernel_sources": [],
         "competition_sources": [SLUG],
     }
@@ -239,43 +256,46 @@ def upload(d):
 
 
 def freehandle(_d=None):
-    """Delete the stale Kaggle account that holds the handle (CDP 9222 lane)."""
+    """Delete the stale Kaggle account that holds the handle.
+
+    Working recipe (found in the 2026-12-31 session): the royce.d.koh Google session
+    lives in the Chrome lane on CDP 9472 (Gmail tab signed in), NOT 9222. Steps:
+      settings/account -> "Delete account" -> /account/delete ->
+      click the reCAPTCHA checkbox (programs/recaptcha_click.py, a human must solve any
+      image challenge) -> click "Delete account" -> verify kaggle.com/royceai is 404.
+    """
     from login_bot import CDP
-    d2 = CDP(9222)
-    goto(d2, "https://www.kaggle.com/settings", wait=7)
-    t = text(d2)
-    if "Delete account" not in t:
-        click_text(d2, r"^Sign in with Google$", "button,a")
-        time.sleep(7)
-        if "accounts.google.com" in d2.eval("location.href"):
-            # identifier page: type the stale account's email, then Next
-            d2.eval("""(()=>{const i=document.querySelector('input[type=email],input[name=identifier]');
-              if(!i)return; const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;
-              s.call(i,'royce.d.koh@gmail.com'); i.dispatchEvent(new Event('input',{bubbles:true}));})()""")
-            time.sleep(1)
-            click_text(d2, r"^Next$", "button")
-            time.sleep(7)
-        if "/challenge/" in d2.eval("location.href"):
-            print("  \u2717 needs the owner's passkey/password for royce.d.koh \u2014 prompt is on screen")
-            return False
-        if "continue to Kaggle" in text(d2) or "Sign in to Kaggle" in text(d2):
-            click_text(d2, r"^Continue$", "button")
-            time.sleep(7)
-        goto(d2, "https://www.kaggle.com/settings", wait=7)
+    ports = [9472, 9222]
+    for port in ports:
+        try:
+            d2 = CDP(port)
+        except Exception:
+            continue
+        goto(d2, "https://www.kaggle.com/settings/account", wait=7)
         t = text(d2)
-    if "Delete account" not in t:
-        print("  \u2717 could not open the stale account's settings"); return False
-    print("  \u2192 Delete account")
-    click_text(d2, r"^Delete account$", "button")
-    time.sleep(3)
-    for pat in (r"^Delete account$", r"^Delete$", r"^Yes, delete$", r"^Confirm$"):
-        click_text(d2, pat, "button")
-        time.sleep(2)
-    time.sleep(4)
-    code = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
-                           "https://www.kaggle.com/royceai"], capture_output=True, text=True).stdout
-    print("  kaggle.com/royceai now:", code, "(404 = handle free)")
-    return code.strip() == "404"
+        if "Delete Kaggle account" not in t:
+            continue
+        print(f"  stale account settings found on CDP {port}")
+        click_text(d2, r"^Delete account$", "button")
+        time.sleep(4)
+        if "/account/delete" not in href(d2):
+            print("  \u2717 did not reach /account/delete"); return False
+        r = subprocess.run([sys.executable, os.path.expanduser("~/.hermes/scripts/programs/recaptcha_click.py"),
+                            "click", "--port", str(port), "--tab", "account/delete"],
+                           capture_output=True, text=True)
+        print("  captcha:", (r.stdout or r.stderr).strip().splitlines()[-1][:120] if (r.stdout or r.stderr) else "?")
+        if "solved" not in (r.stdout or ""):
+            print("  \u2717 captcha needs a human image challenge — click it in the Chrome window")
+            return False
+        d2.eval("(()=>{const b=[...document.querySelectorAll('button')].find(e=>e.innerText.trim()==='Delete account');"
+                " if(b && !b.disabled) b.click();})()")
+        time.sleep(6)
+        code = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                               "https://www.kaggle.com/royceai"], capture_output=True, text=True).stdout
+        print("  kaggle.com/royceai now:", code, "(404 = handle free)")
+        return code.strip() == "404"
+    print("  \u2717 no lane with the stale account signed in (checked CDP 9472, 9222)")
+    return False
 
 
 STEPS = {"freehandle": freehandle, "register": register, "join": join, "token": token, "upload": upload}

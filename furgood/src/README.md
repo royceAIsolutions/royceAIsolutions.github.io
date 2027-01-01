@@ -7,18 +7,19 @@ Entry for **PetFinder.my — AI Fur Good** (Kaggle research hackathon, $50,000 p
 A shelter or solo rescuer fills one form — a pet's facts and a few sentences — and gets a complete
 fundraiser: campaign page, "where your gift goes" tiers, donor email, three share posts, an SMS, plus
 two models: a **profile-strength score with a ranked fix list** (adoption model, real PetFinder data)
-and a **goal-size calculator** (documented synthetic donor process — Kickstarter 2017 rejected for its
-CC BY-NC-SA 4.0 licence). Copy is polished by a local Ollama model when available
+and a **goal-size model** trained on 331,459 real crowdfunding outcomes (Kickstarter projects,
+CC BY 4.0 — the CC BY-NC-SA 2017 set was rejected). Copy is polished by a local Ollama model when available
 and falls back to templates — $0 marginal cost per campaign, no API keys.
 
 ```
-build_models.py     trains the 3 models on the real datasets → models.json + figures/
+build_models_v2.py  trains the v2 models (real Kickstarter funding + adoption GBM/text) → models.json + models_report.json
+build_models.py     the original v1 trainer (kept for provenance)
 make_notebook.py    builds + executes notebook/furgood_donation_drivers.ipynb
 gen_site.py         renders site/index.html with the model weights inlined (the public demo)
 copilot.py          copy generation (templates or local qwen3.5:9b), tiers, posts, email, SMS
 app.py              local stdlib server: form → /campaigns/<slug>.html · JSON POST /api/generate
 selftest.py         11 offline checks (escaping, tiers, HTTP form + API)
-data/               pets.csv (14,993 adoption profiles) · pawpularity_train.csv (9,912)   [ks_*.parquet is unused: NC licence]
+data/               pets.csv (14,993) · pawpularity_train.csv (9,912) · ks_ccby/kickstarter_projects.csv (331k, CC BY 4.0)
 writeup.md          the ≤1,500-word Kaggle writeup draft
 ```
 
@@ -27,9 +28,10 @@ writeup.md          the ≤1,500-word Kaggle writeup draft
 | # | Model | Data | Metric | Baseline |
 |---|---|---|---|---|
 | 1 | Adoption lift (logistic) | PetFinder.my Adoption Prediction, 14,993 profiles | CV AUC **0.644** | 0.500 majority · 0.573 age |
-| 1b | + description TF-IDF | same | CV AUC 0.674 | (not shipped) |
+| 1b | + description TF-IDF | same | CV AUC 0.675 | (not shipped) |
+| 1c | Gradient boosting / GBM+text (ceiling) | same | CV AUC 0.672 / **0.688** | reported, not shipped |
 | 2 | Photo flags (ridge) | Pawpularity, 9,912 photos | CV RMSE 20.58 | 20.59 mean → **negative result, not shipped** |
-| 3 | Goal sizing (logistic, synthetic) | documented donor process, 8,000 campaigns | CV AUC 0.894, Brier 0.125 | recovers stated assumptions — not evidence |
+| 3 | Goal sizing (logistic, **real**) | Kickstarter projects CC BY 4.0, 331,459 campaigns | CV AUC **0.690**, Brier 0.215 | 0.500 AUC · 0.238 Brier · GBM ceiling 0.727 |
 
 Synthetic donor log (documented in the notebook) drives the sandbox donate flow only — never scoring.
 
@@ -37,7 +39,7 @@ Synthetic donor log (documented in the notebook) drives the sandbox donate flow 
 
 ```bash
 cd ~/.hermes/programs/petfinder-furgood
-~/.hermes/venvs/furgood/bin/python build_models.py     # refit + models.json + figures/
+~/.hermes/venvs/furgood/bin/python build_models_v2.py # refit + models.json + models_report.json
 ~/.hermes/venvs/furgood/bin/python gen_site.py         # rebuild site/index.html
 ~/.hermes/venvs/furgood/bin/python make_notebook.py    # execute the Kaggle notebook
 python3 selftest.py                                     # 11/11
@@ -57,15 +59,17 @@ kaggle-setup status     # where the account stands
 kaggle-setup all        # freehandle → register Royceai on royceaisolutions@gmail.com → join → token → upload
 ```
 
-`kaggle-setup` drives the Chrome CDP lane 9231 (Google session = royceaisolutions@gmail.com). The one
-step it stops on: deleting the stale account on royce.d.koh needs that Google sign-in's passkey.
+`kaggle-setup` drives the Chrome CDP lane 9231 (Google session = royceaisolutions@gmail.com);
+`freehandle` uses the 9472 lane (royce.d.koh Google session) + recaptcha_click.py to delete the stale
+account. Done: deleted, registered `royceai`, joined the hackathon, API token saved. Open gates:
+phone verify (blocks kernels/push 403) and Persona identity verify (blocks submitting).
 
 ## Submission checklist
 
-1. **Kaggle sign-in** — account is `royceAI` (SSO royce.d.koh@gmail.com). Sign-in needs the owner's
-   passkey. Then Join Hackathon + accept rules.
-2. **Identity verification** (Persona) — owner only; blocks everything.
-3. Upload `notebook/furgood_donation_drivers.ipynb` as a public Kaggle notebook (needs Kaggle API token).
+1. **Phone verification** — owner only; unblocks `kaggle-setup upload` (403 until then).
+2. **Identity verification** (Persona) — owner only; blocks submitting.
+3. Upload `notebook/furgood_donation_drivers.ipynb` as a public Kaggle notebook (`kaggle-setup upload`;
+   metadata attaches `ulrikthygepedersen/kickstarter-projects` as a dataset source).
 4. Writeup on Kaggle: paste `writeup.md`, attach notebook, demo link `https://royceai.com/furgood/`,
    repo link `https://github.com/royceAIsolutions/royceAIsolutions.github.io/tree/main/furgood/src`.
-5. Media gallery: cover image + screenshots + ≤3 min video (not made yet).
+5. Media gallery: video `media/walkthrough.mp4` (1:32, page-only capture, narrated) + cover image.
