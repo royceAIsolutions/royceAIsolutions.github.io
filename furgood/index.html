@@ -7,20 +7,33 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;background-image:radial-gradient(ellipse 80% 50% at 50% -20%,rgba(45,212,191,.07),transparent 70%)}
 a{color:var(--accent)}
-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:rgba(7,7,10,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.nav-back{color:var(--sec);text-decoration:none;font-size:.85rem}
-.brand{font-weight:800;letter-spacing:-.02em;font-size:1.02rem}
-.nav-links{display:flex;gap:14px;font-size:.82rem}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;background:rgba(7,7,10,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-back{color:var(--sec);text-decoration:none;font-size:.82rem;white-space:nowrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:.98rem;white-space:nowrap}
+.nav-links{display:flex;gap:14px;font-size:.8rem;white-space:nowrap}
 .nav-links a{color:var(--sec);text-decoration:none}
 .nav-links a:hover{color:var(--accent)}
 main{max-width:1180px;margin:0 auto;padding:26px 20px 80px}
-h1{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.03em;font-weight:800;line-height:1.15;margin-bottom:8px}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.03em;font-weight:800;line-height:1.15;margin-bottom:6px}
 .sub{color:var(--sec);max-width:760px;font-size:.95rem;margin-bottom:14px}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.badge{font-size:.72rem;padding:4px 10px;border:1px solid var(--border);border-radius:100px;color:var(--sec);background:var(--card)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.badge{font-size:.7rem;padding:3px 9px;border:1px solid var(--border);border-radius:100px;color:var(--sec);background:var(--card);white-space:nowrap}
 .badge b{color:var(--accent);font-weight:600}
 .grid{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:20px;align-items:start}
 @media(max-width:880px){.grid{grid-template-columns:1fr}}
+@media(max-width:560px){
+  nav{padding:9px 12px;gap:8px}
+  .nav-links{display:none}
+  .nav-back{font-size:.74rem}
+  .brand{font-size:.9rem}
+  main{padding:18px 14px 64px}
+  h1{font-size:1.5rem;line-height:1.2}
+  .sub{font-size:.86rem;margin-bottom:12px}
+  .badges{gap:5px;margin-bottom:14px}
+  .badge{font-size:.63rem;padding:3px 8px}
+  .badge:nth-child(4){display:none}
+  .card{padding:14px}
+}
 .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
 .card h2{font-size:.95rem;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
 label{display:block;font-size:.75rem;color:var(--sec);margin:10px 0 4px}
@@ -71,7 +84,7 @@ select.on{background:var(--elev)}
 </nav>
 <main>
   <h1>Pet facts in. A complete fundraiser out.</h1>
-  <p class="sub">A free campaign copilot for animal shelters and solo rescuers. Fill in what you know about one animal &mdash; the page, gift tiers, donor email, posts and SMS are built for you, and two models trained on real data tell you what to fix and how much to ask for. Everything runs in your browser: <b>$0 per campaign, no account, no API key.</b></p>
+  <p class="sub">A free campaign copilot for animal shelters and solo rescuers. One animal, one form &mdash; you get the page, gift tiers, donor email, posts and SMS, plus two real-data models for what to fix and how much to ask. Runs in your browser: <b>$0 per campaign, no account.</b></p>
   <div class="badges">
     <span class="badge"><b id="bAuc">0.64</b> CV AUC · adoption model (14,993 profiles)</span>
     <span class="badge"><b id="bFund">0.63</b> CV AUC · goal model (86,502 campaigns)</span>
@@ -89,7 +102,7 @@ select.on{background:var(--elev)}
       <div class="row3">
         <div><label for="age">Age (months)</label><input id="age" type="number" min="1" max="240" value="8"></div>
         <div><label for="sex">Sex</label><select id="sex"><option value="2">Female</option><option value="1">Male</option><option value="3">Mixed / unknown</option></select></div>
-        <div><label for="health">Health</label><select id="health"><option value="1">Healthy</option><option value="2" selected>Minor injury</option><option value="3">Severe</option></select></div>
+        <div><label for="health">Health</label><select id="health"><option value="1">Healthy</option><option value="2" selected>Minor</option><option value="3">Severe</option></select></div>
       </div>
       <div class="row">
         <div><label for="city">City</label><input id="city" value="Irvine, CA"></div>
