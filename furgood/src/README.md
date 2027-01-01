@@ -7,19 +7,20 @@ Entry for **PetFinder.my — AI Fur Good** (Kaggle research hackathon, $50,000 p
 A shelter or solo rescuer fills one form — a pet's facts and a few sentences — and gets a complete
 fundraiser: campaign page, "where your gift goes" tiers, donor email, three share posts, an SMS, plus
 two models: a **profile-strength score with a ranked fix list** (adoption model, real PetFinder data)
-and a **goal-size model** trained on 331,459 real crowdfunding outcomes (Kickstarter projects,
-CC BY 4.0 — the CC BY-NC-SA 2017 set was rejected). Copy is polished by a local Ollama model when available
+and a **goal-size model** trained on 870,700 real DonorsChoose classroom-funding projects (CC0),
+with a Kickstarter CC BY 4.0 cross-check. Copy is polished by a local Ollama model when available
 and falls back to templates — $0 marginal cost per campaign, no API keys.
 
 ```
-build_models_v2.py  trains the v2 models (real Kickstarter funding + adoption GBM/text) → models.json + models_report.json
+build_models_v3.py  trains the shipped goal model (DonorsChoose, CC0, 870,700 projects) → models.json
+build_models_v2.py  adoption GBM/text + Kickstarter cross-check (cross-domain: CV AUC 0.690)
 build_models.py     the original v1 trainer (kept for provenance)
 make_notebook.py    builds + executes notebook/furgood_donation_drivers.ipynb
 gen_site.py         renders site/index.html with the model weights inlined (the public demo)
 copilot.py          copy generation (templates or local qwen3.5:9b), tiers, posts, email, SMS
 app.py              local stdlib server: form → /campaigns/<slug>.html · JSON POST /api/generate
 selftest.py         11 offline checks (escaping, tiers, HTTP form + API)
-data/               pets.csv (14,993) · pawpularity_train.csv (9,912) · ks_ccby/kickstarter_projects.csv (331k, CC BY 4.0)
+data/               pets.csv (14,993) · pawpularity_train.csv (9,912) · dc_cc0/ (DonorsChoose CC0, 1.3M) · ks_ccby/ (Kickstarter CC BY 4.0, 331k cross-check)
 writeup.md          the ≤1,500-word Kaggle writeup draft
 ```
 
@@ -31,7 +32,8 @@ writeup.md          the ≤1,500-word Kaggle writeup draft
 | 1b | + description TF-IDF | same | CV AUC 0.675 | (not shipped) |
 | 1c | Gradient boosting / GBM+text (ceiling) | same | CV AUC 0.672 / **0.688** | reported, not shipped |
 | 2 | Photo flags (ridge) | Pawpularity, 9,912 photos | CV RMSE 20.58 | 20.59 mean → **negative result, not shipped** |
-| 3 | Goal sizing (logistic, **real**) | Kickstarter projects CC BY 4.0, 331,459 campaigns | CV AUC **0.690**, Brier 0.215 | 0.500 AUC · 0.238 Brier · GBM ceiling 0.727 |
+| 3 | Goal sizing (logistic, **real donations**) | DonorsChoose CC0, 870,700 projects | CV AUC **0.721**, Brier 0.158 | 0.500 AUC · 0.176 Brier · GBM ceiling 0.731 |
+| 3b | Cross-domain check | Kickstarter CC BY 4.0, 331,459 campaigns | CV AUC 0.690 | GBM ceiling 0.727 |
 
 Synthetic donor log (documented in the notebook) drives the sandbox donate flow only — never scoring.
 

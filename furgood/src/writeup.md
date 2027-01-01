@@ -2,7 +2,7 @@
 
 **PetFinder.my · AI Fur Good** · live demo: https://royceai.com/furgood/ · notebook: `furgood_donation_drivers.ipynb` · source: https://github.com/royceAIsolutions/royceAIsolutions.github.io/tree/main/furgood/src
 
-A rescuer with no marketing budget has ten minutes to write a fundraising post. Which parts of that post actually change the outcome, and by how much? Fur Good Copilot answers that with three models — two real PetFinder datasets and 331,459 real crowdfunding outcomes — then builds the whole fundraiser in the browser at **$0 per campaign**.
+A rescuer with no marketing budget has ten minutes to write a fundraising post. Which parts of that post actually change the outcome, and by how much? Fur Good Copilot answers that with three models — two real PetFinder datasets and 870,700 real donation outcomes — then builds the whole fundraiser in the browser at **$0 per campaign**.
 
 ---
 
@@ -12,7 +12,7 @@ A rescuer fills one short form: name, species, age, sex, city, a few sentences a
 
 1. **A campaign page** — headline, summary, story, "where your gift goes" tiers and a donate flow.
 2. **A profile-strength score** from the adoption model (0–100%, against the 23% dataset average) with a **ranked fix list** — flip one field, watch the odds move.
-3. **Goal sizing** from the crowdfunding model — "at $1,500 in 21 days you have a 57% chance; the 40%-odds ask tops out near $5,000" — with a draggable goal slider over the curve.
+3. **Goal sizing** from the donation model — "at $1,500 in 21 days you have a 50% chance; the 40%-odds ask tops out near $2,200" — with a draggable goal slider over the curve.
 4. **A share kit** — three social posts, a donor email, an SMS.
 5. **A sandbox donate flow** — click a tier, see processing fee, sponsor match and net payout land in a ledger.
 
@@ -53,21 +53,21 @@ The shipped model is the interpretable logistic: the TF-IDF text model and the t
 
 The flags carry essentially no signal (+0.03%). **Product consequence:** the copilot does **not** score photos; it prints the base rates and says so. A model that does not work is not shipped.
 
-### 2.3 Goal sizing — trained on real crowdfunding outcomes (CC BY 4.0)
+### 2.3 Goal sizing — trained on real donation outcomes (DonorsChoose, CC0)
 
-The PetFinder starter data has no donation outcomes. Kickstarter 2017 was **rejected** — CC BY-NC-SA 4.0, non-commercial, and the FAQ only allows commercial-use licences. We used **`ulrikthygepedersen/kickstarter-projects`, CC BY 4.0**: after filtering to finished campaigns with a 1–120 day run (2009–2023) it gives **331,459 campaigns** (133,851 successful, 197,611 failed — 40.4% funded).
+The starter data has no donation outcomes. Kickstarter 2017 was **rejected** (CC BY-NC-SA 4.0, non-commercial). Kickstarter projects CC BY 4.0 (331,459 campaigns) is the cross-domain check (CV AUC **0.690**). The shipped model uses **DonorsChoose** (`hanselhansel/donorschoose`, **CC0**) — a pure donation outcome, Fully Funded vs Expired: after filtering, **870,700 projects, 77.1% fully funded**.
 
-*Features* — only what exists before launch: **goal size (log), campaign length in days, title word count, top-12 category, top-8 country, launch month**. *Excluded* — `Pledged` and `Backers`: those are the outcome; including them would be leakage.
+*Features* — only what exists at posting: **cost (log), teacher's project count, title words, essay length (log), category, grade level, resource type, school metro type, school free-lunch share, state**. Nothing downstream of donations.
 
 | Model | CV AUC | Brier |
 |---|---|---|
-| Logistic (shipped curve) | **0.690** | 0.215 |
-| Gradient boosting (full features) | 0.727 | 0.205 |
-| Base rate for everyone | 0.500 | 0.238 |
+| Logistic (shipped curve) | **0.721** | 0.158 |
+| Gradient boosting ceiling | 0.731 | 0.155 |
+| Base rate for everyone | 0.500 | 0.176 |
 
-**What it says.** Funded rate by goal decile: **55.9% under ~$670, 51% at $670–$1.5k, 42% at $4k–$5k, 35% at $12k–$20k, 15.6% above $40k**. Goal size is the strongest continuous field (odds ×0.83 per +1 SD of log goal). Category matters: Music 52.6% funded vs Technology 23.8%. The shipped curve for the reference profile (US, Film & Video, 30 days, June) reads 67% at $200, 58% at $850, 48% at $3.5k, 38% at $14k — turned into "at 40% odds the ask tops out near $X".
+**What it says.** Fully-funded share by cost decile: **95.1% under $218, 78.8% at $445–$513, 65.8% at $980–$1,440, 52.9% above $1,440**. Cost dominates (odds ×0.50 per +1 SD of log cost); essay length adds a little (×1.11). The shipped curve (PreK-2 literacy supplies, suburban California) reads 96% at $50, 71% at $600, 43% at $2,000, 18% at $6,800 — "at 40% odds the ask tops out near $2,200".
 
-**Honest limits.** Kickstarter is reward-crowdfunding, not a shelter appeal: no urgency or medical-need field, US-heavy audience. The curve is a direction, not a promise, and a shelter with real donation history can recalibrate the same three coefficients in a minute.
+**Honest limits.** Classroom projects are not a shelter appeal (US schools only, no urgency field). The curve is a direction, not a promise.
 
 ### 2.4 The synthetic donation log (sandbox only)
 
@@ -106,15 +106,16 @@ At 1,000 active pages × a conservative 3% donor conversion × median gift $45 �
 | Adoption lift (shipped) | 14,993 | CV AUC 0.644 | 0.500 majority / 0.573 age |
 | Adoption GBM / GBM+text | 14,993 | CV AUC 0.672 / 0.688 | — |
 | Photo flags | 9,912 | CV RMSE 20.58 | 20.59 mean |
-| Goal sizing (Kickstarter CC BY 4.0) | 331,459 | CV AUC 0.690, Brier 0.215 | 0.500 AUC / 0.238 Brier |
+| Goal sizing (DonorsChoose CC0) | 870,700 | CV AUC 0.721, Brier 0.158 | 0.500 AUC / 0.176 Brier |
+| Goal sizing cross-check (Kickstarter CC BY 4.0) | 331,459 | CV AUC 0.690, Brier 0.215 | — |
 
 ---
 
 ## 6. Limitations, ethics and licences
 
 1. Adoption ≠ donation: model 1 predicts adoption speed, used as a profile-strength proxy.
-2. Model 3 is real but from a different world (reward-crowdfunding, US-heavy); presented as direction.
+2. Model 3 is real donation data but from a different world (US classroom projects, no urgency field); presented as direction.
 3. Photo flags do not predict appeal — reported, not shipped.
 4. No real donation outcomes exist in the starter data; the synthetic log covers sandbox flows only.
 5. Text stops at +0.03 AUC; a transformer would cost more than the $0 budget allows.
-6. **Licences:** PetFinder.my starter datasets per competition terms; Kickstarter projects CC BY 4.0 (attribution: `ulrikthygepedersen/kickstarter-projects` on Kaggle); everything else our own code, no paid API keys, no non-commercial data anywhere.
+6. **Licences:** PetFinder.my starter datasets per competition terms; DonorsChoose `hanselhansel/donorschoose` CC0 public domain (shipped); Kickstarter `ulrikthygepedersen/kickstarter-projects` CC BY 4.0 (cross-check only, attribution given); everything else our own code, no paid API keys, no non-commercial data anywhere.

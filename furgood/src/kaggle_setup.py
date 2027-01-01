@@ -245,7 +245,7 @@ def upload(d):
         "is_private": "false",
         "enable_gpu": "false",
         "enable_internet": "false",
-        "dataset_sources": ["ulrikthygepedersen/kickstarter-projects"],
+        "dataset_sources": ["hanselhansel/donorschoose"],
         "kernel_sources": [],
         "competition_sources": [SLUG],
     }
