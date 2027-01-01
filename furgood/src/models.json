@@ -508,6 +508,50 @@
   "funding_note": "DonorsChoose CC0 real donation outcomes (v3)",
   "adoption_gbm_auc": 0.6715792967147705,
   "adoption_gbm_text_auc": 0.688363053287094,
-  "funding_gbm_auc": 0.7306470956257739
+  "funding_gbm_auc": 0.7306470956257739,
+  "rigor": {
+   "adoption": {
+    "n": 14993,
+    "auc": 0.644,
+    "ci95": [
+     0.633,
+     0.653
+    ],
+    "brier": 0.171,
+    "confusion_at_0.5": [
+     [
+      11420,
+      73
+     ],
+     [
+      3426,
+      74
+     ]
+    ],
+    "top_decile_precision": 0.404,
+    "top_decile_lift": 1.73
+   },
+   "funding_sample250k": {
+    "n_sample": 250000,
+    "auc": 0.72,
+    "ci95": [
+     0.718,
+     0.723
+    ],
+    "brier": 0.158,
+    "confusion_at_0.5": [
+     [
+      7670,
+      49461
+     ],
+     [
+      6086,
+      186783
+     ]
+    ],
+    "top_decile_precision": 0.959,
+    "top_decile_lift": 1.24
+   }
+  }
  }
 }

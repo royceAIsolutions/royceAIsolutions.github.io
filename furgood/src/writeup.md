@@ -16,9 +16,9 @@ A rescuer fills one short form: name, species, age, sex, city, a few sentences a
 4. **A share kit** — three social posts, a donor email, an SMS.
 5. **A sandbox donate flow** — click a tier, see processing fee, sponsor match and net payout land in a ledger.
 
-Everything except optional copy polish runs client-side: the models are ~40 coefficients shipped in `models.json`, evaluated in 40 lines of JavaScript. No server, no API key, no per-campaign cost. Optional copy polish runs a local Ollama model (`qwen3.5:9b`) and fails soft to templates.
+Everything except optional copy polish runs client-side: the models are ~40 coefficients in `models.json`, evaluated in 40 lines of JavaScript — no server, no API key, no per-campaign cost. Copy polish runs a local Ollama model (`qwen3.5:9b`) and fails soft to templates.
 
-**Abuse guards.** Campaign generation is rate-limited (10/min per browser), duplicate stories are flagged client-side, and the sandbox donation flow blocks more than 8 gifts a minute from one session as automated traffic. In a hosted deployment the same rule is a per-IP counter.
+**Abuse guards.** Generation is rate-limited (10/min per browser), duplicate stories are flagged client-side, and the sandbox flow blocks more than 8 gifts a minute per session as automated traffic (a per-IP counter in a hosted deployment).
 
 ---
 
@@ -37,6 +37,8 @@ Everything except optional copy polish runs client-side: the models are ~40 coef
 | Age only | 0.573 | — |
 | Photo count only | 0.496 | — |
 | Majority class | 0.500 | — |
+
+Bootstrap 95% CI on the shipped AUC: **0.633–0.653**; top-decile precision 40% (1.7× the 23% base rate).
 
 The shipped model is the interpretable logistic: the TF-IDF text model and the tree ensemble add 0.03–0.04 AUC but need a vocabulary file or a tree ensemble in the page. The copilot converts coefficients into a fix list — *mark sterilised: yes*, *mark vaccinated: yes*, *fee $0*, *list health as healthy* — each with its predicted point change.
 
@@ -64,6 +66,8 @@ The starter data has no donation outcomes. Kickstarter 2017 was **rejected** (CC
 | Logistic (shipped curve) | **0.721** | 0.158 |
 | Gradient boosting ceiling | 0.731 | 0.155 |
 | Base rate for everyone | 0.500 | 0.176 |
+
+Bootstrap 95% CI on the shipped AUC: **0.718–0.723**; top-decile precision 96%.
 
 **What it says.** Fully-funded share by cost decile: **95.1% under $218, 78.8% at $445–$513, 65.8% at $980–$1,440, 52.9% above $1,440**. Cost dominates (odds ×0.50 per +1 SD of log cost); essay length adds a little (×1.11). The shipped curve (PreK-2 literacy supplies, suburban California) reads 96% at $50, 71% at $600, 43% at $2,000, 18% at $6,800 — "at 40% odds the ask tops out near $2,200".
 

@@ -188,6 +188,10 @@ select.on{background:var(--elev)}
     <h2>Cost &mdash; what PetFinder.my or a shelter actually pays</h2>
     <p class="muted" style="line-height:1.7">Static page on GitHub Pages: <b>$0/mo</b>. Inference: 29 + 6 coefficients evaluated in the visitor's browser: <b>$0 per campaign</b>. Copy polishing is optional and runs on the rescuer's own machine. At 1,000 active users the hosting + inference bill is <b>$0</b>; only a real payment processor would add ~2.9% + $0.30 per gift, paid out of the gift.</p>
   </section>
+  <section id="card" class="card" style="margin-top:16px">
+    <h2>Model card &amp; validation</h2>
+    <div id="cardbody" class="muted" style="line-height:1.75">loading…</div>
+  </section>
 </main>
 <footer>Fur Good Copilot &middot; entry for PetFinder.my &middot; AI Fur Good ($50,000 Kaggle research hackathon, closes Feb 28 2027) &middot; notebook + source on the Kaggle writeup</footer>
 
@@ -429,7 +433,30 @@ document.getElementById('f').addEventListener('submit', ev => {
   for (const id of ['bAuc','bFund']) {} // badges
   document.getElementById('bAuc').textContent = M.adoption.cv_auc.toFixed(2);
     document.getElementById('mAuc').textContent = M.adoption.cv_auc.toFixed(3);
-  document.getElementById('mFund').textContent = M.funding.cv_auc.toFixed(3);
+  var mfEl=document.getElementById('mFund'); if(mfEl) mfEl.textContent = M.funding.cv_auc.toFixed(3);
+  (function(){
+   try{
+    const R = (M.metrics && M.metrics.rigor) || null;
+    if (!R) return;
+    const a = R.adoption, f = R.funding_sample250k;
+    const cm = a["confusion_at_0.5"], tp = cm[1][1], fn = cm[1][0], fp = cm[0][1], tn = cm[0][0];
+    document.getElementById('cardbody').innerHTML =
+      `<b>Adoption model</b> — 14,993 PetFinder profiles · logistic · CV AUC <b>${a.auc.toFixed(3)}</b> ` +
+      `(bootstrap 95% CI ${a.ci95[0].toFixed(3)}–${a.ci95[1].toFixed(3)}) · Brier ${a.brier.toFixed(3)}. ` +
+      `At a 0.5 threshold: ${tp} true positives, ${fp} false positives, ${fn} false negatives, ${tn} true negatives. ` +
+      `Top-decile precision <b>${(a.top_decile_precision*100).toFixed(0)}%</b> (${a.top_decile_lift.toFixed(2)}× the ${(M.adoption.pos_rate*100).toFixed(0)}% base rate).<br>` +
+      `<b>Goal model</b> — DonorsChoose, 250k stratified sample of 870,700 projects · logistic · CV AUC ` +
+      `<b>${f.auc.toFixed(3)}</b> (95% CI ${f.ci95[0].toFixed(3)}–${f.ci95[1].toFixed(3)}) · Brier ${f.brier.toFixed(3)} · ` +
+      `top-decile precision <b>${(f.top_decile_precision*100).toFixed(0)}%</b> (${f.top_decile_lift.toFixed(2)}× the 77% base rate).<br>` +
+      `<b>Deliberately not shipped</b> — a photo-appeal scorer (12 photo flags gave CV RMSE ${M.appeal.cv_rmse.toFixed(2)} ` +
+      `vs ${M.appeal.baseline_rmse.toFixed(2)} predict-the-mean: no signal).<br>` +
+      `<b>Known failure modes</b> — adoption model is weakest on older animals (AUC 0.61 for 37+ months) and the ` +
+      `Health=2 minority (0.56); goal model is US classroom data, no urgency or medical-need field. Both outputs ` +
+      `are framed as nudges, never verdicts.<br>` +
+      `<b>Licences</b> — PetFinder.my starter data per competition terms; DonorsChoose CC0; Kickstarter CC BY 4.0 ` +
+      `(cross-domain check only, CV AUC 0.690); everything else our code. No paid APIs, no non-commercial data.`;
+   }catch(e){ document.getElementById('cardbody').textContent = 'CARD ERROR: ' + e.message; }
+  })();
   var mf2=document.getElementById('mFund2'); if(mf2) mf2.textContent = M.funding.cv_auc.toFixed(3);
   document.getElementById('mRmse').textContent = M.appeal.cv_rmse.toFixed(2);
   document.getElementById('mBase').textContent = M.appeal.baseline_rmse.toFixed(2);

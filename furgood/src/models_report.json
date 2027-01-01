@@ -1070,5 +1070,49 @@
    "log_essay": 1.105746476669518,
    "free_lunch": 1.0312424674134182
   }
+ },
+ "rigor": {
+  "adoption": {
+   "n": 14993,
+   "auc": 0.644,
+   "ci95": [
+    0.633,
+    0.653
+   ],
+   "brier": 0.171,
+   "confusion_at_0.5": [
+    [
+     11420,
+     73
+    ],
+    [
+     3426,
+     74
+    ]
+   ],
+   "top_decile_precision": 0.404,
+   "top_decile_lift": 1.73
+  },
+  "funding_sample250k": {
+   "n_sample": 250000,
+   "auc": 0.72,
+   "ci95": [
+    0.718,
+    0.723
+   ],
+   "brier": 0.158,
+   "confusion_at_0.5": [
+    [
+     7670,
+     49461
+    ],
+    [
+     6086,
+     186783
+    ]
+   ],
+   "top_decile_precision": 0.959,
+   "top_decile_lift": 1.24
+  }
  }
 }
