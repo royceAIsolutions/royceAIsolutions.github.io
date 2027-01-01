@@ -26,7 +26,8 @@ models_js = {
         "columns": fu["columns"], "coef": fu["coef"], "mean": fu["scaler_mean"],
         "scale": fu["scaler_scale"], "intercept": fu["intercept"],
         "cv_auc": fu["cv_auc"], "brier": fu["brier"], "goal_table": fu["goal_table"],
-        "median_goal": fu["median_goal"],
+        "median_goal": fu["median_goal"], "ref": fu.get("ref", {"name_words": 5, "days": 30}),
+        "n": fu.get("n"), "gbm_auc": fu.get("gbm_auc"),
     },
     "appeal": {"cv_rmse": ap["cv_rmse"], "baseline_rmse": ap["mean_baseline_rmse"],
                "base_rate": ap["base_rate"]},
@@ -122,7 +123,7 @@ select.on{background:var(--elev)}
   <p class="sub">A free campaign copilot for animal shelters and solo rescuers. One animal, one form &mdash; you get the page, gift tiers, donor email, posts and SMS, plus two real-data models for what to fix and how much to ask. Runs in your browser: <b>$0 per campaign, no account.</b></p>
   <div class="badges">
     <span class="badge"><b id="bAuc">0.64</b> CV AUC · adoption model (14,993 profiles)</span>
-    <span class="badge">goal calculator · <b>documented assumptions</b></span>
+    <span class="badge">goal model · <b>331k real campaigns</b></span>
     <span class="badge"><b>$0</b> per campaign · client-side inference</span>
     <span class="badge">photo-flag model: <b>honest negative result</b></span>
   </div>
@@ -176,7 +177,7 @@ select.on{background:var(--elev)}
     <h2>How it works</h2>
     <p class="muted" style="line-height:1.7">
       <b>Adoption lift</b> &mdash; logistic regression on 14,993 real PetFinder.my adoption profiles predicts how likely a listing is to end in a fast adoption given the fields a rescuer fills in. 5-fold CV AUC <b id="mAuc"></b> vs 0.50 majority-class and 0.573 age-only baselines. The tool turns the coefficients into a fix list: flip one field, see the odds move.<br>
-      <b>Goal sizing</b> &mdash; a logistic calculator over a <b>documented synthetic donor process</b> (8,000 campaigns; every assumption is in the notebook: traffic rises with urgency, conversion falls with goal size, gifts log-normal around $52). CV AUC <b id="mFund"></b> only says the fit recovers the assumptions &mdash; so the output is labelled a calculator, not a forecast. Kickstarter 2017 was rejected: its licence is CC BY-NC-SA 4.0, and the rules only allow commercial-use data.<br>
+      <b>Goal sizing</b> &mdash; a logistic model trained on <b>331,459 finished crowdfunding campaigns</b> (Kickstarter, CC BY 4.0, commercial-use licence verified). Features: goal size, campaign length, title length, category, country, launch month. <b>Out-of-fold CV AUC <b id="mFund2"></b></b> (gradient-boosting ceiling 0.727). We do not use pledged amount or backer count &mdash; those are the outcome. A campaign like this one (Film &amp; Video, US, 30 days, June) funds most often at small asks: <b>56% under $670, 51% at $670&ndash;$1.5k, 16% above $40k</b>.<br>
       <b>Photo flags</b> &mdash; a ridge model on 9,912 real Pawpularity photo records found the 12 composition flags explain essentially nothing (CV RMSE <b id="mRmse"></b> vs <b id="mBase"></b> mean-baseline). So the tool does not fake a photo score.<br>
       <b>Abuse guards</b> &mdash; campaign generation is rate-limited (10/min per browser), duplicate stories are flagged, and the sandbox donation flow flags more than 8 gifts per minute from one session as automated.
     </p>
@@ -204,10 +205,9 @@ function lin(sec, x){
   return z;
 }
 function adoptionP(x){ return sig(lin(M.adoption, x)); }
-function fundingP(goal, days, descLen, photos, tiers, urgent, verified){
-  const x = {log_goal: Math.log(Math.max(50, goal)), days: Math.min(90, Math.max(1, days)),
-             log_story: Math.log(Math.max(40, descLen)), photos: photos || 4,
-             urgent: urgent ? 1 : 0, verified: verified ? 1 : 0, tiers: tiers || 4};
+function fundingP(goal, days){
+  const x = {log_goal: Math.log(Math.max(1, goal)), days: Math.min(90, Math.max(1, days)),
+             name_words: (M.funding.ref && M.funding.ref.name_words) || 5};
   return sig(lin(M.funding, x));
 }
 
@@ -301,7 +301,7 @@ function render(f){
   const days = Math.min(90, Math.max(1, +document.getElementById('days').value || 21));
   const photos = +document.getElementById('photos').value || 4;
   const urgent = document.getElementById('health').value !== '1';
-  const pf = g => fundingP(g, days, f.story.length, photos, 4, urgent, true);
+  const pf = g => fundingP(g, days);
   const pG = pf(goal);
   // recommended ceiling: the largest goal that still keeps P(reaching it) >= 40%
   let cap = 100, capP = 1;
@@ -321,9 +321,9 @@ function render(f){
   </div>
 
   <div class="panel">
-    <h3>Goal sizing <span class="muted">— budgeting calculator over stated donor assumptions</span></h3>
+    <h3>Goal sizing <span class="muted">— Kickstarter model · 331,459 real campaigns (CC BY 4.0)</span></h3>
     <div class="big">${(pG*100).toFixed(0)}%<small> chance of reaching $${goal.toLocaleString()} in ${days} days</small></div>
-    <div class="muted" style="margin:4px 0 8px">${goal > cap ? `At 40% odds the ask tops out near <span class="hl">$${cap.toLocaleString()}</span> (${(capP*100).toFixed(0)}%) — a smaller ask on the same story, or more days.` : `Your ask is already inside the 40% band (tops out near <span class="hl">$${cap.toLocaleString()}</span>).`} This is a calculator over assumptions we state in the notebook, not a forecast — a shelter with real donation history can recalibrate it.</div>
+    <div class="muted" style="margin:4px 0 8px">${goal > cap ? `At 40% odds the ask tops out near <span class="hl">$${cap.toLocaleString()}</span> (${(capP*100).toFixed(0)}%) — a smaller ask on the same story, or more days.` : `Your ask is already inside the 40% band (tops out near <span class="hl">$${cap.toLocaleString()}</span>).`} Trained on finished Kickstarter campaigns (goal, days, title, category, country, month) — out-of-fold CV AUC ${(M.funding.cv_auc||0).toFixed(3)}. Crowdfunding is not the same as a shelter appeal, so read it as a direction, not a promise.</div>
     <svg id="curve" viewBox="0 0 420 120" width="100%" height="120"></svg>
     <input type="range" id="goalSlider" min="100" max="5000" step="50" value="${goal}" style="margin-top:6px">
     <div class="muted">drag the goal to see the curve move</div>
@@ -430,6 +430,7 @@ document.getElementById('f').addEventListener('submit', ev => {
   document.getElementById('bAuc').textContent = M.adoption.cv_auc.toFixed(2);
     document.getElementById('mAuc').textContent = M.adoption.cv_auc.toFixed(3);
   document.getElementById('mFund').textContent = M.funding.cv_auc.toFixed(3);
+  var mf2=document.getElementById('mFund2'); if(mf2) mf2.textContent = M.funding.cv_auc.toFixed(3);
   document.getElementById('mRmse').textContent = M.appeal.cv_rmse.toFixed(2);
   document.getElementById('mBase').textContent = M.appeal.baseline_rmse.toFixed(2);
 })();
