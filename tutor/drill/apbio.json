@@ -1,7 +1,7 @@
 {
  "id": "apbio",
  "title": "AP Biology — Unit 6 Gene Expression and Regulation",
- "generated": "2026-12-30",
+ "generated": "2027-01-02",
  "source": "Teacher's Ch 16 deck slides 1-34 (Griffith, Avery, Hershey-Chase, Chargaff, Watson-Crick, Meselson-Stahl) plus Carter's own priority list 2026-12-16.",
  "courses": [
   "AP Biology"
@@ -2004,668 +2004,1334 @@
      "answer": "D"
     }
    ]
+  },
+  {
+   "set": 10,
+   "generated": "2027-01-02",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Osmosis and osmolarity",
+     "stem": "A red blood cell whose internal contents are equivalent to 0.30 osmol/L is placed in 0.15 M NaCl. Assume NaCl dissociates completely and the membrane is impermeable to Na+ and Cl−. What happens to the cell?",
+     "correct": "No net water movement occurs because 0.15 M NaCl provides about 0.30 osmol/L of dissolved particles.",
+     "distractors": [
+      "The cell swells because 0.15 M NaCl is hypotonic to the cell.",
+      "The cell shrinks because 0.15 M NaCl is hypertonic to the cell.",
+      "The cell swells because Na+ and Cl− diffuse into the cell down their concentration gradients."
+     ],
+     "why": "NaCl splits into two particles, so 0.15 M gives about 0.30 osmol/L, matching the cell. The wrong options treat molarity as osmolarity or ignore impermeability.",
+     "n": 1,
+     "options": [
+      "The cell shrinks because 0.15 M NaCl is hypertonic to the cell.",
+      "The cell swells because Na+ and Cl− diffuse into the cell down their concentration gradients.",
+      "No net water movement occurs because 0.15 M NaCl provides about 0.30 osmol/L of dissolved particles.",
+      "The cell swells because 0.15 M NaCl is hypotonic to the cell."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Secondary active transport",
+     "stem": "In an intestinal epithelial cell, Na+ is high outside and low inside, and glucose accumulates inside the cell. A drug that stops the Na+/K+ ATPase reduces glucose uptake even though the Na+/glucose symporter is normal. Which explanation is best?",
+     "correct": "The Na+ gradient maintained by the Na+/K+ pump drives uphill glucose movement through the symporter.",
+     "distractors": [
+      "The Na+/glucose symporter hydrolyzes ATP directly to move glucose against its gradient.",
+      "The Na+/K+ pump transports glucose into the cell along with Na+.",
+      "Glucose enters by simple diffusion once the Na+/K+ pump is stopped."
+     ],
+     "why": "The symporter uses the downhill Na+ gradient, not ATP directly; the pump maintains that gradient. The distractors assume direct ATP use or confuse pump cargo.",
+     "n": 2,
+     "options": [
+      "The Na+ gradient maintained by the Na+/K+ pump drives uphill glucose movement through the symporter.",
+      "The Na+/K+ pump transports glucose into the cell along with Na+.",
+      "Glucose enters by simple diffusion once the Na+/K+ pump is stopped.",
+      "The Na+/glucose symporter hydrolyzes ATP directly to move glucose against its gradient."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Uncoupling and chemiosmosis",
+     "stem": "When isolated mitochondria oxidize fuel in the presence of a protonophore that makes the inner membrane freely permeable to H+, O2 consumption increases and ATP synthesis falls sharply. Which statement best explains these observations?",
+     "correct": "The proton gradient is dissipated, so electron transport energy is released as heat instead of driving ATP synthase.",
+     "distractors": [
+      "The protonophore blocks electron transfer, so O2 consumption should fall.",
+      "The protonophore directly inhibits ATP synthase, so the electron transport chain slows.",
+      "The protonophore destroys the citric acid cycle, so NADH cannot be oxidized."
+     ],
+     "why": "A protonophore uncouples electron transport from ATP synthesis by leaking H+ back across the membrane. The data show O2 use rises, which rules out a block in electron transport.",
+     "n": 3,
+     "options": [
+      "The protonophore directly inhibits ATP synthase, so the electron transport chain slows.",
+      "The proton gradient is dissipated, so electron transport energy is released as heat instead of driving ATP synthase.",
+      "The protonophore blocks electron transfer, so O2 consumption should fall.",
+      "The protonophore destroys the citric acid cycle, so NADH cannot be oxidized."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Anaerobic ATP yield",
+     "stem": "A yeast culture respires aerobically and makes 640 ATP per minute from 20 glucose per minute. It is switched to anaerobic fermentation, which yields 2 ATP per glucose. To maintain 640 ATP per minute, how many glucose molecules per minute must the culture consume?",
+     "correct": "320",
+     "distractors": [
+      "20",
+      "40",
+      "160"
+     ],
+     "why": "Aerobic yield here is 640/20 = 32 ATP per glucose. Fermentation gives 2 ATP per glucose, so 640/2 = 320 glucose per minute. The wrong numbers assume fermentation yields much more ATP or no increase is needed.",
+     "n": 4,
+     "options": [
+      "320",
+      "40",
+      "20",
+      "160"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Light reactions without CO2",
+     "stem": "Chloroplasts are illuminated in a buffer with no CO2 but with excess NADP+ and ADP + Pi. After a short time, which set of products is most likely to accumulate?",
+     "correct": "ATP, NADPH, and O2",
+     "distractors": [
+      "ATP and NADPH, but no O2",
+      "Glucose and O2, but no ATP or NADPH",
+      "No products, because the light reactions require CO2"
+     ],
+     "why": "The light reactions split water and reduce NADP+ while making ATP, so they continue without CO2. The Calvin cycle stops without CO2, causing ATP and NADPH to accumulate.",
+     "n": 5,
+     "options": [
+      "ATP, NADPH, and O2",
+      "No products, because the light reactions require CO2",
+      "ATP and NADPH, but no O2",
+      "Glucose and O2, but no ATP or NADPH"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Facilitated diffusion",
+     "stem": "Glucose uptake by cultured cells was measured at increasing external glucose concentrations. The rate rose from 2 to 18 to 25 nmol/min and then stayed at 25 nmol/min at higher concentrations. Adding a drug that blocks ATP production did not change the plateau rate. Which transport mechanism best fits these data?",
+     "correct": "Facilitated diffusion through a saturable glucose carrier.",
+     "distractors": [
+      "Simple diffusion through the lipid bilayer.",
+      "Primary active transport by an ATP-driven glucose pump.",
+      "Secondary active transport driven by a Na+ gradient."
+     ],
+     "why": "Saturation shows a carrier protein is involved, and ATP independence rules out active transport. Simple diffusion would not plateau; active transport would require ATP.",
+     "n": 6,
+     "options": [
+      "Secondary active transport driven by a Na+ gradient.",
+      "Simple diffusion through the lipid bilayer.",
+      "Primary active transport by an ATP-driven glucose pump.",
+      "Facilitated diffusion through a saturable glucose carrier."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cyclic electron flow",
+     "stem": "In a chloroplast experiment, photosystem I is active but photosystem II is blocked. NADP+ is present, and ADP + Pi are available. Which outcome is most likely?",
+     "correct": "ATP is produced, but NADPH and O2 are not.",
+     "distractors": [
+      "NADPH and O2 are produced, but ATP is not.",
+      "Glucose is made because CO2 fixation does not require photosystem II.",
+      "Neither ATP nor NADPH is produced because electron flow stops completely."
+     ],
+     "why": "Cyclic electron flow around photosystem I can build a proton gradient and make ATP without splitting water or reducing NADP+. Blocking photosystem II removes the source of O2 and NADPH.",
+     "n": 7,
+     "options": [
+      "Neither ATP nor NADPH is produced because electron flow stops completely.",
+      "Glucose is made because CO2 fixation does not require photosystem II.",
+      "NADPH and O2 are produced, but ATP is not.",
+      "ATP is produced, but NADPH and O2 are not."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Allosteric regulation of respiration",
+     "stem": "In a cell extract, phosphofructokinase activity was measured with saturating fructose-6-phosphate. Adding ATP decreased activity by 70%; adding AMP restored activity to the original level. Which conclusion is best supported?",
+     "correct": "ATP acts as an allosteric inhibitor of the enzyme, and AMP can relieve that inhibition.",
+     "distractors": [
+      "ATP is a competitive substrate that permanently denatures the enzyme.",
+      "AMP is the main substrate for the reaction, so it increases product formation.",
+      "The enzyme is defective because ATP should only be consumed, not regulate it."
+     ],
+     "why": "The enzyme is saturated with substrate, so ATP's effect is regulatory, not substrate limitation; AMP reverses it, a classic allosteric response. The distractors treat ATP only as fuel or AMP as substrate.",
+     "n": 8,
+     "options": [
+      "The enzyme is defective because ATP should only be consumed, not regulate it.",
+      "AMP is the main substrate for the reaction, so it increases product formation.",
+      "ATP acts as an allosteric inhibitor of the enzyme, and AMP can relieve that inhibition.",
+      "ATP is a competitive substrate that permanently denatures the enzyme."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Free-energy coupling",
+     "stem": "A cell couples an endergonic reaction with ΔG = +12 kJ/mol to ATP hydrolysis, which has ΔG = −30 kJ/mol under cellular conditions. What is the overall ΔG of the coupled reaction?",
+     "correct": "−18 kJ/mol",
+     "distractors": [
+      "+42 kJ/mol",
+      "+18 kJ/mol",
+      "−42 kJ/mol"
+     ],
+     "why": "Coupled free-energy changes add: +12 + (−30) = −18 kJ/mol, so the overall reaction is favorable. Wrong options add magnitudes or reverse the sign of ATP hydrolysis.",
+     "n": 9,
+     "options": [
+      "+18 kJ/mol",
+      "−42 kJ/mol",
+      "−18 kJ/mol",
+      "+42 kJ/mol"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Limiting factors in photosynthesis",
+     "stem": "A leaf is enclosed in a chamber. As light intensity increases, CO2 uptake rises and then levels off at 18 µmol/min. At that light intensity, raising CO2 concentration from 0.04% to 0.10% increases uptake to 30 µmol/min. Which factor was limiting photosynthesis before CO2 was raised?",
+     "correct": "CO2 concentration, not light intensity.",
+     "distractors": [
+      "Light intensity, because the curve had already leveled off.",
+      "Temperature, because the enzymes had been denatured.",
+      "Water, because photolysis had stopped."
+     ],
+     "why": "If light were limiting, adding CO2 would not raise the rate. The increase after CO2 is raised shows CO2 was limiting at the plateau.",
+     "n": 10,
+     "options": [
+      "Water, because photolysis had stopped.",
+      "CO2 concentration, not light intensity.",
+      "Light intensity, because the curve had already leveled off.",
+      "Temperature, because the enzymes had been denatured."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Surface area and diffusion",
+     "stem": "Two agar cubes, one 1 cm on each side and one 2 cm on each side, are soaked in the same dye solution. Dye moves only by diffusion and reaches the center first in the smaller cube. Which explanation best accounts for this?",
+     "correct": "The 1 cm cube has a higher surface-area-to-volume ratio, so its center is closer relative to its surface.",
+     "distractors": [
+      "The 2 cm cube has more surface area, so dye should enter it faster.",
+      "Both cubes should reach the center at the same time because diffusion rate is independent of size.",
+      "The 1 cm cube has a lower surface-area-to-volume ratio, so it loses dye more slowly."
+     ],
+     "why": "The 1 cm cube has SA/V = 6:1, while the 2 cm cube has 3:1, so diffusion reaches the smaller cube's center sooner. More total surface area does not overcome the greater diffusion distance.",
+     "n": 11,
+     "options": [
+      "The 1 cm cube has a lower surface-area-to-volume ratio, so it loses dye more slowly.",
+      "Both cubes should reach the center at the same time because diffusion rate is independent of size.",
+      "The 2 cm cube has more surface area, so dye should enter it faster.",
+      "The 1 cm cube has a higher surface-area-to-volume ratio, so its center is closer relative to its surface."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cellular Respiration",
+     "stem": "Acetyl-CoA whose two carbons are labeled with 14C enters the citric acid cycle by combining with unlabeled oxaloacetate. During the first turn of the cycle, where do the two released CO2 molecules come from?",
+     "correct": "Both CO2 molecules come from unlabeled oxaloacetate carbons; the labeled acetyl carbons remain in the four-carbon product.",
+     "distractors": [
+      "Both CO2 molecules come from the labeled acetyl carbons of acetyl-CoA.",
+      "One CO2 molecule comes from labeled acetyl-CoA and one comes from unlabeled oxaloacetate.",
+      "Both CO2 molecules are released before citrate forms, during the conversion of pyruvate to acetyl-CoA."
+     ],
+     "why": "In the first turn, the decarboxylations remove carbons already present in oxaloacetate, while acetyl carbons are retained and released in later turns. The 'both from acetyl-CoA' option reflects the common misconception that the entering acetyl carbons are lost immediately.",
+     "n": 12,
+     "options": [
+      "One CO2 molecule comes from labeled acetyl-CoA and one comes from unlabeled oxaloacetate.",
+      "Both CO2 molecules are released before citrate forms, during the conversion of pyruvate to acetyl-CoA.",
+      "Both CO2 molecules come from the labeled acetyl carbons of acetyl-CoA.",
+      "Both CO2 molecules come from unlabeled oxaloacetate carbons; the labeled acetyl carbons remain in the four-carbon product."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chemiosmosis",
+     "stem": "In a mitochondrion, oxidation of 4 NADH pumps a total of 40 H+ into the intermembrane space. ATP synthase returns 4 H+ to the matrix for each ATP synthesized, and all of the proton gradient is used for ATP synthesis. How many ATP molecules are produced?",
+     "correct": "10 ATP",
+     "distractors": [
+      "4 ATP",
+      "8 ATP",
+      "40 ATP"
+     ],
+     "why": "The 40 pumped protons are divided by 4 H+ per ATP to give 10 ATP. The 40 ATP option assumes one ATP per proton, and the 4 ATP option uses the wrong H+ per ATP ratio.",
+     "n": 13,
+     "options": [
+      "8 ATP",
+      "4 ATP",
+      "10 ATP",
+      "40 ATP"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Photosynthesis",
+     "stem": "A chloroplast is supplied with 6 CO2, 12 ATP, and 16 NADPH. The Calvin cycle uses 3 ATP and 2 NADPH per CO2 fixed. If all three resources are available and no other factor limits, what is the maximum number of CO2 molecules that can be fixed?",
+     "correct": "4 CO2 molecules",
+     "distractors": [
+      "6 CO2 molecules",
+      "8 CO2 molecules",
+      "3 CO2 molecules"
+     ],
+     "why": "ATP allows 12/3 = 4 CO2, NADPH allows 16/2 = 8 CO2, and CO2 allows 6, so ATP is the limiting resource. The 6 option counts only CO2, and the 8 option uses NADPH alone as the limit.",
+     "n": 14,
+     "options": [
+      "8 CO2 molecules",
+      "3 CO2 molecules",
+      "4 CO2 molecules",
+      "6 CO2 molecules"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane Transport",
+     "stem": "An animal cell contains 0.30 M sucrose and is placed in 0.30 M urea. Sucrose cannot cross the membrane, but urea can cross freely and reaches equilibrium. Assuming the cell remains intact long enough, what happens to the cell volume?",
+     "correct": "The cell swells and may lyse, because urea enters and water follows osmotically.",
+     "distractors": [
+      "The cell volume stays the same because the initial solutions have equal osmolarity.",
+      "The cell shrinks because urea moves out of the cell down its concentration gradient.",
+      "The cell swells and then returns to its original volume once urea equilibrates."
+     ],
+     "why": "Urea is a penetrating solute, so it enters and adds to the internal solute concentration; water then enters and can lyse the cell. Equal initial osmolarity is misleading because only sucrose is nonpenetrating, and returning to original volume ignores the retained sucrose.",
+     "n": 15,
+     "options": [
+      "The cell swells and may lyse, because urea enters and water follows osmotically.",
+      "The cell swells and then returns to its original volume once urea equilibrates.",
+      "The cell volume stays the same because the initial solutions have equal osmolarity.",
+      "The cell shrinks because urea moves out of the cell down its concentration gradient."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cell Signaling",
+     "stem": "A liver cell is exposed to a signal that activates 1 receptor. The activated receptor activates 100 G proteins. Each G protein activates one adenylyl cyclase, and each adenylyl cyclase produces 500 cAMP molecules. How many cAMP molecules are produced?",
+     "correct": "50,000 cAMP molecules",
+     "distractors": [
+      "500 cAMP molecules",
+      "100 cAMP molecules",
+      "5,000 cAMP molecules"
+     ],
+     "why": "100 adenylyl cyclase molecules times 500 cAMP each gives 50,000 cAMP. The 500 option counts only one adenylyl cyclase, and the 100 option stops at the G-protein step.",
+     "n": 16,
+     "options": [
+      "5,000 cAMP molecules",
+      "50,000 cAMP molecules",
+      "100 cAMP molecules",
+      "500 cAMP molecules"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cell Cycle",
+     "stem": "A culture of dividing cells is labeled with a dye that binds DNA in proportion to DNA content. Flow cytometry shows 60% of cells with 2C DNA, 30% with intermediate DNA between 2C and 4C, and 10% with 4C DNA. What percentage of cells have completed S phase but not yet finished mitosis?",
+     "correct": "10%",
+     "distractors": [
+      "30%",
+      "60%",
+      "90%"
+     ],
+     "why": "Cells that have completed S phase and are in G2 or M have 4C DNA, which is the 10% class. The 30% class is still in S phase, and 60% is the 2C G1 class.",
+     "n": 17,
+     "options": [
+      "10%",
+      "90%",
+      "60%",
+      "30%"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Molecular Genetics",
+     "stem": "A linear DNA molecule is 6.0 kb long. It has restriction sites in this order from the left end: an X site at 2.0 kb, a Y site at 3.0 kb, and an X site at 5.0 kb. What fragment sizes are produced by a complete double digest with X and Y?",
+     "correct": "2.0, 2.0, 1.0, and 1.0 kb",
+     "distractors": [
+      "3.0 and 3.0 kb",
+      "2.0, 3.0, and 1.0 kb",
+      "1.0, 1.0, 1.0, 1.0, and 2.0 kb"
+     ],
+     "why": "Cuts at 2.0, 3.0, and 5.0 kb divide the linear molecule into intervals of 2.0, 1.0, 2.0, and 1.0 kb. The 2.0, 3.0, and 1.0 kb option uses only the X cuts, while the 3.0 and 3.0 kb option ignores the Y site.",
+     "n": 18,
+     "options": [
+      "3.0 and 3.0 kb",
+      "1.0, 1.0, 1.0, 1.0, and 2.0 kb",
+      "2.0, 2.0, 1.0, and 1.0 kb",
+      "2.0, 3.0, and 1.0 kb"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Evolution",
+     "stem": "In a population of 1000 adults, genotypes at one locus are 400 AA, 400 Aa, and 200 aa. All aa individuals die before reproducing; all AA and Aa survive equally. What is the frequency of allele a among the survivors?",
+     "correct": "0.25",
+     "distractors": [
+      "0.40",
+      "0.50",
+      "0.125"
+     ],
+     "why": "The 800 survivors are 400 AA and 400 Aa, so there are 400 a alleles among 1600 total alleles, giving 0.25. The 0.40 value is the frequency before selection, and 0.125 wrongly counts dead aa individuals as contributors.",
+     "n": 19,
+     "options": [
+      "0.50",
+      "0.25",
+      "0.40",
+      "0.125"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Ecology",
+     "stem": "In a food chain, producers capture 20,000 kJ of energy per day. Assume 10% of energy at each trophic level is transferred to the next level and no other losses are accounted for. How much energy reaches the tertiary consumer, the fourth trophic level?",
+     "correct": "20 kJ per day",
+     "distractors": [
+      "200 kJ per day",
+      "2,000 kJ per day",
+      "0.2 kJ per day"
+     ],
+     "why": "Energy is multiplied by 0.10 for each of three transfers: 20,000 × 0.10 × 0.10 × 0.10 = 20 kJ. The 200 kJ option stops at the secondary consumer, and 2,000 kJ is only the first transfer.",
+     "n": 20,
+     "options": [
+      "2,000 kJ per day",
+      "0.2 kJ per day",
+      "200 kJ per day",
+      "20 kJ per day"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gene Expression",
+     "stem": "A pre-mRNA is 2,000 nucleotides long and contains three introns of 300, 400, and 500 nucleotides. All exons and no other sequences are retained after splicing. How many nucleotides are in the mature mRNA?",
+     "correct": "800 nucleotides",
+     "distractors": [
+      "1,200 nucleotides",
+      "2,000 nucleotides",
+      "1,600 nucleotides"
+     ],
+     "why": "The introns total 300 + 400 + 500 = 1,200 nucleotides, so splicing leaves 2,000 − 1,200 = 800. The 1,200 option gives the removed intron total rather than the retained exons, and 2,000 ignores splicing.",
+     "n": 21,
+     "options": [
+      "2,000 nucleotides",
+      "1,600 nucleotides",
+      "800 nucleotides",
+      "1,200 nucleotides"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Cellular Respiration",
+     "stem": "During one turn of the citric acid cycle, one acetyl-CoA produces 3 NADH, 1 FADH2, and 1 GTP. If each NADH yields 2.5 ATP, each FADH2 yields 1.5 ATP, and GTP is equivalent to 1 ATP, how many ATP equivalents are produced per acetyl-CoA?",
+     "correct": "10 ATP equivalents",
+     "distractors": [
+      "9 ATP equivalents",
+      "11 ATP equivalents",
+      "7.5 ATP equivalents"
+     ],
+     "why": "The total is 3(2.5) + 1.5 + 1 = 10 ATP equivalents. The 9 option omits GTP, the 11 option treats FADH2 as if it yielded 2.5 ATP like NADH, and 7.5 includes only NADH.",
+     "n": 22,
+     "options": [
+      "10 ATP equivalents",
+      "7.5 ATP equivalents",
+      "9 ATP equivalents",
+      "11 ATP equivalents"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Glycolysis",
+     "stem": "In a cell extract, 4 glucose molecules are converted to pyruvate by glycolysis. Assuming all reactions proceed normally and no pyruvate is further oxidized, how many net ATP and NADH molecules are produced?",
+     "correct": "8 ATP and 8 NADH",
+     "distractors": [
+      "4 ATP and 4 NADH",
+      "8 ATP and 4 NADH",
+      "16 ATP and 8 NADH"
+     ],
+     "why": "Glycolysis yields a net of 2 ATP and 2 NADH per glucose, so 4 glucose give 8 of each. Counting gross ATP (4 per glucose) or one NADH per glucose produces the wrong options.",
+     "n": 23,
+     "options": [
+      "8 ATP and 8 NADH",
+      "4 ATP and 4 NADH",
+      "8 ATP and 4 NADH",
+      "16 ATP and 8 NADH"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Citric acid cycle",
+     "stem": "Four acetyl-CoA molecules enter the citric acid cycle and complete one turn each. Assuming normal enzyme function, how many NADH and CO2 molecules are produced in total?",
+     "correct": "12 NADH and 8 CO2",
+     "distractors": [
+      "12 NADH and 4 CO2",
+      "8 NADH and 8 CO2",
+      "4 NADH and 8 CO2"
+     ],
+     "why": "Each acetyl-CoA turn produces 3 NADH and 2 CO2, so four turns give 12 NADH and 8 CO2. The 4 CO2 option forgets two decarboxylations per turn; the 8 NADH option halves the NADH yield.",
+     "n": 24,
+     "options": [
+      "4 NADH and 8 CO2",
+      "12 NADH and 4 CO2",
+      "12 NADH and 8 CO2",
+      "8 NADH and 8 CO2"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Electron transport chain",
+     "stem": "O2 consumption by isolated mitochondria was measured with two substrates. With pyruvate/malate (supplying NADH), O2 use was 100 units before a drug and 10 units after. With succinate (supplying FADH2), O2 use was 100 units before and 90 units after. What does the drug most likely block?",
+     "correct": "Electron entry from NADH at complex I",
+     "distractors": [
+      "ATP synthase in the inner mitochondrial membrane",
+      "Cytochrome c oxidase at complex IV",
+      "The proton gradient across the inner membrane"
+     ],
+     "why": "The drug sharply reduces oxidation of NADH but barely affects FADH2, whose electrons enter at complex II; blocking ATP synthase or complex IV would stop both. A proton leak would increase, not decrease, O2 use.",
+     "n": 25,
+     "options": [
+      "The proton gradient across the inner membrane",
+      "Electron entry from NADH at complex I",
+      "Cytochrome c oxidase at complex IV",
+      "ATP synthase in the inner mitochondrial membrane"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Fermentation",
+     "stem": "A skeletal muscle cell is exercising vigorously under low oxygen. Fermentation converts pyruvate to lactate. If a drug blocks lactate dehydrogenase, glycolysis rapidly slows even though glucose is still present. Why?",
+     "correct": "NAD+ cannot be regenerated, so the oxidation step of glycolysis cannot continue.",
+     "distractors": [
+      "ATP synthase is inhibited by lactate accumulation in the cytosol.",
+      "Pyruvate cannot enter the citric acid cycle without oxygen.",
+      "Hexokinase cannot phosphorylate glucose without oxygen."
+     ],
+     "why": "Fermentation's main role is regenerating NAD+ from NADH so glycolysis can keep making ATP anaerobically. The idea that oxygen is directly required for glycolysis or that lactate blocks ATP synthase is the misconception.",
+     "n": 26,
+     "options": [
+      "Pyruvate cannot enter the citric acid cycle without oxygen.",
+      "NAD+ cannot be regenerated, so the oxidation step of glycolysis cannot continue.",
+      "Hexokinase cannot phosphorylate glucose without oxygen.",
+      "ATP synthase is inhibited by lactate accumulation in the cytosol."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Light reactions",
+     "stem": "A chloroplast is illuminated with sufficient light, and 6 molecules of water are split at photosystem II. Assuming linear electron flow and no other electron sources, how many molecules of O2 and NADPH are produced?",
+     "correct": "3 O2 and 6 NADPH",
+     "distractors": [
+      "6 O2 and 12 NADPH",
+      "3 O2 and 3 NADPH",
+      "6 O2 and 6 NADPH"
+     ],
+     "why": "Splitting 2 H2O releases 1 O2 and 4 electrons, which reduce 2 NADP+ to 2 NADPH; thus 6 H2O give 3 O2 and 6 NADPH. Treating each water as one O2 or one NADPH leads to the other options.",
+     "n": 27,
+     "options": [
+      "3 O2 and 6 NADPH",
+      "6 O2 and 6 NADPH",
+      "3 O2 and 3 NADPH",
+      "6 O2 and 12 NADPH"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Photorespiration",
+     "stem": "On a hot, dry day, a C3 plant closes its stomata. Inside the leaf, CO2 concentration falls and O2 concentration rises. What is the most likely immediate effect on the Calvin cycle?",
+     "correct": "Rubisco fixes O2 instead of CO2, reducing the amount of CO2 incorporated into sugar.",
+     "distractors": [
+      "Photosystem II stops splitting water, so no ATP is produced.",
+      "The electron transport chain reverses and pumps H+ out of the thylakoid.",
+      "Stomatal closure increases CO2 entry, so sugar production rises."
+     ],
+     "why": "When stomata close, O2 builds up and CO2 falls, so rubisco's oxygenase activity increases and photorespiration competes with carbon fixation. The misconception is that stomatal closure stops the light reactions or increases CO2 supply.",
+     "n": 28,
+     "options": [
+      "Photosystem II stops splitting water, so no ATP is produced.",
+      "Rubisco fixes O2 instead of CO2, reducing the amount of CO2 incorporated into sugar.",
+      "Stomatal closure increases CO2 entry, so sugar production rises.",
+      "The electron transport chain reverses and pumps H+ out of the thylakoid."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Osmosis",
+     "stem": "Three dialysis bags made of a membrane permeable only to water contain 0.2 M, 0.4 M, and 0.6 M sucrose. Each is placed in a separate beaker of 0.4 M sucrose. After 30 minutes, which bag has gained the most mass?",
+     "correct": "The 0.6 M bag",
+     "distractors": [
+      "The 0.2 M bag",
+      "The 0.4 M bag",
+      "All three bags gained equal mass"
+     ],
+     "why": "Water moves toward the higher solute concentration; the 0.6 M bag has the lowest internal water potential and gains the most water. The 0.4 M bag is isotonic and the 0.2 M bag loses water.",
+     "n": 29,
+     "options": [
+      "All three bags gained equal mass",
+      "The 0.2 M bag",
+      "The 0.4 M bag",
+      "The 0.6 M bag"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane potential",
+     "stem": "A resting neuron has a high K+ concentration inside and a high Na+ concentration outside. The membrane is much more permeable to K+ than to Na+. If extracellular K+ concentration is increased from 5 mM to 20 mM, what is the most immediate effect on the resting membrane potential?",
+     "correct": "It becomes less negative because the K+ concentration gradient is reduced.",
+     "distractors": [
+      "It becomes more negative because more K+ enters the cell.",
+      "It is unchanged because the Na+/K+ ATPase maintains the gradients.",
+      "It becomes zero because Na+ and K+ concentrations equalize."
+     ],
+     "why": "The resting potential is close to the K+ equilibrium potential; raising extracellular K+ reduces the outward K+ gradient, so the inside becomes less negative. More negative would require a larger K+ gradient; the pump cannot instantly prevent the change.",
+     "n": 30,
+     "options": [
+      "It becomes less negative because the K+ concentration gradient is reduced.",
+      "It becomes zero because Na+ and K+ concentrations equalize.",
+      "It becomes more negative because more K+ enters the cell.",
+      "It is unchanged because the Na+/K+ ATPase maintains the gradients."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane transport",
+     "stem": "Uptake of two substances by cells was measured with normal ATP and with an ATP synthesis inhibitor. Substance X: external 5 mM, internal 50 mM, uptake 20 nmol/min normal, 1 nmol/min inhibitor. Substance Y: external 20 mM, internal 10 mM, uptake 30 nmol/min normal, 30 nmol/min inhibitor. Which conclusion is best supported?",
+     "correct": "X is moved by active transport; Y is moved by passive transport.",
+     "distractors": [
+      "X is moved by passive transport; Y is moved by active transport.",
+      "Both X and Y are moved by active transport.",
+      "Both X and Y are moved by passive transport."
+     ],
+     "why": "X moves against its gradient and its uptake collapses when ATP is blocked, so it requires active transport. Y moves down its gradient and is unaffected by ATP inhibition, so it is passive.",
+     "n": 31,
+     "options": [
+      "Both X and Y are moved by active transport.",
+      "X is moved by passive transport; Y is moved by active transport.",
+      "Both X and Y are moved by passive transport.",
+      "X is moved by active transport; Y is moved by passive transport."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Endocytosis",
+     "stem": "LDL particles bind to LDL receptors on the cell surface and are internalized in coated vesicles. Cells with a mutation in the clathrin gene show normal LDL binding but very little LDL uptake. What is the most direct explanation?",
+     "correct": "Clathrin-coated vesicles cannot form, so receptor-mediated endocytosis is blocked.",
+     "distractors": [
+      "LDL cannot diffuse across the plasma membrane because it is too polar.",
+      "The Na+/K+ pump cannot maintain the ion gradient needed for LDL symport.",
+      "LDL receptors are digested in lysosomes before they can bind LDL."
+     ],
+     "why": "Clathrin coats form the vesicle that pinches off during receptor-mediated endocytosis; normal binding with low uptake points to a defect after binding. The polar-diffusion distractor ignores that LDL normally enters by endocytosis, not diffusion.",
+     "n": 32,
+     "options": [
+      "LDL receptors are digested in lysosomes before they can bind LDL.",
+      "LDL cannot diffuse across the plasma membrane because it is too polar.",
+      "The Na+/K+ pump cannot maintain the ion gradient needed for LDL symport.",
+      "Clathrin-coated vesicles cannot form, so receptor-mediated endocytosis is blocked."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Motor proteins",
+     "stem": "Vesicles are moved along microtubules by kinesin. When a cell's ATP supply is depleted, vesicle movement stops even though microtubules and vesicles remain intact. Which statement best explains this observation?",
+     "correct": "Kinesin uses ATP hydrolysis to change shape and step along the microtubule.",
+     "distractors": [
+      "Vesicles move by simple diffusion down a concentration gradient.",
+      "Microtubules hydrolyze GTP to pull vesicles along.",
+      "ATP is required to attach vesicles to the plasma membrane."
+     ],
+     "why": "Motor proteins such as kinesin are ATPases; ATP hydrolysis powers the conformational changes that move them along the microtubule. The misconception is that intracellular transport is diffusion or that GTP alone drives kinesin.",
+     "n": 33,
+     "options": [
+      "Vesicles move by simple diffusion down a concentration gradient.",
+      "Kinesin uses ATP hydrolysis to change shape and step along the microtubule.",
+      "ATP is required to attach vesicles to the plasma membrane.",
+      "Microtubules hydrolyze GTP to pull vesicles along."
+     ],
+     "answer": "B"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Polyploid crosses",
-   "stem": "A tetraploid plant has 4n = 48. It is crossed with a diploid relative whose somatic cells have 2n = 24. Assuming normal meiosis and fertilization, how many chromosomes will each offspring have?",
-   "correct": "36 chromosomes",
+   "unit": "Osmosis and osmolarity",
+   "stem": "A red blood cell whose internal contents are equivalent to 0.30 osmol/L is placed in 0.15 M NaCl. Assume NaCl dissociates completely and the membrane is impermeable to Na+ and Cl−. What happens to the cell?",
+   "correct": "No net water movement occurs because 0.15 M NaCl provides about 0.30 osmol/L of dissolved particles.",
    "distractors": [
-    "24 chromosomes",
-    "48 chromosomes",
-    "72 chromosomes"
+    "The cell swells because 0.15 M NaCl is hypotonic to the cell.",
+    "The cell shrinks because 0.15 M NaCl is hypertonic to the cell.",
+    "The cell swells because Na+ and Cl− diffuse into the cell down their concentration gradients."
    ],
-   "why": "Tetraploid gametes carry 24 chromosomes and diploid gametes carry 12, so fertilization gives 36. The 48 distractor forgets to halve one parent's contribution, and 72 adds the somatic chromosome numbers instead of the gamete numbers.",
+   "why": "NaCl splits into two particles, so 0.15 M gives about 0.30 osmol/L, matching the cell. The wrong options treat molarity as osmolarity or ignore impermeability.",
    "n": 1,
    "options": [
-    "24 chromosomes",
-    "72 chromosomes",
-    "36 chromosomes",
-    "48 chromosomes"
+    "The cell shrinks because 0.15 M NaCl is hypertonic to the cell.",
+    "The cell swells because Na+ and Cl− diffuse into the cell down their concentration gradients.",
+    "No net water movement occurs because 0.15 M NaCl provides about 0.30 osmol/L of dissolved particles.",
+    "The cell swells because 0.15 M NaCl is hypotonic to the cell."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked inheritance",
-   "stem": "A woman with an X-linked recessive disorder has genotype X^cX^c. Her partner is unaffected and has genotype X^CY. They plan to have children. What fraction of all their children are expected to be affected by the disorder?",
-   "correct": "1/2: all sons are affected and no daughters are affected.",
+   "unit": "Secondary active transport",
+   "stem": "In an intestinal epithelial cell, Na+ is high outside and low inside, and glucose accumulates inside the cell. A drug that stops the Na+/K+ ATPase reduces glucose uptake even though the Na+/glucose symporter is normal. Which explanation is best?",
+   "correct": "The Na+ gradient maintained by the Na+/K+ pump drives uphill glucose movement through the symporter.",
    "distractors": [
-    "1/4: only sons can be affected, and half of sons are expected to inherit the allele.",
-    "All children: the mother passes an affected X chromosome to every child.",
-    "No children: the father's normal X chromosome protects every child."
+    "The Na+/glucose symporter hydrolyzes ATP directly to move glucose against its gradient.",
+    "The Na+/K+ pump transports glucose into the cell along with Na+.",
+    "Glucose enters by simple diffusion once the Na+/K+ pump is stopped."
    ],
-   "why": "The mother gives only X^c; sons get Y from the father and are affected, while daughters get X^C from the father and are carriers. The 1/4 distractor treats the mother as heterozygous, and the all-children distractor ignores the father's X chromosome going to daughters.",
+   "why": "The symporter uses the downhill Na+ gradient, not ATP directly; the pump maintains that gradient. The distractors assume direct ATP use or confuse pump cargo.",
    "n": 2,
    "options": [
-    "No children: the father's normal X chromosome protects every child.",
-    "All children: the mother passes an affected X chromosome to every child.",
-    "1/4: only sons can be affected, and half of sons are expected to inherit the allele.",
-    "1/2: all sons are affected and no daughters are affected."
+    "The Na+ gradient maintained by the Na+/K+ pump drives uphill glucose movement through the symporter.",
+    "The Na+/K+ pump transports glucose into the cell along with Na+.",
+    "Glucose enters by simple diffusion once the Na+/K+ pump is stopped.",
+    "The Na+/glucose symporter hydrolyzes ATP directly to move glucose against its gradient."
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Semiconservative replication",
-   "stem": "E. coli cells grown for many generations in medium with 15N are transferred to medium with 14N and allowed to complete exactly two rounds of DNA replication. DNA is then analyzed by density-gradient centrifugation. What fraction of the DNA molecules is expected to be hybrid, containing both 15N and 14N?",
-   "correct": "One-half of the DNA molecules",
+   "unit": "Uncoupling and chemiosmosis",
+   "stem": "When isolated mitochondria oxidize fuel in the presence of a protonophore that makes the inner membrane freely permeable to H+, O2 consumption increases and ATP synthesis falls sharply. Which statement best explains these observations?",
+   "correct": "The proton gradient is dissipated, so electron transport energy is released as heat instead of driving ATP synthase.",
    "distractors": [
-    "One-quarter of the DNA molecules",
-    "Three-quarters of the DNA molecules",
-    "Every DNA molecule"
+    "The protonophore blocks electron transfer, so O2 consumption should fall.",
+    "The protonophore directly inhibits ATP synthase, so the electron transport chain slows.",
+    "The protonophore destroys the citric acid cycle, so NADH cannot be oxidized."
    ],
-   "why": "Semiconservative replication makes all molecules hybrid after one round; after the second round, half remain hybrid and half are light. The one-quarter distractor assumes hybrid density is diluted every round, and every-molecule describes only the first round.",
+   "why": "A protonophore uncouples electron transport from ATP synthesis by leaking H+ back across the membrane. The data show O2 use rises, which rules out a block in electron transport.",
    "n": 3,
    "options": [
-    "Three-quarters of the DNA molecules",
-    "One-quarter of the DNA molecules",
-    "Every DNA molecule",
-    "One-half of the DNA molecules"
+    "The protonophore directly inhibits ATP synthase, so the electron transport chain slows.",
+    "The proton gradient is dissipated, so electron transport energy is released as heat instead of driving ATP synthase.",
+    "The protonophore blocks electron transfer, so O2 consumption should fall.",
+    "The protonophore destroys the citric acid cycle, so NADH cannot be oxidized."
    ],
-   "answer": "D"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Base composition",
-   "stem": "A double-stranded DNA segment has 22% adenine. Assuming standard complementary base pairing, what percentage of the bases in this segment is guanine?",
-   "correct": "28%",
+   "unit": "Anaerobic ATP yield",
+   "stem": "A yeast culture respires aerobically and makes 640 ATP per minute from 20 glucose per minute. It is switched to anaerobic fermentation, which yields 2 ATP per glucose. To maintain 640 ATP per minute, how many glucose molecules per minute must the culture consume?",
+   "correct": "320",
    "distractors": [
-    "22%",
-    "44%",
-    "56%"
+    "20",
+    "40",
+    "160"
    ],
-   "why": "A pairs with T, so A + T = 44%, leaving 56% for G + C; because G and C are equal, G = 28%. The 44% distractor stops after calculating the A + T share, and 22% assumes G equals A.",
+   "why": "Aerobic yield here is 640/20 = 32 ATP per glucose. Fermentation gives 2 ATP per glucose, so 640/2 = 320 glucose per minute. The wrong numbers assume fermentation yields much more ATP or no increase is needed.",
    "n": 4,
    "options": [
-    "44%",
-    "56%",
-    "28%",
-    "22%"
+    "320",
+    "40",
+    "20",
+    "160"
    ],
-   "answer": "C"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Frameshift mutations",
-   "stem": "A mutation deletes exactly three consecutive nucleotides from the middle of a coding exon in a eukaryotic gene. The rest of the coding sequence and all splice sites are normal. What is the most likely effect on the encoded protein?",
-   "correct": "One amino acid is missing, and the reading frame of the rest of the protein is unchanged.",
+   "unit": "Light reactions without CO2",
+   "stem": "Chloroplasts are illuminated in a buffer with no CO2 but with excess NADP+ and ADP + Pi. After a short time, which set of products is most likely to accumulate?",
+   "correct": "ATP, NADPH, and O2",
    "distractors": [
-    "A frameshift begins at the deletion, changing every amino acid after that point.",
-    "A premature stop codon is created immediately, producing only a short polypeptide.",
-    "The protein is unchanged because the deleted bases are in an exon and are spliced out."
+    "ATP and NADPH, but no O2",
+    "Glucose and O2, but no ATP or NADPH",
+    "No products, because the light reactions require CO2"
    ],
-   "why": "Codons are read in triplets, so deleting three bases removes one codon and preserves the downstream reading frame. The frameshift distractor treats every deletion as a frameshift, while the splicing distractor confuses exons with introns.",
+   "why": "The light reactions split water and reduce NADP+ while making ATP, so they continue without CO2. The Calvin cycle stops without CO2, causing ATP and NADPH to accumulate.",
    "n": 5,
    "options": [
-    "The protein is unchanged because the deleted bases are in an exon and are spliced out.",
-    "A premature stop codon is created immediately, producing only a short polypeptide.",
-    "A frameshift begins at the deletion, changing every amino acid after that point.",
-    "One amino acid is missing, and the reading frame of the rest of the protein is unchanged."
+    "ATP, NADPH, and O2",
+    "No products, because the light reactions require CO2",
+    "ATP and NADPH, but no O2",
+    "Glucose and O2, but no ATP or NADPH"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Translation",
-   "stem": "A laboratory drug binds to the large ribosomal subunit and blocks peptidyl transferase activity. Aminoacyl-tRNAs can still enter the A site and mRNA remains intact. Which step of translation is directly prevented?",
-   "correct": "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
+   "unit": "Facilitated diffusion",
+   "stem": "Glucose uptake by cultured cells was measured at increasing external glucose concentrations. The rate rose from 2 to 18 to 25 nmol/min and then stayed at 25 nmol/min at higher concentrations. Adding a drug that blocks ATP production did not change the plateau rate. Which transport mechanism best fits these data?",
+   "correct": "Facilitated diffusion through a saturable glucose carrier.",
    "distractors": [
-    "Recognition of the start codon by the small ribosomal subunit.",
-    "Movement of the ribosome along the mRNA by one codon.",
-    "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase."
+    "Simple diffusion through the lipid bilayer.",
+    "Primary active transport by an ATP-driven glucose pump.",
+    "Secondary active transport driven by a Na+ gradient."
    ],
-   "why": "Peptidyl transferase catalyzes peptide bond formation between the A-site amino acid and the polypeptide in the P site. The translocation distractor confuses peptide bond formation with the next step, and the synthetase distractor occurs before the ribosome.",
+   "why": "Saturation shows a carrier protein is involved, and ATP independence rules out active transport. Simple diffusion would not plateau; active transport would require ATP.",
    "n": 6,
    "options": [
-    "Attachment of the correct amino acid to its tRNA by aminoacyl-tRNA synthetase.",
-    "Formation of the peptide bond between the amino acid in the A site and the growing polypeptide chain.",
-    "Recognition of the start codon by the small ribosomal subunit.",
-    "Movement of the ribosome along the mRNA by one codon."
+    "Secondary active transport driven by a Na+ gradient.",
+    "Simple diffusion through the lipid bilayer.",
+    "Primary active transport by an ATP-driven glucose pump.",
+    "Facilitated diffusion through a saturable glucose carrier."
    ],
-   "answer": "B"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Water potential",
-   "stem": "A plant cell has a solute potential of -0.6 MPa and a pressure potential of +0.2 MPa. It is placed in a solution with a water potential of -0.3 MPa. Assuming the cell wall and membrane are intact, which direction will water move initially?",
-   "correct": "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
+   "unit": "Cyclic electron flow",
+   "stem": "In a chloroplast experiment, photosystem I is active but photosystem II is blocked. NADP+ is present, and ADP + Pi are available. Which outcome is most likely?",
+   "correct": "ATP is produced, but NADPH and O2 are not.",
    "distractors": [
-    "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
-    "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa.",
-    "No net movement, because the pressure potential and solute potential cancel each other."
+    "NADPH and O2 are produced, but ATP is not.",
+    "Glucose is made because CO2 fixation does not require photosystem II.",
+    "Neither ATP nor NADPH is produced because electron flow stops completely."
    ],
-   "why": "Cell water potential is -0.6 + 0.2 = -0.4 MPa; the solution is -0.3 MPa, so water moves down its potential gradient into the cell. The out-of-cell distractor reverses the gradient, and the -0.8 distractor subtracts pressure instead of adding it.",
+   "why": "Cyclic electron flow around photosystem I can build a proton gradient and make ATP without splitting water or reducing NADP+. Blocking photosystem II removes the source of O2 and NADPH.",
    "n": 7,
    "options": [
-    "Into the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
-    "Out of the cell, because the cell's water potential is -0.4 MPa, lower than the solution's -0.3 MPa.",
-    "No net movement, because the pressure potential and solute potential cancel each other.",
-    "Into the cell, because the cell's water potential is -0.8 MPa, lower than the solution's -0.3 MPa."
+    "Neither ATP nor NADPH is produced because electron flow stops completely.",
+    "Glucose is made because CO2 fixation does not require photosystem II.",
+    "NADPH and O2 are produced, but ATP is not.",
+    "ATP is produced, but NADPH and O2 are not."
    ],
-   "answer": "A"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Oxidative phosphorylation",
-   "stem": "A cell is treated with oligomycin, which blocks the ATP synthase in the inner mitochondrial membrane. Electron transport continues, and oxygen is still present. What is the most direct short-term effect on the mitochondrion?",
-   "correct": "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops.",
+   "unit": "Allosteric regulation of respiration",
+   "stem": "In a cell extract, phosphofructokinase activity was measured with saturating fructose-6-phosphate. Adding ATP decreased activity by 70%; adding AMP restored activity to the original level. Which conclusion is best supported?",
+   "correct": "ATP acts as an allosteric inhibitor of the enzyme, and AMP can relieve that inhibition.",
    "distractors": [
-    "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
-    "Glycolysis stops because ATP synthase is also required in the cytosol.",
-    "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons."
+    "ATP is a competitive substrate that permanently denatures the enzyme.",
+    "AMP is the main substrate for the reaction, so it increases product formation.",
+    "The enzyme is defective because ATP should only be consumed, not regulate it."
    ],
-   "why": "Electron transport keeps pumping protons, but without ATP synthase protons cannot return through it, so the gradient builds and ATP synthesis stops. The collapse distractor reverses the coupling, and the NADH distractor incorrectly makes electron flow depend directly on ATP synthase.",
+   "why": "The enzyme is saturated with substrate, so ATP's effect is regulatory, not substrate limitation; AMP reverses it, a classic allosteric response. The distractors treat ATP only as fuel or AMP as substrate.",
    "n": 8,
    "options": [
-    "The proton gradient collapses and electron transport stops immediately because no ATP is made.",
-    "NADH is no longer oxidized because the electron transport chain requires ATP synthase to pass electrons.",
-    "The proton gradient across the inner membrane increases and ATP synthesis by oxidative phosphorylation stops.",
-    "Glycolysis stops because ATP synthase is also required in the cytosol."
+    "The enzyme is defective because ATP should only be consumed, not regulate it.",
+    "AMP is the main substrate for the reaction, so it increases product formation.",
+    "ATP acts as an allosteric inhibitor of the enzyme, and AMP can relieve that inhibition.",
+    "ATP is a competitive substrate that permanently denatures the enzyme."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Genetic drift",
-   "stem": "A small laboratory population of 40 beetles has no mutation, migration, or selection at one locus. The frequency of allele A fluctuates from 0.50 to 0.30 and then to 0.70 over several generations. Which evolutionary process best explains these changes?",
-   "correct": "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
+   "unit": "Free-energy coupling",
+   "stem": "A cell couples an endergonic reaction with ΔG = +12 kJ/mol to ATP hydrolysis, which has ΔG = −30 kJ/mol under cellular conditions. What is the overall ΔG of the coupled reaction?",
+   "correct": "−18 kJ/mol",
    "distractors": [
-    "Natural selection, because allele A rises and falls with the environment.",
-    "Gene flow, because alleles move between populations.",
-    "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
+    "+42 kJ/mol",
+    "+18 kJ/mol",
+    "−42 kJ/mol"
    ],
-   "why": "With no mutation, migration, or selection, random changes in a small population are due to genetic drift. The selection distractor ignores the stated absence of selection, and the Hardy-Weinberg distractor confuses the null expectation with the observed fluctuation.",
+   "why": "Coupled free-energy changes add: +12 + (−30) = −18 kJ/mol, so the overall reaction is favorable. Wrong options add magnitudes or reverse the sign of ATP hydrolysis.",
    "n": 9,
    "options": [
-    "Genetic drift, because random sampling of alleles in a small population causes chance changes in allele frequency.",
-    "Natural selection, because allele A rises and falls with the environment.",
-    "Gene flow, because alleles move between populations.",
-    "Hardy-Weinberg equilibrium, because allele frequencies remain constant in a population."
+    "+18 kJ/mol",
+    "−42 kJ/mol",
+    "−18 kJ/mol",
+    "+42 kJ/mol"
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Signal transduction",
-   "stem": "In a cell, a growth factor binds a receptor tyrosine kinase and activates Ras. A mutant Ras protein binds GTP but cannot hydrolyze it to GDP. What is the most likely consequence for the cell's signaling?",
-   "correct": "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
+   "unit": "Limiting factors in photosynthesis",
+   "stem": "A leaf is enclosed in a chamber. As light intensity increases, CO2 uptake rises and then levels off at 18 µmol/min. At that light intensity, raising CO2 concentration from 0.04% to 0.10% increases uptake to 30 µmol/min. Which factor was limiting photosynthesis before CO2 was raised?",
+   "correct": "CO2 concentration, not light intensity.",
    "distractors": [
-    "Ras remains inactive because it cannot release GTP after receptor activation.",
-    "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
-    "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
+    "Light intensity, because the curve had already leveled off.",
+    "Temperature, because the enzymes had been denatured.",
+    "Water, because photolysis had stopped."
    ],
-   "why": "Ras is active when GTP-bound and turns itself off by hydrolyzing GTP; a mutant that cannot hydrolyze GTP stays active. The blocked-pathway distractor confuses the GTP-bound active state with the GDP-bound inactive state.",
+   "why": "If light were limiting, adding CO2 would not raise the rate. The increase after CO2 is raised shows CO2 was limiting at the plateau.",
    "n": 10,
    "options": [
-    "The receptor cannot autophosphorylate because Ras must hydrolyze GTP first.",
-    "Ras remains active and keeps stimulating the downstream growth-promoting pathway even without growth factor.",
-    "Ras remains inactive because it cannot release GTP after receptor activation.",
-    "The downstream pathway is blocked because Ras needs GTP hydrolysis to activate its target."
+    "Water, because photolysis had stopped.",
+    "CO2 concentration, not light intensity.",
+    "Light intensity, because the curve had already leveled off.",
+    "Temperature, because the enzymes had been denatured."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Meiosis: crossover and allele segregation",
-   "stem": "A germ cell is heterozygous at locus A (Aa). During prophase I, one crossover occurs between the A locus and the centromere, involving one chromatid from each homolog; no other crossovers occur. When meiosis I finishes, which statement best describes the two daughter cells?",
-   "correct": "Both daughter cells contain one A chromatid and one a chromatid.",
+   "unit": "Surface area and diffusion",
+   "stem": "Two agar cubes, one 1 cm on each side and one 2 cm on each side, are soaked in the same dye solution. Dye moves only by diffusion and reaches the center first in the smaller cube. Which explanation best accounts for this?",
+   "correct": "The 1 cm cube has a higher surface-area-to-volume ratio, so its center is closer relative to its surface.",
    "distractors": [
-    "One daughter cell contains two A chromatids and the other contains two a chromatids.",
-    "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids.",
-    "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A."
+    "The 2 cm cube has more surface area, so dye should enter it faster.",
+    "Both cubes should reach the center at the same time because diffusion rate is independent of size.",
+    "The 1 cm cube has a lower surface-area-to-volume ratio, so it loses dye more slowly."
    ],
-   "why": "The crossover leaves each homolog carrying one A and one a chromatid; homolog separation in meiosis I therefore puts one mixed dyad in each daughter. The first distractor wrongly assumes meiosis I always yields daughters carrying a single allele.",
+   "why": "The 1 cm cube has SA/V = 6:1, while the 2 cm cube has 3:1, so diffusion reaches the smaller cube's center sooner. More total surface area does not overcome the greater diffusion distance.",
    "n": 11,
    "options": [
-    "One daughter cell contains one A and one a chromatid, while the other contains two A chromatids.",
-    "Both daughter cells contain one A chromatid and one a chromatid.",
-    "One daughter cell contains two A chromatids and the other contains two a chromatids.",
-    "Both daughter cells contain only recombinant chromatids, so each is homozygous at locus A."
+    "The 1 cm cube has a lower surface-area-to-volume ratio, so it loses dye more slowly.",
+    "Both cubes should reach the center at the same time because diffusion rate is independent of size.",
+    "The 2 cm cube has more surface area, so dye should enter it faster.",
+    "The 1 cm cube has a higher surface-area-to-volume ratio, so its center is closer relative to its surface."
    ],
-   "answer": "B"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Y-linked inheritance",
-   "stem": "A man with a rare Y-linked condition has a daughter and a son. The daughter later has a son with an unaffected man. What is the probability that the daughter's son has the condition?",
-   "correct": "0",
+   "unit": "Cellular Respiration",
+   "stem": "Acetyl-CoA whose two carbons are labeled with 14C enters the citric acid cycle by combining with unlabeled oxaloacetate. During the first turn of the cycle, where do the two released CO2 molecules come from?",
+   "correct": "Both CO2 molecules come from unlabeled oxaloacetate carbons; the labeled acetyl carbons remain in the four-carbon product.",
    "distractors": [
-    "1/2",
-    "1/4",
-    "1"
+    "Both CO2 molecules come from the labeled acetyl carbons of acetyl-CoA.",
+    "One CO2 molecule comes from labeled acetyl-CoA and one comes from unlabeled oxaloacetate.",
+    "Both CO2 molecules are released before citrate forms, during the conversion of pyruvate to acetyl-CoA."
    ],
-   "why": "The allele is on the Y chromosome, so the daughter has no copy to transmit. The misconception is that a grandfather's Y-linked allele can pass through a daughter or behave like an autosomal allele.",
+   "why": "In the first turn, the decarboxylations remove carbons already present in oxaloacetate, while acetyl carbons are retained and released in later turns. The 'both from acetyl-CoA' option reflects the common misconception that the entering acetyl carbons are lost immediately.",
    "n": 12,
    "options": [
-    "1",
-    "1/2",
-    "1/4",
-    "0"
+    "One CO2 molecule comes from labeled acetyl-CoA and one comes from unlabeled oxaloacetate.",
+    "Both CO2 molecules are released before citrate forms, during the conversion of pyruvate to acetyl-CoA.",
+    "Both CO2 molecules come from the labeled acetyl carbons of acetyl-CoA.",
+    "Both CO2 molecules come from unlabeled oxaloacetate carbons; the labeled acetyl carbons remain in the four-carbon product."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Incomplete dominance",
-   "stem": "In snapdragons, flower color shows incomplete dominance: RR is red, rr is white, and Rr is pink. Two pink plants are crossed, and 200 offspring are produced. How many of the offspring are expected to be pink?",
-   "correct": "100 offspring",
+   "unit": "Chemiosmosis",
+   "stem": "In a mitochondrion, oxidation of 4 NADH pumps a total of 40 H+ into the intermembrane space. ATP synthase returns 4 H+ to the matrix for each ATP synthesized, and all of the proton gradient is used for ATP synthesis. How many ATP molecules are produced?",
+   "correct": "10 ATP",
    "distractors": [
-    "50 offspring",
-    "150 offspring",
-    "200 offspring"
+    "4 ATP",
+    "8 ATP",
+    "40 ATP"
    ],
-   "why": "Rr × Rr gives 1 RR : 2 Rr : 1 rr, so half are pink. The misconception is either blending inheritance (all pink) or treating pink as dominant (three-fourths pink).",
+   "why": "The 40 pumped protons are divided by 4 H+ per ATP to give 10 ATP. The 40 ATP option assumes one ATP per proton, and the 4 ATP option uses the wrong H+ per ATP ratio.",
    "n": 13,
    "options": [
-    "200 offspring",
-    "50 offspring",
-    "100 offspring",
-    "150 offspring"
+    "8 ATP",
+    "4 ATP",
+    "10 ATP",
+    "40 ATP"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Allopolyploidy",
-   "stem": "Species A has 2n = 14 and species B has 2n = 18. A hybrid formed from one gamete of each species is sterile. After chromosome doubling, a fertile allopolyploid is produced. How many chromosomes are in each somatic cell of the allopolyploid?",
-   "correct": "32 chromosomes",
+   "unit": "Photosynthesis",
+   "stem": "A chloroplast is supplied with 6 CO2, 12 ATP, and 16 NADPH. The Calvin cycle uses 3 ATP and 2 NADPH per CO2 fixed. If all three resources are available and no other factor limits, what is the maximum number of CO2 molecules that can be fixed?",
+   "correct": "4 CO2 molecules",
    "distractors": [
-    "16 chromosomes",
-    "28 chromosomes",
-    "36 chromosomes"
+    "6 CO2 molecules",
+    "8 CO2 molecules",
+    "3 CO2 molecules"
    ],
-   "why": "The gametes contribute 7 and 9 chromosomes, making a 16-chromosome hybrid; doubling gives 32. The misconception is to forget that gametes are haploid or to double only one parent's set.",
+   "why": "ATP allows 12/3 = 4 CO2, NADPH allows 16/2 = 8 CO2, and CO2 allows 6, so ATP is the limiting resource. The 6 option counts only CO2, and the 8 option uses NADPH alone as the limit.",
    "n": 14,
    "options": [
-    "28 chromosomes",
-    "32 chromosomes",
-    "16 chromosomes",
-    "36 chromosomes"
+    "8 CO2 molecules",
+    "3 CO2 molecules",
+    "4 CO2 molecules",
+    "6 CO2 molecules"
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Plant alternation of generations",
-   "stem": "A fern sporophyte has 2n = 32 chromosomes. It produces spores by meiosis. Each spore grows into a gametophyte that produces gametes by mitosis. Which chromosome numbers are correct for a spore, a gamete, and the zygote formed after fertilization?",
-   "correct": "Spore 16, gamete 16, zygote 32",
+   "unit": "Membrane Transport",
+   "stem": "An animal cell contains 0.30 M sucrose and is placed in 0.30 M urea. Sucrose cannot cross the membrane, but urea can cross freely and reaches equilibrium. Assuming the cell remains intact long enough, what happens to the cell volume?",
+   "correct": "The cell swells and may lyse, because urea enters and water follows osmotically.",
    "distractors": [
-    "Spore 16, gamete 8, zygote 16",
-    "Spore 32, gamete 16, zygote 32",
-    "Spore 8, gamete 8, zygote 16"
+    "The cell volume stays the same because the initial solutions have equal osmolarity.",
+    "The cell shrinks because urea moves out of the cell down its concentration gradient.",
+    "The cell swells and then returns to its original volume once urea equilibrates."
    ],
-   "why": "Meiosis makes haploid spores (16), and gametes are made by mitosis so they are also 16; fertilization restores 32. The misconception is that plant gametes are made directly by meiosis.",
+   "why": "Urea is a penetrating solute, so it enters and adds to the internal solute concentration; water then enters and can lyse the cell. Equal initial osmolarity is misleading because only sucrose is nonpenetrating, and returning to original volume ignores the retained sucrose.",
    "n": 15,
    "options": [
-    "Spore 16, gamete 16, zygote 32",
-    "Spore 16, gamete 8, zygote 16",
-    "Spore 32, gamete 16, zygote 32",
-    "Spore 8, gamete 8, zygote 16"
+    "The cell swells and may lyse, because urea enters and water follows osmotically.",
+    "The cell swells and then returns to its original volume once urea equilibrates.",
+    "The cell volume stays the same because the initial solutions have equal osmolarity.",
+    "The cell shrinks because urea moves out of the cell down its concentration gradient."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Gene flow",
-   "stem": "A lake population of 900 fish has allele A frequency 0.30. A nearby stream population has allele A frequency 0.70. Exactly 100 stream fish migrate into the lake and join the breeding population. Assuming equal reproductive success and no other changes, what is the allele A frequency in the lake population after migration?",
-   "correct": "0.34",
+   "unit": "Cell Signaling",
+   "stem": "A liver cell is exposed to a signal that activates 1 receptor. The activated receptor activates 100 G proteins. Each G protein activates one adenylyl cyclase, and each adenylyl cyclase produces 500 cAMP molecules. How many cAMP molecules are produced?",
+   "correct": "50,000 cAMP molecules",
    "distractors": [
-    "0.50",
-    "0.30",
-    "0.38"
+    "500 cAMP molecules",
+    "100 cAMP molecules",
+    "5,000 cAMP molecules"
    ],
-   "why": "The new frequency is (900 × 0.30 + 100 × 0.70)/1000 = 0.34. The misconception is to average the two frequencies equally or to ignore the added population size.",
+   "why": "100 adenylyl cyclase molecules times 500 cAMP each gives 50,000 cAMP. The 500 option counts only one adenylyl cyclase, and the 100 option stops at the G-protein step.",
    "n": 16,
    "options": [
-    "0.50",
-    "0.34",
-    "0.30",
-    "0.38"
+    "5,000 cAMP molecules",
+    "50,000 cAMP molecules",
+    "100 cAMP molecules",
+    "500 cAMP molecules"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked Hardy–Weinberg",
-   "stem": "In a population at Hardy–Weinberg equilibrium, an X-linked recessive condition affects 1 in 50 males. What percentage of females in the population is expected to be carriers?",
-   "correct": "About 3.9%",
+   "unit": "Cell Cycle",
+   "stem": "A culture of dividing cells is labeled with a dye that binds DNA in proportion to DNA content. Flow cytometry shows 60% of cells with 2C DNA, 30% with intermediate DNA between 2C and 4C, and 10% with 4C DNA. What percentage of cells have completed S phase but not yet finished mitosis?",
+   "correct": "10%",
    "distractors": [
-    "About 2.0%",
-    "About 0.04%",
-    "About 1.0%"
+    "30%",
+    "60%",
+    "90%"
    ],
-   "why": "Male incidence gives q = 0.02, so female carrier frequency is 2pq = 2(0.98)(0.02) ≈ 0.039. The misconception is to set carrier frequency equal to q or to q².",
+   "why": "Cells that have completed S phase and are in G2 or M have 4C DNA, which is the 10% class. The 30% class is still in S phase, and 60% is the 2C G1 class.",
    "n": 17,
    "options": [
-    "About 0.04%",
-    "About 2.0%",
-    "About 1.0%",
-    "About 3.9%"
+    "10%",
+    "90%",
+    "60%",
+    "30%"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Linked genes",
-   "stem": "In a plant, genes A and B are 20 map units apart on the same chromosome. A plant with genotype AB/ab (alleles A and B in coupling) self-fertilizes. What fraction of the offspring is expected to be aabb?",
-   "correct": "0.16",
+   "unit": "Molecular Genetics",
+   "stem": "A linear DNA molecule is 6.0 kb long. It has restriction sites in this order from the left end: an X site at 2.0 kb, a Y site at 3.0 kb, and an X site at 5.0 kb. What fragment sizes are produced by a complete double digest with X and Y?",
+   "correct": "2.0, 2.0, 1.0, and 1.0 kb",
    "distractors": [
-    "0.25",
-    "0.40",
-    "0.01"
+    "3.0 and 3.0 kb",
+    "2.0, 3.0, and 1.0 kb",
+    "1.0, 1.0, 1.0, 1.0, and 2.0 kb"
    ],
-   "why": "The ab gamete frequency is (1 − 0.20)/2 = 0.40, so aabb requires two ab gametes: 0.40² = 0.16. The misconception is to treat linked genes as independent (1/4) or to forget to square the gamete frequency.",
+   "why": "Cuts at 2.0, 3.0, and 5.0 kb divide the linear molecule into intervals of 2.0, 1.0, 2.0, and 1.0 kb. The 2.0, 3.0, and 1.0 kb option uses only the X cuts, while the 3.0 and 3.0 kb option ignores the Y site.",
    "n": 18,
    "options": [
-    "0.25",
-    "0.16",
-    "0.01",
-    "0.40"
+    "3.0 and 3.0 kb",
+    "1.0, 1.0, 1.0, 1.0, and 2.0 kb",
+    "2.0, 2.0, 1.0, and 1.0 kb",
+    "2.0, 3.0, and 1.0 kb"
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Bacterial transformation",
-   "stem": "Heat-killed virulent pneumococci are mixed with live nonvirulent pneumococci. Some live cells become virulent. When DNase is added to the mixture before incubation, no virulent live cells appear. Which conclusion is best supported?",
-   "correct": "DNA from the killed cells transformed the live cells.",
+   "unit": "Evolution",
+   "stem": "In a population of 1000 adults, genotypes at one locus are 400 AA, 400 Aa, and 200 aa. All aa individuals die before reproducing; all AA and Aa survive equally. What is the frequency of allele a among the survivors?",
+   "correct": "0.25",
    "distractors": [
-    "Protein from the killed cells transformed the live cells.",
-    "The live cells became virulent through heat-induced mutation.",
-    "The live cells became virulent by conjugation with killed cells."
+    "0.40",
+    "0.50",
+    "0.125"
    ],
-   "why": "DNase destroys DNA and prevents the change, so DNA is the transforming material. The misconception is that protein carries the information or that heat itself causes the new virulence.",
+   "why": "The 800 survivors are 400 AA and 400 Aa, so there are 400 a alleles among 1600 total alleles, giving 0.25. The 0.40 value is the frequency before selection, and 0.125 wrongly counts dead aa individuals as contributors.",
    "n": 19,
    "options": [
-    "DNA from the killed cells transformed the live cells.",
-    "The live cells became virulent by conjugation with killed cells.",
-    "Protein from the killed cells transformed the live cells.",
-    "The live cells became virulent through heat-induced mutation."
+    "0.50",
+    "0.25",
+    "0.40",
+    "0.125"
    ],
-   "answer": "A"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked carrier probability",
-   "stem": "A woman has a brother with an X-linked recessive disorder. Their parents both have normal phenotypes. What is the probability that the woman is a carrier of the disorder?",
-   "correct": "1/2",
+   "unit": "Ecology",
+   "stem": "In a food chain, producers capture 20,000 kJ of energy per day. Assume 10% of energy at each trophic level is transferred to the next level and no other losses are accounted for. How much energy reaches the tertiary consumer, the fourth trophic level?",
+   "correct": "20 kJ per day",
    "distractors": [
-    "2/3",
-    "1/4",
-    "1"
+    "200 kJ per day",
+    "2,000 kJ per day",
+    "0.2 kJ per day"
    ],
-   "why": "The affected brother inherited the mutant X from their carrier mother; the father is normal, so the daughter has a 1/2 chance of inheriting that X. The misconception is to apply the autosomal recessive sibling rule of 2/3.",
+   "why": "Energy is multiplied by 0.10 for each of three transfers: 20,000 × 0.10 × 0.10 × 0.10 = 20 kJ. The 200 kJ option stops at the secondary consumer, and 2,000 kJ is only the first transfer.",
    "n": 20,
    "options": [
-    "1/4",
-    "2/3",
-    "1",
-    "1/2"
+    "2,000 kJ per day",
+    "0.2 kJ per day",
+    "200 kJ per day",
+    "20 kJ per day"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Oogenesis",
-   "stem": "A human primary oocyte from a woman heterozygous for an autosomal gene (Aa) completes meiosis and produces a functional ovum. How many functional ova result from this one primary oocyte, and what is the probability that the ovum carries allele A?",
-   "correct": "One ovum; probability 1/2",
+   "unit": "Gene Expression",
+   "stem": "A pre-mRNA is 2,000 nucleotides long and contains three introns of 300, 400, and 500 nucleotides. All exons and no other sequences are retained after splicing. How many nucleotides are in the mature mRNA?",
+   "correct": "800 nucleotides",
    "distractors": [
-    "Four ova; probability 1/2",
-    "One ovum; probability 1/4",
-    "Two ova; probability 1/2"
+    "1,200 nucleotides",
+    "2,000 nucleotides",
+    "1,600 nucleotides"
    ],
-   "why": "Oogenesis produces one functional ovum plus polar bodies, and segregation of Aa gives a 1/2 chance for A. The misconception is that meiosis always yields four functional gametes, as in spermatogenesis.",
+   "why": "The introns total 300 + 400 + 500 = 1,200 nucleotides, so splicing leaves 2,000 − 1,200 = 800. The 1,200 option gives the removed intron total rather than the retained exons, and 2,000 ignores splicing.",
    "n": 21,
    "options": [
-    "Four ova; probability 1/2",
-    "One ovum; probability 1/4",
-    "One ovum; probability 1/2",
-    "Two ova; probability 1/2"
+    "2,000 nucleotides",
+    "1,600 nucleotides",
+    "800 nucleotides",
+    "1,200 nucleotides"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Oncogene activation",
-   "stem": "A leukemia cell carries a reciprocal translocation that fuses the BCR gene to the ABL gene, producing a fusion protein with constant kinase activity. Which outcome best explains why this cell divides more than normal cells?",
-   "correct": "A proto-oncogene has become an oncogene that signals cell division without normal controls.",
+   "unit": "Cellular Respiration",
+   "stem": "During one turn of the citric acid cycle, one acetyl-CoA produces 3 NADH, 1 FADH2, and 1 GTP. If each NADH yields 2.5 ATP, each FADH2 yields 1.5 ATP, and GTP is equivalent to 1 ATP, how many ATP equivalents are produced per acetyl-CoA?",
+   "correct": "10 ATP equivalents",
    "distractors": [
-    "A tumor-suppressor gene has been lost, so cell division is unchecked.",
-    "The translocation removes the promoter, so the gene is not expressed.",
-    "The fusion protein increases DNA repair and prevents cell death."
+    "9 ATP equivalents",
+    "11 ATP equivalents",
+    "7.5 ATP equivalents"
    ],
-   "why": "ABL is a proto-oncogene; the BCR-ABL fusion is constitutively active and drives division. The misconception is that cancer-causing translocations always remove a tumor-suppressor function.",
+   "why": "The total is 3(2.5) + 1.5 + 1 = 10 ATP equivalents. The 9 option omits GTP, the 11 option treats FADH2 as if it yielded 2.5 ATP like NADH, and 7.5 includes only NADH.",
    "n": 22,
    "options": [
-    "A tumor-suppressor gene has been lost, so cell division is unchecked.",
-    "The translocation removes the promoter, so the gene is not expressed.",
-    "The fusion protein increases DNA repair and prevents cell death.",
-    "A proto-oncogene has become an oncogene that signals cell division without normal controls."
+    "10 ATP equivalents",
+    "7.5 ATP equivalents",
+    "9 ATP equivalents",
+    "11 ATP equivalents"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Mendelian probability",
-   "stem": "A person with an autosomal dominant condition is heterozygous (Aa) and has complete penetrance. Their partner is unaffected (aa). They plan to have two children. What is the probability that both children are unaffected?",
-   "correct": "1/4",
+   "unit": "Glycolysis",
+   "stem": "In a cell extract, 4 glucose molecules are converted to pyruvate by glycolysis. Assuming all reactions proceed normally and no pyruvate is further oxidized, how many net ATP and NADH molecules are produced?",
+   "correct": "8 ATP and 8 NADH",
    "distractors": [
-    "1/2",
-    "3/4",
-    "1/16"
+    "4 ATP and 4 NADH",
+    "8 ATP and 4 NADH",
+    "16 ATP and 8 NADH"
    ],
-   "why": "Each child has a 1/2 chance of inheriting aa from Aa × aa, so two unaffected children give (1/2)(1/2) = 1/4. The 1/2 distractor uses only one child's probability.",
+   "why": "Glycolysis yields a net of 2 ATP and 2 NADH per glucose, so 4 glucose give 8 of each. Counting gross ATP (4 per glucose) or one NADH per glucose produces the wrong options.",
    "n": 23,
    "options": [
-    "1/4",
-    "3/4",
-    "1/16",
-    "1/2"
+    "8 ATP and 8 NADH",
+    "4 ATP and 4 NADH",
+    "8 ATP and 4 NADH",
+    "16 ATP and 8 NADH"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Codominance",
-   "stem": "In humans, the MN blood group has two codominant alleles, M and N; genotypes MM, MN, and NN give M, MN, and N phenotypes. Two MN parents have three children. Assuming independent births, what is the probability that all three children have the MN phenotype?",
-   "correct": "1/8",
+   "unit": "Citric acid cycle",
+   "stem": "Four acetyl-CoA molecules enter the citric acid cycle and complete one turn each. Assuming normal enzyme function, how many NADH and CO2 molecules are produced in total?",
+   "correct": "12 NADH and 8 CO2",
    "distractors": [
-    "1/2",
-    "1/4",
-    "3/8"
+    "12 NADH and 4 CO2",
+    "8 NADH and 8 CO2",
+    "4 NADH and 8 CO2"
    ],
-   "why": "Each child of MN × MN has a 1/2 chance of being MN, so three in a row give (1/2)^3 = 1/8. The 3/8 distractor is the probability of exactly one MN child, not all three.",
+   "why": "Each acetyl-CoA turn produces 3 NADH and 2 CO2, so four turns give 12 NADH and 8 CO2. The 4 CO2 option forgets two decarboxylations per turn; the 8 NADH option halves the NADH yield.",
    "n": 24,
    "options": [
-    "1/8",
-    "1/2",
-    "1/4",
-    "3/8"
+    "4 NADH and 8 CO2",
+    "12 NADH and 4 CO2",
+    "12 NADH and 8 CO2",
+    "8 NADH and 8 CO2"
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Dihybrid testcross",
-   "stem": "In pea plants, round (R) is dominant to wrinkled (r), and yellow (Y) is dominant to green (y). The two genes assort independently. A plant with genotype RrYy is crossed with a plant with genotype rryy. What fraction of the offspring is expected to be round and yellow?",
-   "correct": "1/4",
+   "unit": "Electron transport chain",
+   "stem": "O2 consumption by isolated mitochondria was measured with two substrates. With pyruvate/malate (supplying NADH), O2 use was 100 units before a drug and 10 units after. With succinate (supplying FADH2), O2 use was 100 units before and 90 units after. What does the drug most likely block?",
+   "correct": "Electron entry from NADH at complex I",
    "distractors": [
-    "9/16",
-    "1/2",
-    "3/4"
+    "ATP synthase in the inner mitochondrial membrane",
+    "Cytochrome c oxidase at complex IV",
+    "The proton gradient across the inner membrane"
    ],
-   "why": "RrYy makes four gamete types equally; only RY combined with ry gives RrYy, or round yellow, so the fraction is 1/4. The 9/16 distractor comes from RrYy × RrYy, not a testcross.",
+   "why": "The drug sharply reduces oxidation of NADH but barely affects FADH2, whose electrons enter at complex II; blocking ATP synthase or complex IV would stop both. A proton leak would increase, not decrease, O2 use.",
    "n": 25,
    "options": [
-    "3/4",
-    "1/4",
-    "9/16",
-    "1/2"
+    "The proton gradient across the inner membrane",
+    "Electron entry from NADH at complex I",
+    "Cytochrome c oxidase at complex IV",
+    "ATP synthase in the inner mitochondrial membrane"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "X-linked inheritance",
-   "stem": "A woman is a carrier of an X-linked recessive condition (X^C X^c). Her partner has the condition (X^c Y). What fraction of their daughters is expected to be affected?",
-   "correct": "1/2",
+   "unit": "Fermentation",
+   "stem": "A skeletal muscle cell is exercising vigorously under low oxygen. Fermentation converts pyruvate to lactate. If a drug blocks lactate dehydrogenase, glycolysis rapidly slows even though glucose is still present. Why?",
+   "correct": "NAD+ cannot be regenerated, so the oxidation step of glycolysis cannot continue.",
    "distractors": [
-    "0",
-    "1/4",
-    "3/4"
+    "ATP synthase is inhibited by lactate accumulation in the cytosol.",
+    "Pyruvate cannot enter the citric acid cycle without oxygen.",
+    "Hexokinase cannot phosphorylate glucose without oxygen."
    ],
-   "why": "Every daughter gets X^c from her affected father, and half get X^c from the mother, producing X^c X^c in half of daughters. The 0 distractor incorrectly assumes daughters cannot be affected by an X-linked recessive allele.",
+   "why": "Fermentation's main role is regenerating NAD+ from NADH so glycolysis can keep making ATP anaerobically. The idea that oxygen is directly required for glycolysis or that lactate blocks ATP synthase is the misconception.",
    "n": 26,
    "options": [
-    "1/4",
-    "3/4",
-    "1/2",
-    "0"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "PCR",
-   "stem": "A PCR reaction begins with one double-stranded DNA molecule. The program runs three complete cycles of denaturation, annealing, and extension, and every product is amplified in each later cycle. How many double-stranded DNA molecules are present after the third cycle?",
-   "correct": "8",
-   "distractors": [
-    "4",
-    "6",
-    "16"
-   ],
-   "why": "Each PCR cycle doubles the number of double-stranded molecules, so three cycles give 2^3 = 8. The 6 distractor treats amplification as linear addition rather than exponential doubling.",
-   "n": 27,
-   "options": [
-    "6",
-    "8",
-    "16",
-    "4"
+    "Pyruvate cannot enter the citric acid cycle without oxygen.",
+    "NAD+ cannot be regenerated, so the oxidation step of glycolysis cannot continue.",
+    "Hexokinase cannot phosphorylate glucose without oxygen.",
+    "ATP synthase is inhibited by lactate accumulation in the cytosol."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Translation",
-   "stem": "An mRNA has a 5′ cap and a coding region with 90 nucleotides between the start codon and the stop codon, including the start codon but excluding the stop codon. How many amino acids are specified by this coding region?",
-   "correct": "30",
+   "unit": "Light reactions",
+   "stem": "A chloroplast is illuminated with sufficient light, and 6 molecules of water are split at photosystem II. Assuming linear electron flow and no other electron sources, how many molecules of O2 and NADPH are produced?",
+   "correct": "3 O2 and 6 NADPH",
    "distractors": [
-    "29",
-    "31",
-    "90"
+    "6 O2 and 12 NADPH",
+    "3 O2 and 3 NADPH",
+    "6 O2 and 6 NADPH"
    ],
-   "why": "Ninety nucleotides form 90/3 = 30 codons, and the start codon does code for methionine, so 30 amino acids are specified. The 29 distractor subtracts the start codon even though it is translated.",
+   "why": "Splitting 2 H2O releases 1 O2 and 4 electrons, which reduce 2 NADP+ to 2 NADPH; thus 6 H2O give 3 O2 and 6 NADPH. Treating each water as one O2 or one NADPH leads to the other options.",
+   "n": 27,
+   "options": [
+    "3 O2 and 6 NADPH",
+    "6 O2 and 6 NADPH",
+    "3 O2 and 3 NADPH",
+    "6 O2 and 12 NADPH"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Photorespiration",
+   "stem": "On a hot, dry day, a C3 plant closes its stomata. Inside the leaf, CO2 concentration falls and O2 concentration rises. What is the most likely immediate effect on the Calvin cycle?",
+   "correct": "Rubisco fixes O2 instead of CO2, reducing the amount of CO2 incorporated into sugar.",
+   "distractors": [
+    "Photosystem II stops splitting water, so no ATP is produced.",
+    "The electron transport chain reverses and pumps H+ out of the thylakoid.",
+    "Stomatal closure increases CO2 entry, so sugar production rises."
+   ],
+   "why": "When stomata close, O2 builds up and CO2 falls, so rubisco's oxygenase activity increases and photorespiration competes with carbon fixation. The misconception is that stomatal closure stops the light reactions or increases CO2 supply.",
    "n": 28,
    "options": [
-    "30",
-    "31",
-    "90",
-    "29"
+    "Photosystem II stops splitting water, so no ATP is produced.",
+    "Rubisco fixes O2 instead of CO2, reducing the amount of CO2 incorporated into sugar.",
+    "Stomatal closure increases CO2 entry, so sugar production rises.",
+    "The electron transport chain reverses and pumps H+ out of the thylakoid."
    ],
-   "answer": "A"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "DNA structure",
-   "stem": "A double-stranded DNA molecule contains 1000 base pairs. Exactly 30% of the bases are adenine. Assuming standard complementary base pairing, how many hydrogen bonds hold the two strands together?",
-   "correct": "2400",
+   "unit": "Osmosis",
+   "stem": "Three dialysis bags made of a membrane permeable only to water contain 0.2 M, 0.4 M, and 0.6 M sucrose. Each is placed in a separate beaker of 0.4 M sucrose. After 30 minutes, which bag has gained the most mass?",
+   "correct": "The 0.6 M bag",
    "distractors": [
-    "3000",
-    "2000",
-    "1200"
+    "The 0.2 M bag",
+    "The 0.4 M bag",
+    "All three bags gained equal mass"
    ],
-   "why": "Of 2000 bases, 600 are A and 600 are T, leaving 400 G and 400 C; thus 600 AT pairs (2 H bonds each) and 400 GC pairs (3 each) give 1200 + 1200 = 2400. The 3000 distractor wrongly treats every pair as GC.",
+   "why": "Water moves toward the higher solute concentration; the 0.6 M bag has the lowest internal water potential and gains the most water. The 0.4 M bag is isotonic and the 0.2 M bag loses water.",
    "n": 29,
    "options": [
-    "2400",
-    "3000",
-    "2000",
-    "1200"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Gel electrophoresis",
-   "stem": "A DNA sample is cut with a restriction enzyme, producing fragments of 4.0 kb, 2.5 kb, and 1.5 kb. The fragments are loaded into one lane and separated by gel electrophoresis. Assuming normal gel behavior, which fragment will migrate farthest from the well?",
-   "correct": "1.5 kb fragment",
-   "distractors": [
-    "4.0 kb fragment",
-    "2.5 kb fragment",
-    "All three will remain in one band"
-   ],
-   "why": "Smaller DNA fragments move more easily through the gel matrix, so the 1.5 kb fragment travels farthest. The 4.0 kb distractor reverses the size–migration relationship.",
-   "n": 30,
-   "options": [
-    "2.5 kb fragment",
-    "4.0 kb fragment",
-    "1.5 kb fragment",
-    "All three will remain in one band"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Chi-square genetics",
-   "stem": "A monohybrid cross is expected to produce a 3:1 phenotypic ratio. In a sample of 400 offspring, 280 show the dominant phenotype and 120 show the recessive phenotype. Using expected numbers of 300 dominant and 100 recessive, what is the chi-square value for these data?",
-   "correct": "5.33",
-   "distractors": [
-    "1.33",
-    "4.00",
-    "2.67"
-   ],
-   "why": "Chi-square is (280−300)^2/300 + (120−100)^2/100 = 1.33 + 4.00 = 5.33. The 1.33 distractor includes only the dominant-phenotype term and omits the recessive term.",
-   "n": 31,
-   "options": [
-    "5.33",
-    "1.33",
-    "2.67",
-    "4.00"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Meiosis",
-   "stem": "A human oogonium has 46 chromosomes. After DNA replication and before meiosis I begins, how many sister chromatids are present in the primary oocyte?",
-   "correct": "92",
-   "distractors": [
-    "46",
-    "23",
-    "184"
-   ],
-   "why": "Replication converts each of the 46 chromosomes into two sister chromatids, giving 92 chromatids while the chromosome count stays 46. The 46 distractor confuses chromosome number with chromatid number.",
-   "n": 32,
-   "options": [
-    "46",
-    "184",
-    "92",
-    "23"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Pedigree probability",
-   "stem": "A healthy woman has two parents who are both carriers of an autosomal recessive condition. Her partner is a known carrier of the same condition. What is the probability that their first child is affected?",
-   "correct": "1/6",
-   "distractors": [
-    "1/4",
-    "1/8",
-    "2/3"
-   ],
-   "why": "Among healthy children of two carriers, the woman has a 2/3 chance of being a carrier; if she is, carrier × carrier gives a 1/4 chance of an affected child, so (2/3)(1/4) = 1/6. The 1/4 distractor ignores her 2/3 carrier probability.",
-   "n": 33,
-   "options": [
-    "1/8",
-    "1/4",
-    "2/3",
-    "1/6"
+    "All three bags gained equal mass",
+    "The 0.2 M bag",
+    "The 0.4 M bag",
+    "The 0.6 M bag"
    ],
    "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Membrane potential",
+   "stem": "A resting neuron has a high K+ concentration inside and a high Na+ concentration outside. The membrane is much more permeable to K+ than to Na+. If extracellular K+ concentration is increased from 5 mM to 20 mM, what is the most immediate effect on the resting membrane potential?",
+   "correct": "It becomes less negative because the K+ concentration gradient is reduced.",
+   "distractors": [
+    "It becomes more negative because more K+ enters the cell.",
+    "It is unchanged because the Na+/K+ ATPase maintains the gradients.",
+    "It becomes zero because Na+ and K+ concentrations equalize."
+   ],
+   "why": "The resting potential is close to the K+ equilibrium potential; raising extracellular K+ reduces the outward K+ gradient, so the inside becomes less negative. More negative would require a larger K+ gradient; the pump cannot instantly prevent the change.",
+   "n": 30,
+   "options": [
+    "It becomes less negative because the K+ concentration gradient is reduced.",
+    "It becomes zero because Na+ and K+ concentrations equalize.",
+    "It becomes more negative because more K+ enters the cell.",
+    "It is unchanged because the Na+/K+ ATPase maintains the gradients."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Membrane transport",
+   "stem": "Uptake of two substances by cells was measured with normal ATP and with an ATP synthesis inhibitor. Substance X: external 5 mM, internal 50 mM, uptake 20 nmol/min normal, 1 nmol/min inhibitor. Substance Y: external 20 mM, internal 10 mM, uptake 30 nmol/min normal, 30 nmol/min inhibitor. Which conclusion is best supported?",
+   "correct": "X is moved by active transport; Y is moved by passive transport.",
+   "distractors": [
+    "X is moved by passive transport; Y is moved by active transport.",
+    "Both X and Y are moved by active transport.",
+    "Both X and Y are moved by passive transport."
+   ],
+   "why": "X moves against its gradient and its uptake collapses when ATP is blocked, so it requires active transport. Y moves down its gradient and is unaffected by ATP inhibition, so it is passive.",
+   "n": 31,
+   "options": [
+    "Both X and Y are moved by active transport.",
+    "X is moved by passive transport; Y is moved by active transport.",
+    "Both X and Y are moved by passive transport.",
+    "X is moved by active transport; Y is moved by passive transport."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Endocytosis",
+   "stem": "LDL particles bind to LDL receptors on the cell surface and are internalized in coated vesicles. Cells with a mutation in the clathrin gene show normal LDL binding but very little LDL uptake. What is the most direct explanation?",
+   "correct": "Clathrin-coated vesicles cannot form, so receptor-mediated endocytosis is blocked.",
+   "distractors": [
+    "LDL cannot diffuse across the plasma membrane because it is too polar.",
+    "The Na+/K+ pump cannot maintain the ion gradient needed for LDL symport.",
+    "LDL receptors are digested in lysosomes before they can bind LDL."
+   ],
+   "why": "Clathrin coats form the vesicle that pinches off during receptor-mediated endocytosis; normal binding with low uptake points to a defect after binding. The polar-diffusion distractor ignores that LDL normally enters by endocytosis, not diffusion.",
+   "n": 32,
+   "options": [
+    "LDL receptors are digested in lysosomes before they can bind LDL.",
+    "LDL cannot diffuse across the plasma membrane because it is too polar.",
+    "The Na+/K+ pump cannot maintain the ion gradient needed for LDL symport.",
+    "Clathrin-coated vesicles cannot form, so receptor-mediated endocytosis is blocked."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Motor proteins",
+   "stem": "Vesicles are moved along microtubules by kinesin. When a cell's ATP supply is depleted, vesicle movement stops even though microtubules and vesicles remain intact. Which statement best explains this observation?",
+   "correct": "Kinesin uses ATP hydrolysis to change shape and step along the microtubule.",
+   "distractors": [
+    "Vesicles move by simple diffusion down a concentration gradient.",
+    "Microtubules hydrolyze GTP to pull vesicles along.",
+    "ATP is required to attach vesicles to the plasma membrane."
+   ],
+   "why": "Motor proteins such as kinesin are ATPases; ATP hydrolysis powers the conformational changes that move them along the microtubule. The misconception is that intracellular transport is diffusion or that GTP alone drives kinesin.",
+   "n": 33,
+   "options": [
+    "Vesicles move by simple diffusion down a concentration gradient.",
+    "Kinesin uses ATP hydrolysis to change shape and step along the microtubule.",
+    "ATP is required to attach vesicles to the plasma membrane.",
+    "Microtubules hydrolyze GTP to pull vesicles along."
+   ],
+   "answer": "B"
   }
  ]
 }
