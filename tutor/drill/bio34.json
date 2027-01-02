@@ -1338,668 +1338,1334 @@
      "answer": "C"
     }
    ]
+  },
+  {
+   "set": 3,
+   "generated": "2027-01-01",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Chlorophyll location",
+     "stem": "A chloroplast diagram shades all fluid around the grana and labels it 'chlorophyll reservoir.' Which replacement label best fits the video?",
+     "correct": "Chlorophyll sits inside photosystem II complexes on thylakoid membranes.",
+     "distractors": [
+      "Chlorophyll floats freely inside the stroma beside Calvin enzymes.",
+      "Chlorophyll sits inside ATP synthase complexes on thylakoid membranes.",
+      "Chlorophyll lines the outer chloroplast membrane beside transport proteins."
+     ],
+     "why": "Chlorophyll is part of photosystem II, a thylakoid-membrane complex; the free-floating-in-stroma placement mistakes the Calvin-cycle fluid for where pigment sits.",
+     "n": 1,
+     "options": [
+      "Chlorophyll sits inside ATP synthase complexes on thylakoid membranes.",
+      "Chlorophyll lines the outer chloroplast membrane beside transport proteins.",
+      "Chlorophyll floats freely inside the stroma beside Calvin enzymes.",
+      "Chlorophyll sits inside photosystem II complexes on thylakoid membranes."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ATP synthase",
+     "stem": "A student proposes that a photon is absorbed directly by ATP synthase, which then phosphorylates ADP. What actually turns ATP synthase and drives that phosphorylation?",
+     "correct": "H+ flow through ATP synthase turns it to make ATP.",
+     "distractors": [
+      "Light striking ATP synthase directly converts NADP+ into useful NADPH.",
+      "Excited electrons flowing through ATP synthase phosphorylate ADP into ATP.",
+      "NADPH hydrolysis inside ATP synthase supplies phosphate groups for ADP."
+     ],
+     "why": "ATP synthase is turned by H+ flowing from thylakoid back into stroma; the photon-direct-phosphorylation model confuses photosystems' light capture with chemiosmotic ATP synthesis.",
+     "n": 2,
+     "options": [
+      "NADPH hydrolysis inside ATP synthase supplies phosphate groups for ADP.",
+      "H+ flow through ATP synthase turns it to make ATP.",
+      "Light striking ATP synthase directly converts NADP+ into useful NADPH.",
+      "Excited electrons flowing through ATP synthase phosphorylate ADP into ATP."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Carrier recycling",
+     "stem": "In a chloroplast making glucose steadily, which set of molecules must travel from the stroma back to the thylakoid membranes to keep the light reactions supplied?",
+     "correct": "ADP, inorganic phosphate, and NADP+.",
+     "distractors": [
+      "ATP, NADPH, and carbon dioxide.",
+      "Glucose, oxygen gas, and water.",
+      "ADP, NADPH, and oxygen gas."
+     ],
+     "why": "Calvin uses ATP and NADPH and returns ADP, phosphate, and NADP+ to thylakoids; calling ATP and NADPH recycled inputs reverses products with reactants.",
+     "n": 3,
+     "options": [
+      "ATP, NADPH, and carbon dioxide.",
+      "ADP, NADPH, and oxygen gas.",
+      "ADP, inorganic phosphate, and NADP+.",
+      "Glucose, oxygen gas, and water."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Stroma location",
+     "stem": "A diagram marks the fluid inside a thylakoid disc and calls it the stroma. Which statement best describes the actual stroma?",
+     "correct": "The stroma is fluid outside thylakoids, where Calvin happens.",
+     "distractors": [
+      "The stroma is a stack of discs holding pigments.",
+      "The stroma is fluid inside thylakoids, where oxygen forms.",
+      "The stroma is membrane covering grana where ATP forms."
+     ],
+     "why": "Stroma is the fluid outside thylakoids where the Calvin cycle runs; labeling the thylakoid interior as stroma swaps the two compartments.",
+     "n": 4,
+     "options": [
+      "The stroma is fluid inside thylakoids, where oxygen forms.",
+      "The stroma is a stack of discs holding pigments.",
+      "The stroma is fluid outside thylakoids, where Calvin happens.",
+      "The stroma is membrane covering grana where ATP forms."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Calvin cycle timing",
+     "stem": "A plant has been making glucose in bright light. The room lights are turned off, but glucose output persists for a few seconds. What best explains this brief persistence?",
+     "correct": "Calvin cycle uses ATP and NADPH already made.",
+     "distractors": [
+      "Calvin cycle directly absorbs leftover photons for seconds.",
+      "Light reactions keep splitting water without light briefly.",
+      "Photosystem II stores photons and releases them later."
+     ],
+     "why": "Calvin does not need light directly; it uses ATP and NADPH already made, so the direct-light requirement is the misconception.",
+     "n": 5,
+     "options": [
+      "Calvin cycle uses ATP and NADPH already made.",
+      "Light reactions keep splitting water without light briefly.",
+      "Calvin cycle directly absorbs leftover photons for seconds.",
+      "Photosystem II stores photons and releases them later."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ATP structure",
+     "stem": "A student builds an ATP model with adenine, ribose, and four phosphate groups. How should the phosphate groups be corrected to match the video's names and structures?",
+     "correct": "ATP has three phosphates; ADP has two.",
+     "distractors": [
+      "ATP has two phosphates; ADP has three.",
+      "ATP has four phosphates; ADP has three.",
+      "ATP has three phosphates; ADP has one."
+     ],
+     "why": "The video names ATP adenosine triphosphate and ADP adenosine diphosphate; giving ATP four phosphates miscounts the triphosphate.",
+     "n": 6,
+     "options": [
+      "ATP has four phosphates; ADP has three.",
+      "ATP has three phosphates; ADP has one.",
+      "ATP has two phosphates; ADP has three.",
+      "ATP has three phosphates; ADP has two."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chlorophyll pigment",
+     "stem": "A classmate says, 'This leaf is green, so its chlorophyll cannot be absorbing light.' Which reply best matches the video?",
+     "correct": "Chlorophyll absorbs light and is the pigment making plants green.",
+     "distractors": [
+      "Chlorophyll reflects light and is the pigment making plants green.",
+      "Chlorophyll absorbs light but has no role in plant color.",
+      "Chlorophyll stores photons and is the pigment making plants green."
+     ],
+     "why": "The video states chlorophyll absorbs light and makes plants green; requiring blackness for absorption is the misconception.",
+     "n": 7,
+     "options": [
+      "Chlorophyll absorbs light and is the pigment making plants green.",
+      "Chlorophyll reflects light and is the pigment making plants green.",
+      "Chlorophyll absorbs light but has no role in plant color.",
+      "Chlorophyll stores photons and is the pigment making plants green."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Stage products",
+     "stem": "A study chart lists glucose and O2 as light-reaction products and ATP and NADPH as Calvin-cycle products. Which reassignment should replace that chart?",
+     "correct": "Light reactions make ATP and NADPH; Calvin cycle fixes CO2 into glucose.",
+     "distractors": [
+      "Light reactions make glucose and oxygen; Calvin cycle makes ATP and NADPH.",
+      "Light reactions make ATP and glucose; Calvin cycle fixes CO2 into NADPH.",
+      "Light reactions make oxygen and NADPH; Calvin cycle fixes CO2 into ATP."
+     ],
+     "why": "Light reactions make ATP, NADPH, and O2; Calvin fixes CO2 into glucose. Reversing stage products swaps the two stages' outputs.",
+     "n": 8,
+     "options": [
+      "Light reactions make oxygen and NADPH; Calvin cycle fixes CO2 into ATP.",
+      "Light reactions make ATP and NADPH; Calvin cycle fixes CO2 into glucose.",
+      "Light reactions make ATP and glucose; Calvin cycle fixes CO2 into NADPH.",
+      "Light reactions make glucose and oxygen; Calvin cycle makes ATP and NADPH."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Atom sources",
+     "stem": "A diagram sends one arrow from CO2 to O2 and another from water to glucose. Which pair of corrections describes the real material flows?",
+     "correct": "O2 comes from water; CO2 carbon enters glucose.",
+     "distractors": [
+      "O2 comes from CO2; water supplies glucose carbon.",
+      "O2 comes from water; water supplies glucose carbon.",
+      "O2 comes from CO2; CO2 carbon enters glucose."
+     ],
+     "why": "O2 comes from water splitting, while CO2 carbon enters glucose; sending CO2 to O2 is the O2-from-CO2 misconception.",
+     "n": 9,
+     "options": [
+      "O2 comes from CO2; water supplies glucose carbon.",
+      "O2 comes from water; CO2 carbon enters glucose.",
+      "O2 comes from CO2; CO2 carbon enters glucose.",
+      "O2 comes from water; water supplies glucose carbon."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Chloroplast origin",
+     "stem": "A student claims the chloroplast arose by infolding of the plant cell's own plasma membrane. Which origin does the video support instead?",
+     "correct": "Chloroplasts arose from a photosynthetic prokaryotic cell.",
+     "distractors": [
+      "Chloroplasts arose from infolded plant plasma membrane.",
+      "Chloroplasts arose from a nonphotosynthetic bacterial cell.",
+      "Chloroplasts arose from a specialized nonphotosynthetic protist."
+     ],
+     "why": "The video traces the double-membrane chloroplast to a photosynthetic prokaryote; plasma-membrane infolding is the wrong origin model.",
+     "n": 10,
+     "options": [
+      "Chloroplasts arose from a specialized nonphotosynthetic protist.",
+      "Chloroplasts arose from a nonphotosynthetic bacterial cell.",
+      "Chloroplasts arose from a photosynthetic prokaryotic cell.",
+      "Chloroplasts arose from infolded plant plasma membrane."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Photosynthetic organisms",
+     "stem": "Someone insists that photosynthesis requires multicellularity. Which pair of single-celled examples from the video disproves that?",
+     "correct": "Single-celled green algae and cyanobacteria photosynthesize.",
+     "distractors": [
+      "Single-celled green algae and animals photosynthesize.",
+      "Multicellular green algae and cyanobacteria photosynthesize.",
+      "Single-celled cyanobacteria and fungi both photosynthesize."
+     ],
+     "why": "The video includes single-celled green algae and cyanobacteria as photosynthetic; equating photosynthesis with multicellular plants ignores both examples.",
+     "n": 11,
+     "options": [
+      "Multicellular green algae and cyanobacteria photosynthesize.",
+      "Single-celled green algae and cyanobacteria photosynthesize.",
+      "Single-celled cyanobacteria and fungi both photosynthesize.",
+      "Single-celled green algae and animals photosynthesize."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Energy flow",
+     "stem": "Which ordered pathway best traces the energy of one absorbed photon to a chemical bond in a glucose molecule?",
+     "correct": "Photon excites electron; proton gradient forms; ATP/NADPH made; Calvin cycle builds glucose",
+     "distractors": [
+      "Photon excites electron; NADPH forms; water splits; Calvin cycle then builds glucose",
+      "Photon powers ATP synthase directly; ATP then makes NADPH; Calvin cycle builds glucose",
+      "Photon splits CO2; electron transport makes glucose; Calvin cycle then releases oxygen gas"
+     ],
+     "why": "Light energy first becomes an excited electron and then ATP/NADPH before the Calvin cycle builds glucose; the wrong paths let ATP synthase absorb light directly or let CO2 split.",
+     "n": 12,
+     "options": [
+      "Photon splits CO2; electron transport makes glucose; Calvin cycle then releases oxygen gas",
+      "Photon excites electron; proton gradient forms; ATP/NADPH made; Calvin cycle builds glucose",
+      "Photon powers ATP synthase directly; ATP then makes NADPH; Calvin cycle builds glucose",
+      "Photon excites electron; NADPH forms; water splits; Calvin cycle then builds glucose"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Proton sources",
+     "stem": "An illuminated thylakoid develops a high H+ concentration inside. Which two processes directly add H+ to the thylakoid interior?",
+     "correct": "Water splitting and electron-driven proton pumping",
+     "distractors": [
+      "NADP+ reduction and ATP hydrolysis by enzymes",
+      "Carbon fixation and water splitting reactions",
+      "ATP synthase activity and oxygen gas release"
+     ],
+     "why": "Water splitting releases H+ inside the thylakoid, and the electron transport chain pumps more H+ inward; ATP synthase and NADP+ reduction consume H+ rather than adding it.",
+     "n": 13,
+     "options": [
+      "NADP+ reduction and ATP hydrolysis by enzymes",
+      "Carbon fixation and water splitting reactions",
+      "ATP synthase activity and oxygen gas release",
+      "Water splitting and electron-driven proton pumping"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Photosystem I",
+     "stem": "Electrons arriving at photosystem I from the electron transport chain are re-excited only after photosystem I absorbs another photon. Why is that second excitation necessary?",
+     "correct": "It raises the electron's energy for transfer to NADP+.",
+     "distractors": [
+      "It replaces electrons lost from photosystem II during water splitting",
+      "It powers the pump moving H+ into the thylakoid",
+      "It supplies phosphate groups for converting ADP into ATP"
+     ],
+     "why": "The second photon re-excites the electron so NADP reductase can transfer it to NADP+; the wrong options assign water splitting, proton pumping, or phosphorylation to photosystem I.",
+     "n": 14,
+     "options": [
+      "It raises the electron's energy for transfer to NADP+.",
+      "It supplies phosphate groups for converting ADP into ATP",
+      "It powers the pump moving H+ into the thylakoid",
+      "It replaces electrons lost from photosystem II during water splitting"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Overall equation",
+     "stem": "The summary equation for photosynthesis shows CO2, H2O, glucose, and O2, but not ATP or NADPH. What best explains why those two carriers are omitted?",
+     "correct": "They are internal carriers made by light reactions and used in Calvin cycle",
+     "distractors": [
+      "They are enzymes catalyzing both the light reactions and the Calvin cycle reactions",
+      "They are waste products excreted after glucose has been fully assembled in the stroma",
+      "They are gases exchanged with air during oxygen release and carbon fixation steps"
+     ],
+     "why": "ATP and NADPH are temporary carriers that are recycled between the two stages, not net products; the wrong options treat them as enzymes, wastes, or exchanged gases.",
+     "n": 15,
+     "options": [
+      "They are gases exchanged with air during oxygen release and carbon fixation steps",
+      "They are waste products excreted after glucose has been fully assembled in the stroma",
+      "They are internal carriers made by light reactions and used in Calvin cycle",
+      "They are enzymes catalyzing both the light reactions and the Calvin cycle reactions"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Carrier formation",
+     "stem": "During the light reactions, ADP and NADP+ are each chemically altered. Which pairing correctly states what is added to each?",
+     "correct": "ADP gains phosphate; NADP+ gains electron and H+.",
+     "distractors": [
+      "ADP gains electron and H+; NADP+ gains phosphate.",
+      "ADP gains only H+; NADP+ gains phosphate and oxygen",
+      "ADP gains oxygen; NADP+ gains phosphate and electron."
+     ],
+     "why": "Photophosphorylation adds phosphate to ADP, while NADP reductase adds an electron and H+ to NADP+; the central swap treats NADPH as a phosphorylated molecule.",
+     "n": 16,
+     "options": [
+      "ADP gains phosphate; NADP+ gains electron and H+.",
+      "ADP gains oxygen; NADP+ gains phosphate and electron.",
+      "ADP gains electron and H+; NADP+ gains phosphate.",
+      "ADP gains only H+; NADP+ gains phosphate and oxygen"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Oxygen atmosphere",
+     "stem": "Which sequence best accounts for oxygen rising to about 21% of today's atmosphere?",
+     "correct": "Cyanobacteria evolve photosynthesis; ocean cyanobacteria release most O2 over time.",
+     "distractors": [
+      "Green algae evolve first; land plants release most O2 over time.",
+      "Plants evolve first; their chloroplasts release most O2 over time.",
+      "Cyanobacteria consume oxygen; land plants later replace it over time."
+     ],
+     "why": "The video places the first evolution of photosynthesis in cyanobacteria, with ocean cyanobacteria still supplying most atmospheric oxygen; green algae and land plants are not the leading source.",
+     "n": 17,
+     "options": [
+      "Plants evolve first; their chloroplasts release most O2 over time.",
+      "Green algae evolve first; land plants release most O2 over time.",
+      "Cyanobacteria evolve photosynthesis; ocean cyanobacteria release most O2 over time.",
+      "Cyanobacteria consume oxygen; land plants later replace it over time."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Carrier recycling",
+     "stem": "If Calvin-cycle enzymes are inhibited in an illuminated chloroplast, why does oxygen release soon slow even though light and water remain abundant?",
+     "correct": "Without carrier recycling, NADP+ and ADP run out and electron flow stalls.",
+     "distractors": [
+      "CO2 accumulates and binds directly to the chlorophyll inside photosystem II complex.",
+      "Light energy can no longer excite electrons because water splitting uses it all.",
+      "Protons stop entering thylakoids because released oxygen gas pushes them back out."
+     ],
+     "why": "If the Calvin cycle stops, ATP and NADPH are not consumed and ADP and NADP+ are not returned, so light-driven electron flow and proton pumping back up.",
+     "n": 18,
+     "options": [
+      "Without carrier recycling, NADP+ and ADP run out and electron flow stalls.",
+      "Protons stop entering thylakoids because released oxygen gas pushes them back out.",
+      "Light energy can no longer excite electrons because water splitting uses it all.",
+      "CO2 accumulates and binds directly to the chlorophyll inside photosystem II complex."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Carrier traffic",
+     "stem": "Which pair correctly describes the carrier traffic between a thylakoid and the stroma?",
+     "correct": "ATP and NADPH go outward; ADP, Pi, and NADP+ return.",
+     "distractors": [
+      "ADP and NADP+ go outward; ATP, Pi, and NADPH return inward.",
+      "Oxygen and glucose go outward; CO2 and water return inward.",
+      "ATP and CO2 go outward; ADP, Pi, and O2 return inward."
+     ],
+     "why": "ATP and NADPH are made at thylakoid membranes and used in the stroma, while ADP, Pi, and NADP+ return; the wrong options send glucose, O2, or CO2 between stages.",
+     "n": 19,
+     "options": [
+      "ATP and CO2 go outward; ADP, Pi, and O2 return inward.",
+      "ADP and NADP+ go outward; ATP, Pi, and NADPH return inward.",
+      "Oxygen and glucose go outward; CO2 and water return inward.",
+      "ATP and NADPH go outward; ADP, Pi, and NADP+ return."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ATP versus NADPH",
+     "stem": "In the light reactions, one carrier is produced by H+ flow through ATP synthase and the other by electron transfer at NADP reductase. Which pairing is correct?",
+     "correct": "H+ flow makes ATP; electron transfer makes NADPH.",
+     "distractors": [
+      "H+ flow makes NADPH; electron transfer makes ATP.",
+      "H+ flow makes O2; electron transfer makes ATP.",
+      "H+ flow makes glucose; electron transfer makes NADPH molecules."
+     ],
+     "why": "Chemiosmosis uses H+ flow through ATP synthase to make ATP, whereas NADP reductase reduces NADP+ to NADPH; treating H+ flow as the source of NADPH is the common error.",
+     "n": 20,
+     "options": [
+      "H+ flow makes NADPH; electron transfer makes ATP.",
+      "H+ flow makes ATP; electron transfer makes NADPH.",
+      "H+ flow makes glucose; electron transfer makes NADPH molecules.",
+      "H+ flow makes O2; electron transfer makes ATP."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Membrane compartments",
+     "stem": "Why does the thylakoid membrane's separation of interior from stroma matter for ATP production?",
+     "correct": "It lets pumped H+ build a gradient that drives ATP synthase.",
+     "distractors": [
+      "It keeps chlorophyll dissolved in the stroma so photons can reach it.",
+      "It allows CO2 to cross directly into the thylakoid interior for fixation.",
+      "It prevents NADPH from leaving the thylakoid until glucose is completed."
+     ],
+     "why": "The sealed thylakoid interior allows electron-driven pumping to store energy as a proton gradient; without that gradient, H+ cannot drive ATP synthase.",
+     "n": 21,
+     "options": [
+      "It allows CO2 to cross directly into the thylakoid interior for fixation.",
+      "It prevents NADPH from leaving the thylakoid until glucose is completed.",
+      "It lets pumped H+ build a gradient that drives ATP synthase.",
+      "It keeps chlorophyll dissolved in the stroma so photons can reach it."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Electron transport chain",
+     "stem": "Why does the excited electron travel through a series of membrane proteins before reaching photosystem I?",
+     "correct": "Energy released along the chain powers H+ pumping for ATP synthesis.",
+     "distractors": [
+      "Each protein absorbs another photon to re-excite the electron for NADPH.",
+      "The chain splits water and releases oxygen at each protein complex.",
+      "It allows ADP to be phosphorylated directly without using a proton gradient."
+     ],
+     "why": "The electron transport chain uses energy released by passing electrons to pump H+ and build the gradient for ATP; the wrong options make the chain absorb photons, split water repeatedly, or bypass the gradient.",
+     "n": 22,
+     "options": [
+      "Energy released along the chain powers H+ pumping for ATP synthesis.",
+      "It allows ADP to be phosphorylated directly without using a proton gradient.",
+      "Each protein absorbs another photon to re-excite the electron for NADPH.",
+      "The chain splits water and releases oxygen at each protein complex."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Evolution and sequence",
+     "stem": "A geology exhibit lists three events: (i) oxygen builds up in the atmosphere, (ii) photosynthetic prokaryotes arise, (iii) eukaryotic cells acquire double-membrane chloroplasts. Which order matches the video's account?",
+     "correct": "(ii) photosynthetic prokaryotes arise → (i) oxygen builds up → (iii) chloroplasts",
+     "distractors": [
+      "(i) oxygen builds up → (ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired",
+      "(iii) chloroplasts acquired → (i) oxygen builds up → (ii) photosynthetic prokaryotes arise",
+      "(ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired → (i) oxygen builds up"
+     ],
+     "why": "Cyanobacteria, photosynthetic prokaryotes, first evolved photosynthesis and released oxygen; chloroplasts later descended from a photosynthetic prokaryote.",
+     "n": 23,
+     "options": [
+      "(iii) chloroplasts acquired → (i) oxygen builds up → (ii) photosynthetic prokaryotes arise",
+      "(ii) photosynthetic prokaryotes arise → (i) oxygen builds up → (iii) chloroplasts",
+      "(ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired → (i) oxygen builds up",
+      "(i) oxygen builds up → (ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Proton path",
+     "stem": "In an illuminated thylakoid, water is split and releases H+ into the thylakoid interior. Which route best traces one of those H+ ions to its role in ATP production?",
+     "correct": "It joins the H+ gradient, then exits via ATP synthase.",
+     "distractors": [
+      "It is pumped to the stroma, then returns via ATP synthase.",
+      "It is added to NADP+ by NADP reductase to form NADPH.",
+      "It combines with CO2 in the stroma to build glucose molecules."
+     ],
+     "why": "H+ released inside contributes to the gradient; chemiosmosis sends H+ back through ATP synthase, and that flow drives ADP phosphorylation.",
+     "n": 24,
+     "options": [
+      "It combines with CO2 in the stroma to build glucose molecules.",
+      "It joins the H+ gradient, then exits via ATP synthase.",
+      "It is added to NADP+ by NADP reductase to form NADPH.",
+      "It is pumped to the stroma, then returns via ATP synthase."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Intact chloroplast requirement",
+     "stem": "A student extracts chlorophyll from leaves, mixes it with CO2 and water in a tube, and illuminates the tube. No glucose or O2 appears. Which explanation best matches the video?",
+     "correct": "Chlorophyll absorbs light, but thylakoids and stroma are needed.",
+     "distractors": [
+      "Chlorophyll cannot absorb photons unless ATP and NADPH are present.",
+      "Chlorophyll cannot split CO2 and water without a nucleus present.",
+      "Only cyanobacteria actually contain chlorophyll and can release oxygen gas."
+     ],
+     "why": "Chlorophyll is only the light-absorbing pigment; photosystems sit in thylakoid membranes and CO2 fixation occurs in the stroma, so an extract cannot run both stages.",
+     "n": 25,
+     "options": [
+      "Chlorophyll cannot split CO2 and water without a nucleus present.",
+      "Chlorophyll cannot absorb photons unless ATP and NADPH are present.",
+      "Only cyanobacteria actually contain chlorophyll and can release oxygen gas.",
+      "Chlorophyll absorbs light, but thylakoids and stroma are needed."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Stage order",
+     "stem": "A classmate diagrams photosynthesis as the Calvin cycle first, followed by the light reactions. Which correction best matches the video's two-stage model?",
+     "correct": "Light reactions supply ATP and NADPH to the Calvin cycle.",
+     "distractors": [
+      "Calvin cycle supplies ATP and NADPH that the light reactions consume.",
+      "Light reactions fix CO2 into glucose, then Calvin cycle splits water.",
+      "Calvin cycle splits water for ATP, then light reactions fix CO2."
+     ],
+     "why": "The thylakoid light reactions produce ATP and NADPH; the stroma Calvin cycle then uses those carriers to fix CO2 into glucose.",
+     "n": 26,
+     "options": [
+      "Calvin cycle supplies ATP and NADPH that the light reactions consume.",
+      "Calvin cycle splits water for ATP, then light reactions fix CO2.",
+      "Light reactions fix CO2 into glucose, then Calvin cycle splits water.",
+      "Light reactions supply ATP and NADPH to the Calvin cycle."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Stage inputs",
+     "stem": "A diagram separates photosynthesis into two stages. Which set of inputs belongs to the light reactions and to the Calvin cycle, respectively?",
+     "correct": "Light and water for light reactions; CO2 for Calvin.",
+     "distractors": [
+      "CO2 and light for the light reactions; water for Calvin.",
+      "Water and CO2 for the light reactions; light for Calvin.",
+      "Oxygen and light for the light reactions; glucose for Calvin."
+     ],
+     "why": "Light reactions use light energy and split water; the Calvin cycle uses CO2 as its carbon input, supplied with ATP and NADPH from the light reactions.",
+     "n": 27,
+     "options": [
+      "Light and water for light reactions; CO2 for Calvin.",
+      "CO2 and light for the light reactions; water for Calvin.",
+      "Water and CO2 for the light reactions; light for Calvin.",
+      "Oxygen and light for the light reactions; glucose for Calvin."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Electron replacement",
+     "stem": "Under steady illumination, photosystem II keeps passing excited electrons down the chain without running out. What continuously replaces those electrons?",
+     "correct": "Water split into electrons, H+, and O2 at PSII.",
+     "distractors": [
+      "NADPH oxidized to NADP+ by Calvin cycle enzymes in stroma.",
+      "ATP hydrolyzed to ADP and phosphate by Calvin cycle enzymes.",
+      "CO2 split into carbon and oxygen atoms in thylakoid interior."
+     ],
+     "why": "When the excited electron leaves PSII, water splitting supplies replacement electrons and releases H+ and O2; ATP and NADPH are outputs, not donors to PSII.",
+     "n": 28,
+     "options": [
+      "ATP hydrolyzed to ADP and phosphate by Calvin cycle enzymes.",
+      "NADPH oxidized to NADP+ by Calvin cycle enzymes in stroma.",
+      "CO2 split into carbon and oxygen atoms in thylakoid interior.",
+      "Water split into electrons, H+, and O2 at PSII."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Gradient after light off",
+     "stem": "A chloroplast is illuminated until H+ is highly concentrated inside its thylakoids. The light is then switched off. What happens next?",
+     "correct": "H+ flows through ATP synthase, making ATP until gradient is spent.",
+     "distractors": [
+      "H+ flows backward through the proton pump, making ATP in the stroma.",
+      "Water splitting resumes in the darkness and keeps the H+ gradient high.",
+      "ATP synthase reverses and pumps H+ into the thylakoid using light energy."
+     ],
+     "why": "With light off, electron transport stops; the existing H+ gradient still drives ATP synthase briefly, making ATP by chemiosmosis until the gradient dissipates.",
+     "n": 29,
+     "options": [
+      "ATP synthase reverses and pumps H+ into the thylakoid using light energy.",
+      "H+ flows backward through the proton pump, making ATP in the stroma.",
+      "H+ flows through ATP synthase, making ATP until gradient is spent.",
+      "Water splitting resumes in the darkness and keeps the H+ gradient high."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "NADPH role",
+     "stem": "NADPH is described in the video as a reducing agent. What does it directly contribute to the Calvin cycle's work?",
+     "correct": "Electrons and hydrogen for building glucose from CO2.",
+     "distractors": [
+      "A phosphate group for converting ADP molecules into ATP.",
+      "Light energy absorbed directly by the chlorophyll molecules.",
+      "Protons that build up the thylakoid membrane gradient."
+     ],
+     "why": "NADPH carries electrons and H+ to reduce CO2 carbon into carbohydrate; ATP, not NADPH, supplies the phosphate group for ADP phosphorylation.",
+     "n": 30,
+     "options": [
+      "Light energy absorbed directly by the chlorophyll molecules.",
+      "Protons that build up the thylakoid membrane gradient.",
+      "Electrons and hydrogen for building glucose from CO2.",
+      "A phosphate group for converting ADP molecules into ATP."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Carbon trace",
+     "stem": "Which sequence correctly traces carbon from the atmosphere into a carbohydrate during photosynthesis?",
+     "correct": "CO2 enters stroma → carbon fixation → glucose.",
+     "distractors": [
+      "CO2 enters thylakoid → water splitting → glucose molecules.",
+      "Water enters stroma → carbon fixation → oxygen gas.",
+      "O2 enters thylakoid → light reactions → glucose molecules."
+     ],
+     "why": "CO2 is fixed in the stroma by Calvin-cycle reactions using ATP and NADPH, and that carbon ends up in glucose; water and O2 belong to the light reactions.",
+     "n": 31,
+     "options": [
+      "CO2 enters stroma → carbon fixation → glucose.",
+      "CO2 enters thylakoid → water splitting → glucose molecules.",
+      "O2 enters thylakoid → light reactions → glucose molecules.",
+      "Water enters stroma → carbon fixation → oxygen gas."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "First light event",
+     "stem": "A thylakoid membrane is suddenly exposed to light. Which event is the first step in the light reactions?",
+     "correct": "Chlorophyll in photosystem II absorbs a photon.",
+     "distractors": [
+      "Water splits into electrons, H+, and O2 gas.",
+      "H+ flows through ATP synthase, forming ATP molecules.",
+      "NADP reductase adds electrons and H+ to NADP+."
+     ],
+     "why": "Light is first captured when chlorophyll absorbs a photon and excites an electron; water splitting, proton flow, and NADPH formation follow in sequence.",
+     "n": 32,
+     "options": [
+      "Chlorophyll in photosystem II absorbs a photon.",
+      "H+ flows through ATP synthase, forming ATP molecules.",
+      "NADP reductase adds electrons and H+ to NADP+.",
+      "Water splits into electrons, H+, and O2 gas."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ATP role in Calvin cycle",
+     "stem": "ATP made at the thylakoid enters the stroma. What is its direct role in the Calvin cycle?",
+     "correct": "It supplies phosphate for building carbohydrate.",
+     "distractors": [
+      "It supplies electrons and hydrogen for reduction.",
+      "It absorbs photons that excite chlorophyll electrons.",
+      "It splits water to provide replacement electrons."
+     ],
+     "why": "ATP transfers a phosphate group that helps build carbohydrate from fixed carbon; NADPH, not ATP, supplies the electrons and hydrogen for reduction.",
+     "n": 33,
+     "options": [
+      "It splits water to provide replacement electrons.",
+      "It absorbs photons that excite chlorophyll electrons.",
+      "It supplies electrons and hydrogen for reduction.",
+      "It supplies phosphate for building carbohydrate."
+     ],
+     "answer": "D"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Photosynthetic organisms",
-   "stem": "A microscope slide shows a single-celled organism with a nucleus and chloroplasts; in light it releases O2 and takes up CO2. Which identification matches the video's examples?",
-   "correct": "green alga, a eukaryotic protist",
+   "unit": "Chlorophyll location",
+   "stem": "A chloroplast diagram shades all fluid around the grana and labels it 'chlorophyll reservoir.' Which replacement label best fits the video?",
+   "correct": "Chlorophyll sits inside photosystem II complexes on thylakoid membranes.",
    "distractors": [
-    "cyanobacterium, a prokaryotic single cell",
-    "plant, a multicellular photosynthetic eukaryote",
-    "fungus, a heterotrophic eukaryotic decomposer"
+    "Chlorophyll floats freely inside the stroma beside Calvin enzymes.",
+    "Chlorophyll sits inside ATP synthase complexes on thylakoid membranes.",
+    "Chlorophyll lines the outer chloroplast membrane beside transport proteins."
    ],
-   "why": "The cell has a nucleus and chloroplasts, matching the video's single-celled eukaryotic green alga; cyanobacteria lack a nucleus, plants are multicellular, and fungi do not photosynthesize.",
+   "why": "Chlorophyll is part of photosystem II, a thylakoid-membrane complex; the free-floating-in-stroma placement mistakes the Calvin-cycle fluid for where pigment sits.",
    "n": 1,
    "options": [
-    "plant, a multicellular photosynthetic eukaryote",
-    "cyanobacterium, a prokaryotic single cell",
-    "fungus, a heterotrophic eukaryotic decomposer",
-    "green alga, a eukaryotic protist"
+    "Chlorophyll sits inside ATP synthase complexes on thylakoid membranes.",
+    "Chlorophyll lines the outer chloroplast membrane beside transport proteins.",
+    "Chlorophyll floats freely inside the stroma beside Calvin enzymes.",
+    "Chlorophyll sits inside photosystem II complexes on thylakoid membranes."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Chemiosmosis",
-   "stem": "In an illuminated chloroplast, H+ flows from high to low concentration through ATP synthase, and that flow drives ADP phosphorylation. Which single term names the flow-driven mechanism?",
-   "correct": "chemiosmosis",
+   "unit": "ATP synthase",
+   "stem": "A student proposes that a photon is absorbed directly by ATP synthase, which then phosphorylates ADP. What actually turns ATP synthase and drives that phosphorylation?",
+   "correct": "H+ flow through ATP synthase turns it to make ATP.",
    "distractors": [
-    "photophosphorylation",
-    "phosphorylation",
-    "photolysis"
+    "Light striking ATP synthase directly converts NADP+ into useful NADPH.",
+    "Excited electrons flowing through ATP synthase phosphorylate ADP into ATP.",
+    "NADPH hydrolysis inside ATP synthase supplies phosphate groups for ADP."
    ],
-   "why": "Chemiosmosis is using H+ flow from high to low concentration to do work, here ATP synthesis; photophosphorylation names the phosphate addition itself, and photolysis is water splitting.",
+   "why": "ATP synthase is turned by H+ flowing from thylakoid back into stroma; the photon-direct-phosphorylation model confuses photosystems' light capture with chemiosmotic ATP synthesis.",
    "n": 2,
    "options": [
-    "phosphorylation",
-    "chemiosmosis",
-    "photophosphorylation",
-    "photolysis"
+    "NADPH hydrolysis inside ATP synthase supplies phosphate groups for ADP.",
+    "H+ flow through ATP synthase turns it to make ATP.",
+    "Light striking ATP synthase directly converts NADP+ into useful NADPH.",
+    "Excited electrons flowing through ATP synthase phosphorylate ADP into ATP."
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Thylakoid structure",
-   "stem": "In a chloroplast diagram, a pointer marks one flattened, disc-shaped sac rather than the whole stack. Which label-and-function pair belongs at that pointer?",
-   "correct": "thylakoid; light reactions on its membrane",
+   "unit": "Carrier recycling",
+   "stem": "In a chloroplast making glucose steadily, which set of molecules must travel from the stroma back to the thylakoid membranes to keep the light reactions supplied?",
+   "correct": "ADP, inorganic phosphate, and NADP+.",
    "distractors": [
-    "granum; light reactions on its membrane",
-    "stroma; Calvin cycle in its fluid",
-    "thylakoid; Calvin cycle in its fluid"
+    "ATP, NADPH, and carbon dioxide.",
+    "Glucose, oxygen gas, and water.",
+    "ADP, NADPH, and oxygen gas."
    ],
-   "why": "A single disc-shaped sac is a thylakoid, and light reactions occur on its membrane; a granum is a stack and the stroma is the fluid where the Calvin cycle runs.",
+   "why": "Calvin uses ATP and NADPH and returns ADP, phosphate, and NADP+ to thylakoids; calling ATP and NADPH recycled inputs reverses products with reactants.",
    "n": 3,
    "options": [
-    "granum; light reactions on its membrane",
-    "stroma; Calvin cycle in its fluid",
-    "thylakoid; Calvin cycle in its fluid",
-    "thylakoid; light reactions on its membrane"
+    "ATP, NADPH, and carbon dioxide.",
+    "ADP, NADPH, and oxygen gas.",
+    "ADP, inorganic phosphate, and NADP+.",
+    "Glucose, oxygen gas, and water."
    ],
-   "answer": "D"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Photosynthesis summary equation",
-   "stem": "A student writes the video's summary equation using six molecules of each input. After the overall process, which products should be listed, and what supplied the energy?",
-   "correct": "one glucose and six oxygen; light energy",
+   "unit": "Stroma location",
+   "stem": "A diagram marks the fluid inside a thylakoid disc and calls it the stroma. Which statement best describes the actual stroma?",
+   "correct": "The stroma is fluid outside thylakoids, where Calvin happens.",
    "distractors": [
-    "six glucose and one oxygen; light energy",
-    "one glucose and six oxygen; ATP only",
-    "six glucose and six oxygen; light energy"
+    "The stroma is a stack of discs holding pigments.",
+    "The stroma is fluid inside thylakoids, where oxygen forms.",
+    "The stroma is membrane covering grana where ATP forms."
    ],
-   "why": "The summary equation is 6 CO2 + 6 H2O -> glucose + 6 O2 driven by light, so six of each input gives one glucose and six oxygen; ATP is an internal carrier, not the original energy input.",
+   "why": "Stroma is the fluid outside thylakoids where the Calvin cycle runs; labeling the thylakoid interior as stroma swaps the two compartments.",
    "n": 4,
    "options": [
-    "one glucose and six oxygen; ATP only",
-    "six glucose and one oxygen; light energy",
-    "six glucose and six oxygen; light energy",
-    "one glucose and six oxygen; light energy"
+    "The stroma is fluid inside thylakoids, where oxygen forms.",
+    "The stroma is a stack of discs holding pigments.",
+    "The stroma is fluid outside thylakoids, where Calvin happens.",
+    "The stroma is membrane covering grana where ATP forms."
    ],
-   "answer": "D"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Calvin cycle gist",
-   "stem": "A study group starts drawing every intermediate of the Calvin cycle. The teacher says the video requires only the gist. Which summary should replace their detailed chart?",
-   "correct": "ATP and NADPH drive CO2 fixation into glucose",
+   "unit": "Calvin cycle timing",
+   "stem": "A plant has been making glucose in bright light. The room lights are turned off, but glucose output persists for a few seconds. What best explains this brief persistence?",
+   "correct": "Calvin cycle uses ATP and NADPH already made.",
    "distractors": [
-    "light and water split CO2 directly into glucose",
-    "chlorophyll absorbs photons and fixes CO2 in stroma",
-    "photosystem II uses ATP splitting water into O2"
+    "Calvin cycle directly absorbs leftover photons for seconds.",
+    "Light reactions keep splitting water without light briefly.",
+    "Photosystem II stores photons and releases them later."
    ],
-   "why": "The video's gist is that ATP and NADPH from the light reactions drive CO2 fixation into glucose; detailed intermediates need not be memorized. Other options make CO2 split directly or misuse ATP/chlorophyll.",
+   "why": "Calvin does not need light directly; it uses ATP and NADPH already made, so the direct-light requirement is the misconception.",
    "n": 5,
    "options": [
-    "photosystem II uses ATP splitting water into O2",
-    "chlorophyll absorbs photons and fixes CO2 in stroma",
-    "ATP and NADPH drive CO2 fixation into glucose",
-    "light and water split CO2 directly into glucose"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Water splitting",
-   "stem": "In an illuminated thylakoid, water is split into electrons, H+, and O2. Which outcome correctly accounts for what happens to these three products?",
-   "correct": "electrons replace lost photosystem II electrons; H+ join the gradient; O2 leaves as byproduct",
-   "distractors": [
-    "electrons join the gradient; H+ replace lost photosystem II electrons; O2 leaves as byproduct",
-    "electrons replace lost photosystem II electrons; H+ leave as byproduct; O2 join the gradient",
-    "electrons directly form ATP; H+ join the gradient; O2 replaces lost photosystem II electrons"
-   ],
-   "why": "Water splitting supplies electrons to replace those lost from photosystem II, releases H+ that add to the proton gradient, and gives O2 as a byproduct; distractors swap these three roles.",
-   "n": 6,
-   "options": [
-    "electrons replace lost photosystem II electrons; H+ leave as byproduct; O2 join the gradient",
-    "electrons replace lost photosystem II electrons; H+ join the gradient; O2 leaves as byproduct",
-    "electrons join the gradient; H+ replace lost photosystem II electrons; O2 leaves as byproduct",
-    "electrons directly form ATP; H+ join the gradient; O2 replaces lost photosystem II electrons"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton gradient",
-   "stem": "A pH-sensitive dye shows the thylakoid interior becoming more acidic during illumination while the stroma becomes less acidic. Which transport event best explains this observation?",
-   "correct": "H+ pumped from stroma into thylakoid",
-   "distractors": [
-    "H+ pumped from thylakoid into stroma",
-    "O2 pumped from stroma into thylakoid",
-    "electrons pumped from stroma into thylakoid"
-   ],
-   "why": "The proton pump moves H+ from the stroma into the thylakoid against its gradient, so the interior becomes more acidic; a reversed pump or a wrong particle would not produce this pH pattern.",
-   "n": 7,
-   "options": [
-    "O2 pumped from stroma into thylakoid",
-    "electrons pumped from stroma into thylakoid",
-    "H+ pumped from stroma into thylakoid",
-    "H+ pumped from thylakoid into stroma"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Chloroplast compartments",
-   "stem": "A chloroplast is cut so thylakoid membranes are separated from stroma but remain sealed and illuminated. ATP and NADPH appear, yet no glucose forms. What is missing?",
-   "correct": "stroma enzymes for the Calvin cycle",
-   "distractors": [
-    "thylakoid chlorophyll needed for light absorption",
-    "water molecules needed for oxygen release",
-    "ADP molecules needed for ATP formation"
-   ],
-   "why": "Isolated thylakoids can make ATP and NADPH, but the Calvin cycle enzymes that fix CO2 into glucose sit in the stroma, so their absence blocks glucose formation.",
-   "n": 8,
-   "options": [
-    "water molecules needed for oxygen release",
-    "stroma enzymes for the Calvin cycle",
-    "ADP molecules needed for ATP formation",
-    "thylakoid chlorophyll needed for light absorption"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Electron transport path",
-   "stem": "An electron starts in water and ends in NADPH during the light reactions. Which ordered path matches the video's sequence?",
-   "correct": "water -> photosystem II -> electron transport chain -> photosystem I -> NADP+",
-   "distractors": [
-    "water -> photosystem I -> electron transport chain -> photosystem II -> NADP+",
-    "CO2 -> photosystem II -> electron transport chain -> photosystem I -> NADP+",
-    "water -> photosystem II -> photosystem I -> electron transport chain -> NADP+"
-   ],
-   "why": "Water donates electrons to photosystem II; the electron goes through the transport chain to photosystem I, then to NADP+ to form NADPH. Other paths reverse the photosystems, skip the chain, or wrongly use CO2.",
-   "n": 9,
-   "options": [
-    "water -> photosystem II -> photosystem I -> electron transport chain -> NADP+",
-    "water -> photosystem I -> electron transport chain -> photosystem II -> NADP+",
-    "water -> photosystem II -> electron transport chain -> photosystem I -> NADP+",
-    "CO2 -> photosystem II -> electron transport chain -> photosystem I -> NADP+"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Carbon source for growth",
-   "stem": "A seedling in a sealed chamber gains dry mass over ten days; carbon dioxide is the only added carbon source. Which explanation matches the video?",
-   "correct": "light energy builds carbon-containing carbohydrate molecules from CO2",
-   "distractors": [
-    "water supplies the carbon that becomes carbohydrate molecules",
-    "oxygen supplies the carbon that becomes carbohydrate molecules",
-    "light energy splits CO2 directly into carbohydrate molecules"
-   ],
-   "why": "Carbon in new carbohydrate comes from CO2 fixed using energy from light, so dry mass increases as carbon-containing molecules are built; water and oxygen do not supply carbon, and CO2 is not split directly.",
-   "n": 10,
-   "options": [
-    "light energy builds carbon-containing carbohydrate molecules from CO2",
-    "light energy splits CO2 directly into carbohydrate molecules",
-    "water supplies the carbon that becomes carbohydrate molecules",
-    "oxygen supplies the carbon that becomes carbohydrate molecules"
+    "Calvin cycle uses ATP and NADPH already made.",
+    "Light reactions keep splitting water without light briefly.",
+    "Calvin cycle directly absorbs leftover photons for seconds.",
+    "Photosystem II stores photons and releases them later."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Light vs dark stages",
-   "stem": "A plant is sealed in complete darkness for two hours with ample CO2 and water. Which outcome should be expected from the two-stage model?",
-   "correct": "Calvin cycle stops after ATP and NADPH are depleted",
+   "unit": "ATP structure",
+   "stem": "A student builds an ATP model with adenine, ribose, and four phosphate groups. How should the phosphate groups be corrected to match the video's names and structures?",
+   "correct": "ATP has three phosphates; ADP has two.",
    "distractors": [
-    "light reactions stop, but ATP and NADPH never deplete",
-    "Calvin cycle continues by using CO2 and water directly",
-    "light reactions continue using CO2 as the electron source"
+    "ATP has two phosphates; ADP has three.",
+    "ATP has four phosphates; ADP has three.",
+    "ATP has three phosphates; ADP has one."
    ],
-   "why": "Without light, the light reactions stop and the Calvin cycle can run only until ATP and NADPH are used up; other options let carriers persist, let Calvin use CO2 directly, or use CO2 as electron donor.",
+   "why": "The video names ATP adenosine triphosphate and ADP adenosine diphosphate; giving ATP four phosphates miscounts the triphosphate.",
+   "n": 6,
+   "options": [
+    "ATP has four phosphates; ADP has three.",
+    "ATP has three phosphates; ADP has one.",
+    "ATP has two phosphates; ADP has three.",
+    "ATP has three phosphates; ADP has two."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Chlorophyll pigment",
+   "stem": "A classmate says, 'This leaf is green, so its chlorophyll cannot be absorbing light.' Which reply best matches the video?",
+   "correct": "Chlorophyll absorbs light and is the pigment making plants green.",
+   "distractors": [
+    "Chlorophyll reflects light and is the pigment making plants green.",
+    "Chlorophyll absorbs light but has no role in plant color.",
+    "Chlorophyll stores photons and is the pigment making plants green."
+   ],
+   "why": "The video states chlorophyll absorbs light and makes plants green; requiring blackness for absorption is the misconception.",
+   "n": 7,
+   "options": [
+    "Chlorophyll absorbs light and is the pigment making plants green.",
+    "Chlorophyll reflects light and is the pigment making plants green.",
+    "Chlorophyll absorbs light but has no role in plant color.",
+    "Chlorophyll stores photons and is the pigment making plants green."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Stage products",
+   "stem": "A study chart lists glucose and O2 as light-reaction products and ATP and NADPH as Calvin-cycle products. Which reassignment should replace that chart?",
+   "correct": "Light reactions make ATP and NADPH; Calvin cycle fixes CO2 into glucose.",
+   "distractors": [
+    "Light reactions make glucose and oxygen; Calvin cycle makes ATP and NADPH.",
+    "Light reactions make ATP and glucose; Calvin cycle fixes CO2 into NADPH.",
+    "Light reactions make oxygen and NADPH; Calvin cycle fixes CO2 into ATP."
+   ],
+   "why": "Light reactions make ATP, NADPH, and O2; Calvin fixes CO2 into glucose. Reversing stage products swaps the two stages' outputs.",
+   "n": 8,
+   "options": [
+    "Light reactions make oxygen and NADPH; Calvin cycle fixes CO2 into ATP.",
+    "Light reactions make ATP and NADPH; Calvin cycle fixes CO2 into glucose.",
+    "Light reactions make ATP and glucose; Calvin cycle fixes CO2 into NADPH.",
+    "Light reactions make glucose and oxygen; Calvin cycle makes ATP and NADPH."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Atom sources",
+   "stem": "A diagram sends one arrow from CO2 to O2 and another from water to glucose. Which pair of corrections describes the real material flows?",
+   "correct": "O2 comes from water; CO2 carbon enters glucose.",
+   "distractors": [
+    "O2 comes from CO2; water supplies glucose carbon.",
+    "O2 comes from water; water supplies glucose carbon.",
+    "O2 comes from CO2; CO2 carbon enters glucose."
+   ],
+   "why": "O2 comes from water splitting, while CO2 carbon enters glucose; sending CO2 to O2 is the O2-from-CO2 misconception.",
+   "n": 9,
+   "options": [
+    "O2 comes from CO2; water supplies glucose carbon.",
+    "O2 comes from water; CO2 carbon enters glucose.",
+    "O2 comes from CO2; CO2 carbon enters glucose.",
+    "O2 comes from water; water supplies glucose carbon."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Chloroplast origin",
+   "stem": "A student claims the chloroplast arose by infolding of the plant cell's own plasma membrane. Which origin does the video support instead?",
+   "correct": "Chloroplasts arose from a photosynthetic prokaryotic cell.",
+   "distractors": [
+    "Chloroplasts arose from infolded plant plasma membrane.",
+    "Chloroplasts arose from a nonphotosynthetic bacterial cell.",
+    "Chloroplasts arose from a specialized nonphotosynthetic protist."
+   ],
+   "why": "The video traces the double-membrane chloroplast to a photosynthetic prokaryote; plasma-membrane infolding is the wrong origin model.",
+   "n": 10,
+   "options": [
+    "Chloroplasts arose from a specialized nonphotosynthetic protist.",
+    "Chloroplasts arose from a nonphotosynthetic bacterial cell.",
+    "Chloroplasts arose from a photosynthetic prokaryotic cell.",
+    "Chloroplasts arose from infolded plant plasma membrane."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Photosynthetic organisms",
+   "stem": "Someone insists that photosynthesis requires multicellularity. Which pair of single-celled examples from the video disproves that?",
+   "correct": "Single-celled green algae and cyanobacteria photosynthesize.",
+   "distractors": [
+    "Single-celled green algae and animals photosynthesize.",
+    "Multicellular green algae and cyanobacteria photosynthesize.",
+    "Single-celled cyanobacteria and fungi both photosynthesize."
+   ],
+   "why": "The video includes single-celled green algae and cyanobacteria as photosynthetic; equating photosynthesis with multicellular plants ignores both examples.",
    "n": 11,
    "options": [
-    "light reactions stop, but ATP and NADPH never deplete",
-    "Calvin cycle continues by using CO2 and water directly",
-    "light reactions continue using CO2 as the electron source",
-    "Calvin cycle stops after ATP and NADPH are depleted"
+    "Multicellular green algae and cyanobacteria photosynthesize.",
+    "Single-celled green algae and cyanobacteria photosynthesize.",
+    "Single-celled cyanobacteria and fungi both photosynthesize.",
+    "Single-celled green algae and animals photosynthesize."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Energy flow",
+   "stem": "Which ordered pathway best traces the energy of one absorbed photon to a chemical bond in a glucose molecule?",
+   "correct": "Photon excites electron; proton gradient forms; ATP/NADPH made; Calvin cycle builds glucose",
+   "distractors": [
+    "Photon excites electron; NADPH forms; water splits; Calvin cycle then builds glucose",
+    "Photon powers ATP synthase directly; ATP then makes NADPH; Calvin cycle builds glucose",
+    "Photon splits CO2; electron transport makes glucose; Calvin cycle then releases oxygen gas"
+   ],
+   "why": "Light energy first becomes an excited electron and then ATP/NADPH before the Calvin cycle builds glucose; the wrong paths let ATP synthase absorb light directly or let CO2 split.",
+   "n": 12,
+   "options": [
+    "Photon splits CO2; electron transport makes glucose; Calvin cycle then releases oxygen gas",
+    "Photon excites electron; proton gradient forms; ATP/NADPH made; Calvin cycle builds glucose",
+    "Photon powers ATP synthase directly; ATP then makes NADPH; Calvin cycle builds glucose",
+    "Photon excites electron; NADPH forms; water splits; Calvin cycle then builds glucose"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Proton sources",
+   "stem": "An illuminated thylakoid develops a high H+ concentration inside. Which two processes directly add H+ to the thylakoid interior?",
+   "correct": "Water splitting and electron-driven proton pumping",
+   "distractors": [
+    "NADP+ reduction and ATP hydrolysis by enzymes",
+    "Carbon fixation and water splitting reactions",
+    "ATP synthase activity and oxygen gas release"
+   ],
+   "why": "Water splitting releases H+ inside the thylakoid, and the electron transport chain pumps more H+ inward; ATP synthase and NADP+ reduction consume H+ rather than adding it.",
+   "n": 13,
+   "options": [
+    "NADP+ reduction and ATP hydrolysis by enzymes",
+    "Carbon fixation and water splitting reactions",
+    "ATP synthase activity and oxygen gas release",
+    "Water splitting and electron-driven proton pumping"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
    "unit": "Photosystem I",
-   "stem": "A drug prevents photosystem I from absorbing photons, but photosystem II and the electron transport chain that feeds it still operate initially. Which immediate outcome is most likely?",
-   "correct": "NADPH formation stops while ATP synthesis continues briefly.",
+   "stem": "Electrons arriving at photosystem I from the electron transport chain are re-excited only after photosystem I absorbs another photon. Why is that second excitation necessary?",
+   "correct": "It raises the electron's energy for transfer to NADP+.",
    "distractors": [
-    "Water splitting stops while ATP synthesis continues normally.",
-    "Oxygen release stops while NADPH synthesis continues normally.",
-    "Proton pumping stops while NADPH synthesis continues normally."
+    "It replaces electrons lost from photosystem II during water splitting",
+    "It powers the pump moving H+ into the thylakoid",
+    "It supplies phosphate groups for converting ADP into ATP"
    ],
-   "why": "Photosystem I re-excites electrons headed to NADP reductase, so NADPH falls; the upstream electron transport chain and proton pump can still drive some ATP synthesis. Blaming photosystem II for water splitting is the common mix-up.",
-   "n": 12,
-   "options": [
-    "Water splitting stops while ATP synthesis continues normally.",
-    "Oxygen release stops while NADPH synthesis continues normally.",
-    "Proton pumping stops while NADPH synthesis continues normally.",
-    "NADPH formation stops while ATP synthesis continues briefly."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton pumping",
-   "stem": "In an illuminated chloroplast, a drug blocks the proton pump in the electron transport chain without blocking electron passage to photosystem I. Which outcome best fits the model?",
-   "correct": "The proton gradient fails and ATP synthesis falls, but NADPH can form.",
-   "distractors": [
-    "The proton gradient fails and NADPH synthesis falls, but ATP can form.",
-    "Water splitting fails and ATP synthesis falls, but NADPH can still form.",
-    "Proton pumping fails and NADPH synthesis falls, but ATP can form later."
-   ],
-   "why": "The proton pump builds the H+ gradient that ATP synthase uses, so blocking it collapses ATP production; electrons can still reach photosystem I and NADP reductase to make NADPH. Students often confuse this with blocking ATP synthase itself.",
-   "n": 13,
-   "options": [
-    "The proton gradient fails and NADPH synthesis falls, but ATP can form.",
-    "The proton gradient fails and ATP synthesis falls, but NADPH can form.",
-    "Water splitting fails and ATP synthesis falls, but NADPH can still form.",
-    "Proton pumping fails and NADPH synthesis falls, but ATP can form later."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Oxygen as byproduct",
-   "stem": "A sealed illuminated chamber contains a green plant, CO2, water, and mineral nutrients but no oxygen gas. After several hours, which result should be expected?",
-   "correct": "Oxygen appears and glucose is made because oxygen is a byproduct.",
-   "distractors": [
-    "Oxygen stays absent because photosynthesis requires oxygen gas as an input.",
-    "Oxygen appears but glucose still cannot form because oxygen is required.",
-    "Oxygen stays absent but glucose forms because water supplies all oxygen."
-   ],
-   "why": "Oxygen gas is released when water is split in the light reactions; it is a byproduct, not an input, so an oxygen-free chamber still allows both O2 release and glucose synthesis. The distractors treat O2 as a Calvin-cycle reactant.",
+   "why": "The second photon re-excites the electron so NADP reductase can transfer it to NADP+; the wrong options assign water splitting, proton pumping, or phosphorylation to photosystem I.",
    "n": 14,
    "options": [
-    "Oxygen appears and glucose is made because oxygen is a byproduct.",
-    "Oxygen appears but glucose still cannot form because oxygen is required.",
-    "Oxygen stays absent because photosynthesis requires oxygen gas as an input.",
-    "Oxygen stays absent but glucose forms because water supplies all oxygen."
+    "It raises the electron's energy for transfer to NADP+.",
+    "It supplies phosphate groups for converting ADP into ATP",
+    "It powers the pump moving H+ into the thylakoid",
+    "It replaces electrons lost from photosystem II during water splitting"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "ATP synthase direction",
-   "stem": "A student diagram shows H+ moving from the stroma into the thylakoid through ATP synthase to power ATP production. Which correction best matches the video?",
-   "correct": "H+ should flow from the thylakoid back to the stroma through ATP synthase.",
+   "unit": "Overall equation",
+   "stem": "The summary equation for photosynthesis shows CO2, H2O, glucose, and O2, but not ATP or NADPH. What best explains why those two carriers are omitted?",
+   "correct": "They are internal carriers made by light reactions and used in Calvin cycle",
    "distractors": [
-    "H+ should flow from the stroma to the thylakoid through an NADP reductase enzyme.",
-    "H+ should flow from the thylakoid to the stroma through NADP reductase enzyme.",
-    "ATP synthase should sit in the stroma and pump H+ against its gradient."
+    "They are enzymes catalyzing both the light reactions and the Calvin cycle reactions",
+    "They are waste products excreted after glucose has been fully assembled in the stroma",
+    "They are gases exchanged with air during oxygen release and carbon fixation steps"
    ],
-   "why": "The electron transport chain pumps H+ into the thylakoid, creating a gradient; ATP synthase lets H+ flow back into the stroma, and that flow drives ADP phosphorylation. Reversing this direction mistakes the pump for ATP synthase.",
+   "why": "ATP and NADPH are temporary carriers that are recycled between the two stages, not net products; the wrong options treat them as enzymes, wastes, or exchanged gases.",
    "n": 15,
    "options": [
-    "H+ should flow from the thylakoid to the stroma through NADP reductase enzyme.",
-    "H+ should flow from the stroma to the thylakoid through an NADP reductase enzyme.",
-    "H+ should flow from the thylakoid back to the stroma through ATP synthase.",
-    "ATP synthase should sit in the stroma and pump H+ against its gradient."
+    "They are gases exchanged with air during oxygen release and carbon fixation steps",
+    "They are waste products excreted after glucose has been fully assembled in the stroma",
+    "They are internal carriers made by light reactions and used in Calvin cycle",
+    "They are enzymes catalyzing both the light reactions and the Calvin cycle reactions"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Energy for proton pump",
-   "stem": "In the light reactions, a proton pump moves H+ from the stroma into the thylakoid against its gradient. What directly provides the energy for this pumping?",
-   "correct": "Excited electrons passing along the electron transport chain.",
+   "unit": "Carrier formation",
+   "stem": "During the light reactions, ADP and NADP+ are each chemically altered. Which pairing correctly states what is added to each?",
+   "correct": "ADP gains phosphate; NADP+ gains electron and H+.",
    "distractors": [
-    "ATP hydrolysis by the membrane enzyme ATP synthase.",
-    "Protons flowing back through ATP synthase toward the stroma.",
-    "Photons striking NADP reductase at the chain's end."
+    "ADP gains electron and H+; NADP+ gains phosphate.",
+    "ADP gains only H+; NADP+ gains phosphate and oxygen",
+    "ADP gains oxygen; NADP+ gains phosphate and electron."
    ],
-   "why": "Energy from light-excited electrons moving through the transport chain powers the H+ pump; proton flow through ATP synthase comes afterward and makes ATP. Confusing ATP with the pump's energy source reverses cause and effect.",
+   "why": "Photophosphorylation adds phosphate to ADP, while NADP reductase adds an electron and H+ to NADP+; the central swap treats NADPH as a phosphorylated molecule.",
    "n": 16,
    "options": [
-    "Photons striking NADP reductase at the chain's end.",
-    "ATP hydrolysis by the membrane enzyme ATP synthase.",
-    "Protons flowing back through ATP synthase toward the stroma.",
-    "Excited electrons passing along the electron transport chain."
+    "ADP gains phosphate; NADP+ gains electron and H+.",
+    "ADP gains oxygen; NADP+ gains phosphate and electron.",
+    "ADP gains electron and H+; NADP+ gains phosphate.",
+    "ADP gains only H+; NADP+ gains phosphate and oxygen"
    ],
-   "answer": "D"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Sources for glucose",
-   "stem": "A plant makes glucose during photosynthesis. Which option correctly identifies the main source of carbon, electrons with hydrogen, and usable energy for building that glucose?",
-   "correct": "Carbon from CO2, electrons and hydrogen from NADPH, energy from ATP.",
+   "unit": "Oxygen atmosphere",
+   "stem": "Which sequence best accounts for oxygen rising to about 21% of today's atmosphere?",
+   "correct": "Cyanobacteria evolve photosynthesis; ocean cyanobacteria release most O2 over time.",
    "distractors": [
-    "Carbon from O2, electrons and hydrogen from ATP, energy from NADPH.",
-    "Carbon from water, electrons and hydrogen from NADPH, energy from CO2.",
-    "Carbon from CO2, electrons and hydrogen from ATP, energy from NADPH."
+    "Green algae evolve first; land plants release most O2 over time.",
+    "Plants evolve first; their chloroplasts release most O2 over time.",
+    "Cyanobacteria consume oxygen; land plants later replace it over time."
    ],
-   "why": "Calvin-cycle carbon fixation puts CO2 carbon into glucose; NADPH is the reducing agent that supplies electrons and hydrogen, and ATP is the energy currency. Swapping NADPH and ATP is the common error.",
+   "why": "The video places the first evolution of photosynthesis in cyanobacteria, with ocean cyanobacteria still supplying most atmospheric oxygen; green algae and land plants are not the leading source.",
    "n": 17,
    "options": [
-    "Carbon from CO2, electrons and hydrogen from NADPH, energy from ATP.",
-    "Carbon from water, electrons and hydrogen from NADPH, energy from CO2.",
-    "Carbon from CO2, electrons and hydrogen from ATP, energy from NADPH.",
-    "Carbon from O2, electrons and hydrogen from ATP, energy from NADPH."
+    "Plants evolve first; their chloroplasts release most O2 over time.",
+    "Green algae evolve first; land plants release most O2 over time.",
+    "Cyanobacteria evolve photosynthesis; ocean cyanobacteria release most O2 over time.",
+    "Cyanobacteria consume oxygen; land plants later replace it over time."
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "NADP reduction",
-   "stem": "A student writes the final light-reaction step as NADP+ + phosphate -> NADPH. Which correction best matches the video's account?",
-   "correct": "An electron and H+ are added to NADP+, while phosphate is added to ADP.",
+   "unit": "Carrier recycling",
+   "stem": "If Calvin-cycle enzymes are inhibited in an illuminated chloroplast, why does oxygen release soon slow even though light and water remain abundant?",
+   "correct": "Without carrier recycling, NADP+ and ADP run out and electron flow stalls.",
    "distractors": [
-    "An electron and H+ are added to ADP, while phosphate is added to NADP+.",
-    "Two electrons are added to NADP+, while phosphate is added to the ATP synthase.",
-    "An electron and H+ are added to phosphate, while ADP is converted into NADPH."
+    "CO2 accumulates and binds directly to the chlorophyll inside photosystem II complex.",
+    "Light energy can no longer excite electrons because water splitting uses it all.",
+    "Protons stop entering thylakoids because released oxygen gas pushes them back out."
    ],
-   "why": "NADP reductase adds an electron and H+ to NADP+ to make NADPH; photophosphorylation separately adds phosphate to ADP to make ATP. Treating NADPH formation as phosphorylation is the misconception.",
+   "why": "If the Calvin cycle stops, ATP and NADPH are not consumed and ADP and NADP+ are not returned, so light-driven electron flow and proton pumping back up.",
    "n": 18,
    "options": [
-    "An electron and H+ are added to ADP, while phosphate is added to NADP+.",
-    "An electron and H+ are added to NADP+, while phosphate is added to ADP.",
-    "An electron and H+ are added to phosphate, while ADP is converted into NADPH.",
-    "Two electrons are added to NADP+, while phosphate is added to the ATP synthase."
+    "Without carrier recycling, NADP+ and ADP run out and electron flow stalls.",
+    "Protons stop entering thylakoids because released oxygen gas pushes them back out.",
+    "Light energy can no longer excite electrons because water splitting uses it all.",
+    "CO2 accumulates and binds directly to the chlorophyll inside photosystem II complex."
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "ADP availability",
-   "stem": "Illuminated thylakoid membranes are supplied with water, NADP+, and Pi, but ADP is withheld. Which outcome should be expected?",
-   "correct": "ATP synthesis stops, the proton gradient builds, and NADPH can still form.",
+   "unit": "Carrier traffic",
+   "stem": "Which pair correctly describes the carrier traffic between a thylakoid and the stroma?",
+   "correct": "ATP and NADPH go outward; ADP, Pi, and NADP+ return.",
    "distractors": [
-    "NADPH synthesis stops, the proton gradient builds, and ATP can still form.",
-    "ATP synthesis stops, the proton gradient collapses, and NADPH then cannot form.",
-    "ATP synthesis continues, the proton gradient collapses, and NADPH then cannot form."
+    "ADP and NADP+ go outward; ATP, Pi, and NADPH return inward.",
+    "Oxygen and glucose go outward; CO2 and water return inward.",
+    "ATP and CO2 go outward; ADP, Pi, and O2 return inward."
    ],
-   "why": "Without ADP, ATP synthase cannot phosphorylate ADP into ATP, so H+ backs up and the gradient grows; light-driven electrons can still reduce NADP+ to NADPH. Assuming ATP synthase also makes NADPH is the error.",
+   "why": "ATP and NADPH are made at thylakoid membranes and used in the stroma, while ADP, Pi, and NADP+ return; the wrong options send glucose, O2, or CO2 between stages.",
    "n": 19,
    "options": [
-    "ATP synthesis stops, the proton gradient builds, and NADPH can still form.",
-    "ATP synthesis stops, the proton gradient collapses, and NADPH then cannot form.",
-    "ATP synthesis continues, the proton gradient collapses, and NADPH then cannot form.",
-    "NADPH synthesis stops, the proton gradient builds, and ATP can still form."
+    "ATP and CO2 go outward; ADP, Pi, and O2 return inward.",
+    "ADP and NADP+ go outward; ATP, Pi, and NADPH return inward.",
+    "Oxygen and glucose go outward; CO2 and water return inward.",
+    "ATP and NADPH go outward; ADP, Pi, and NADP+ return."
    ],
-   "answer": "A"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Light requirement",
-   "stem": "Isolated thylakoid membranes are kept in complete darkness with water, ADP, Pi, and NADP+. Which set of products should be detected?",
-   "correct": "No oxygen, ATP, or NADPH should be detected.",
+   "unit": "ATP versus NADPH",
+   "stem": "In the light reactions, one carrier is produced by H+ flow through ATP synthase and the other by electron transfer at NADP reductase. Which pairing is correct?",
+   "correct": "H+ flow makes ATP; electron transfer makes NADPH.",
    "distractors": [
-    "Oxygen and ATP, but not NADPH, should be detected.",
-    "ATP and NADPH, but not oxygen, should be detected.",
-    "Oxygen and NADPH, but not ATP, should be detected."
+    "H+ flow makes NADPH; electron transfer makes ATP.",
+    "H+ flow makes O2; electron transfer makes ATP.",
+    "H+ flow makes glucose; electron transfer makes NADPH molecules."
    ],
-   "why": "The light reactions require photon absorption by chlorophyll to excite electrons and split water, so darkness yields no O2, ATP, or NADPH. The distractors assume individual steps can run without light energy.",
+   "why": "Chemiosmosis uses H+ flow through ATP synthase to make ATP, whereas NADP reductase reduces NADP+ to NADPH; treating H+ flow as the source of NADPH is the common error.",
    "n": 20,
    "options": [
-    "ATP and NADPH, but not oxygen, should be detected.",
-    "Oxygen and NADPH, but not ATP, should be detected.",
-    "Oxygen and ATP, but not NADPH, should be detected.",
-    "No oxygen, ATP, or NADPH should be detected."
+    "H+ flow makes NADPH; electron transfer makes ATP.",
+    "H+ flow makes ATP; electron transfer makes NADPH.",
+    "H+ flow makes glucose; electron transfer makes NADPH molecules.",
+    "H+ flow makes O2; electron transfer makes ATP."
    ],
-   "answer": "D"
+   "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Chloroplast compartments",
-   "stem": "A diagram labels the fluid stroma as the site of the light reactions and the thylakoid sacs as the site of the Calvin cycle. Which correction should be made?",
-   "correct": "Light reactions belong on thylakoid membranes; the Calvin cycle belongs in the stroma.",
+   "unit": "Membrane compartments",
+   "stem": "Why does the thylakoid membrane's separation of interior from stroma matter for ATP production?",
+   "correct": "It lets pumped H+ build a gradient that drives ATP synthase.",
    "distractors": [
-    "Light reactions belong in the stroma; the Calvin cycle belongs on thylakoid membranes.",
-    "Light reactions belong in the stroma; the Calvin cycle belongs inside the thylakoid sacs.",
-    "Light reactions belong on thylakoid membranes; the Calvin cycle belongs inside the thylakoid sacs."
+    "It keeps chlorophyll dissolved in the stroma so photons can reach it.",
+    "It allows CO2 to cross directly into the thylakoid interior for fixation.",
+    "It prevents NADPH from leaving the thylakoid until glucose is completed."
    ],
-   "why": "Thylakoid membranes house the photosystems and ATP synthase that run the light reactions, while the Calvin cycle enzymes fix CO2 in the fluid stroma. Swapping these compartments is the common location error.",
+   "why": "The sealed thylakoid interior allows electron-driven pumping to store energy as a proton gradient; without that gradient, H+ cannot drive ATP synthase.",
    "n": 21,
    "options": [
-    "Light reactions belong on thylakoid membranes; the Calvin cycle belongs in the stroma.",
-    "Light reactions belong in the stroma; the Calvin cycle belongs inside the thylakoid sacs.",
-    "Light reactions belong on thylakoid membranes; the Calvin cycle belongs inside the thylakoid sacs.",
-    "Light reactions belong in the stroma; the Calvin cycle belongs on thylakoid membranes."
+    "It allows CO2 to cross directly into the thylakoid interior for fixation.",
+    "It prevents NADPH from leaving the thylakoid until glucose is completed.",
+    "It lets pumped H+ build a gradient that drives ATP synthase.",
+    "It keeps chlorophyll dissolved in the stroma so photons can reach it."
    ],
-   "answer": "A"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Carrier depletion",
-   "stem": "An illuminated chloroplast is making glucose steadily. The light is suddenly switched off while CO2, ADP, Pi, and NADP+ remain plentiful. Which immediate outcome best fits the two-stage model?",
-   "correct": "Calvin-cycle glucose output continues briefly using stored ATP and NADPH.",
+   "unit": "Electron transport chain",
+   "stem": "Why does the excited electron travel through a series of membrane proteins before reaching photosystem I?",
+   "correct": "Energy released along the chain powers H+ pumping for ATP synthesis.",
    "distractors": [
-    "Calvin-cycle glucose output stops instantly because photons directly drive it.",
-    "Light reactions keep making ATP and NADPH by splitting stored water.",
-    "Calvin-cycle glucose output stops because ATP synthase suddenly reverses direction."
+    "Each protein absorbs another photon to re-excite the electron for NADPH.",
+    "The chain splits water and releases oxygen at each protein complex.",
+    "It allows ADP to be phosphorylated directly without using a proton gradient."
    ],
-   "why": "The Calvin cycle does not use photons directly; it keeps fixing CO2 as long as ATP and NADPH remain, then slows when those carriers run out. The misconception is that light must strike the Calvin cycle for it to run.",
+   "why": "The electron transport chain uses energy released by passing electrons to pump H+ and build the gradient for ATP; the wrong options make the chain absorb photons, split water repeatedly, or bypass the gradient.",
    "n": 22,
    "options": [
-    "Calvin-cycle glucose output continues briefly using stored ATP and NADPH.",
-    "Calvin-cycle glucose output stops because ATP synthase suddenly reverses direction.",
-    "Light reactions keep making ATP and NADPH by splitting stored water.",
-    "Calvin-cycle glucose output stops instantly because photons directly drive it."
+    "Energy released along the chain powers H+ pumping for ATP synthesis.",
+    "It allows ADP to be phosphorylated directly without using a proton gradient.",
+    "Each protein absorbs another photon to re-excite the electron for NADPH.",
+    "The chain splits water and releases oxygen at each protein complex."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Light-reaction order",
-   "stem": "Isolated thylakoids receive a brief light flash, and sensors record first appearance: O2 at 0.2 ms, a H+ rise inside the thylakoid at 0.5 ms, ATP at 1.0 ms, and NADPH at 1.5 ms. Which sequence is best supported by these timings?",
-   "correct": "O2 release → H+ gradient → ATP → NADPH",
+   "unit": "Evolution and sequence",
+   "stem": "A geology exhibit lists three events: (i) oxygen builds up in the atmosphere, (ii) photosynthetic prokaryotes arise, (iii) eukaryotic cells acquire double-membrane chloroplasts. Which order matches the video's account?",
+   "correct": "(ii) photosynthetic prokaryotes arise → (i) oxygen builds up → (iii) chloroplasts",
    "distractors": [
-    "H+ gradient → O2 release → ATP → NADPH",
-    "ATP → H+ gradient → O2 release → NADPH",
-    "NADPH → ATP → H+ gradient → O2 release"
+    "(i) oxygen builds up → (ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired",
+    "(iii) chloroplasts acquired → (i) oxygen builds up → (ii) photosynthetic prokaryotes arise",
+    "(ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired → (i) oxygen builds up"
    ],
-   "why": "Water splitting releases O2 before electron transport builds the H+ gradient that drives ATP synthesis; NADPH forms when electrons reach NADP+. Placing ATP before the gradient reverses chemiosmosis.",
+   "why": "Cyanobacteria, photosynthetic prokaryotes, first evolved photosynthesis and released oxygen; chloroplasts later descended from a photosynthetic prokaryote.",
    "n": 23,
    "options": [
-    "NADPH → ATP → H+ gradient → O2 release",
-    "ATP → H+ gradient → O2 release → NADPH",
-    "H+ gradient → O2 release → ATP → NADPH",
-    "O2 release → H+ gradient → ATP → NADPH"
+    "(iii) chloroplasts acquired → (i) oxygen builds up → (ii) photosynthetic prokaryotes arise",
+    "(ii) photosynthetic prokaryotes arise → (i) oxygen builds up → (iii) chloroplasts",
+    "(ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired → (i) oxygen builds up",
+    "(i) oxygen builds up → (ii) photosynthetic prokaryotes arise → (iii) chloroplasts acquired"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Proton path",
+   "stem": "In an illuminated thylakoid, water is split and releases H+ into the thylakoid interior. Which route best traces one of those H+ ions to its role in ATP production?",
+   "correct": "It joins the H+ gradient, then exits via ATP synthase.",
+   "distractors": [
+    "It is pumped to the stroma, then returns via ATP synthase.",
+    "It is added to NADP+ by NADP reductase to form NADPH.",
+    "It combines with CO2 in the stroma to build glucose molecules."
+   ],
+   "why": "H+ released inside contributes to the gradient; chemiosmosis sends H+ back through ATP synthase, and that flow drives ADP phosphorylation.",
+   "n": 24,
+   "options": [
+    "It combines with CO2 in the stroma to build glucose molecules.",
+    "It joins the H+ gradient, then exits via ATP synthase.",
+    "It is added to NADP+ by NADP reductase to form NADPH.",
+    "It is pumped to the stroma, then returns via ATP synthase."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Intact chloroplast requirement",
+   "stem": "A student extracts chlorophyll from leaves, mixes it with CO2 and water in a tube, and illuminates the tube. No glucose or O2 appears. Which explanation best matches the video?",
+   "correct": "Chlorophyll absorbs light, but thylakoids and stroma are needed.",
+   "distractors": [
+    "Chlorophyll cannot absorb photons unless ATP and NADPH are present.",
+    "Chlorophyll cannot split CO2 and water without a nucleus present.",
+    "Only cyanobacteria actually contain chlorophyll and can release oxygen gas."
+   ],
+   "why": "Chlorophyll is only the light-absorbing pigment; photosystems sit in thylakoid membranes and CO2 fixation occurs in the stroma, so an extract cannot run both stages.",
+   "n": 25,
+   "options": [
+    "Chlorophyll cannot split CO2 and water without a nucleus present.",
+    "Chlorophyll cannot absorb photons unless ATP and NADPH are present.",
+    "Only cyanobacteria actually contain chlorophyll and can release oxygen gas.",
+    "Chlorophyll absorbs light, but thylakoids and stroma are needed."
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Chemiosmosis evidence",
-   "stem": "Illuminated thylakoids with ADP, Pi, and NADP+ are tested. Control: H+ high inside, ATP 100, NADPH 100, O2 100. Adding a H+ leak: H+ low inside, ATP 5, NADPH 100, O2 100. Which conclusion fits best?",
-   "correct": "H+ flow through ATP synthase drives ATP synthesis; NADPH and O2 form.",
+   "unit": "Stage order",
+   "stem": "A classmate diagrams photosynthesis as the Calvin cycle first, followed by the light reactions. Which correction best matches the video's two-stage model?",
+   "correct": "Light reactions supply ATP and NADPH to the Calvin cycle.",
    "distractors": [
-    "NADPH synthesis requires the H+ gradient, so NADPH should also fall too.",
-    "The H+ leak blocks water splitting, so O2 release should fall too.",
-    "ATP synthesis occurs before the H+ gradient, so the leak is irrelevant."
+    "Calvin cycle supplies ATP and NADPH that the light reactions consume.",
+    "Light reactions fix CO2 into glucose, then Calvin cycle splits water.",
+    "Calvin cycle splits water for ATP, then light reactions fix CO2."
    ],
-   "why": "A H+ leak collapses the gradient and cuts ATP while NADPH and O2 remain high; this shows ATP synthesis depends on H+ flow through ATP synthase, not on NADPH formation.",
-   "n": 24,
-   "options": [
-    "The H+ leak blocks water splitting, so O2 release should fall too.",
-    "ATP synthesis occurs before the H+ gradient, so the leak is irrelevant.",
-    "H+ flow through ATP synthase drives ATP synthesis; NADPH and O2 form.",
-    "NADPH synthesis requires the H+ gradient, so NADPH should also fall too."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Chloroplast fractions",
-   "stem": "Four CO2 tubes are measured after 30 min. Tube 1: thylakoids + stroma + light + ADP, Pi, NADP+ → O2 high, glucose high. Tube 2: thylakoids only + same → O2 high, glucose zero. Tube 3: stroma only + ATP + NADPH, dark → O2 zero, glucose high. Tube 4: stroma only + ATP + NADPH, light → O2 zero, glucose high. Which conclusion fits?",
-   "correct": "Thylakoids release O2 and make carriers; stroma fixes CO2 without light.",
-   "distractors": [
-    "Stroma releases O2 in light but cannot make any glucose alone.",
-    "Calvin cycle requires both light and thylakoid membranes to make glucose.",
-    "Thylakoids also make glucose readily whenever ATP and NADPH are supplied."
-   ],
-   "why": "Tube 2 shows O2 release needs thylakoids, while Tubes 3–4 show glucose formation needs stroma plus ATP/NADPH and not light. This separates the two stages and refutes the idea that the Calvin cycle needs light directly.",
-   "n": 25,
-   "options": [
-    "Calvin cycle requires both light and thylakoid membranes to make glucose.",
-    "Thylakoids release O2 and make carriers; stroma fixes CO2 without light.",
-    "Thylakoids also make glucose readily whenever ATP and NADPH are supplied.",
-    "Stroma releases O2 in light but cannot make any glucose alone."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "CO2 dependence",
-   "stem": "Illuminated chloroplasts are given water, ADP, Pi, and NADP+. CO2 is varied. At 0% CO2: O2 release 100, glucose 0. At 0.5% CO2: O2 release 100, glucose 60. At 2% CO2: O2 release 100, glucose 100. Which conclusion fits these data?",
-   "correct": "CO2 is needed for glucose formation, not for O2 release by light reactions.",
-   "distractors": [
-    "CO2 is the source of the O2 gas released during the light reactions.",
-    "O2 release always increases steadily with CO2 concentration while glucose output stays constant.",
-    "Glucose forms readily with no CO2 whenever the light intensity is high enough."
-   ],
-   "why": "O2 stays at 100 as CO2 rises while glucose rises from 0 to 100; O2 comes from water splitting in the light reactions, while CO2 supplies carbon for glucose in the Calvin cycle.",
+   "why": "The thylakoid light reactions produce ATP and NADPH; the stroma Calvin cycle then uses those carriers to fix CO2 into glucose.",
    "n": 26,
    "options": [
-    "Glucose forms readily with no CO2 whenever the light intensity is high enough.",
-    "CO2 is the source of the O2 gas released during the light reactions.",
-    "CO2 is needed for glucose formation, not for O2 release by light reactions.",
-    "O2 release always increases steadily with CO2 concentration while glucose output stays constant."
+    "Calvin cycle supplies ATP and NADPH that the light reactions consume.",
+    "Calvin cycle splits water for ATP, then light reactions fix CO2.",
+    "Light reactions fix CO2 into glucose, then Calvin cycle splits water.",
+    "Light reactions supply ATP and NADPH to the Calvin cycle."
    ],
-   "answer": "C"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Carrier requirements",
-   "stem": "Stroma is supplied with CO2 and tested in darkness. After 1 h, glucose is: ATP + NADPH, 100; ATP only, 0; NADPH only, 0; neither, 0. A tube with light but neither carrier also gives 0. Which conclusion is best supported?",
-   "correct": "Calvin cycle needs both ATP and NADPH; light alone cannot replace either.",
+   "unit": "Stage inputs",
+   "stem": "A diagram separates photosynthesis into two stages. Which set of inputs belongs to the light reactions and to the Calvin cycle, respectively?",
+   "correct": "Light and water for light reactions; CO2 for Calvin.",
    "distractors": [
-    "ATP alone can fix CO2 when light is also present in stroma.",
-    "NADPH alone supplies both the electrons and phosphate needed for making glucose.",
-    "The Calvin cycle requires light and makes its own ATP and NADPH."
+    "CO2 and light for the light reactions; water for Calvin.",
+    "Water and CO2 for the light reactions; light for Calvin.",
+    "Oxygen and light for the light reactions; glucose for Calvin."
    ],
-   "why": "Only the tube with both carriers makes glucose, even in darkness, so the Calvin cycle depends on ATP and NADPH rather than light itself; each carrier supplies a different requirement.",
+   "why": "Light reactions use light energy and split water; the Calvin cycle uses CO2 as its carbon input, supplied with ATP and NADPH from the light reactions.",
    "n": 27,
    "options": [
-    "Calvin cycle needs both ATP and NADPH; light alone cannot replace either.",
-    "The Calvin cycle requires light and makes its own ATP and NADPH.",
-    "ATP alone can fix CO2 when light is also present in stroma.",
-    "NADPH alone supplies both the electrons and phosphate needed for making glucose."
+    "Light and water for light reactions; CO2 for Calvin.",
+    "CO2 and light for the light reactions; water for Calvin.",
+    "Water and CO2 for the light reactions; light for Calvin.",
+    "Oxygen and light for the light reactions; glucose for Calvin."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Proton-pump energy",
-   "stem": "In illuminated thylakoids, electron flow, H+ inside, and ATP are measured. Control: electron flow 100, H+ inside high, ATP 100. A drug blocks electron transfer just before the proton pump: electron flow 5, H+ inside low, ATP 5. Which conclusion fits?",
-   "correct": "Electron transport powers H+ pumping, and the gradient then drives ATP synthesis.",
+   "unit": "Electron replacement",
+   "stem": "Under steady illumination, photosystem II keeps passing excited electrons down the chain without running out. What continuously replaces those electrons?",
+   "correct": "Water split into electrons, H+, and O2 at PSII.",
    "distractors": [
-    "The proton pump uses ATP hydrolysis to move H+ against its gradient.",
-    "Light directly pumps H+ without any electron transport through the protein chain.",
-    "ATP synthesis powers the electron transport chain that builds the H+ gradient."
+    "NADPH oxidized to NADP+ by Calvin cycle enzymes in stroma.",
+    "ATP hydrolyzed to ADP and phosphate by Calvin cycle enzymes.",
+    "CO2 split into carbon and oxygen atoms in thylakoid interior."
    ],
-   "why": "Blocking electron transfer before the pump lowers H+ inside and ATP together, supporting the chain as the pump's energy source; ATP hydrolysis is a misconception about the pump.",
+   "why": "When the excited electron leaves PSII, water splitting supplies replacement electrons and releases H+ and O2; ATP and NADPH are outputs, not donors to PSII.",
    "n": 28,
    "options": [
-    "Electron transport powers H+ pumping, and the gradient then drives ATP synthesis.",
-    "The proton pump uses ATP hydrolysis to move H+ against its gradient.",
-    "ATP synthesis powers the electron transport chain that builds the H+ gradient.",
-    "Light directly pumps H+ without any electron transport through the protein chain."
+    "ATP hydrolyzed to ADP and phosphate by Calvin cycle enzymes.",
+    "NADPH oxidized to NADP+ by Calvin cycle enzymes in stroma.",
+    "CO2 split into carbon and oxygen atoms in thylakoid interior.",
+    "Water split into electrons, H+, and O2 at PSII."
    ],
-   "answer": "A"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Photosystem I role",
-   "stem": "Thylakoids with water, ADP, Pi, and NADP+ are illuminated. With light exciting photosystem II only: O2 100, NADPH 0. With light exciting both photosystems: O2 100, NADPH 100. Which conclusion fits?",
-   "correct": "Photosystem I must absorb light to re-excite electrons for NADPH formation.",
+   "unit": "Gradient after light off",
+   "stem": "A chloroplast is illuminated until H+ is highly concentrated inside its thylakoids. The light is then switched off. What happens next?",
+   "correct": "H+ flows through ATP synthase, making ATP until gradient is spent.",
    "distractors": [
-    "Photosystem II alone can reduce NADP+ to NADPH by splitting water.",
-    "Water splitting requires photosystem I, so O2 release should also stop.",
-    "ATP and NADPH are made by photosystem II during water splitting."
+    "H+ flows backward through the proton pump, making ATP in the stroma.",
+    "Water splitting resumes in the darkness and keeps the H+ gradient high.",
+    "ATP synthase reverses and pumps H+ into the thylakoid using light energy."
    ],
-   "why": "O2 stays high when only PSII is excited, but NADPH appears only when PSI absorbs light and re-excites the electron toward NADP+; PSII alone does not reduce NADP+.",
+   "why": "With light off, electron transport stops; the existing H+ gradient still drives ATP synthase briefly, making ATP by chemiosmosis until the gradient dissipates.",
    "n": 29,
    "options": [
-    "ATP and NADPH are made by photosystem II during water splitting.",
-    "Photosystem II alone can reduce NADP+ to NADPH by splitting water.",
-    "Photosystem I must absorb light to re-excite electrons for NADPH formation.",
-    "Water splitting requires photosystem I, so O2 release should also stop."
+    "ATP synthase reverses and pumps H+ into the thylakoid using light energy.",
+    "H+ flows backward through the proton pump, making ATP in the stroma.",
+    "H+ flows through ATP synthase, making ATP until gradient is spent.",
+    "Water splitting resumes in the darkness and keeps the H+ gradient high."
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Carrier consumption",
-   "stem": "Illuminated chloroplasts are given CO2, ADP, Pi, and NADP+. Before CO2 is added: ATP 100, NADPH 100, glucose 0. Five minutes after CO2 is added: ATP 20, NADPH 20, glucose 80. Which conclusion best fits?",
-   "correct": "Calvin cycle consumes ATP and NADPH while fixing CO2 into glucose.",
+   "unit": "NADPH role",
+   "stem": "NADPH is described in the video as a reducing agent. What does it directly contribute to the Calvin cycle's work?",
+   "correct": "Electrons and hydrogen for building glucose from CO2.",
    "distractors": [
-    "Light reactions halt with CO2, so both ATP and NADPH fall.",
-    "NADPH is the energy currency, so it is consumed before ATP.",
-    "Glucose forms first, and ATP and NADPH then make new CO2."
+    "A phosphate group for converting ADP molecules into ATP.",
+    "Light energy absorbed directly by the chlorophyll molecules.",
+    "Protons that build up the thylakoid membrane gradient."
    ],
-   "why": "Adding CO2 lets the Calvin cycle run, so both carriers drop as glucose rises; ATP and NADPH are consumed by carbon fixation, not produced by it. Calling NADPH the energy currency confuses its reducing role with ATP.",
+   "why": "NADPH carries electrons and H+ to reduce CO2 carbon into carbohydrate; ATP, not NADPH, supplies the phosphate group for ADP phosphorylation.",
    "n": 30,
    "options": [
-    "Glucose forms first, and ATP and NADPH then make new CO2.",
-    "Calvin cycle consumes ATP and NADPH while fixing CO2 into glucose.",
-    "Light reactions halt with CO2, so both ATP and NADPH fall.",
-    "NADPH is the energy currency, so it is consumed before ATP."
+    "Light energy absorbed directly by the chlorophyll molecules.",
+    "Protons that build up the thylakoid membrane gradient.",
+    "Electrons and hydrogen for building glucose from CO2.",
+    "A phosphate group for converting ADP molecules into ATP."
    ],
-   "answer": "B"
+   "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "NADP+ acceptor",
-   "stem": "Illuminated thylakoids with water and ADP/Pi are tested. With NADP+: O2 100, ATP 100, NADPH 100. Without NADP+: O2 10, ATP 10, NADPH 0. Which conclusion best fits these data?",
-   "correct": "NADP+ is the final electron acceptor; without it electron flow and ATP fall.",
+   "unit": "Carbon trace",
+   "stem": "Which sequence correctly traces carbon from the atmosphere into a carbohydrate during photosynthesis?",
+   "correct": "CO2 enters stroma → carbon fixation → glucose.",
    "distractors": [
-    "NADP+ is needed to split water, so O2 release depends directly on it.",
-    "ATP synthesis requires NADP+ as a phosphate donor, not as an electron acceptor.",
-    "NADPH forms without NADP+ when water directly supplies electrons to the ATP synthase."
+    "CO2 enters thylakoid → water splitting → glucose molecules.",
+    "Water enters stroma → carbon fixation → oxygen gas.",
+    "O2 enters thylakoid → light reactions → glucose molecules."
    ],
-   "why": "NADP+ is reduced to NADPH at the end of the chain; without it electron flow backs up, lowering O2 release and ATP, so NADP+ acts as the electron acceptor.",
+   "why": "CO2 is fixed in the stroma by Calvin-cycle reactions using ATP and NADPH, and that carbon ends up in glucose; water and O2 belong to the light reactions.",
    "n": 31,
    "options": [
-    "ATP synthesis requires NADP+ as a phosphate donor, not as an electron acceptor.",
-    "NADP+ is the final electron acceptor; without it electron flow and ATP fall.",
-    "NADPH forms without NADP+ when water directly supplies electrons to the ATP synthase.",
-    "NADP+ is needed to split water, so O2 release depends directly on it."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton direction",
-   "stem": "In illuminated thylakoids, pH is measured inside and outside. In darkness: inside pH 7, outside pH 7. In light: inside pH 5, outside pH 8, ATP high. With ATP synthase blocked in light: inside pH 5, outside pH 8, ATP zero. Which conclusion fits?",
-   "correct": "Light moves H+ from outside to inside; H+ flow through ATP synthase makes ATP.",
-   "distractors": [
-    "Light moves H+ from inside to outside; ATP synthase then pumps H+ back inside.",
-    "ATP synthase builds the H+ gradient, and light then drives H+ back through it.",
-    "Blocking ATP synthase stops the H+ gradient, so the inside pH returns to 7."
-   ],
-   "why": "Light lowers inside pH and raises outside pH, showing H+ pumped inward; blocking ATP synthase leaves the gradient intact but stops ATP, so flow through that enzyme makes ATP.",
-   "n": 32,
-   "options": [
-    "Light moves H+ from outside to inside; H+ flow through ATP synthase makes ATP.",
-    "Blocking ATP synthase stops the H+ gradient, so the inside pH returns to 7.",
-    "ATP synthase builds the H+ gradient, and light then drives H+ back through it.",
-    "Light moves H+ from inside to outside; ATP synthase then pumps H+ back inside."
+    "CO2 enters stroma → carbon fixation → glucose.",
+    "CO2 enters thylakoid → water splitting → glucose molecules.",
+    "O2 enters thylakoid → light reactions → glucose molecules.",
+    "Water enters stroma → carbon fixation → oxygen gas."
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Oxygen source ranking",
-   "stem": "A global survey estimates yearly oxygen release: open-ocean cyanobacteria 55%, land plants 40%, coastal green algae 5%. Which conclusion best matches the video's account of atmospheric oxygen?",
-   "correct": "Ocean cyanobacteria are the largest source of atmospheric oxygen.",
+   "unit": "First light event",
+   "stem": "A thylakoid membrane is suddenly exposed to light. Which event is the first step in the light reactions?",
+   "correct": "Chlorophyll in photosystem II absorbs a photon.",
    "distractors": [
-    "Land plants are the largest source of atmospheric oxygen.",
-    "Green algae are the largest source of atmospheric oxygen.",
-    "Atmospheric oxygen comes mainly from carbon dioxide, not water."
+    "Water splits into electrons, H+, and O2 gas.",
+    "H+ flows through ATP synthase, forming ATP molecules.",
+    "NADP reductase adds electrons and H+ to NADP+."
    ],
-   "why": "The table ranks open-ocean cyanobacteria highest, matching the video's point that most atmospheric oxygen comes from ocean cyanobacteria; land plants and green algae are smaller contributors.",
+   "why": "Light is first captured when chlorophyll absorbs a photon and excites an electron; water splitting, proton flow, and NADPH formation follow in sequence.",
+   "n": 32,
+   "options": [
+    "Chlorophyll in photosystem II absorbs a photon.",
+    "H+ flows through ATP synthase, forming ATP molecules.",
+    "NADP reductase adds electrons and H+ to NADP+.",
+    "Water splits into electrons, H+, and O2 gas."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "ATP role in Calvin cycle",
+   "stem": "ATP made at the thylakoid enters the stroma. What is its direct role in the Calvin cycle?",
+   "correct": "It supplies phosphate for building carbohydrate.",
+   "distractors": [
+    "It supplies electrons and hydrogen for reduction.",
+    "It absorbs photons that excite chlorophyll electrons.",
+    "It splits water to provide replacement electrons."
+   ],
+   "why": "ATP transfers a phosphate group that helps build carbohydrate from fixed carbon; NADPH, not ATP, supplies the electrons and hydrogen for reduction.",
    "n": 33,
    "options": [
-    "Atmospheric oxygen comes mainly from carbon dioxide, not water.",
-    "Green algae are the largest source of atmospheric oxygen.",
-    "Ocean cyanobacteria are the largest source of atmospheric oxygen.",
-    "Land plants are the largest source of atmospheric oxygen."
+    "It splits water to provide replacement electrons.",
+    "It absorbs photons that excite chlorophyll electrons.",
+    "It supplies electrons and hydrogen for reduction.",
+    "It supplies phosphate for building carbohydrate."
    ],
-   "answer": "C"
+   "answer": "D"
   }
  ],
  "n_sets": 1
