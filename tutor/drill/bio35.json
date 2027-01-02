@@ -2004,666 +2004,1332 @@
      "answer": "D"
     }
    ]
+  },
+  {
+   "set": 4,
+   "generated": "2027-01-01",
+   "questions": [
+    {
+     "course": "AP Biology",
+     "unit": "Mitochondrial compartments",
+     "stem": "During electron transport, one proton has just been pumped out of the matrix into the intermembrane space. How many mitochondrial membranes separate this proton from the cytosol?",
+     "correct": "One membrane, the smooth outer membrane",
+     "distractors": [
+      "Zero membranes; this space equals cytosol",
+      "Two membranes, both inner and outer",
+      "Three membranes, including the plasma membrane"
+     ],
+     "why": "The proton is in the intermembrane space between the inner and outer membranes, so only the smooth outer membrane separates it from the cytosol. The wrong options confuse this space with cytosol or count membranes that do not lie on that route.",
+     "n": 1,
+     "options": [
+      "One membrane, the smooth outer membrane",
+      "Three membranes, including the plasma membrane",
+      "Zero membranes; this space equals cytosol",
+      "Two membranes, both inner and outer"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Krebs cycle yields",
+     "stem": "Four pyruvate molecules, representing two glucose, enter the Krebs cycle in a respiring mitochondrion. Using the stated yield of 2 ATP and 2 FADH2 per glucose, how many ATP and FADH2 molecules does the Krebs cycle produce from those four pyruvates?",
+     "correct": "4 ATP and 4 FADH2",
+     "distractors": [
+      "8 ATP and 8 FADH2",
+      "4 ATP and 8 FADH2",
+      "2 ATP and 2 FADH2"
+     ],
+     "why": "Four pyruvates equal two glucose inputs, and the Krebs cycle makes 2 ATP and 2 FADH2 per glucose, giving 4 of each. The wrong options double the glucose input or misassign the FADH2 yield per glucose.",
+     "n": 2,
+     "options": [
+      "4 ATP and 4 FADH2",
+      "2 ATP and 2 FADH2",
+      "8 ATP and 8 FADH2",
+      "4 ATP and 8 FADH2"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Recovery after oxygen debt",
+     "stem": "A muscle cell in oxygen debt has low ATP, high NADH, and rising lactate. Oxygen is suddenly restored. Which sequence best describes the most direct recovery of mitochondrial ATP production?",
+     "correct": "ETC oxidizes NADH, protons are pumped, ATP synthase works",
+     "distractors": [
+      "ATP synthase first pumps protons, then ETC oxidizes NADH",
+      "Oxygen donates electrons to NADH, then ATP synthase works",
+      "Lactate enters Krebs first, then electrons directly pump protons"
+     ],
+     "why": "Restored oxygen lets the ETC resume, oxidize accumulated NADH, rebuild the proton gradient, and drive ATP synthase. The distractors reverse pumping and electron roles or incorrectly make lactate the first substrate.",
+     "n": 3,
+     "options": [
+      "Oxygen donates electrons to NADH, then ATP synthase works",
+      "ATP synthase first pumps protons, then ETC oxidizes NADH",
+      "Lactate enters Krebs first, then electrons directly pump protons",
+      "ETC oxidizes NADH, protons are pumped, ATP synthase works"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Inner membrane folding",
+     "stem": "A mutant mitochondrion has normal matrix enzymes and a normal outer membrane, but its inner membrane is completely smooth. Which result is most likely?",
+     "correct": "ETC ATP falls; Krebs ATP remains normal",
+     "distractors": [
+      "ETC ATP rises; Krebs ATP remains normal",
+      "Krebs ATP falls; ETC ATP remains normal",
+      "Glycolytic ATP falls; Krebs ATP remains normal"
+     ],
+     "why": "ETC proteins sit on the folded inner membrane, so losing folds reduces surface area and ETC ATP while matrix Krebs enzymes remain unaffected. The wrong options swap the affected stage or tie glycolysis to cristae.",
+     "n": 4,
+     "options": [
+      "ETC ATP rises; Krebs ATP remains normal",
+      "Glycolytic ATP falls; Krebs ATP remains normal",
+      "ETC ATP falls; Krebs ATP remains normal",
+      "Krebs ATP falls; ETC ATP remains normal"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Fermentation products",
+     "stem": "In a sealed system, yeast ferments 3 glucose molecules while a separate oxygen-starved muscle preparation ferments 2 glucose molecules. Both complete fermentation. What total product molecules are expected?",
+     "correct": "6 ethanol and 4 lactate",
+     "distractors": [
+      "3 ethanol and 2 lactate",
+      "6 lactate and 4 ethanol",
+      "2 ethanol and 3 lactate"
+     ],
+     "why": "Each glucose yields two fermentation products, so yeast makes 3 × 2 = 6 ethanol and muscle makes 2 × 2 = 4 lactate. The distractors swap the two pathways or omit the two-products-per-glucose factor.",
+     "n": 5,
+     "options": [
+      "3 ethanol and 2 lactate",
+      "6 ethanol and 4 lactate",
+      "2 ethanol and 3 lactate",
+      "6 lactate and 4 ethanol"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Proton pumping direction",
+     "stem": "A student's diagram shows protons being pumped from the intermembrane space into the matrix during electron transport, then flowing through ATP synthase back to the intermembrane space. Which correction is best?",
+     "correct": "Protons are pumped matrix to intermembrane, then return through ATP synthase",
+     "distractors": [
+      "Electrons are pumped matrix to intermembrane, then return through ATP synthase",
+      "Protons are pumped intermembrane to matrix, then exit through ATP synthase",
+      "Protons are pumped matrix to intermembrane, then return through ETC proteins"
+     ],
+     "why": "Electron transport pumps protons out of the matrix into the intermembrane space, and the gradient drives them back through ATP synthase. The distractors reverse the pumping direction or confuse protons with electrons and ATP synthase with ETC proteins.",
+     "n": 6,
+     "options": [
+      "Protons are pumped intermembrane to matrix, then exit through ATP synthase",
+      "Protons are pumped matrix to intermembrane, then return through ETC proteins",
+      "Protons are pumped matrix to intermembrane, then return through ATP synthase",
+      "Electrons are pumped matrix to intermembrane, then return through ATP synthase"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Roles of O2 and ATP synthase",
+     "stem": "A student's model shows O2 donating electrons to NAD+ to make NADH, and then NADH handing electrons directly to ATP synthase. Which correction is best?",
+     "correct": "O2 accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis",
+     "distractors": [
+      "O2 first donates electrons; protons flowing through ATP synthase drive ATP synthesis",
+      "O2 accepts spent electrons; ATP synthase directly receives NADH electrons for ATP",
+      "NADH accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis"
+     ],
+     "why": "O2 is the terminal electron acceptor, while ATP synthase is powered by protons returning through it, not by direct electron handoff from NADH. The wrong options preserve an electron-donor role for O2 or direct electron transfer to ATP synthase.",
+     "n": 7,
+     "options": [
+      "NADH accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis",
+      "O2 first donates electrons; protons flowing through ATP synthase drive ATP synthesis",
+      "O2 accepts spent electrons; ATP synthase directly receives NADH electrons for ATP",
+      "O2 accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Partial respiration ATP budget",
+     "stem": "A respiring cell has 2 glucose. One glucose completes glycolysis, Krebs, and ETC, making 30 ATP in ETC. For the other, electron transport is blocked after glycolysis and Krebs complete. What total ATP is made from both glucose?",
+     "correct": "38 ATP",
+     "distractors": [
+      "34 ATP",
+      "64 ATP",
+      "68 ATP"
+     ],
+     "why": "The complete glucose yields 2 + 2 + 30 = 34 ATP, while the blocked glucose yields only 2 + 2 = 4 ATP, totaling 38. The distractors ignore the second glucose or incorrectly assign ETC ATP to both.",
+     "n": 8,
+     "options": [
+      "38 ATP",
+      "34 ATP",
+      "64 ATP",
+      "68 ATP"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Direct ATP to carrier ratio",
+     "stem": "A respiring cell completes glycolysis and the Krebs cycle for several glucose molecules, making 12 ATP directly in those two phases. How many NADH molecules were also produced by those two phases?",
+     "correct": "24 NADH",
+     "distractors": [
+      "18 NADH",
+      "12 NADH",
+      "16 NADH"
+     ],
+     "why": "Glycolysis and Krebs make 4 ATP and 8 NADH per glucose, so 12 direct ATP means 3 glucose and 3 × 8 = 24 NADH. The distractors use only Krebs NADH or mis-scale the ATP-to-glucose ratio.",
+     "n": 9,
+     "options": [
+      "16 NADH",
+      "24 NADH",
+      "18 NADH",
+      "12 NADH"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Stored proton gradient",
+     "stem": "Oxygen is suddenly removed from a respiring mitochondrion just after electron transport has built a steep proton gradient. Which outcome is most immediate?",
+     "correct": "ATP synthase briefly makes ATP using the stored gradient",
+     "distractors": [
+      "Electron transport keeps pumping protons normally without any oxygen",
+      "ATP synthase immediately stops because the gradient instantly vanishes",
+      "Oxygen continues accepting spent electrons from the existing carriers"
+     ],
+     "why": "Without O2 as terminal acceptor the chain backs up, but the already built gradient can briefly drive ATP synthase before dissipating. The wrong options assume electron transport continues, the gradient disappears at once, or O2 still accepts electrons.",
+     "n": 10,
+     "options": [
+      "ATP synthase briefly makes ATP using the stored gradient",
+      "Electron transport keeps pumping protons normally without any oxygen",
+      "Oxygen continues accepting spent electrons from the existing carriers",
+      "ATP synthase immediately stops because the gradient instantly vanishes"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Fermentation location",
+     "stem": "During oxygen debt, human muscle cells convert pyruvate to lactate. A student claims this conversion occurs inside the mitochondrial matrix. Which correction best fits the video's account?",
+     "correct": "Fermentation occurs in cytosol; without oxygen cells rely on glycolysis alone",
+     "distractors": [
+      "Fermentation occurs in matrix; without oxygen cells still run Krebs cycle",
+      "Fermentation occurs in cytosol; without oxygen cells still run Krebs cycle",
+      "Fermentation occurs in matrix; without oxygen cells rely on glycolysis alone"
+     ],
+     "why": "Without oxygen, cells rely on glycolysis alone, and lactate formation occurs in the cytosol where glycolysis happens, not the matrix. The distractors keep the wrong compartment or wrongly claim the Krebs cycle continues without oxygen.",
+     "n": 11,
+     "options": [
+      "Fermentation occurs in matrix; without oxygen cells rely on glycolysis alone",
+      "Fermentation occurs in matrix; without oxygen cells still run Krebs cycle",
+      "Fermentation occurs in cytosol; without oxygen cells still run Krebs cycle",
+      "Fermentation occurs in cytosol; without oxygen cells rely on glycolysis alone"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ETC proteins",
+     "stem": "Inner mitochondrial membrane vesicles are incubated with NADH, O2, ADP, and phosphate. Intact vesicles consume O2, make ATP, and lower the pH outside. Boiled vesicles consume no O2, make no ATP, and do not change outside pH. Which conclusion is best supported?",
+     "correct": "Intact membrane proteins are required for electron transport and proton pumping.",
+     "distractors": [
+      "NADH directly phosphorylates ADP without any membrane proteins or enzymes involved.",
+      "O2 donates electrons to proteins while boiling destroys only ATP synthase.",
+      "Boiling removes the proton gradient but leaves electron transport fully working."
+     ],
+     "why": "Boiling denatures membrane proteins, so NADH cannot pass electrons or pump protons; the misconceptions are that O2 donates electrons or boiling affects only ATP synthase.",
+     "n": 12,
+     "options": [
+      "O2 donates electrons to proteins while boiling destroys only ATP synthase.",
+      "Boiling removes the proton gradient but leaves electron transport fully working.",
+      "NADH directly phosphorylates ADP without any membrane proteins or enzymes involved.",
+      "Intact membrane proteins are required for electron transport and proton pumping."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Pyruvate entry",
+     "stem": "Isolated mitochondria with O2 and ADP are given pyruvate: CO2 appears and ATP rises. A drug that blocks pyruvate entry stops both. Adding NADH instead restores O2 consumption and ATP production, but no CO2 appears. Which conclusion is best supported?",
+     "correct": "NADH can feed the electron transport chain without pyruvate oxidation.",
+     "distractors": [
+      "Pyruvate entry is required for NADH to reach transport proteins.",
+      "Drug blocks ATP synthase so added NADH cannot make ATP.",
+      "Added NADH becomes pyruvate which then releases the carbon dioxide."
+     ],
+     "why": "NADH donates electrons at the inner membrane and can drive the chain when pyruvate entry is blocked; CO2 absence shows the Krebs cycle did not run.",
+     "n": 13,
+     "options": [
+      "NADH can feed the electron transport chain without pyruvate oxidation.",
+      "Drug blocks ATP synthase so added NADH cannot make ATP.",
+      "Pyruvate entry is required for NADH to reach transport proteins.",
+      "Added NADH becomes pyruvate which then releases the carbon dioxide."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Krebs redox",
+     "stem": "A mitochondrial matrix extract is incubated with pyruvate and NAD+. In the presence of active Krebs enzymes, NADH rises, NAD+ falls, and CO2 appears. With a Krebs enzyme inhibitor, none of these changes occur. Which conclusion is best supported?",
+     "correct": "Krebs enzymes reduce NAD+ to NADH while releasing CO2.",
+     "distractors": [
+      "Krebs enzymes oxidize NADH to NAD+ while consuming CO2.",
+      "Matrix enzymes convert NADH into oxygen while making ATP.",
+      "Krebs enzymes reduce CO2 to pyruvate using NADH electrons."
+     ],
+     "why": "NAD+ gains electrons to become NADH (reduction), while pyruvate-derived carbon is oxidized to CO2; the inhibitor blocks both changes.",
+     "n": 14,
+     "options": [
+      "Krebs enzymes reduce CO2 to pyruvate using NADH electrons.",
+      "Krebs enzymes reduce NAD+ to NADH while releasing CO2.",
+      "Krebs enzymes oxidize NADH to NAD+ while consuming CO2.",
+      "Matrix enzymes convert NADH into oxygen while making ATP."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Glycolysis without mitochondria",
+     "stem": "A cell line lacking mitochondria is supplied glucose, ADP, and oxygen. It produces pyruvate, 2 ATP, and 2 NADH per glucose, but no CO2 and no water; oxygen use stays near zero. Which conclusion is best supported?",
+     "correct": "Without mitochondria oxygen cannot unlock Krebs or electron transport.",
+     "distractors": [
+      "Oxygen is converted directly to ATP by glycolytic enzymes.",
+      "Glycolysis stops when oxygen appears because mitochondria are missing.",
+      "Cells make water in cytosol but release no CO2."
+     ],
+     "why": "Without mitochondria the cell lacks Krebs and the electron transport chain, so it relies on glycolysis even when O2 is present; oxygen alone cannot enable aerobic phases.",
+     "n": 15,
+     "options": [
+      "Glycolysis stops when oxygen appears because mitochondria are missing.",
+      "Oxygen is converted directly to ATP by glycolytic enzymes.",
+      "Cells make water in cytosol but release no CO2.",
+      "Without mitochondria oxygen cannot unlock Krebs or electron transport."
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Electron transport block",
+     "stem": "A respiring mitochondrial suspension is given NADH and O2. Adding a drug that blocks one inner-membrane protein stops ATP synthesis and O2 consumption, while NADH accumulates. Adding FADH2 instead gives the same result. Which conclusion is best supported?",
+     "correct": "Electrons must pass through membrane proteins before reaching O2.",
+     "distractors": [
+      "NADH and FADH2 donate electrons directly to ATP synthase.",
+      "The drug blocks ATP synthase, leaving electron transport intact.",
+      "Oxygen donates electrons, so blocking proteins has no effect."
+     ],
+     "why": "Both carriers deliver electrons to inner-membrane proteins, so a block stops O2 reduction and ATP synthesis; misconceptions are that carriers feed ATP synthase or O2 donates electrons.",
+     "n": 16,
+     "options": [
+      "NADH and FADH2 donate electrons directly to ATP synthase.",
+      "Electrons must pass through membrane proteins before reaching O2.",
+      "The drug blocks ATP synthase, leaving electron transport intact.",
+      "Oxygen donates electrons, so blocking proteins has no effect."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Proton pumping",
+     "stem": "Inner membrane vesicles are supplied ADP and phosphate. With NADH and O2, the outside becomes more acidic and ATP appears. With O2 but no NADH, outside pH stays unchanged and no ATP appears. Which conclusion is best supported?",
+     "correct": "Electron donation by NADH is needed to pump protons and make ATP.",
+     "distractors": [
+      "Oxygen alone creates the proton gradient by donating electrons directly to proteins.",
+      "NADH is converted directly into ATP once oxygen is present outside vesicles.",
+      "Protons move into vesicles through ATP synthase, producing the observed outside acidity."
+     ],
+     "why": "NADH donates electrons to membrane proteins, whose energy pumps protons; without electron flow there is no gradient, so O2 alone cannot drive ATP synthase.",
+     "n": 17,
+     "options": [
+      "Protons move into vesicles through ATP synthase, producing the observed outside acidity.",
+      "Electron donation by NADH is needed to pump protons and make ATP.",
+      "NADH is converted directly into ATP once oxygen is present outside vesicles.",
+      "Oxygen alone creates the proton gradient by donating electrons directly to proteins."
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Isotope tracing",
+     "stem": "A respiring cell is supplied uniformly 14C-labeled glucose and 18O-labeled O2. After complete respiration, most 14C appears in CO2, most 18O appears in water, and neither label appears in ATP. Which conclusion is best supported?",
+     "correct": "Glucose carbon is oxidized to CO2 while O2 accepts electrons to form water.",
+     "distractors": [
+      "O2 donates electrons to glucose forming CO2 while water releases energy for ATP.",
+      "Glucose oxygen becomes water while O2 carbon is released as CO2 and ATP.",
+      "ATP synthase incorporates O2 directly into ATP while all glucose carbon becomes water."
+     ],
+     "why": "In complete respiration glucose carbon is released as CO2 and O2 is reduced to water; the distractors reverse electron roles or place O2 into ATP.",
+     "n": 18,
+     "options": [
+      "Glucose carbon is oxidized to CO2 while O2 accepts electrons to form water.",
+      "O2 donates electrons to glucose forming CO2 while water releases energy for ATP.",
+      "Glucose oxygen becomes water while O2 carbon is released as CO2 and ATP.",
+      "ATP synthase incorporates O2 directly into ATP while all glucose carbon becomes water."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ETC redox",
+     "stem": "A mitochondrial suspension with NADH and O2 is monitored. As ATP synthesis proceeds, NADH falls, NAD+ rises, O2 falls, and water rises. Which conclusion is best supported?",
+     "correct": "NADH is oxidized as O2 is reduced to water.",
+     "distractors": [
+      "NADH is reduced as O2 is oxidized to water.",
+      "O2 donates electrons to NADH forming water and ATP.",
+      "NAD+ gains electrons while O2 loses electrons to proteins."
+     ],
+     "why": "Applying OIL RIG, NADH loses electrons (oxidized) and O2 gains them (reduced) to water; distractors reverse oxidation and reduction or make O2 an electron donor.",
+     "n": 19,
+     "options": [
+      "O2 donates electrons to NADH forming water and ATP.",
+      "NADH is reduced as O2 is oxidized to water.",
+      "NADH is oxidized as O2 is reduced to water.",
+      "NAD+ gains electrons while O2 loses electrons to proteins."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Fermentation",
+     "stem": "Three sealed cultures with glucose and no O2 are assayed. Yeast makes ethanol and CO2; human muscle makes lactate and no CO2; a bacterium lacking mitochondria makes lactate and no CO2. All three make 2 ATP per glucose. Which conclusion is best supported?",
+     "correct": "Fermentation yields 2 ATP per glucose and different reduced products.",
+     "distractors": [
+      "Fermentation yields 30 ATP per glucose when the lactate forms.",
+      "Yeast fermentation requires oxygen because ethanol production releases carbon dioxide.",
+      "Muscle lactate production releases CO2 and therefore requires Krebs enzymes."
+     ],
+     "why": "Anaerobic glucose yields only glycolytic 2 ATP; pyruvate becomes ethanol plus CO2 or lactate. Misconceptions are 30 ATP fermentation or lactate CO2 from Krebs.",
+     "n": 20,
+     "options": [
+      "Fermentation yields 30 ATP per glucose when the lactate forms.",
+      "Muscle lactate production releases CO2 and therefore requires Krebs enzymes.",
+      "Fermentation yields 2 ATP per glucose and different reduced products.",
+      "Yeast fermentation requires oxygen because ethanol production releases carbon dioxide."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "ETC yield",
+     "stem": "A respiring cell completes glycolysis and the Krebs cycle for one glucose, producing 4 ATP and 10 electron carriers. When electron transport is blocked, no further ATP forms. Which conclusion is best supported?",
+     "correct": "Most ATP yield depends on oxidizing carriers at the electron transport chain.",
+     "distractors": [
+      "Glycolysis and Krebs alone directly provide the cell with over 30 ATP.",
+      "Electron carriers are converted directly to ATP without oxygen being the acceptor.",
+      "Blocking electron transport increases ATP production from the Krebs cycle enzymes greatly."
+     ],
+     "why": "Glycolysis plus Krebs make only 4 ATP directly; their 10 carriers must be oxidized in the chain for most ATP, so blocking it prevents that yield.",
+     "n": 21,
+     "options": [
+      "Most ATP yield depends on oxidizing carriers at the electron transport chain.",
+      "Blocking electron transport increases ATP production from the Krebs cycle enzymes greatly.",
+      "Glycolysis and Krebs alone directly provide the cell with over 30 ATP.",
+      "Electron carriers are converted directly to ATP without oxygen being the acceptor."
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Inhibitor effects",
+     "stem": "A cell respires glucose with oxygen. Drug X lowers ATP yield from 32 to 4 but CO2 still forms briefly; Drug Y lowers ATP yield to 2 and stops CO2 formation. Glycolysis continues with either drug. Which conclusion is best supported?",
+     "correct": "Drug X blocks electron transport while Drug Y blocks the Krebs cycle.",
+     "distractors": [
+      "Drug X blocks glycolysis while Drug Y blocks the electron transport chain.",
+      "Both drugs block ATP synthase leaving both earlier phases fully active still.",
+      "Drug X blocks the Krebs cycle while Drug Y blocks electron transport."
+     ],
+     "why": "Blocking the electron transport chain leaves glycolysis plus Krebs (4 ATP, transient CO2); blocking Krebs leaves only glycolysis (2 ATP, no CO2).",
+     "n": 22,
+     "options": [
+      "Both drugs block ATP synthase leaving both earlier phases fully active still.",
+      "Drug X blocks the Krebs cycle while Drug Y blocks electron transport.",
+      "Drug X blocks electron transport while Drug Y blocks the Krebs cycle.",
+      "Drug X blocks glycolysis while Drug Y blocks the electron transport chain."
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: fermentation vs ETC",
+     "stem": "Two sealed cultures each receive one glucose. Culture X uses much O2, releases CO2, makes 32 ATP, and has no ethanol. Culture Y uses no O2, releases CO2, makes 2 ATP, and contains ethanol. Which interpretation fits these data?",
+     "correct": "X respires aerobically; Y performs alcoholic fermentation",
+     "distractors": [
+      "X uses only glycolysis; Y runs mitochondrial Krebs",
+      "X makes CO2 in its electron transport chain",
+      "Y makes thirty ATP by fermentation per glucose"
+     ],
+     "why": "X combines all three phases and oxygen-driven electron transport, while Y's ethanol plus CO2 with only 2 ATP matches alcoholic fermentation. Calling Y's route mitochondrial Krebs or placing CO2 in the ETC misstates those phases, and 30 ATP overstates fermentation.",
+     "n": 23,
+     "options": [
+      "X uses only glycolysis; Y runs mitochondrial Krebs",
+      "X makes CO2 in its electron transport chain",
+      "X respires aerobically; Y performs alcoholic fermentation",
+      "Y makes thirty ATP by fermentation per glucose"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: compartment fractions",
+     "stem": "Four cell fractions are assayed. Fraction P: O2 use 90, ATP synthase 88. Fraction Q: CO2 from pyruvate 85. Fraction R: glucose to pyruvate 86. Fraction S: outer-membrane marker 80. Which assignment is supported?",
+     "correct": "P inner membrane; Q matrix; R cytosol fraction",
+     "distractors": [
+      "P matrix; Q the inner membrane; R cytosol fraction",
+      "P inner membrane; Q cytosol; R matrix fraction",
+      "P outer membrane; Q matrix; R cytosol fraction"
+     ],
+     "why": "O2 consumption and ATP synthase mark the inner mitochondrial membrane, CO2 release from pyruvate marks matrix Krebs enzymes, and glucose-to-pyruvate marks cytosolic glycolysis. The outer membrane lacks these activities.",
+     "n": 24,
+     "options": [
+      "P outer membrane; Q matrix; R cytosol fraction",
+      "P inner membrane; Q matrix; R cytosol fraction",
+      "P inner membrane; Q cytosol; R matrix fraction",
+      "P matrix; Q the inner membrane; R cytosol fraction"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: carrier supply",
+     "stem": "When pyruvate entry into the mitochondrial matrix is blocked, electron carriers reaching the chain fall from 10 to 2 per glucose, ETC ATP drops sharply, yet glycolysis still makes 2 ATP and 2 NADH. Which conclusion fits?",
+     "correct": "Krebs cycle normally supplies most electron carriers used",
+     "distractors": [
+      "Glycolysis normally supplies most of the electron carriers",
+      "The electron transport chain normally releases carbon dioxide gas",
+      "Oxygen is normally the final electron donor used"
+     ],
+     "why": "Blocking pyruvate entry cuts carriers from 10 to 2 while glycolysis still supplies 2 ATP and 2 NADH, so the lost carriers come largely from matrix Krebs reactions. Calling glycolysis the main source or O2 the donor misstates carrier origin and oxygen's terminal-acceptor role.",
+     "n": 25,
+     "options": [
+      "Oxygen is normally the final electron donor used",
+      "Krebs cycle normally supplies most electron carriers used",
+      "The electron transport chain normally releases carbon dioxide gas",
+      "Glycolysis normally supplies most of the electron carriers"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: phase order",
+     "stem": "After glucose is added to aerobic cells, measurements show: 0-2 s glucose falls and pyruvate rises; 2-8 s CO2 and NADH rise; 8-20 s water forms and ATP jumps. Which ordered sequence fits?",
+     "correct": "Glycolysis, then Krebs cycle, then electron transport",
+     "distractors": [
+      "Krebs cycle first, then glycolysis, then electron transport",
+      "Electron transport, then glycolysis, then Krebs cycle",
+      "Glycolysis, then electron transport, then Krebs cycle"
+     ],
+     "why": "Pyruvate appearance first marks cytosolic glycolysis, later CO2 release marks matrix Krebs reactions, and water formation plus large ATP gain marks inner-membrane electron transport. Reversing Krebs and ETC ignores CO2's Krebs origin.",
+     "n": 26,
+     "options": [
+      "Glycolysis, then Krebs cycle, then electron transport",
+      "Krebs cycle first, then glycolysis, then electron transport",
+      "Electron transport, then glycolysis, then Krebs cycle",
+      "Glycolysis, then electron transport, then Krebs cycle"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: NAD redox",
+     "stem": "In a respiring cell, NAD+ falls from 45 to 15 nmol while NADH rises from 5 to 35 nmol; O2 consumption and water formation also increase. Which conclusion best fits these measurements?",
+     "correct": "NAD+ is reduced to NADH, which carries electrons onward",
+     "distractors": [
+      "NADH is reduced to NAD+, which carries electrons onward",
+      "Oxygen donates electrons to NAD+, forming NADH and also water",
+      "NADH is the final terminal electron acceptor forming water"
+     ],
+     "why": "A falling NAD+ pool with rising NADH shows NAD+ accepting electrons, forming the carrier NADH. Oxygen's rise in water formation is terminal-electron acceptance, not electron donation or NADH acting as acceptor.",
+     "n": 27,
+     "options": [
+      "NADH is the final terminal electron acceptor forming water",
+      "NAD+ is reduced to NADH, which carries electrons onward",
+      "NADH is reduced to NAD+, which carries electrons onward",
+      "Oxygen donates electrons to NAD+, forming NADH and also water"
+     ],
+     "answer": "B"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: inhibitor mapping",
+     "stem": "Three treatments are applied to respiring cells using glucose. Drug P: pyruvate and ATP accumulate, but CO2 stops. Drug Q: CO2 forms, but water and ATP stop. Drug R: CO2 and water form, the proton gradient collapses, and ATP stops. Which matching is supported?",
+     "correct": "P blocks Krebs entry; Q blocks electron acceptance; R leaks protons",
+     "distractors": [
+      "P blocks the electron acceptance; Q blocks Krebs entry; R leaks protons",
+      "P blocks Krebs entry; Q leaks protons; R blocks electron acceptance",
+      "P blocks ATP synthase; Q blocks Krebs entry; R leaks protons"
+     ],
+     "why": "P's pyruvate buildup and lost CO2 point to blocked pyruvate entry/Krebs; Q still makes CO2 but not water/ATP points to blocked electron acceptance by oxygen; R keeps water formation but loses the gradient, matching a proton leak.",
+     "n": 28,
+     "options": [
+      "P blocks the electron acceptance; Q blocks Krebs entry; R leaks protons",
+      "P blocks ATP synthase; Q blocks Krebs entry; R leaks protons",
+      "P blocks Krebs entry; Q blocks electron acceptance; R leaks protons",
+      "P blocks Krebs entry; Q leaks protons; R blocks electron acceptance"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: glycolysis conditions",
+     "stem": "A cytosol fraction plus glucose converts glucose to pyruvate, making 2 ATP and 2 NADH with or without O2; no CO2 appears. Adding mitochondrial matrix and O2 produces CO2 and more NADH. Which conclusion fits?",
+     "correct": "Glycolysis is cytosolic, oxygen-independent; Krebs needs matrix and O2",
+     "distractors": [
+      "Glycolysis is mitochondrial, oxygen-dependent; Krebs needs only cytosol alone",
+      "Krebs cycle is cytosolic, oxygen-independent; glycolysis needs matrix and O2",
+      "Both glycolysis and Krebs cycle produce CO2 without oxygen here"
+     ],
+     "why": "Glucose-to-pyruvate with or without O2 and no CO2 marks oxygen-independent cytosolic glycolysis; CO2 and more NADH appear only after matrix plus O2 are provided, matching Krebs reactions. Calling glycolysis mitochondrial or CO2-producing misplaces both phase and carbon release.",
+     "n": 29,
+     "options": [
+      "Glycolysis is cytosolic, oxygen-independent; Krebs needs matrix and O2",
+      "Both glycolysis and Krebs cycle produce CO2 without oxygen here",
+      "Krebs cycle is cytosolic, oxygen-independent; glycolysis needs matrix and O2",
+      "Glycolysis is mitochondrial, oxygen-dependent; Krebs needs only cytosol alone"
+     ],
+     "answer": "A"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: ATP contributions",
+     "stem": "Respirometer data from glucose-fed cells: normal ATP 34; with electron transport blocked ATP 4; with Krebs cycle blocked ATP 2; with glycolysis blocked ATP 0. Which conclusion is best supported?",
+     "correct": "Glycolysis starts glucose breakdown; electron transport adds most ATP",
+     "distractors": [
+      "Krebs cycle starts glucose breakdown; glycolysis adds most ATP",
+      "Electron transport chain starts glucose breakdown; glycolysis adds most ATP",
+      "Glycolysis alone supplies almost all ATP during normal respiration"
+     ],
+     "why": "With glycolysis blocked no ATP appears, showing glucose breakdown must start there; blocking electron transport cuts ATP from 34 to 4, showing the chain contributes most, while the 2 ATP remaining without Krebs matches glycolysis.",
+     "n": 30,
+     "options": [
+      "Krebs cycle starts glucose breakdown; glycolysis adds most ATP",
+      "Glycolysis alone supplies almost all ATP during normal respiration",
+      "Electron transport chain starts glucose breakdown; glycolysis adds most ATP",
+      "Glycolysis starts glucose breakdown; electron transport adds most ATP"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: oxygen and cell type",
+     "stem": "ATP per glucose is measured in four intact cells with glucose: aerobic yeast 32, anaerobic yeast 2, aerobic muscle 32, anaerobic muscle 2. Both anaerobic cultures accumulate fermentation products. Which explanation is best supported?",
+     "correct": "Oxygen availability, not cell type, sets the higher yield",
+     "distractors": [
+      "Yeast cells always produce more ATP than muscle cells do",
+      "Anaerobic cells still run Krebs cycle and electron transport normally",
+      "Muscle fermentation releases CO2 while yeast fermentation does not"
+     ],
+     "why": "The same 2-versus-32 split appears in both cell types, so oxygen-dependent oxidative phosphorylation rather than species identity explains the difference. Fermentation yields only 2 ATP, and yeast fermentation, not muscle, releases CO2.",
+     "n": 31,
+     "options": [
+      "Yeast cells always produce more ATP than muscle cells do",
+      "Muscle fermentation releases CO2 while yeast fermentation does not",
+      "Anaerobic cells still run Krebs cycle and electron transport normally",
+      "Oxygen availability, not cell type, sets the higher yield"
+     ],
+     "answer": "D"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: pyruvate rescue",
+     "stem": "A cell treated with a glycolysis inhibitor makes no pyruvate, releases no CO2, and makes no ATP from glucose. Adding pyruvate restores CO2 release and ATP production. Which conclusion fits?",
+     "correct": "Glycolysis supplies pyruvate for mitochondrial Krebs and electron transport",
+     "distractors": [
+      "Pyruvate supplies glucose for the cytosolic glycolysis and fermentation",
+      "Krebs cycle supplies pyruvate for cytosolic glycolysis and ATP production",
+      "Electron transport supplies pyruvate for mitochondrial Krebs and ATP production"
+     ],
+     "why": "Without glycolysis there is no pyruvate to enter mitochondria, so CO2 and oxidative ATP stop; adding downstream pyruvate rescues both, showing glycolysis feeds Krebs rather than being replaced by it.",
+     "n": 32,
+     "options": [
+      "Pyruvate supplies glucose for the cytosolic glycolysis and fermentation",
+      "Krebs cycle supplies pyruvate for cytosolic glycolysis and ATP production",
+      "Glycolysis supplies pyruvate for mitochondrial Krebs and electron transport",
+      "Electron transport supplies pyruvate for mitochondrial Krebs and ATP production"
+     ],
+     "answer": "C"
+    },
+    {
+     "course": "AP Biology",
+     "unit": "Respiration data: CO2 source",
+     "stem": "A cell suspension given glucose and O2 releases CO2 and makes ATP. Washed inner-membrane vesicles given NADH and O2 consume O2, form water, and make ATP, but release no CO2. Which conclusion is best supported?",
+     "correct": "CO2 release belongs to Krebs, not the electron transport chain",
+     "distractors": [
+      "CO2 release belongs to the electron transport chain, not Krebs",
+      "Water formation belongs to Krebs cycle enzymes, not electron transport",
+      "ATP synthesis in vesicles proves that CO2 is released there too"
+     ],
+     "why": "The vesicles carry inner-membrane ETC and ATP synthase activity but no matrix Krebs enzymes; they make water and ATP without CO2, while intact cells release CO2 when Krebs runs. Placing CO2 in the chain or water in Krebs swaps the two phases' products.",
+     "n": 33,
+     "options": [
+      "ATP synthesis in vesicles proves that CO2 is released there too",
+      "CO2 release belongs to the electron transport chain, not Krebs",
+      "Water formation belongs to Krebs cycle enzymes, not electron transport",
+      "CO2 release belongs to Krebs, not the electron transport chain"
+     ],
+     "answer": "D"
+    }
+   ]
   }
  ],
  "questions": [
   {
    "course": "AP Biology",
-   "unit": "Glycolysis and oxygen",
-   "stem": "A student claims glycolysis shuts down whenever oxygen is present, because oxygen switches the cell to aerobic respiration. Which correction best matches the video?",
-   "correct": "Glycolysis runs with or without oxygen; oxygen affects where pyruvate goes next.",
+   "unit": "Mitochondrial compartments",
+   "stem": "During electron transport, one proton has just been pumped out of the matrix into the intermembrane space. How many mitochondrial membranes separate this proton from the cytosol?",
+   "correct": "One membrane, the smooth outer membrane",
    "distractors": [
-    "Glycolysis runs only after oxygen is used up; oxygen blocks glucose breakdown.",
-    "Glycolysis runs only inside mitochondria; oxygen moves each pyruvate into the matrix.",
-    "Glycolysis runs only in yeast; oxygen forces human cells to skip glucose breakdown."
+    "Zero membranes; this space equals cytosol",
+    "Two membranes, both inner and outer",
+    "Three membranes, including the plasma membrane"
    ],
-   "why": "Glycolysis needs no oxygen and still occurs in aerobic cells; oxygen instead affects the route taken by pyruvate. The wrong model treats glycolysis as an anaerobic pathway that oxygen turns off.",
+   "why": "The proton is in the intermembrane space between the inner and outer membranes, so only the smooth outer membrane separates it from the cytosol. The wrong options confuse this space with cytosol or count membranes that do not lie on that route.",
    "n": 1,
    "options": [
-    "Glycolysis runs with or without oxygen; oxygen affects where pyruvate goes next.",
-    "Glycolysis runs only after oxygen is used up; oxygen blocks glucose breakdown.",
-    "Glycolysis runs only inside mitochondria; oxygen moves each pyruvate into the matrix.",
-    "Glycolysis runs only in yeast; oxygen forces human cells to skip glucose breakdown."
+    "One membrane, the smooth outer membrane",
+    "Three membranes, including the plasma membrane",
+    "Zero membranes; this space equals cytosol",
+    "Two membranes, both inner and outer"
    ],
    "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "Electron and proton roles",
-   "stem": "A student's diagram shows electrons being pumped into the intermembrane space while protons hop from protein to protein along the inner membrane. Which correction best matches the video?",
-   "correct": "Electrons pass protein to protein while their energy pumps protons into the intermembrane space.",
+   "unit": "Krebs cycle yields",
+   "stem": "Four pyruvate molecules, representing two glucose, enter the Krebs cycle in a respiring mitochondrion. Using the stated yield of 2 ATP and 2 FADH2 per glucose, how many ATP and FADH2 molecules does the Krebs cycle produce from those four pyruvates?",
+   "correct": "4 ATP and 4 FADH2",
    "distractors": [
-    "Protons pass protein to protein while electrons are pumped into the matrix by ATP synthase.",
-    "Electrons and protons both hop protein to protein while ATP synthase pumps oxygen inward.",
-    "Protons pass protein to protein while electrons build a gradient across the outer membrane."
+    "8 ATP and 8 FADH2",
+    "4 ATP and 8 FADH2",
+    "2 ATP and 2 FADH2"
    ],
-   "why": "Electron transfer through inner-membrane proteins supplies energy to pump protons from the matrix into the intermembrane space; protons then return through ATP synthase. Swapping electrons and protons reverses the chain's mechanism.",
+   "why": "Four pyruvates equal two glucose inputs, and the Krebs cycle makes 2 ATP and 2 FADH2 per glucose, giving 4 of each. The wrong options double the glucose input or misassign the FADH2 yield per glucose.",
    "n": 2,
    "options": [
-    "Protons pass protein to protein while electrons are pumped into the matrix by ATP synthase.",
-    "Electrons pass protein to protein while their energy pumps protons into the intermembrane space.",
-    "Protons pass protein to protein while electrons build a gradient across the outer membrane.",
-    "Electrons and protons both hop protein to protein while ATP synthase pumps oxygen inward."
+    "4 ATP and 4 FADH2",
+    "2 ATP and 2 FADH2",
+    "8 ATP and 8 FADH2",
+    "4 ATP and 8 FADH2"
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "course": "AP Biology",
-   "unit": "NADH oxidation",
-   "stem": "A student says NADH is a reducing agent because NADH itself gets reduced when it hands electrons to the transport chain. Which correction best applies OIL RIG to this claim?",
-   "correct": "NADH is oxidized as it donates electrons, reducing another molecule.",
+   "unit": "Recovery after oxygen debt",
+   "stem": "A muscle cell in oxygen debt has low ATP, high NADH, and rising lactate. Oxygen is suddenly restored. Which sequence best describes the most direct recovery of mitochondrial ATP production?",
+   "correct": "ETC oxidizes NADH, protons are pumped, ATP synthase works",
    "distractors": [
-    "NADH is reduced as it donates its electrons, oxidizing another molecule.",
-    "NADH is oxidized as it accepts electrons, reducing another molecule.",
-    "NADH is reduced as it accepts electrons, oxidizing another molecule."
+    "ATP synthase first pumps protons, then ETC oxidizes NADH",
+    "Oxygen donates electrons to NADH, then ATP synthase works",
+    "Lactate enters Krebs first, then electrons directly pump protons"
    ],
-   "why": "Loss of electrons is oxidation, so NADH is oxidized when it donates electrons, while the recipient is reduced. The wrong model equates being a reducing agent with being reduced itself.",
+   "why": "Restored oxygen lets the ETC resume, oxidize accumulated NADH, rebuild the proton gradient, and drive ATP synthase. The distractors reverse pumping and electron roles or incorrectly make lactate the first substrate.",
    "n": 3,
    "options": [
-    "NADH is oxidized as it donates electrons, reducing another molecule.",
-    "NADH is reduced as it accepts electrons, oxidizing another molecule.",
-    "NADH is reduced as it donates its electrons, oxidizing another molecule.",
-    "NADH is oxidized as it accepts electrons, reducing another molecule."
+    "Oxygen donates electrons to NADH, then ATP synthase works",
+    "ATP synthase first pumps protons, then ETC oxidizes NADH",
+    "Lactate enters Krebs first, then electrons directly pump protons",
+    "ETC oxidizes NADH, protons are pumped, ATP synthase works"
    ],
-   "answer": "A"
+   "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Inner membrane folds",
-   "stem": "A student claims the inner mitochondrial membrane is folded mainly to enlarge the matrix volume so Krebs enzymes have more room. Which correction best matches the video?",
-   "correct": "The folds increase membrane surface area for electron transport and ATP production.",
+   "unit": "Inner membrane folding",
+   "stem": "A mutant mitochondrion has normal matrix enzymes and a normal outer membrane, but its inner membrane is completely smooth. Which result is most likely?",
+   "correct": "ETC ATP falls; Krebs ATP remains normal",
    "distractors": [
-    "The folds increase matrix volume mainly to store oxygen for electron transport.",
-    "The folds decrease membrane surface area to keep protons inside the matrix.",
-    "The folds create the smooth outer membrane that houses the ATP synthase enzymes."
+    "ETC ATP rises; Krebs ATP remains normal",
+    "Krebs ATP falls; ETC ATP remains normal",
+    "Glycolytic ATP falls; Krebs ATP remains normal"
    ],
-   "why": "More folds give more inner-membrane surface area for ETC proteins and ATP synthase, raising ATP yield. The wrong model confuses increased surface area with increased matrix volume.",
+   "why": "ETC proteins sit on the folded inner membrane, so losing folds reduces surface area and ETC ATP while matrix Krebs enzymes remain unaffected. The wrong options swap the affected stage or tie glycolysis to cristae.",
    "n": 4,
    "options": [
-    "The folds increase membrane surface area for electron transport and ATP production.",
-    "The folds increase matrix volume mainly to store oxygen for electron transport.",
-    "The folds decrease membrane surface area to keep protons inside the matrix.",
-    "The folds create the smooth outer membrane that houses the ATP synthase enzymes."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "ATP synthase energy source",
-   "stem": "A student says ATP synthase uses electrons handed over by NADH to phosphorylate ADP directly. Which correction best matches the video?",
-   "correct": "ATP synthase uses proton flow through it to phosphorylate ADP into ATP.",
-   "distractors": [
-    "ATP synthase uses electron flow through it to phosphorylate NADH into ATP.",
-    "ATP synthase uses oxygen flow through it to phosphorylate ADP into water.",
-    "ATP synthase uses proton flow through it to oxidize NADH directly into water."
-   ],
-   "why": "The proton gradient, not electron handoff, drives ATP synthase to add phosphate to ADP. The wrong model merges electron transport with phosphorylation.",
-   "n": 5,
-   "options": [
-    "ATP synthase uses proton flow through it to oxidize NADH directly into water.",
-    "ATP synthase uses proton flow through it to phosphorylate ADP into ATP.",
-    "ATP synthase uses electron flow through it to phosphorylate NADH into ATP.",
-    "ATP synthase uses oxygen flow through it to phosphorylate ADP into water."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Respiration definition",
-   "stem": "A student says cellular respiration can use only glucose and nothing else. Which correction best matches the video's definition of cellular respiration?",
-   "correct": "Respiration uses macromolecules, including carbohydrates like glucose, to synthesize ATP.",
-   "distractors": [
-    "Respiration uses only proteins, because carbohydrates cannot be converted into ATP.",
-    "Respiration uses glucose only in animals, while plants use proteins instead.",
-    "Respiration uses oxygen only as a macromolecule to synthesize glucose."
-   ],
-   "why": "The video defines respiration as using macromolecules, such as carbohydrates like glucose, to synthesize ATP. The misconception narrows the fuel to glucose alone.",
-   "n": 6,
-   "options": [
-    "Respiration uses macromolecules, including carbohydrates like glucose, to synthesize ATP.",
-    "Respiration uses glucose only in animals, while plants use proteins instead.",
-    "Respiration uses oxygen only as a macromolecule to synthesize glucose.",
-    "Respiration uses only proteins, because carbohydrates cannot be converted into ATP."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Enzyme-mediated phases",
-   "stem": "A student describes each phase of cellular respiration as a single enzyme reaction that directly converts glucose to ATP. Which correction best matches the video?",
-   "correct": "Each phase uses coordinated enzyme-mediated reactions to synthesize ATP.",
-   "distractors": [
-    "Each phase uses one enzyme to convert glucose into ATP.",
-    "Each phase uses enzymes only to break glucose into heat.",
-    "Each phase uses enzymes only after ATP has already formed."
-   ],
-   "why": "Respiration is defined as coordinated, enzyme-mediated reactions, not one abrupt conversion. The wrong model collapses a multi-step pathway into a single enzyme.",
-   "n": 7,
-   "options": [
-    "Each phase uses enzymes only to break glucose into heat.",
-    "Each phase uses enzymes only after ATP has already formed.",
-    "Each phase uses one enzyme to convert glucose into ATP.",
-    "Each phase uses coordinated enzyme-mediated reactions to synthesize ATP."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton gradient causality",
-   "stem": "A student says the proton gradient pulls electrons through the electron transport proteins, and the proteins then make ATP. Which correction best matches the video?",
-   "correct": "Electron transfer through proteins pumps protons, and the gradient drives ATP synthase.",
-   "distractors": [
-    "Proton transfer through proteins pumps electrons, and the gradient drives ATP synthase.",
-    "Electron transfer through proteins pumps protons, and ATP synthase creates that gradient.",
-    "Proton transfer through proteins pumps electrons, and ATP synthase creates that gradient."
-   ],
-   "why": "Electron movement down the proteins supplies energy to pump protons; the resulting gradient, not the proteins themselves, drives ATP synthase. The wrong model reverses cause and effect.",
-   "n": 8,
-   "options": [
-    "Proton transfer through proteins pumps electrons, and the gradient drives ATP synthase.",
-    "Proton transfer through proteins pumps electrons, and ATP synthase creates that gradient.",
-    "Electron transfer through proteins pumps protons, and the gradient drives ATP synthase.",
-    "Electron transfer through proteins pumps protons, and ATP synthase creates that gradient."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Mitochondrial compartments",
-   "stem": "A student labels the mitochondrial matrix as the narrow space between the two membranes and the intermembrane space as the fluid inside the inner membrane. Which correction is right?",
-   "correct": "The matrix is inside the inner membrane; the intermembrane space lies between the membranes.",
-   "distractors": [
-    "The matrix lies between the membranes; the intermembrane space is inside the inner membrane.",
-    "The matrix is inside the outer membrane; the intermembrane space lies outside the outer membrane.",
-    "The matrix is between the membranes; the intermembrane space is inside the folded inner membrane."
-   ],
-   "why": "The matrix is the compartment enclosed by the folded inner membrane, while the intermembrane space separates inner and outer membranes. The wrong labels swap these two compartments.",
-   "n": 9,
-   "options": [
-    "The matrix is between the membranes; the intermembrane space is inside the folded inner membrane.",
-    "The matrix is inside the outer membrane; the intermembrane space lies outside the outer membrane.",
-    "The matrix is inside the inner membrane; the intermembrane space lies between the membranes.",
-    "The matrix lies between the membranes; the intermembrane space is inside the inner membrane."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Oxygen deprivation",
-   "stem": "A student says that when oxygen runs out, the electron transport chain keeps passing electrons and releases the energy as heat instead of ATP. Which correction best matches the video?",
-   "correct": "Without oxygen as terminal electron acceptor, the chain backs up and stops.",
-   "distractors": [
-    "Without oxygen as terminal electron donor, the chain backs up and stops.",
-    "Without oxygen as terminal acceptor, the chain keeps running and makes heat.",
-    "Without oxygen as terminal donor, the chain keeps running and makes heat."
-   ],
-   "why": "Oxygen is the terminal electron acceptor, so without it electrons back up and transport stops rather than continuing as heat. The misconception treats heat production as the default when oxygen is absent.",
-   "n": 10,
-   "options": [
-    "Without oxygen as terminal acceptor, the chain keeps running and makes heat.",
-    "Without oxygen as terminal electron acceptor, the chain backs up and stops.",
-    "Without oxygen as terminal electron donor, the chain backs up and stops.",
-    "Without oxygen as terminal donor, the chain keeps running and makes heat."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Fermentation ATP accounting",
-   "stem": "In yeast fermentation, one glucose yields two pyruvate, two ATP, and two ethanol. A student says this means fermentation makes 2 ATP per pyruvate. Which correction is correct?",
-   "correct": "The 2 ATP is per glucose, so it equals 1 ATP per pyruvate.",
-   "distractors": [
-    "The 2 ATP is per glucose, so it equals 2 ATP per pyruvate.",
-    "The 2 ATP is per pyruvate, so it equals 4 ATP per glucose molecule.",
-    "The 2 ATP is per ethanol, so it equals 4 ATP per glucose."
-   ],
-   "why": "Two pyruvate come from one glucose, so the 2 ATP total is 1 ATP per pyruvate. The misconception treats 2 ATP as if it were produced for each pyruvate.",
-   "n": 11,
-   "options": [
-    "The 2 ATP is per glucose, so it equals 1 ATP per pyruvate.",
-    "The 2 ATP is per pyruvate, so it equals 4 ATP per glucose molecule.",
-    "The 2 ATP is per ethanol, so it equals 4 ATP per glucose.",
-    "The 2 ATP is per glucose, so it equals 2 ATP per pyruvate."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "ETC ATP share",
-   "stem": "One glucose is completely respired. Glycolysis and the Krebs cycle together make 4 ATP, and the electron transport chain makes 30 ATP. About what percentage of the total ATP comes from the electron transport chain?",
-   "correct": "About 88 percent",
-   "distractors": [
-    "About 12 percent",
-    "About 50 percent",
-    "About 75 percent"
-   ],
-   "why": "30 of 34 total ATP is about 88 percent; the distractors treat glycolysis/Krebs as dominant or misplace the ETC share.",
-   "n": 12,
-   "options": [
-    "About 50 percent",
-    "About 12 percent",
-    "About 75 percent",
-    "About 88 percent"
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Exercise ATP budget",
-   "stem": "During exercise, a muscle cell processes 6 glucose: 2 are completely respired, with the electron transport chain making 30 ATP each, and 4 undergo fermentation. What total ATP is produced?",
-   "correct": "76 ATP",
-   "distractors": [
-    "68 ATP",
-    "80 ATP",
-    "64 ATP"
-   ],
-   "why": "Each fully respired glucose gives 2+2+30=34 ATP, and each fermented glucose gives 2 ATP, so 2(34)+4(2)=76. Distractors omit fermentation ATP or miscount the complete yield.",
-   "n": 13,
-   "options": [
-    "68 ATP",
-    "76 ATP",
-    "64 ATP",
-    "80 ATP"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Glycolysis reverse yield",
-   "stem": "In a cell with no oxygen, glycolysis has produced 14 pyruvate molecules from glucose. How many ATP were produced by glycolysis?",
-   "correct": "14 ATP",
-   "distractors": [
-    "7 ATP",
-    "28 ATP",
-    "2 ATP"
-   ],
-   "why": "Glycolysis makes 2 pyruvate and 2 ATP per glucose, so 14 pyruvate means 7 glucose and 14 ATP. The wrong options halve or double the ATP yield.",
-   "n": 14,
-   "options": [
-    "2 ATP",
-    "28 ATP",
-    "14 ATP",
-    "7 ATP"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Krebs NADH per pyruvate",
-   "stem": "One glucose yields 2 pyruvate, and the Krebs cycle produces 6 NADH per glucose. If both pyruvates enter the Krebs cycle, how many NADH are produced per pyruvate?",
-   "correct": "3 NADH",
-   "distractors": [
-    "2 NADH",
-    "6 NADH",
-    "1 NADH"
-   ],
-   "why": "The 6 NADH from one glucose are split between its 2 pyruvates, giving 3 NADH per pyruvate. Wrong options copy the per-glucose total or confuse NADH with ATP.",
-   "n": 15,
-   "options": [
-    "1 NADH",
-    "6 NADH",
-    "2 NADH",
-    "3 NADH"
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Pre-ETC ATP count",
-   "stem": "A respiring cell completes glycolysis and the Krebs cycle for several glucose molecules and has made 8 ATP before electron transport begins. How many glucose molecules were processed?",
-   "correct": "2 glucose",
-   "distractors": [
-    "1 glucose",
-    "4 glucose",
-    "8 glucose"
-   ],
-   "why": "Glycolysis and the Krebs cycle make 2 ATP each per glucose, 4 total, so 8 ATP means 2 glucose. Wrong answers count only one stage or treat each ATP as one glucose.",
-   "n": 16,
-   "options": [
-    "2 glucose",
-    "4 glucose",
-    "8 glucose",
-    "1 glucose"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton pumping block",
-   "stem": "A respiring mitochondrion is treated with a drug that stops protons from being pumped into the intermembrane space, but electron flow to O2 continues. What is the most likely result?",
-   "correct": "Proton gradient falls; ATP synthesis decreases.",
-   "distractors": [
-    "Proton gradient rises; ATP synthesis increases.",
-    "Oxygen acceptance stops; water formation halts.",
-    "NADH oxidation stops; Krebs cycle accelerates."
-   ],
-   "why": "Electron transport energy pumps protons to build the gradient ATP synthase uses; if pumping stops, the gradient falls even when electrons still reach O2. Distractors assume O2 or NADH oxidation stops directly.",
-   "n": 17,
-   "options": [
-    "NADH oxidation stops; Krebs cycle accelerates.",
-    "Oxygen acceptance stops; water formation halts.",
-    "Proton gradient falls; ATP synthesis decreases.",
-    "Proton gradient rises; ATP synthesis increases."
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Muscle lactate fermentation",
-   "stem": "During oxygen debt, a human muscle cell ferments 5 glucose. Based on the video's pathway, how many lactate molecules and how many ATP are produced?",
-   "correct": "10 lactate, 10 ATP",
-   "distractors": [
-    "5 lactate, 5 ATP",
-    "10 lactate, 5 ATP",
-    "20 lactate, 20 ATP"
-   ],
-   "why": "Each glucose makes 2 pyruvate and 2 ATP in glycolysis, and each pyruvate becomes lactate, so 5 glucose gives 10 lactate and 10 ATP. Wrong options halve products or assign 2 ATP per pyruvate.",
-   "n": 18,
-   "options": [
-    "20 lactate, 20 ATP",
-    "5 lactate, 5 ATP",
-    "10 lactate, 10 ATP",
-    "10 lactate, 5 ATP"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Krebs NADH reverse yield",
-   "stem": "A respiring cell's Krebs cycle has produced 18 NADH. Using the stated per-glucose yield of 6 NADH from the Krebs cycle, how many glucose were processed?",
-   "correct": "3 glucose",
-   "distractors": [
-    "6 glucose",
-    "2 glucose",
-    "9 glucose"
-   ],
-   "why": "The Krebs cycle makes 6 NADH per glucose, so 18 NADH corresponds to 3 glucose. Wrong options treat 6 NADH as one per glucose or divide incorrectly.",
-   "n": 19,
-   "options": [
-    "6 glucose",
-    "3 glucose",
-    "2 glucose",
-    "9 glucose"
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Krebs direct ATP total",
-   "stem": "A respiring cell completely processes 7 glucose through glycolysis and the Krebs cycle. How many ATP are produced directly by the Krebs cycle in total?",
-   "correct": "14 ATP",
-   "distractors": [
-    "7 ATP",
-    "28 ATP",
-    "2 ATP"
-   ],
-   "why": "The Krebs cycle makes 2 ATP per glucose, so 7 glucose gives 14 ATP directly. Wrong options confuse the per-glucose yield with the total or double it.",
-   "n": 20,
-   "options": [
-    "14 ATP",
-    "2 ATP",
-    "7 ATP",
-    "28 ATP"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Average ATP per carrier",
-   "stem": "For one fully respired glucose, 10 electron carrier molecules reach the electron transport chain, which makes 30 ATP. What is the average ATP yield per carrier?",
-   "correct": "About 3 ATP",
-   "distractors": [
-    "About 1 ATP",
-    "About 10 ATP",
-    "About 30 ATP"
-   ],
-   "why": "30 ATP divided by 10 carriers averages 3 ATP per carrier. The 10 ATP distractor confuses carrier number with ATP yield.",
-   "n": 21,
-   "options": [
-    "About 3 ATP",
-    "About 30 ATP",
-    "About 1 ATP",
-    "About 10 ATP"
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Combined NADH reverse yield",
-   "stem": "Glycolysis and the Krebs cycle together produce 8 NADH per glucose. If a respiring cell has produced 56 NADH from these two phases, how many glucose were processed?",
-   "correct": "7 glucose",
-   "distractors": [
-    "8 glucose",
-    "14 glucose",
-    "28 glucose"
-   ],
-   "why": "Glycolysis makes 2 NADH and the Krebs cycle 6 per glucose, 8 total, so 56 NADH means 7 glucose. Wrong options use 8 as the glucose count or miscale the ratio.",
-   "n": 22,
-   "options": [
-    "28 glucose",
-    "8 glucose",
-    "7 glucose",
-    "14 glucose"
-   ],
-   "answer": "C"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Glycolysis location",
-   "stem": "Isolated mitochondria with O2, ADP, and Pi are placed in three tubes. Tube 1: added glucose — no ATP, no O2 use. Tube 2: added pyruvate — ATP rises, O2 falls, CO2 forms. Tube 3: cytosol plus glucose — 2 ATP and pyruvate form, no O2 use. Which conclusion is best supported?",
-   "correct": "Glucose is split to pyruvate in the cytosol, and mitochondria use pyruvate for ATP synthesis.",
-   "distractors": [
-    "Glucose enters mitochondria directly, where oxygen is used to phosphorylate ADP into many ATP molecules.",
-    "The cytosol alone consumes oxygen while converting glucose into pyruvate and releasing carbon dioxide gas.",
-    "Pyruvate is fully oxidized in the cytosol, and glucose is used only inside the mitochondrial matrix."
-   ],
-   "why": "The data separate cytosolic glycolysis from mitochondrial pyruvate oxidation. Direct mitochondrial use of glucose and cytosolic CO2 release are the misconceptions exploited by the wrong options.",
-   "n": 23,
-   "options": [
-    "Pyruvate is fully oxidized in the cytosol, and glucose is used only inside the mitochondrial matrix.",
-    "Glucose enters mitochondria directly, where oxygen is used to phosphorylate ADP into many ATP molecules.",
-    "The cytosol alone consumes oxygen while converting glucose into pyruvate and releasing carbon dioxide gas.",
-    "Glucose is split to pyruvate in the cytosol, and mitochondria use pyruvate for ATP synthesis."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Proton gradient data",
-   "stem": "Mitochondria supplied with NADH, O2, ADP, and Pi are sampled before and after transport begins. The matrix pH rises from 7.6 to 8.0, the intermembrane space pH falls from 7.6 to 7.2, and ATP synthesis increases. Which conclusion is best supported?",
-   "correct": "Electron transport moves protons from the matrix into the intermembrane space, building a gradient that drives ATP synthesis.",
-   "distractors": [
-    "Electron transport moves protons from the intermembrane space into the matrix, acidifying the matrix to drive ATP synthesis.",
-    "ATP synthase pumps protons into the intermembrane space while oxygen accepts electrons directly from NADH in the matrix.",
-    "The pH changes show that NADH is oxidized in the intermembrane space while protons collect inside the mitochondrial matrix."
-   ],
-   "why": "Rising matrix pH and falling intermembrane pH show protons moved outward from the matrix, creating the gradient used by ATP synthase. The wrong options reverse the direction or assign proton pumping to ATP synthase.",
-   "n": 24,
-   "options": [
-    "ATP synthase pumps protons into the intermembrane space while oxygen accepts electrons directly from NADH in the matrix.",
-    "Electron transport moves protons from the intermembrane space into the matrix, acidifying the matrix to drive ATP synthesis.",
-    "The pH changes show that NADH is oxidized in the intermembrane space while protons collect inside the mitochondrial matrix.",
-    "Electron transport moves protons from the matrix into the intermembrane space, building a gradient that drives ATP synthesis."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Chemiosmosis",
-   "stem": "Artificial vesicles containing ATP synthase and ADP plus Pi are placed in buffers. With external pH 5 and internal pH 8, ATP is made without NADH or O2. When both buffers are pH 8, no ATP is made. Which conclusion is best supported?",
-   "correct": "A proton gradient across the membrane can drive ATP synthase even without electron transport.",
-   "distractors": [
-    "ATP synthase must receive electrons directly from NADH before it can phosphorylate ADP into ATP.",
-    "Oxygen is required to create the proton gradient, so ATP synthase cannot work without oxygen.",
-    "The pH difference is irrelevant; ATP synthase phosphorylates ADP using energy released by oxygen reduction."
-   ],
-   "why": "ATP appears only when protons differ across the membrane, showing the gradient itself powers ATP synthase. The distractors preserve the misconception that ATP synthase needs electrons or oxygen directly.",
-   "n": 25,
-   "options": [
-    "ATP synthase must receive electrons directly from NADH before it can phosphorylate ADP into ATP.",
-    "A proton gradient across the membrane can drive ATP synthase even without electron transport.",
-    "Oxygen is required to create the proton gradient, so ATP synthase cannot work without oxygen.",
-    "The pH difference is irrelevant; ATP synthase phosphorylates ADP using energy released by oxygen reduction."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "ADP control",
-   "stem": "An isolated mitochondrial suspension with NADH, O2, and Pi shows low O2 consumption. Adding ADP causes O2 consumption and ATP production to rise sharply; when ADP is exhausted, both fall. Which conclusion is best supported?",
-   "correct": "ATP synthase activity depends on ADP supply; when ADP runs out, the proton gradient slows electron transport.",
-   "distractors": [
-    "Electron transport runs independently of ATP synthase, so oxygen use stays high whenever NADH and oxygen are present.",
-    "ADP is the terminal electron acceptor, so adding ADP directly allows oxygen to form water and generate ATP.",
-    "When ADP is absent, oxygen is still consumed while protons are pumped faster into a larger gradient."
-   ],
-   "why": "ATP synthesis and O2 use rise and fall together with ADP, showing coupling through the proton gradient. The distractors treat electron flow as independent or wrongly make ADP the terminal electron acceptor.",
-   "n": 26,
-   "options": [
-    "When ADP is absent, oxygen is still consumed while protons are pumped faster into a larger gradient.",
-    "ATP synthase activity depends on ADP supply; when ADP runs out, the proton gradient slows electron transport.",
-    "ADP is the terminal electron acceptor, so adding ADP directly allows oxygen to form water and generate ATP.",
-    "Electron transport runs independently of ATP synthase, so oxygen use stays high whenever NADH and oxygen are present."
-   ],
-   "answer": "B"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Enzyme requirement",
-   "stem": "A cell-free extract that normally converts glucose to pyruvate, CO2, and ATP is split into two tubes. Tube 1 is boiled before glucose and ADP are added; Tube 2 is kept cool. After 30 minutes, only Tube 2 produces ATP and CO2. Which conclusion is best supported?",
-   "correct": "The extract needs intact enzymes; boiling destroys the catalysts required for respiration.",
-   "distractors": [
-    "Boiling supplies energy, so the heated tube alone should synthesize ATP and CO2.",
-    "The cool tube makes ATP because glucose splits without any enzyme catalysis.",
-    "Boiling removes CO2, so the heated tube cannot release gas or synthesize ATP."
-   ],
-   "why": "Only the unboiled extract respires, showing heat-sensitive enzymes are required for these coordinated reactions. The wrong options blame activation energy, spontaneous splitting, or removed CO2.",
-   "n": 27,
-   "options": [
-    "Boiling removes CO2, so the heated tube cannot release gas or synthesize ATP.",
-    "The cool tube makes ATP because glucose splits without any enzyme catalysis.",
-    "The extract needs intact enzymes; boiling destroys the catalysts required for respiration.",
-    "Boiling supplies energy, so the heated tube alone should synthesize ATP and CO2."
+    "ETC ATP rises; Krebs ATP remains normal",
+    "Glycolytic ATP falls; Krebs ATP remains normal",
+    "ETC ATP falls; Krebs ATP remains normal",
+    "Krebs ATP falls; ETC ATP remains normal"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
    "unit": "Fermentation products",
-   "stem": "Two sealed tubes with glucose and no oxygen are inoculated. Tube 1 with yeast accumulates ethanol and CO2 and makes 2 ATP per glucose. Tube 2 with muscle extract accumulates lactate but no CO2 and makes 2 ATP per glucose. Which conclusion is best supported?",
-   "correct": "Both tubes rely on glycolysis alone, but pyruvate is converted to different fermentation products in each.",
+   "stem": "In a sealed system, yeast ferments 3 glucose molecules while a separate oxygen-starved muscle preparation ferments 2 glucose molecules. Both complete fermentation. What total product molecules are expected?",
+   "correct": "6 ethanol and 4 lactate",
    "distractors": [
-    "Both tubes run the Krebs cycle without oxygen, but yeast releases CO2 while muscle extract retains it.",
-    "Yeast produces ethanol through oxidative phosphorylation, whereas muscle extract uses lactate to make most of its ATP.",
-    "Both tubes make ethanol and lactate in the electron transport chain, but muscle extract lacks CO2-releasing enzymes."
+    "3 ethanol and 2 lactate",
+    "6 lactate and 4 ethanol",
+    "2 ethanol and 3 lactate"
    ],
-   "why": "The 2 ATP per glucose and oxygen-free conditions indicate glycolysis plus fermentation, with pyruvate routed to ethanol/CO2 or lactate. The distractors incorrectly keep Krebs, electron transport, or oxidative phosphorylation running without oxygen.",
-   "n": 28,
+   "why": "Each glucose yields two fermentation products, so yeast makes 3 × 2 = 6 ethanol and muscle makes 2 × 2 = 4 lactate. The distractors swap the two pathways or omit the two-products-per-glucose factor.",
+   "n": 5,
    "options": [
-    "Both tubes make ethanol and lactate in the electron transport chain, but muscle extract lacks CO2-releasing enzymes.",
-    "Both tubes rely on glycolysis alone, but pyruvate is converted to different fermentation products in each.",
-    "Both tubes run the Krebs cycle without oxygen, but yeast releases CO2 while muscle extract retains it.",
-    "Yeast produces ethanol through oxidative phosphorylation, whereas muscle extract uses lactate to make most of its ATP."
+    "3 ethanol and 2 lactate",
+    "6 ethanol and 4 lactate",
+    "2 ethanol and 3 lactate",
+    "6 lactate and 4 ethanol"
    ],
    "answer": "B"
   },
   {
    "course": "AP Biology",
-   "unit": "Oxygen removal",
-   "stem": "A respiring cell culture is monitored before and after oxygen is removed. Before: NADH low, ATP high, lactate low. Two minutes after oxygen removal: NADH high, ATP low, lactate rising. Which conclusion is best supported?",
-   "correct": "Without oxygen, the electron transport chain backs up, NADH stays reduced, and fermentation yields little ATP.",
+   "unit": "Proton pumping direction",
+   "stem": "A student's diagram shows protons being pumped from the intermembrane space into the matrix during electron transport, then flowing through ATP synthase back to the intermembrane space. Which correction is best?",
+   "correct": "Protons are pumped matrix to intermembrane, then return through ATP synthase",
    "distractors": [
-    "Without oxygen, NADH donates electrons directly to the Krebs cycle, raising ATP production above aerobic levels.",
-    "Oxygen removal stops glycolysis first, so lactate cannot form and NADH accumulates only inside the mitochondria.",
-    "Lactate rising shows oxygen still accepts electrons, so ATP falls only because the Krebs enzymes are destroyed."
+    "Electrons are pumped matrix to intermembrane, then return through ATP synthase",
+    "Protons are pumped intermembrane to matrix, then exit through ATP synthase",
+    "Protons are pumped matrix to intermembrane, then return through ETC proteins"
    ],
-   "why": "O2 is the terminal electron acceptor; without it, carriers remain reduced and ATP falls while lactate rises from fermentation. The wrong options deny O2's role, halt glycolysis, or blame destroyed Krebs enzymes.",
-   "n": 29,
+   "why": "Electron transport pumps protons out of the matrix into the intermembrane space, and the gradient drives them back through ATP synthase. The distractors reverse the pumping direction or confuse protons with electrons and ATP synthase with ETC proteins.",
+   "n": 6,
    "options": [
-    "Oxygen removal stops glycolysis first, so lactate cannot form and NADH accumulates only inside the mitochondria.",
-    "Without oxygen, NADH donates electrons directly to the Krebs cycle, raising ATP production above aerobic levels.",
-    "Lactate rising shows oxygen still accepts electrons, so ATP falls only because the Krebs enzymes are destroyed.",
-    "Without oxygen, the electron transport chain backs up, NADH stays reduced, and fermentation yields little ATP."
-   ],
-   "answer": "D"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Heat from electron transport",
-   "stem": "Mitochondria from cold-adapted mammals show O2 consumption doubling in the cold, heat release rising sharply, and ATP output rising only slightly. Adding a proton-leak blocker lowers heat and raises ATP. Which conclusion is best supported?",
-   "correct": "The electron transport chain can release energy as heat, and proton leakage lowers ATP while increasing warming.",
-   "distractors": [
-    "Cold blocks ATP synthase completely, so all oxygen use becomes ATP production and heat release must fall.",
-    "Heat is made by glycolysis in the cytosol, and the blocker raises ATP by speeding Krebs enzymes.",
-    "Oxygen is converted directly into heat instead of water, so blocking proton leaks must stop the ATP synthase."
-   ],
-   "why": "The blocker shifts mitochondrial output from heat toward ATP, showing ETC energy can be released as heat when proton flow is uncoupled from ATP synthesis. The distractors misplace heat production or convert O2 directly to heat.",
-   "n": 30,
-   "options": [
-    "Oxygen is converted directly into heat instead of water, so blocking proton leaks must stop the ATP synthase.",
-    "Heat is made by glycolysis in the cytosol, and the blocker raises ATP by speeding Krebs enzymes.",
-    "The electron transport chain can release energy as heat, and proton leakage lowers ATP while increasing warming.",
-    "Cold blocks ATP synthase completely, so all oxygen use becomes ATP production and heat release must fall."
+    "Protons are pumped intermembrane to matrix, then exit through ATP synthase",
+    "Protons are pumped matrix to intermembrane, then return through ETC proteins",
+    "Protons are pumped matrix to intermembrane, then return through ATP synthase",
+    "Electrons are pumped matrix to intermembrane, then return through ATP synthase"
    ],
    "answer": "C"
   },
   {
    "course": "AP Biology",
-   "unit": "Cell fraction markers",
-   "stem": "A cell homogenate is separated into three fractions. Fraction 1 releases CO2 and makes NADH when pyruvate is added. Fraction 2 consumes O2 and makes ATP when NADH is added. Fraction 3 converts glucose to pyruvate without O2. Which assignment fits these data?",
-   "correct": "The first fraction is matrix, the second is inner membrane, and the third is cytosol.",
+   "unit": "Roles of O2 and ATP synthase",
+   "stem": "A student's model shows O2 donating electrons to NAD+ to make NADH, and then NADH handing electrons directly to ATP synthase. Which correction is best?",
+   "correct": "O2 accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis",
    "distractors": [
-    "The first fraction is cytosol, the second is matrix, and the third is inner membrane.",
-    "The first fraction is inner membrane, the second is matrix, and the third is cytosol.",
-    "The first fraction is matrix, the second is cytosol, and the third is inner membrane."
+    "O2 first donates electrons; protons flowing through ATP synthase drive ATP synthesis",
+    "O2 accepts spent electrons; ATP synthase directly receives NADH electrons for ATP",
+    "NADH accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis"
    ],
-   "why": "Pyruvate oxidation with CO2 release marks the matrix, NADH-driven O2 use marks the inner membrane ETC, and glucose-to-pyruvate conversion marks the cytosol. The wrong assignments swap these compartment functions.",
-   "n": 31,
+   "why": "O2 is the terminal electron acceptor, while ATP synthase is powered by protons returning through it, not by direct electron handoff from NADH. The wrong options preserve an electron-donor role for O2 or direct electron transfer to ATP synthase.",
+   "n": 7,
    "options": [
-    "The first fraction is matrix, the second is inner membrane, and the third is cytosol.",
-    "The first fraction is cytosol, the second is matrix, and the third is inner membrane.",
-    "The first fraction is matrix, the second is cytosol, and the third is inner membrane.",
-    "The first fraction is inner membrane, the second is matrix, and the third is cytosol."
-   ],
-   "answer": "A"
-  },
-  {
-   "course": "AP Biology",
-   "unit": "Mitochondrial origin",
-   "stem": "Mitochondrial DNA and ribosomes from eukaryotic cells are sequenced. Their closest matches are aerobic bacteria, not anaerobic bacteria or the eukaryotic nucleus. Mitochondria also divide independently inside cells. Which conclusion is best supported?",
-   "correct": "Mitochondria descend from a free-living aerobic prokaryote that was engulfed by another cell.",
-   "distractors": [
-    "Mitochondria arose from the eukaryotic nucleus and lost their DNA after oxygen became abundant.",
-    "Mitochondria are anaerobic bacteria that were retained for fermentation and later acquired electron transport.",
-    "Mitochondria formed when the smooth outer membrane folded inward around DNA from the nucleus."
-   ],
-   "why": "Bacterial-like DNA, ribosomes, and independent division support an engulfed aerobic prokaryotic ancestor. The wrong options link mitochondria to the nucleus, anaerobic bacteria, or infolding of the outer membrane.",
-   "n": 32,
-   "options": [
-    "Mitochondria arose from the eukaryotic nucleus and lost their DNA after oxygen became abundant.",
-    "Mitochondria are anaerobic bacteria that were retained for fermentation and later acquired electron transport.",
-    "Mitochondria formed when the smooth outer membrane folded inward around DNA from the nucleus.",
-    "Mitochondria descend from a free-living aerobic prokaryote that was engulfed by another cell."
+    "NADH accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis",
+    "O2 first donates electrons; protons flowing through ATP synthase drive ATP synthesis",
+    "O2 accepts spent electrons; ATP synthase directly receives NADH electrons for ATP",
+    "O2 accepts spent electrons; protons flowing through ATP synthase drive ATP synthesis"
    ],
    "answer": "D"
   },
   {
    "course": "AP Biology",
-   "unit": "Universal respiration",
-   "stem": "Four cells are given glucose with oxygen: an aerobic bacterium, a yeast, a plant cell, and a human muscle cell. Each produces CO2, water, and ATP, and each uses the same three-phase pathway. Which conclusion is best supported?",
-   "correct": "Cellular respiration is widespread across life and is not restricted to animals that have lungs.",
+   "unit": "Partial respiration ATP budget",
+   "stem": "A respiring cell has 2 glucose. One glucose completes glycolysis, Krebs, and ETC, making 30 ATP in ETC. For the other, electron transport is blocked after glycolysis and Krebs complete. What total ATP is made from both glucose?",
+   "correct": "38 ATP",
    "distractors": [
-    "Only animal cells use oxygen as the terminal electron acceptor while making ATP in mitochondria.",
-    "Bacteria and yeast make ATP only by fermentation, while plants and all animals use mitochondria.",
-    "These cells share the phases, but each phase occurs in a different organelle per cell."
+    "34 ATP",
+    "64 ATP",
+    "68 ATP"
    ],
-   "why": "All four cell types respire glucose with oxygen using the same three phases, showing respiration is not animal-specific. The distractors deny bacterial aerobic respiration or claim phase locations differ for every cell.",
+   "why": "The complete glucose yields 2 + 2 + 30 = 34 ATP, while the blocked glucose yields only 2 + 2 = 4 ATP, totaling 38. The distractors ignore the second glucose or incorrectly assign ETC ATP to both.",
+   "n": 8,
+   "options": [
+    "38 ATP",
+    "34 ATP",
+    "64 ATP",
+    "68 ATP"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Direct ATP to carrier ratio",
+   "stem": "A respiring cell completes glycolysis and the Krebs cycle for several glucose molecules, making 12 ATP directly in those two phases. How many NADH molecules were also produced by those two phases?",
+   "correct": "24 NADH",
+   "distractors": [
+    "18 NADH",
+    "12 NADH",
+    "16 NADH"
+   ],
+   "why": "Glycolysis and Krebs make 4 ATP and 8 NADH per glucose, so 12 direct ATP means 3 glucose and 3 × 8 = 24 NADH. The distractors use only Krebs NADH or mis-scale the ATP-to-glucose ratio.",
+   "n": 9,
+   "options": [
+    "16 NADH",
+    "24 NADH",
+    "18 NADH",
+    "12 NADH"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Stored proton gradient",
+   "stem": "Oxygen is suddenly removed from a respiring mitochondrion just after electron transport has built a steep proton gradient. Which outcome is most immediate?",
+   "correct": "ATP synthase briefly makes ATP using the stored gradient",
+   "distractors": [
+    "Electron transport keeps pumping protons normally without any oxygen",
+    "ATP synthase immediately stops because the gradient instantly vanishes",
+    "Oxygen continues accepting spent electrons from the existing carriers"
+   ],
+   "why": "Without O2 as terminal acceptor the chain backs up, but the already built gradient can briefly drive ATP synthase before dissipating. The wrong options assume electron transport continues, the gradient disappears at once, or O2 still accepts electrons.",
+   "n": 10,
+   "options": [
+    "ATP synthase briefly makes ATP using the stored gradient",
+    "Electron transport keeps pumping protons normally without any oxygen",
+    "Oxygen continues accepting spent electrons from the existing carriers",
+    "ATP synthase immediately stops because the gradient instantly vanishes"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Fermentation location",
+   "stem": "During oxygen debt, human muscle cells convert pyruvate to lactate. A student claims this conversion occurs inside the mitochondrial matrix. Which correction best fits the video's account?",
+   "correct": "Fermentation occurs in cytosol; without oxygen cells rely on glycolysis alone",
+   "distractors": [
+    "Fermentation occurs in matrix; without oxygen cells still run Krebs cycle",
+    "Fermentation occurs in cytosol; without oxygen cells still run Krebs cycle",
+    "Fermentation occurs in matrix; without oxygen cells rely on glycolysis alone"
+   ],
+   "why": "Without oxygen, cells rely on glycolysis alone, and lactate formation occurs in the cytosol where glycolysis happens, not the matrix. The distractors keep the wrong compartment or wrongly claim the Krebs cycle continues without oxygen.",
+   "n": 11,
+   "options": [
+    "Fermentation occurs in matrix; without oxygen cells rely on glycolysis alone",
+    "Fermentation occurs in matrix; without oxygen cells still run Krebs cycle",
+    "Fermentation occurs in cytosol; without oxygen cells still run Krebs cycle",
+    "Fermentation occurs in cytosol; without oxygen cells rely on glycolysis alone"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "ETC proteins",
+   "stem": "Inner mitochondrial membrane vesicles are incubated with NADH, O2, ADP, and phosphate. Intact vesicles consume O2, make ATP, and lower the pH outside. Boiled vesicles consume no O2, make no ATP, and do not change outside pH. Which conclusion is best supported?",
+   "correct": "Intact membrane proteins are required for electron transport and proton pumping.",
+   "distractors": [
+    "NADH directly phosphorylates ADP without any membrane proteins or enzymes involved.",
+    "O2 donates electrons to proteins while boiling destroys only ATP synthase.",
+    "Boiling removes the proton gradient but leaves electron transport fully working."
+   ],
+   "why": "Boiling denatures membrane proteins, so NADH cannot pass electrons or pump protons; the misconceptions are that O2 donates electrons or boiling affects only ATP synthase.",
+   "n": 12,
+   "options": [
+    "O2 donates electrons to proteins while boiling destroys only ATP synthase.",
+    "Boiling removes the proton gradient but leaves electron transport fully working.",
+    "NADH directly phosphorylates ADP without any membrane proteins or enzymes involved.",
+    "Intact membrane proteins are required for electron transport and proton pumping."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Pyruvate entry",
+   "stem": "Isolated mitochondria with O2 and ADP are given pyruvate: CO2 appears and ATP rises. A drug that blocks pyruvate entry stops both. Adding NADH instead restores O2 consumption and ATP production, but no CO2 appears. Which conclusion is best supported?",
+   "correct": "NADH can feed the electron transport chain without pyruvate oxidation.",
+   "distractors": [
+    "Pyruvate entry is required for NADH to reach transport proteins.",
+    "Drug blocks ATP synthase so added NADH cannot make ATP.",
+    "Added NADH becomes pyruvate which then releases the carbon dioxide."
+   ],
+   "why": "NADH donates electrons at the inner membrane and can drive the chain when pyruvate entry is blocked; CO2 absence shows the Krebs cycle did not run.",
+   "n": 13,
+   "options": [
+    "NADH can feed the electron transport chain without pyruvate oxidation.",
+    "Drug blocks ATP synthase so added NADH cannot make ATP.",
+    "Pyruvate entry is required for NADH to reach transport proteins.",
+    "Added NADH becomes pyruvate which then releases the carbon dioxide."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Krebs redox",
+   "stem": "A mitochondrial matrix extract is incubated with pyruvate and NAD+. In the presence of active Krebs enzymes, NADH rises, NAD+ falls, and CO2 appears. With a Krebs enzyme inhibitor, none of these changes occur. Which conclusion is best supported?",
+   "correct": "Krebs enzymes reduce NAD+ to NADH while releasing CO2.",
+   "distractors": [
+    "Krebs enzymes oxidize NADH to NAD+ while consuming CO2.",
+    "Matrix enzymes convert NADH into oxygen while making ATP.",
+    "Krebs enzymes reduce CO2 to pyruvate using NADH electrons."
+   ],
+   "why": "NAD+ gains electrons to become NADH (reduction), while pyruvate-derived carbon is oxidized to CO2; the inhibitor blocks both changes.",
+   "n": 14,
+   "options": [
+    "Krebs enzymes reduce CO2 to pyruvate using NADH electrons.",
+    "Krebs enzymes reduce NAD+ to NADH while releasing CO2.",
+    "Krebs enzymes oxidize NADH to NAD+ while consuming CO2.",
+    "Matrix enzymes convert NADH into oxygen while making ATP."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Glycolysis without mitochondria",
+   "stem": "A cell line lacking mitochondria is supplied glucose, ADP, and oxygen. It produces pyruvate, 2 ATP, and 2 NADH per glucose, but no CO2 and no water; oxygen use stays near zero. Which conclusion is best supported?",
+   "correct": "Without mitochondria oxygen cannot unlock Krebs or electron transport.",
+   "distractors": [
+    "Oxygen is converted directly to ATP by glycolytic enzymes.",
+    "Glycolysis stops when oxygen appears because mitochondria are missing.",
+    "Cells make water in cytosol but release no CO2."
+   ],
+   "why": "Without mitochondria the cell lacks Krebs and the electron transport chain, so it relies on glycolysis even when O2 is present; oxygen alone cannot enable aerobic phases.",
+   "n": 15,
+   "options": [
+    "Glycolysis stops when oxygen appears because mitochondria are missing.",
+    "Oxygen is converted directly to ATP by glycolytic enzymes.",
+    "Cells make water in cytosol but release no CO2.",
+    "Without mitochondria oxygen cannot unlock Krebs or electron transport."
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Electron transport block",
+   "stem": "A respiring mitochondrial suspension is given NADH and O2. Adding a drug that blocks one inner-membrane protein stops ATP synthesis and O2 consumption, while NADH accumulates. Adding FADH2 instead gives the same result. Which conclusion is best supported?",
+   "correct": "Electrons must pass through membrane proteins before reaching O2.",
+   "distractors": [
+    "NADH and FADH2 donate electrons directly to ATP synthase.",
+    "The drug blocks ATP synthase, leaving electron transport intact.",
+    "Oxygen donates electrons, so blocking proteins has no effect."
+   ],
+   "why": "Both carriers deliver electrons to inner-membrane proteins, so a block stops O2 reduction and ATP synthesis; misconceptions are that carriers feed ATP synthase or O2 donates electrons.",
+   "n": 16,
+   "options": [
+    "NADH and FADH2 donate electrons directly to ATP synthase.",
+    "Electrons must pass through membrane proteins before reaching O2.",
+    "The drug blocks ATP synthase, leaving electron transport intact.",
+    "Oxygen donates electrons, so blocking proteins has no effect."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Proton pumping",
+   "stem": "Inner membrane vesicles are supplied ADP and phosphate. With NADH and O2, the outside becomes more acidic and ATP appears. With O2 but no NADH, outside pH stays unchanged and no ATP appears. Which conclusion is best supported?",
+   "correct": "Electron donation by NADH is needed to pump protons and make ATP.",
+   "distractors": [
+    "Oxygen alone creates the proton gradient by donating electrons directly to proteins.",
+    "NADH is converted directly into ATP once oxygen is present outside vesicles.",
+    "Protons move into vesicles through ATP synthase, producing the observed outside acidity."
+   ],
+   "why": "NADH donates electrons to membrane proteins, whose energy pumps protons; without electron flow there is no gradient, so O2 alone cannot drive ATP synthase.",
+   "n": 17,
+   "options": [
+    "Protons move into vesicles through ATP synthase, producing the observed outside acidity.",
+    "Electron donation by NADH is needed to pump protons and make ATP.",
+    "NADH is converted directly into ATP once oxygen is present outside vesicles.",
+    "Oxygen alone creates the proton gradient by donating electrons directly to proteins."
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Isotope tracing",
+   "stem": "A respiring cell is supplied uniformly 14C-labeled glucose and 18O-labeled O2. After complete respiration, most 14C appears in CO2, most 18O appears in water, and neither label appears in ATP. Which conclusion is best supported?",
+   "correct": "Glucose carbon is oxidized to CO2 while O2 accepts electrons to form water.",
+   "distractors": [
+    "O2 donates electrons to glucose forming CO2 while water releases energy for ATP.",
+    "Glucose oxygen becomes water while O2 carbon is released as CO2 and ATP.",
+    "ATP synthase incorporates O2 directly into ATP while all glucose carbon becomes water."
+   ],
+   "why": "In complete respiration glucose carbon is released as CO2 and O2 is reduced to water; the distractors reverse electron roles or place O2 into ATP.",
+   "n": 18,
+   "options": [
+    "Glucose carbon is oxidized to CO2 while O2 accepts electrons to form water.",
+    "O2 donates electrons to glucose forming CO2 while water releases energy for ATP.",
+    "Glucose oxygen becomes water while O2 carbon is released as CO2 and ATP.",
+    "ATP synthase incorporates O2 directly into ATP while all glucose carbon becomes water."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "ETC redox",
+   "stem": "A mitochondrial suspension with NADH and O2 is monitored. As ATP synthesis proceeds, NADH falls, NAD+ rises, O2 falls, and water rises. Which conclusion is best supported?",
+   "correct": "NADH is oxidized as O2 is reduced to water.",
+   "distractors": [
+    "NADH is reduced as O2 is oxidized to water.",
+    "O2 donates electrons to NADH forming water and ATP.",
+    "NAD+ gains electrons while O2 loses electrons to proteins."
+   ],
+   "why": "Applying OIL RIG, NADH loses electrons (oxidized) and O2 gains them (reduced) to water; distractors reverse oxidation and reduction or make O2 an electron donor.",
+   "n": 19,
+   "options": [
+    "O2 donates electrons to NADH forming water and ATP.",
+    "NADH is reduced as O2 is oxidized to water.",
+    "NADH is oxidized as O2 is reduced to water.",
+    "NAD+ gains electrons while O2 loses electrons to proteins."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Fermentation",
+   "stem": "Three sealed cultures with glucose and no O2 are assayed. Yeast makes ethanol and CO2; human muscle makes lactate and no CO2; a bacterium lacking mitochondria makes lactate and no CO2. All three make 2 ATP per glucose. Which conclusion is best supported?",
+   "correct": "Fermentation yields 2 ATP per glucose and different reduced products.",
+   "distractors": [
+    "Fermentation yields 30 ATP per glucose when the lactate forms.",
+    "Yeast fermentation requires oxygen because ethanol production releases carbon dioxide.",
+    "Muscle lactate production releases CO2 and therefore requires Krebs enzymes."
+   ],
+   "why": "Anaerobic glucose yields only glycolytic 2 ATP; pyruvate becomes ethanol plus CO2 or lactate. Misconceptions are 30 ATP fermentation or lactate CO2 from Krebs.",
+   "n": 20,
+   "options": [
+    "Fermentation yields 30 ATP per glucose when the lactate forms.",
+    "Muscle lactate production releases CO2 and therefore requires Krebs enzymes.",
+    "Fermentation yields 2 ATP per glucose and different reduced products.",
+    "Yeast fermentation requires oxygen because ethanol production releases carbon dioxide."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "ETC yield",
+   "stem": "A respiring cell completes glycolysis and the Krebs cycle for one glucose, producing 4 ATP and 10 electron carriers. When electron transport is blocked, no further ATP forms. Which conclusion is best supported?",
+   "correct": "Most ATP yield depends on oxidizing carriers at the electron transport chain.",
+   "distractors": [
+    "Glycolysis and Krebs alone directly provide the cell with over 30 ATP.",
+    "Electron carriers are converted directly to ATP without oxygen being the acceptor.",
+    "Blocking electron transport increases ATP production from the Krebs cycle enzymes greatly."
+   ],
+   "why": "Glycolysis plus Krebs make only 4 ATP directly; their 10 carriers must be oxidized in the chain for most ATP, so blocking it prevents that yield.",
+   "n": 21,
+   "options": [
+    "Most ATP yield depends on oxidizing carriers at the electron transport chain.",
+    "Blocking electron transport increases ATP production from the Krebs cycle enzymes greatly.",
+    "Glycolysis and Krebs alone directly provide the cell with over 30 ATP.",
+    "Electron carriers are converted directly to ATP without oxygen being the acceptor."
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Inhibitor effects",
+   "stem": "A cell respires glucose with oxygen. Drug X lowers ATP yield from 32 to 4 but CO2 still forms briefly; Drug Y lowers ATP yield to 2 and stops CO2 formation. Glycolysis continues with either drug. Which conclusion is best supported?",
+   "correct": "Drug X blocks electron transport while Drug Y blocks the Krebs cycle.",
+   "distractors": [
+    "Drug X blocks glycolysis while Drug Y blocks the electron transport chain.",
+    "Both drugs block ATP synthase leaving both earlier phases fully active still.",
+    "Drug X blocks the Krebs cycle while Drug Y blocks electron transport."
+   ],
+   "why": "Blocking the electron transport chain leaves glycolysis plus Krebs (4 ATP, transient CO2); blocking Krebs leaves only glycolysis (2 ATP, no CO2).",
+   "n": 22,
+   "options": [
+    "Both drugs block ATP synthase leaving both earlier phases fully active still.",
+    "Drug X blocks the Krebs cycle while Drug Y blocks electron transport.",
+    "Drug X blocks electron transport while Drug Y blocks the Krebs cycle.",
+    "Drug X blocks glycolysis while Drug Y blocks the electron transport chain."
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: fermentation vs ETC",
+   "stem": "Two sealed cultures each receive one glucose. Culture X uses much O2, releases CO2, makes 32 ATP, and has no ethanol. Culture Y uses no O2, releases CO2, makes 2 ATP, and contains ethanol. Which interpretation fits these data?",
+   "correct": "X respires aerobically; Y performs alcoholic fermentation",
+   "distractors": [
+    "X uses only glycolysis; Y runs mitochondrial Krebs",
+    "X makes CO2 in its electron transport chain",
+    "Y makes thirty ATP by fermentation per glucose"
+   ],
+   "why": "X combines all three phases and oxygen-driven electron transport, while Y's ethanol plus CO2 with only 2 ATP matches alcoholic fermentation. Calling Y's route mitochondrial Krebs or placing CO2 in the ETC misstates those phases, and 30 ATP overstates fermentation.",
+   "n": 23,
+   "options": [
+    "X uses only glycolysis; Y runs mitochondrial Krebs",
+    "X makes CO2 in its electron transport chain",
+    "X respires aerobically; Y performs alcoholic fermentation",
+    "Y makes thirty ATP by fermentation per glucose"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: compartment fractions",
+   "stem": "Four cell fractions are assayed. Fraction P: O2 use 90, ATP synthase 88. Fraction Q: CO2 from pyruvate 85. Fraction R: glucose to pyruvate 86. Fraction S: outer-membrane marker 80. Which assignment is supported?",
+   "correct": "P inner membrane; Q matrix; R cytosol fraction",
+   "distractors": [
+    "P matrix; Q the inner membrane; R cytosol fraction",
+    "P inner membrane; Q cytosol; R matrix fraction",
+    "P outer membrane; Q matrix; R cytosol fraction"
+   ],
+   "why": "O2 consumption and ATP synthase mark the inner mitochondrial membrane, CO2 release from pyruvate marks matrix Krebs enzymes, and glucose-to-pyruvate marks cytosolic glycolysis. The outer membrane lacks these activities.",
+   "n": 24,
+   "options": [
+    "P outer membrane; Q matrix; R cytosol fraction",
+    "P inner membrane; Q matrix; R cytosol fraction",
+    "P inner membrane; Q cytosol; R matrix fraction",
+    "P matrix; Q the inner membrane; R cytosol fraction"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: carrier supply",
+   "stem": "When pyruvate entry into the mitochondrial matrix is blocked, electron carriers reaching the chain fall from 10 to 2 per glucose, ETC ATP drops sharply, yet glycolysis still makes 2 ATP and 2 NADH. Which conclusion fits?",
+   "correct": "Krebs cycle normally supplies most electron carriers used",
+   "distractors": [
+    "Glycolysis normally supplies most of the electron carriers",
+    "The electron transport chain normally releases carbon dioxide gas",
+    "Oxygen is normally the final electron donor used"
+   ],
+   "why": "Blocking pyruvate entry cuts carriers from 10 to 2 while glycolysis still supplies 2 ATP and 2 NADH, so the lost carriers come largely from matrix Krebs reactions. Calling glycolysis the main source or O2 the donor misstates carrier origin and oxygen's terminal-acceptor role.",
+   "n": 25,
+   "options": [
+    "Oxygen is normally the final electron donor used",
+    "Krebs cycle normally supplies most electron carriers used",
+    "The electron transport chain normally releases carbon dioxide gas",
+    "Glycolysis normally supplies most of the electron carriers"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: phase order",
+   "stem": "After glucose is added to aerobic cells, measurements show: 0-2 s glucose falls and pyruvate rises; 2-8 s CO2 and NADH rise; 8-20 s water forms and ATP jumps. Which ordered sequence fits?",
+   "correct": "Glycolysis, then Krebs cycle, then electron transport",
+   "distractors": [
+    "Krebs cycle first, then glycolysis, then electron transport",
+    "Electron transport, then glycolysis, then Krebs cycle",
+    "Glycolysis, then electron transport, then Krebs cycle"
+   ],
+   "why": "Pyruvate appearance first marks cytosolic glycolysis, later CO2 release marks matrix Krebs reactions, and water formation plus large ATP gain marks inner-membrane electron transport. Reversing Krebs and ETC ignores CO2's Krebs origin.",
+   "n": 26,
+   "options": [
+    "Glycolysis, then Krebs cycle, then electron transport",
+    "Krebs cycle first, then glycolysis, then electron transport",
+    "Electron transport, then glycolysis, then Krebs cycle",
+    "Glycolysis, then electron transport, then Krebs cycle"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: NAD redox",
+   "stem": "In a respiring cell, NAD+ falls from 45 to 15 nmol while NADH rises from 5 to 35 nmol; O2 consumption and water formation also increase. Which conclusion best fits these measurements?",
+   "correct": "NAD+ is reduced to NADH, which carries electrons onward",
+   "distractors": [
+    "NADH is reduced to NAD+, which carries electrons onward",
+    "Oxygen donates electrons to NAD+, forming NADH and also water",
+    "NADH is the final terminal electron acceptor forming water"
+   ],
+   "why": "A falling NAD+ pool with rising NADH shows NAD+ accepting electrons, forming the carrier NADH. Oxygen's rise in water formation is terminal-electron acceptance, not electron donation or NADH acting as acceptor.",
+   "n": 27,
+   "options": [
+    "NADH is the final terminal electron acceptor forming water",
+    "NAD+ is reduced to NADH, which carries electrons onward",
+    "NADH is reduced to NAD+, which carries electrons onward",
+    "Oxygen donates electrons to NAD+, forming NADH and also water"
+   ],
+   "answer": "B"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: inhibitor mapping",
+   "stem": "Three treatments are applied to respiring cells using glucose. Drug P: pyruvate and ATP accumulate, but CO2 stops. Drug Q: CO2 forms, but water and ATP stop. Drug R: CO2 and water form, the proton gradient collapses, and ATP stops. Which matching is supported?",
+   "correct": "P blocks Krebs entry; Q blocks electron acceptance; R leaks protons",
+   "distractors": [
+    "P blocks the electron acceptance; Q blocks Krebs entry; R leaks protons",
+    "P blocks Krebs entry; Q leaks protons; R blocks electron acceptance",
+    "P blocks ATP synthase; Q blocks Krebs entry; R leaks protons"
+   ],
+   "why": "P's pyruvate buildup and lost CO2 point to blocked pyruvate entry/Krebs; Q still makes CO2 but not water/ATP points to blocked electron acceptance by oxygen; R keeps water formation but loses the gradient, matching a proton leak.",
+   "n": 28,
+   "options": [
+    "P blocks the electron acceptance; Q blocks Krebs entry; R leaks protons",
+    "P blocks ATP synthase; Q blocks Krebs entry; R leaks protons",
+    "P blocks Krebs entry; Q blocks electron acceptance; R leaks protons",
+    "P blocks Krebs entry; Q leaks protons; R blocks electron acceptance"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: glycolysis conditions",
+   "stem": "A cytosol fraction plus glucose converts glucose to pyruvate, making 2 ATP and 2 NADH with or without O2; no CO2 appears. Adding mitochondrial matrix and O2 produces CO2 and more NADH. Which conclusion fits?",
+   "correct": "Glycolysis is cytosolic, oxygen-independent; Krebs needs matrix and O2",
+   "distractors": [
+    "Glycolysis is mitochondrial, oxygen-dependent; Krebs needs only cytosol alone",
+    "Krebs cycle is cytosolic, oxygen-independent; glycolysis needs matrix and O2",
+    "Both glycolysis and Krebs cycle produce CO2 without oxygen here"
+   ],
+   "why": "Glucose-to-pyruvate with or without O2 and no CO2 marks oxygen-independent cytosolic glycolysis; CO2 and more NADH appear only after matrix plus O2 are provided, matching Krebs reactions. Calling glycolysis mitochondrial or CO2-producing misplaces both phase and carbon release.",
+   "n": 29,
+   "options": [
+    "Glycolysis is cytosolic, oxygen-independent; Krebs needs matrix and O2",
+    "Both glycolysis and Krebs cycle produce CO2 without oxygen here",
+    "Krebs cycle is cytosolic, oxygen-independent; glycolysis needs matrix and O2",
+    "Glycolysis is mitochondrial, oxygen-dependent; Krebs needs only cytosol alone"
+   ],
+   "answer": "A"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: ATP contributions",
+   "stem": "Respirometer data from glucose-fed cells: normal ATP 34; with electron transport blocked ATP 4; with Krebs cycle blocked ATP 2; with glycolysis blocked ATP 0. Which conclusion is best supported?",
+   "correct": "Glycolysis starts glucose breakdown; electron transport adds most ATP",
+   "distractors": [
+    "Krebs cycle starts glucose breakdown; glycolysis adds most ATP",
+    "Electron transport chain starts glucose breakdown; glycolysis adds most ATP",
+    "Glycolysis alone supplies almost all ATP during normal respiration"
+   ],
+   "why": "With glycolysis blocked no ATP appears, showing glucose breakdown must start there; blocking electron transport cuts ATP from 34 to 4, showing the chain contributes most, while the 2 ATP remaining without Krebs matches glycolysis.",
+   "n": 30,
+   "options": [
+    "Krebs cycle starts glucose breakdown; glycolysis adds most ATP",
+    "Glycolysis alone supplies almost all ATP during normal respiration",
+    "Electron transport chain starts glucose breakdown; glycolysis adds most ATP",
+    "Glycolysis starts glucose breakdown; electron transport adds most ATP"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: oxygen and cell type",
+   "stem": "ATP per glucose is measured in four intact cells with glucose: aerobic yeast 32, anaerobic yeast 2, aerobic muscle 32, anaerobic muscle 2. Both anaerobic cultures accumulate fermentation products. Which explanation is best supported?",
+   "correct": "Oxygen availability, not cell type, sets the higher yield",
+   "distractors": [
+    "Yeast cells always produce more ATP than muscle cells do",
+    "Anaerobic cells still run Krebs cycle and electron transport normally",
+    "Muscle fermentation releases CO2 while yeast fermentation does not"
+   ],
+   "why": "The same 2-versus-32 split appears in both cell types, so oxygen-dependent oxidative phosphorylation rather than species identity explains the difference. Fermentation yields only 2 ATP, and yeast fermentation, not muscle, releases CO2.",
+   "n": 31,
+   "options": [
+    "Yeast cells always produce more ATP than muscle cells do",
+    "Muscle fermentation releases CO2 while yeast fermentation does not",
+    "Anaerobic cells still run Krebs cycle and electron transport normally",
+    "Oxygen availability, not cell type, sets the higher yield"
+   ],
+   "answer": "D"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: pyruvate rescue",
+   "stem": "A cell treated with a glycolysis inhibitor makes no pyruvate, releases no CO2, and makes no ATP from glucose. Adding pyruvate restores CO2 release and ATP production. Which conclusion fits?",
+   "correct": "Glycolysis supplies pyruvate for mitochondrial Krebs and electron transport",
+   "distractors": [
+    "Pyruvate supplies glucose for the cytosolic glycolysis and fermentation",
+    "Krebs cycle supplies pyruvate for cytosolic glycolysis and ATP production",
+    "Electron transport supplies pyruvate for mitochondrial Krebs and ATP production"
+   ],
+   "why": "Without glycolysis there is no pyruvate to enter mitochondria, so CO2 and oxidative ATP stop; adding downstream pyruvate rescues both, showing glycolysis feeds Krebs rather than being replaced by it.",
+   "n": 32,
+   "options": [
+    "Pyruvate supplies glucose for the cytosolic glycolysis and fermentation",
+    "Krebs cycle supplies pyruvate for cytosolic glycolysis and ATP production",
+    "Glycolysis supplies pyruvate for mitochondrial Krebs and electron transport",
+    "Electron transport supplies pyruvate for mitochondrial Krebs and ATP production"
+   ],
+   "answer": "C"
+  },
+  {
+   "course": "AP Biology",
+   "unit": "Respiration data: CO2 source",
+   "stem": "A cell suspension given glucose and O2 releases CO2 and makes ATP. Washed inner-membrane vesicles given NADH and O2 consume O2, form water, and make ATP, but release no CO2. Which conclusion is best supported?",
+   "correct": "CO2 release belongs to Krebs, not the electron transport chain",
+   "distractors": [
+    "CO2 release belongs to the electron transport chain, not Krebs",
+    "Water formation belongs to Krebs cycle enzymes, not electron transport",
+    "ATP synthesis in vesicles proves that CO2 is released there too"
+   ],
+   "why": "The vesicles carry inner-membrane ETC and ATP synthase activity but no matrix Krebs enzymes; they make water and ATP without CO2, while intact cells release CO2 when Krebs runs. Placing CO2 in the chain or water in Krebs swaps the two phases' products.",
    "n": 33,
    "options": [
-    "These cells share the phases, but each phase occurs in a different organelle per cell.",
-    "Bacteria and yeast make ATP only by fermentation, while plants and all animals use mitochondria.",
-    "Only animal cells use oxygen as the terminal electron acceptor while making ATP in mitochondria.",
-    "Cellular respiration is widespread across life and is not restricted to animals that have lungs."
+    "ATP synthesis in vesicles proves that CO2 is released there too",
+    "CO2 release belongs to the electron transport chain, not Krebs",
+    "Water formation belongs to Krebs cycle enzymes, not electron transport",
+    "CO2 release belongs to Krebs, not the electron transport chain"
    ],
    "answer": "D"
   }
